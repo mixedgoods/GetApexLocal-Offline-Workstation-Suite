@@ -1,0 +1,404 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Cold Email Lead List Deduplication & Domain Burn Calculator | DataScrubber Pro</title>
+  <meta name="description" content="Calculate wasted email verification credits, duplicate lead costs, and sending domain blacklisting risk before running cold email outreach campaigns.">
+  <meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1">
+  <link rel="canonical" href="https://getapexlocal.com/tools/csv-bounce-estimator/">
+  <link rel="icon" type="image/svg+xml" href="https://getapexlocal.com/favicon.svg">
+
+  <!-- OpenGraph / Social -->
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://getapexlocal.com/tools/csv-bounce-estimator/">
+  <meta property="og:title" content="Cold Email Lead List Deduplication & Domain Burn Calculator | DataScrubber Pro">
+  <meta property="og:description" content="Calculate wasted email verification credits, duplicate lead costs, and sending domain blacklisting risk before running cold email outreach campaigns.">
+  <meta property="og:site_name" content="GetApexLocal.com">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Cold Email Lead List Deduplication & Domain Burn Calculator | DataScrubber Pro">
+  <meta name="twitter:description" content="Calculate wasted email verification credits, duplicate lead costs, and sending domain blacklisting risk before running cold email outreach campaigns.">
+
+  <!-- Schema.org WebApplication -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "WebApplication",
+    "name": "Cold Email Lead List Deduplication & Domain Burn Calculator",
+    "url": "https://getapexlocal.com/tools/csv-bounce-estimator/",
+    "applicationCategory": "BusinessApplication",
+    "operatingSystem": "All",
+    "offers": {
+      "@type": "Offer",
+      "price": "0.00",
+      "priceCurrency": "USD"
+    },
+    "author": {
+      "@type": "Organization",
+      "name": "GetApexLocal.com",
+      "url": "https://getapexlocal.com"
+    }
+  }
+  </script>
+
+  <style>
+
+:root {
+  --bg: #090d16;
+  --surface: #0f172a;
+  --card: #131c31;
+  --card-border: #1e293b;
+  --input-bg: #0b1120;
+  --input-border: #334155;
+  --text: #f8fafc;
+  --muted: #94a3b8;
+  --dim: #64748b;
+  --emerald: #10b981;
+  --emerald-glow: rgba(16, 185, 129, 0.2);
+  --blue: #38bdf8;
+  --blue-glow: rgba(56, 189, 248, 0.2);
+  --amber: #f59e0b;
+  --rose: #f43f5e;
+  --purple: #a855f7;
+}
+
+* { box-sizing: border-box; margin: 0; padding: 0; font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif; }
+body { background: var(--bg); color: var(--text); line-height: 1.5; padding: 0; min-height: 100vh; display: flex; flex-direction: column; }
+.header-nav { background: rgba(15, 23, 42, 0.85); backdrop-filter: blur(12px); border-bottom: 1px solid var(--card-border); padding: 14px 24px; display: flex; justify-content: space-between; align-items: center; position: sticky; top: 0; z-index: 50; }
+.brand-link { display: flex; align-items: center; gap: 10px; text-decoration: none; color: #fff; font-weight: 700; font-size: 1.1rem; }
+.brand-badge { background: linear-gradient(135deg, #2563eb, #38bdf8); color: #fff; font-size: 0.72rem; padding: 2px 8px; border-radius: 9999px; text-transform: uppercase; font-weight: 800; letter-spacing: 0.05em; }
+.nav-links { display: flex; gap: 16px; align-items: center; }
+.nav-links a { color: var(--muted); text-decoration: none; font-size: 0.9rem; transition: color 0.2s; }
+.nav-links a:hover { color: #fff; }
+.cta-pill { background: linear-gradient(135deg, #10b981, #059669); color: #fff; font-weight: 600; padding: 6px 14px; border-radius: 6px; font-size: 0.85rem; text-decoration: none; box-shadow: 0 4px 12px var(--emerald-glow); }
+.cta-pill:hover { opacity: 0.95; }
+
+.main-container { max-width: 1180px; margin: 32px auto 60px; padding: 0 20px; width: 100%; flex: 1; }
+.hero-sec { text-align: center; margin-bottom: 32px; }
+.tag-pill { display: inline-flex; align-items: center; gap: 6px; background: rgba(56, 189, 248, 0.1); border: 1px solid rgba(56, 189, 248, 0.3); color: var(--blue); padding: 4px 12px; border-radius: 9999px; font-size: 0.8rem; font-weight: 600; text-transform: uppercase; letter-spacing: 0.06em; margin-bottom: 12px; }
+.hero-sec h1 { font-size: 2.2rem; font-weight: 800; letter-spacing: -0.02em; color: #fff; margin-bottom: 12px; line-height: 1.25; }
+.hero-sec p { color: var(--muted); font-size: 1.05rem; max-width: 720px; margin: 0 auto; }
+
+.calc-grid { display: grid; grid-template-columns: 1.15fr 0.85fr; gap: 28px; }
+@media (max-width: 860px) { .calc-grid { grid-template-columns: 1fr; } }
+
+.card { background: var(--card); border: 1px solid var(--card-border); border-radius: 12px; padding: 24px; position: relative; }
+.card-header { font-size: 1.15rem; font-weight: 700; color: #fff; margin-bottom: 18px; display: flex; align-items: center; justify-content: space-between; border-bottom: 1px solid var(--card-border); padding-bottom: 12px; }
+.badge-free { background: rgba(16, 185, 129, 0.15); color: var(--emerald); font-size: 0.75rem; padding: 3px 8px; border-radius: 4px; font-weight: 700; }
+
+.field-group { margin-bottom: 20px; }
+.field-label { display: flex; justify-content: space-between; font-size: 0.88rem; font-weight: 600; color: var(--text); margin-bottom: 6px; }
+.field-label span.hint { color: var(--dim); font-size: 0.78rem; font-weight: 400; }
+.input-wrap { position: relative; display: flex; align-items: center; }
+.input-prefix { position: absolute; left: 12px; color: var(--dim); font-weight: 600; font-size: 0.95rem; pointer-events: none; }
+.input-suffix { position: absolute; right: 12px; color: var(--dim); font-size: 0.85rem; pointer-events: none; }
+.field-input { width: 100%; background: var(--input-bg); border: 1px solid var(--input-border); border-radius: 8px; color: #fff; font-size: 0.98rem; padding: 10px 12px; outline: none; transition: border-color 0.2s, box-shadow 0.2s; }
+.field-input.has-prefix { padding-left: 28px; }
+.field-input.has-suffix { padding-right: 48px; }
+.field-input:focus { border-color: var(--blue); box-shadow: 0 0 0 3px var(--blue-glow); }
+.field-select { width: 100%; background: var(--input-bg); border: 1px solid var(--input-border); border-radius: 8px; color: #fff; font-size: 0.95rem; padding: 10px 12px; outline: none; }
+.field-slider { width: 100%; margin-top: 8px; accent-color: var(--blue); cursor: pointer; }
+
+.results-card { background: linear-gradient(180deg, #16203a 0%, #111827 100%); border: 1px solid #2b3a58; }
+.metric-highlight { background: rgba(11, 17, 32, 0.7); border: 1px solid var(--card-border); border-radius: 10px; padding: 16px; margin-bottom: 16px; text-align: center; }
+.metric-title { font-size: 0.82rem; font-weight: 600; text-transform: uppercase; letter-spacing: 0.05em; color: var(--muted); margin-bottom: 4px; }
+.metric-val { font-size: 2.2rem; font-weight: 800; color: var(--emerald); line-height: 1.1; }
+.metric-val.amber { color: var(--amber); }
+.metric-val.blue { color: var(--blue); }
+.metric-val.rose { color: var(--rose); }
+.metric-subtitle { font-size: 0.8rem; color: var(--dim); margin-top: 4px; }
+
+.breakdown-row { display: flex; justify-content: space-between; align-items: center; padding: 10px 0; border-bottom: 1px solid rgba(255, 255, 255, 0.06); font-size: 0.9rem; }
+.breakdown-row:last-child { border-bottom: none; }
+.breakdown-label { color: var(--muted); }
+.breakdown-value { font-weight: 700; color: #fff; }
+.breakdown-value.pos { color: var(--emerald); }
+.breakdown-value.neg { color: var(--rose); }
+
+.pitch-box { margin-top: 24px; background: linear-gradient(135deg, rgba(37, 99, 235, 0.15), rgba(16, 185, 129, 0.15)); border: 1px solid rgba(56, 189, 248, 0.35); border-radius: 10px; padding: 20px; }
+.pitch-badge { background: #2563eb; color: #fff; font-size: 0.7rem; font-weight: 800; text-transform: uppercase; padding: 2px 8px; border-radius: 4px; display: inline-block; margin-bottom: 8px; }
+.pitch-title { font-size: 1.05rem; font-weight: 800; color: #fff; margin-bottom: 6px; }
+.pitch-desc { font-size: 0.85rem; color: #cbd5e1; line-height: 1.45; margin-bottom: 16px; }
+.pitch-cta-btn { display: block; text-align: center; background: linear-gradient(135deg, #10b981, #059669); color: #fff; font-weight: 700; font-size: 0.95rem; padding: 12px 18px; border-radius: 8px; text-decoration: none; box-shadow: 0 4px 14px var(--emerald-glow); transition: transform 0.15s, opacity 0.15s; }
+.pitch-cta-btn:hover { transform: translateY(-1px); opacity: 0.95; }
+.alt-buy-links { margin-top: 12px; display: flex; justify-content: center; gap: 12px; font-size: 0.78rem; }
+.alt-buy-links a { color: var(--muted); text-decoration: none; border-bottom: 1px dotted var(--dim); }
+.alt-buy-links a:hover { color: #fff; }
+
+.comparison-card { margin-top: 40px; background: var(--surface); border: 1px solid var(--card-border); border-radius: 12px; padding: 28px; }
+.comparison-card h2 { font-size: 1.4rem; font-weight: 700; color: #fff; margin-bottom: 16px; }
+.comparison-card p { color: var(--muted); font-size: 0.95rem; line-height: 1.6; margin-bottom: 16px; }
+.table-wrap { overflow-x: auto; margin-top: 20px; }
+table.seo-table { width: 100%; border-collapse: collapse; font-size: 0.9rem; text-align: left; }
+table.seo-table th { background: #0b1120; color: #fff; padding: 12px 16px; border-bottom: 2px solid var(--card-border); font-weight: 700; }
+table.seo-table td { padding: 12px 16px; border-bottom: 1px solid var(--card-border); color: #cbd5e1; }
+table.seo-table tr:hover td { background: rgba(255,255,255,0.02); }
+
+.faq-sec { margin-top: 40px; }
+.faq-sec h2 { font-size: 1.4rem; font-weight: 700; color: #fff; margin-bottom: 20px; }
+.faq-item { background: var(--card); border: 1px solid var(--card-border); border-radius: 8px; padding: 18px 20px; margin-bottom: 12px; }
+.faq-item h3 { font-size: 1rem; font-weight: 700; color: #fff; margin-bottom: 8px; }
+.faq-item p { color: var(--muted); font-size: 0.9rem; line-height: 1.5; }
+
+footer.site-footer { background: #070a11; border-top: 1px solid var(--card-border); padding: 40px 20px 30px; margin-top: auto; font-size: 0.85rem; color: var(--dim); }
+.footer-wrap { max-width: 1180px; margin: 0 auto; display: grid; grid-template-columns: 2fr 1fr 1fr 1fr; gap: 30px; margin-bottom: 30px; }
+@media (max-width: 768px) { .footer-wrap { grid-template-columns: 1fr; } }
+.footer-col h4 { color: #fff; font-size: 0.92rem; font-weight: 700; margin-bottom: 12px; text-transform: uppercase; letter-spacing: 0.05em; }
+.footer-col ul { list-style: none; }
+.footer-col ul li { margin-bottom: 8px; }
+.footer-col ul li a { color: var(--muted); text-decoration: none; transition: color 0.2s; }
+.footer-col ul li a:hover { color: #fff; }
+.footer-bottom { max-width: 1180px; margin: 0 auto; padding-top: 20px; border-top: 1px solid var(--card-border); text-align: center; color: var(--dim); }
+
+  </style>
+</head>
+<body>
+
+  <header class="header-nav">
+    <a href="https://getapexlocal.com" class="brand-link">
+      <span>GetApexLocal</span>
+      <span class="brand-badge">Tools</span>
+    </a>
+    <nav class="nav-links">
+      <a href="https://getapexlocal.com/#tools">All 6 Tools</a>
+      <a href="https://getapexlocal.com/compare/">Comparisons</a>
+      <a href="https://apexlocallabs.gumroad.com" target="_blank" rel="noopener">Gumroad</a>
+      <a href="https://getapexlocal.com" class="cta-pill">Explore Workstations</a>
+    </nav>
+  </header>
+
+  <main class="main-container">
+    <section class="hero-sec">
+      <div class="tag-pill">Deliverability & Lead Hygiene</div>
+      <h1>Cold Email Lead List Deduplication & Domain Burn Calculator</h1>
+      <p>Calculate wasted email verification credits, duplicate lead costs, and sending domain blacklisting risk before running cold email outreach campaigns.</p>
+    </section>
+
+    <div class="calc-grid">
+      <!-- INPUTS COLUMN -->
+      <div class="card">
+        <div class="card-header">
+          <span>Calculator Parameters</span>
+          <span class="badge-free">100% Free / Client-Side</span>
+        </div>
+        
+          <div class="field-group">
+            <div class="field-label"><span>Total Raw Prospect List Size</span><span class="hint">Total CSV rows</span></div>
+            <input type="number" id="rawRows" class="field-input" value="65000" step="5000" min="1000">
+          </div>
+          <div class="field-group">
+            <div class="field-label"><span>Estimated Duplicate / Junk Rate</span><span class="hint" id="junkLabel">18%</span></div>
+            <input type="range" id="junkRate" class="field-slider" min="5" max="45" value="18" step="1">
+          </div>
+          <div class="field-group">
+            <div class="field-label"><span>Email Verification Cost per 1,000</span><span class="hint">NeverBounce/ZeroBounce</span></div>
+            <div class="input-wrap">
+              <span class="input-prefix">$</span>
+              <input type="number" id="verifyCostPerK" class="field-input has-prefix" value="6.50" step="0.5" min="1">
+            </div>
+          </div>
+          <div class="field-group">
+            <div class="field-label"><span>Active Sending Domains</span><span class="hint">Secondary cold domains</span></div>
+            <input type="number" id="domainCount" class="field-input" value="6" step="1" min="1">
+          </div>
+          <div class="field-group">
+            <div class="field-label"><span>Domain Setup & Warmup Value</span><span class="hint">Google Workspace + DNS per domain</span></div>
+            <div class="input-wrap">
+              <span class="input-prefix">$</span>
+              <input type="number" id="domainSetupVal" class="field-input has-prefix" value="75" step="5" min="10">
+            </div>
+          </div>
+        
+      </div>
+
+      <!-- RESULTS COLUMN -->
+      <div>
+        <div class="card results-card">
+          <div class="card-header">
+            <span>Real-Time Projections</span>
+            <span class="badge-free">Instant Calculation</span>
+          </div>
+          
+          <div class="metric-highlight">
+            <div class="metric-title">Wasted Verification API Spend</div>
+            <div class="metric-val amber" id="outWastedCredits">$0</div>
+            <div class="metric-subtitle">Dollars saved by pre-cleaning CSVs offline before verification</div>
+          </div>
+          <div class="breakdown-row">
+            <span class="breakdown-label">Junk & Duplicate Rows Removed:</span>
+            <span class="breakdown-value neg" id="outJunkRows">0 dirty rows</span>
+          </div>
+          <div class="breakdown-row">
+            <span class="breakdown-label">Verified Deliverable Leads Remaining:</span>
+            <span class="breakdown-value pos" id="outCleanRows">0 valid leads</span>
+          </div>
+          <div class="breakdown-row">
+            <span class="breakdown-label">Domain Inboxing Burn Risk:</span>
+            <span class="breakdown-value neg" id="outDomainRisk">HIGH RISK</span>
+          </div>
+          <div class="breakdown-row">
+            <span class="breakdown-label">Sending Asset Value Protected:</span>
+            <span class="breakdown-value pos" id="outInfrastructureVal">$0</span>
+          </div>
+        
+
+          <!-- PITCH BOX -->
+          <div class="pitch-box">
+            <span class="pitch-badge">Desktop Workstation Alternative</span>
+            <div class="pitch-title">DataScrubber Pro ($39 Lifetime)</div>
+            <p class="pitch-desc">Never upload raw prospect lists to expensive online cleaners. DataScrubber Pro dedupes millions of rows, formats US phone numbers, fixes broken casing, and splits multi-gigabyte CSVs offline with zero privacy risk.</p>
+            <a href="https://getapexlocal.com/datascrubber-pro" class="pitch-cta-btn" target="_blank" rel="noopener">
+              Get DataScrubber Pro Lifetime &rarr;
+            </a>
+            <div class="alt-buy-links">
+              <a href="https://apexlocallabs.gumroad.com" target="_blank" rel="noopener">Gumroad Store</a>
+              &bull;
+              <a href="https://payhip.com/getapexlocal" target="_blank" rel="noopener">Payhip Store</a>
+              &bull;
+              <a href="https://whop.com/apexlocallabs" target="_blank" rel="noopener">Whop Store</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- COMPARISON SECTION -->
+    <div class="comparison-card">
+      <h2>Why Smart Operators Choose Offline Desktop Software over Cloud Subscriptions</h2>
+      <p>Cloud SaaS tools force creators, agencies, and liquidators into infinite monthly subscriptions, bandwidth-choking upload queues, and third-party data tracking. GetApexLocal workstation tools process 100% of your data offline on your local CPU/GPU with zero privacy leaks and zero recurring bills.</p>
+      <div class="table-wrap">
+        <table class="seo-table">
+          <thead>
+            <tr>
+              <th>Feature & Capability</th>
+              <th>Typical Cloud SaaS</th>
+              <th>GetApexLocal Offline Suite</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><strong>Pricing Model</strong></td>
+              <td>$29 &ndash; $295 / month compounding forever</td>
+              <td><strong>One-time lifetime license ($39 &ndash; $59)</strong></td>
+            </tr>
+            <tr>
+              <td><strong>Data Privacy & Security</strong></td>
+              <td>Uploads your proprietary data to cloud servers</td>
+              <td><strong>100% Offline. Zero telemetry, zero uploads</strong></td>
+            </tr>
+            <tr>
+              <td><strong>Processing Speed & Limits</strong></td>
+              <td>Throttled queue times, strict minute/row caps</td>
+              <td><strong>Hardware-accelerated C/GPU speed, unlimited runs</strong></td>
+            </tr>
+            <tr>
+              <td><strong>Internet Requirement</strong></td>
+              <td>Requires continuous high-speed broadband</td>
+              <td><strong>Works on airplanes, remote locations, no internet</strong></td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+
+    <!-- FAQS -->
+    <section class="faq-sec">
+      <h2>Frequently Asked Questions</h2>
+      
+        <div class="faq-item">
+          <h3>Why is pre-cleaning CSV files offline better than online cleaners?</h3>
+          <p>Uploading confidential customer or lead lists to online browser tools exposes sensitive corporate data and burns verification API credits on obvious syntax typos, duplicate domains, and blank cells.</p>
+        </div>
+        
+        <div class="faq-item">
+          <h3>How many rows can DataScrubber Pro handle without crashing?</h3>
+          <p>DataScrubber Pro uses local memory-mapped stream processing to clean 2,000,000+ row CSVs (up to 8GB) in 3 to 7 seconds without memory leaks or spreadsheet lockups.</p>
+        </div>
+        
+        <div class="faq-item">
+          <h3>Can DataScrubber Pro standardize US phone number formats?</h3>
+          <p>Yes. DataScrubber Pro automatically converts messy phone entries into standard E.164, `(XXX) XXX-XXXX`, or numeric formats while removing alphabetic characters and bad extensions.</p>
+        </div>
+        
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-wrap">
+      <div class="footer-col">
+        <h4>GetApexLocal.com</h4>
+        <p style="color: var(--muted); margin-bottom: 12px; line-height: 1.5;">
+          High-performance, offline-first desktop tools built for video creators, live auction sellers, wholesale liquidators, and growth agencies. No subscriptions. No cloud locks.
+        </p>
+        <p style="color: var(--dim);">&copy; 2026 GetApexLocal. All rights reserved.</p>
+      </div>
+      <div class="footer-col">
+        <h4>Offline Tools</h4>
+        <ul>
+          <li><a href="https://getapexlocal.com/cutflow-pro">CutFlow Pro ($49)</a></li>
+          <li><a href="https://getapexlocal.com/clipbounty-studio">ClipBounty Studio ($49)</a></li>
+          <li><a href="https://getapexlocal.com/palletprofit-pro">PalletProfit Pro ($39)</a></li>
+          <li><a href="https://getapexlocal.com/showbuilder-pro">ShowBuilder Pro ($49)</a></li>
+          <li><a href="https://getapexlocal.com/agencypixel-hunter-pro">AgencyPixel Hunter ($59)</a></li>
+          <li><a href="https://getapexlocal.com/datascrubber-pro">DataScrubber Pro ($39)</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Free Calculators</h4>
+        <ul>
+          <li><a href="https://getapexlocal.com/tools/pallet-bid-calculator/">Pallet Bid Calculator</a></li>
+          <li><a href="https://getapexlocal.com/tools/silence-retention-calculator/">Silence Retention Tool</a></li>
+          <li><a href="https://getapexlocal.com/tools/whatnot-fee-calculator/">Whatnot Fee Calculator</a></li>
+          <li><a href="https://getapexlocal.com/tools/pixel-loss-estimator/">Pixel Loss Estimator</a></li>
+          <li><a href="https://getapexlocal.com/tools/csv-bounce-estimator/">CSV Bounce Estimator</a></li>
+          <li><a href="https://getapexlocal.com/tools/clipper-saas-comparison/">SaaS Cost Calculator</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Storefronts</h4>
+        <ul>
+          <li><a href="https://getapexlocal.com" target="_blank" rel="noopener">Official Website</a></li>
+          <li><a href="https://apexlocallabs.gumroad.com" target="_blank" rel="noopener">Gumroad Store</a></li>
+          <li><a href="https://payhip.com/getapexlocal" target="_blank" rel="noopener">Payhip Store</a></li>
+          <li><a href="https://whop.com/apexlocallabs" target="_blank" rel="noopener">Whop Marketplace</a></li>
+          <li><a href="https://github.com/mixedgoods/GetApexLocal-Offline-Workstation-Suite" target="_blank" rel="noopener">GitHub Repository</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      GetApexLocal.com &bull; Designed & engineered for private, offline desktop productivity.
+    </div>
+  </footer>
+
+  <script>
+
+          function calculate() {
+            const rows = parseInt(document.getElementById('rawRows').value) || 10000;
+            const junkRate = (parseFloat(document.getElementById('junkRate').value) || 15) / 100;
+            document.getElementById('junkLabel').innerText = Math.round(junkRate * 100) + '%';
+            const verifyCost = parseFloat(document.getElementById('verifyCostPerK').value) || 5;
+            const domains = parseInt(document.getElementById('domainCount').value) || 1;
+            const domainVal = parseFloat(document.getElementById('domainSetupVal').value) || 50;
+
+            const junkRows = Math.round(rows * junkRate);
+            const cleanRows = rows - junkRows;
+            const wastedVerifyCredits = (junkRows / 1000) * verifyCost;
+            const totalInfrastructureAtRisk = domains * domainVal;
+            const burnRiskScore = junkRate > 0.20 ? 'CRITICAL RISK' : (junkRate > 0.12 ? 'HIGH RISK' : 'MODERATE');
+            const burnRiskColor = junkRate > 0.20 ? 'rose' : (junkRate > 0.12 ? 'amber' : 'emerald');
+
+            document.getElementById('outWastedCredits').innerText = '$' + Math.round(wastedVerifyCredits).toLocaleString();
+            document.getElementById('outJunkRows').innerText = junkRows.toLocaleString() + ' dirty rows';
+            document.getElementById('outCleanRows').innerText = cleanRows.toLocaleString() + ' valid leads';
+            document.getElementById('outDomainRisk').innerText = burnRiskScore;
+            document.getElementById('outDomainRisk').className = 'breakdown-value ' + (junkRate > 0.12 ? 'neg' : 'pos');
+            document.getElementById('outInfrastructureVal').innerText = '$' + totalInfrastructureAtRisk.toLocaleString();
+          }
+          ['rawRows', 'junkRate', 'verifyCostPerK', 'domainCount', 'domainSetupVal'].forEach(id => {
+            document.getElementById(id).addEventListener('input', calculate);
+          });
+          calculate();
+        
+  </script>
+</body>
+</html>
