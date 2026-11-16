@@ -1,6 +1,6 @@
 {
   "created_at": "2026-11-16T16:57:00.350301Z",
-  "total_submitted": 41,
+  "total_submitted": 43,
   "submissions": [
     {
       "domain": "github.io",
@@ -405,6 +405,28 @@
       "pricing": "free",
       "submitted_at": "2026-11-16T23:55:06.000000+00:00",
       "notes": "DR 70 AI directory and publication. Submitted to open editorial queue. Confirmation receipt sent to shawnmontgomery970@gmail.com."
+    },
+    {
+      "name": "AI Tools Up",
+      "domain": "aitoolsup.com",
+      "dr": 68,
+      "submission_url": "https://aitoolsup.com/submit-tool",
+      "product_submitted": "ClipBounty Studio ($49)",
+      "status": "submitted",
+      "pricing": "free",
+      "submitted_at": "2026-11-16T23:58:56.000000+00:00",
+      "notes": "Free tier with Do-Follow SEO backlink. Submitted via official Tally form. Receipt: Thanks for completing this form!"
+    },
+    {
+      "name": "AITools.zone",
+      "domain": "aitools.zone",
+      "dr": 67,
+      "submission_url": "https://aitools.zone/submit",
+      "product_submitted": "ClipBounty Studio ($49)",
+      "status": "submitted",
+      "pricing": "free",
+      "submitted_at": "2026-11-16T23:58:56.000000+00:00",
+      "notes": "Public editorial review queue submitted with full product details, screenshots, and tags. Receipt: Your tool has been submitted for review!"
     }
   ]
 }
