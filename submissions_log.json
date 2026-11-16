@@ -142,11 +142,12 @@
     {
       "domain": "alternative.me",
       "name": "Alternative.me",
-      "submission_url": "https://alternative.me/how-to/submit-software/",
-      "product_submitted": "CutFlow Pro & Suite",
-      "status": "queued",
+      "submission_url": "https://alternative.me/account/submissions",
+      "product_submitted": "CutFlow Pro",
+      "status": "submitted",
       "submitted_at": "2026-11-16T17:06:23.798371+00:00",
-      "notes": "DR 75 Dofollow Software Alternatives Hub"
+      "notes": "DR 75 Dofollow Software Alternatives Hub; Status: Pending Approval; alternatives: Descript, TimeBolt, Recut, CapCut; Developer GetApexLocal.com",
+      "updated_at": "2026-11-16T17:56:32.610175+00:00"
     },
     {
       "domain": "10015.io",
