@@ -1,6 +1,6 @@
 {
   "created_at": "2026-11-16T16:57:00.350301Z",
-  "total_submitted": 34,
+  "total_submitted": 38,
   "submissions": [
     {
       "domain": "github.io",
@@ -328,6 +328,50 @@
       "pricing": "free",
       "submitted_at": "2026-11-16T23:07:41.022805+00:00",
       "notes": "Free editorial queue submitted and confirmed. Receipt: Your submission is in. Private edit link: https://startupbuffer.com/site/resume/4dd525e78f1609c899f3f33e3c39948935912770aac5eb13b7d5c368245e50d9"
+    },
+    {
+      "name": "AlternativeTo (ShowBuilder Pro)",
+      "domain": "alternativeto.net",
+      "dr": 81,
+      "submission_url": "https://alternativeto.net/software/showbuilder-pro/",
+      "product_submitted": "ShowBuilder Pro ($49)",
+      "status": "submitted",
+      "pricing": "free",
+      "submitted_at": "2026-11-16T23:22:55.000000+00:00",
+      "notes": "Submitted to standard free queue via authenticated creator profile. URL: https://alternativeto.net/software/showbuilder-pro/"
+    },
+    {
+      "name": "AlternativeTo (PalletProfit Pro)",
+      "domain": "alternativeto.net",
+      "dr": 81,
+      "submission_url": "https://alternativeto.net/software/palletprofit-pro/about/",
+      "product_submitted": "PalletProfit Pro ($39)",
+      "status": "submitted",
+      "pricing": "free",
+      "submitted_at": "2026-11-16T23:25:02.000000+00:00",
+      "notes": "Production listing updated with official getapexlocal.com/palletprofit-pro URL, $39 perpetual pricing, full description, and linked alternatives (Excel, Sheets, ShowBuilder Pro)."
+    },
+    {
+      "name": "AlternativeTo (DataScrubber Pro)",
+      "domain": "alternativeto.net",
+      "dr": 81,
+      "submission_url": "https://alternativeto.net/software/datascrubber-pro/about/",
+      "product_submitted": "DataScrubber Pro ($39)",
+      "status": "submitted",
+      "pricing": "free",
+      "submitted_at": "2026-11-16T23:34:47.000000+00:00",
+      "notes": "Production listing updated with official getapexlocal.com/data-scrubber-pro URL, $39 lifetime pricing, full description, and linked alternatives (Excel, OpenRefine, ShowBuilder Pro)."
+    },
+    {
+      "name": "AlternativeTo (Ultimate Software Bundle)",
+      "domain": "alternativeto.net",
+      "dr": 81,
+      "submission_url": "https://alternativeto.net/software/ultimate-software-bundle/about/",
+      "product_submitted": "The Ultimate 6-Tool Pro Bundle ($179)",
+      "status": "submitted",
+      "pricing": "free",
+      "submitted_at": "2026-11-16T23:34:47.000000+00:00",
+      "notes": "Bundle listing updated with official getapexlocal.com suite URL, $179 lifetime pricing, full description, and cross-links to all 6 tools."
     }
   ]
 }
