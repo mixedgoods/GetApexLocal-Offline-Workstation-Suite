@@ -1,6 +1,6 @@
 {
   "created_at": "2026-11-16T16:57:00.350301Z",
-  "total_submitted": 21,
+  "total_submitted": 22,
   "submissions": [
     {
       "domain": "github.io",
@@ -204,6 +204,15 @@
       "status": "submitted",
       "submitted_at": "2026-11-16T19:24:56.055231+00:00",
       "notes": "DR 91 #1 B2B Rating & Directory Platform; Free Basic Profile; In Review Queue; Profile: clutch.co/profile/get-apex-local"
+    },
+    {
+      "domain": "crunchbase.com",
+      "name": "Crunchbase",
+      "submission_url": "https://www.crunchbase.com/organization/get-apex-local",
+      "product_submitted": "Get Apex Local & Desktop Software Suite",
+      "status": "live",
+      "submitted_at": "2026-11-16T19:32:06.994614+00:00",
+      "notes": "DR 91 Premier Tech & Company Database; 100% Live Public Profile: crunchbase.com/organization/get-apex-local; Founder: crunchbase.com/person/shawn-montgomery-c31c"
     }
   ]
 }
