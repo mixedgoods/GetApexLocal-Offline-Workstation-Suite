@@ -1,6 +1,6 @@
 {
   "created_at": "2026-11-16T16:57:00.350301Z",
-  "total_submitted": 38,
+  "total_submitted": 39,
   "submissions": [
     {
       "domain": "github.io",
@@ -372,6 +372,17 @@
       "pricing": "free",
       "submitted_at": "2026-11-16T23:34:47.000000+00:00",
       "notes": "Bundle listing updated with official getapexlocal.com suite URL, $179 lifetime pricing, full description, and cross-links to all 6 tools."
+    },
+    {
+      "name": "Telegraph (DR 88)",
+      "domain": "telegra.ph",
+      "dr": 88,
+      "submission_url": "https://telegra.ph/Apex-Local-Labs-Releases-6-Tool-Offline-Workstation-Suite-11-16",
+      "product_submitted": "Apex Local Labs 6-Tool Workstation Suite",
+      "status": "live",
+      "pricing": "free",
+      "submitted_at": "2026-11-16T23:39:06.000000+00:00",
+      "notes": "DR 88 Dofollow publication live on telegra.ph. Rich press release with live backlinks to getapexlocal.com root, all 6 product pages, tools, and GitHub repository."
     }
   ]
 }
