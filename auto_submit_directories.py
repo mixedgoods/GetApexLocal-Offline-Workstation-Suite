@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """
 auto_submit_directories.py
-Apex Local Labs - Multi-Directory Syndication & Submission Assistant
+GetApexLocal - Multi-Directory Syndication & Submission Assistant
 
 Features:
 - Parses destinations.json (3,500+ tech directories)
@@ -148,7 +148,7 @@ def get_product_submission_payload(brand_kit, product_key="bundle"):
         "price_usd": str(prod.get("price", "0")),
         "founder_name": company.get("founder", "Shawn Montgomery"),
         "contact_email": company.get("email", "shawnmontgomery970@gmail.com"),
-        "company_name": company.get("name", "Apex Local Labs"),
+        "company_name": company.get("name", "GetApexLocal"),
         "category": ", ".join(prod.get("categories", ["Productivity", "Utilities", "Software"])),
         "tags": ", ".join(prod.get("tags", ["offline", "windows desktop", "lifetime deal", "no subscription"])),
         "logo_path": company.get("assets", {}).get("logo_square", ""),
@@ -170,7 +170,7 @@ def init_submissions_log():
         with open(SUBMISSIONS_LOG_FILE, "w", encoding="utf-8") as f:
             json.dump(initial, f, indent=2)
 
-def log_submission(domain, name, submission_url, product_submitted="Apex Local Labs Suite", status="submitted", notes=""):
+def log_submission(domain, name, submission_url, product_submitted="GetApexLocal Suite", status="submitted", notes=""):
     init_submissions_log()
     with open(SUBMISSIONS_LOG_FILE, "r", encoding="utf-8") as f:
         data = json.load(f)
@@ -199,7 +199,7 @@ def log_submission(domain, name, submission_url, product_submitted="Apex Local L
 
 def main():
     print("=" * 70)
-    print("Apex Local Labs - Directory Syndication & Automation Engine")
+    print("GetApexLocal - Directory Syndication & Automation Engine")
     print("=" * 70)
 
     brand_kit = load_brand_kit()
@@ -217,12 +217,12 @@ def main():
     seeded = [
         ("sourceforge.net", "SourceForge", "https://sourceforge.net/p/add_project", "CutFlow Pro & Suite", "live", "DR 93 do-follow link live"),
         ("alternativeto.net", "AlternativeTo", "https://alternativeto.net/software/cutflow-pro/", "CutFlow Pro & Suite", "live", "3 products live + creator profile"),
-        ("f6s.com", "F6S", "https://www.f6s.com/apex-local-labs", "Apex Local Labs Suite", "live", "DA 86 verified company profile"),
+        ("f6s.com", "F6S", "https://www.f6s.com/apex-local-labs", "GetApexLocal Suite", "live", "DA 86 verified company profile"),
         ("uneed.best", "Uneed.best", "https://www.uneed.best/tool/clipbounty-studio", "ClipBounty Studio", "scheduled", "Free queue approved, live page active"),
-        ("pitchwall.co", "PitchWall", "https://pitchwall.co/product/apex-local-labs-offline-windows-utilities", "Apex Local Labs Suite", "submitted", "DR 70 backlink queued"),
+        ("pitchwall.co", "PitchWall", "https://pitchwall.co/product/apex-local-labs-offline-windows-utilities", "GetApexLocal Suite", "submitted", "DR 70 backlink queued"),
         ("futuretools.io", "Future Tools", "https://futuretools.io/submit-a-tool", "CutFlow Pro & ClipBounty", "submitted", "In editorial queue"),
-        ("indiehackers.com", "Indie Hackers", "https://www.indiehackers.com/product/apex-local-labs", "Apex Local Labs Suite", "live", "Live in Products DB"),
-        ("producthunt.com", "Product Hunt", "https://www.producthunt.com/products/apex-local-labs-offline-windows-suite", "Apex Local Labs Suite", "configured", "Pre-launch page ready"),
+        ("indiehackers.com", "Indie Hackers", "https://www.indiehackers.com/product/apex-local-labs", "GetApexLocal Suite", "live", "Live in Products DB"),
+        ("producthunt.com", "Product Hunt", "https://www.producthunt.com/products/apex-local-labs-offline-windows-suite", "GetApexLocal Suite", "configured", "Pre-launch page ready"),
         ("dealfuel.com", "DealFuel", "https://www.dealfuel.com/sell-with-us/", "The Ultimate 6-Tool Pro Bundle", "submitted", "Submission #11522 in review"),
         ("betalist.com", "BetaList", "https://betalist.com/submissions/202759", "The Ultimate 6-Tool Pro Bundle", "submitted", "Draft #202759 queued")
     ]

@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """
 generate_pseo_pages.py
-Apex Local Labs - Programmatic SEO Generator & Sitemap Builder
+GetApexLocal - Programmatic SEO Generator & Sitemap Builder
 
 Generates:
 - 60 High-Intent Static Semantic HTML5 Landing Pages:
@@ -903,7 +903,7 @@ def generate_html_page(page_data, brand_kit):
                 "description": description,
                 "publisher": {
                     "@type": "Organization",
-                    "name": "Apex Local Labs",
+                    "name": "GetApexLocal",
                     "url": "https://getapexlocal.com/"
                 }
             },
@@ -977,7 +977,7 @@ def generate_html_page(page_data, brand_kit):
   
   <!-- OpenGraph / Social Meta -->
   <meta property="og:type" content="article">
-  <meta property="og:site_name" content="Apex Local Labs">
+  <meta property="og:site_name" content="GetApexLocal">
   <meta property="og:title" content="{page_data['title']}">
   <meta property="og:description" content="{page_data['meta_desc']}">
   <meta property="og:url" content="{canonical_url}">
@@ -1015,7 +1015,7 @@ def generate_html_page(page_data, brand_kit):
         <div class="w-9 h-9 rounded-lg bg-emerald-500 flex items-center justify-center font-black text-slate-950 text-lg shadow-lg shadow-emerald-500/20">
           A
         </div>
-        <span class="font-bold text-xl tracking-tight text-white">Apex Local Labs</span>
+        <span class="font-bold text-xl tracking-tight text-white">GetApexLocal</span>
       </a>
       <nav class="hidden md:flex items-center space-x-6 text-sm font-medium text-slate-300">
         <a href="https://getapexlocal.com/" class="hover:text-emerald-400 transition">All 6 Utilities</a>
@@ -1091,7 +1091,7 @@ def generate_html_page(page_data, brand_kit):
           <thead class="bg-slate-900/80 text-xs font-semibold uppercase text-slate-400 border-b border-slate-800">
             <tr>
               <th class="p-4">Feature / Capability</th>
-              <th class="p-4 text-emerald-400">{prod_name} (Apex Local Labs)</th>
+              <th class="p-4 text-emerald-400">{prod_name} (GetApexLocal)</th>
               <th class="p-4 text-slate-400">{competitor_name}</th>
             </tr>
           </thead>
@@ -1193,7 +1193,7 @@ def generate_html_page(page_data, brand_kit):
   <footer class="border-t border-slate-800 bg-slate-950 py-12 text-slate-400 text-xs">
     <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col md:flex-row items-center justify-between gap-6">
       <div>
-        <div class="font-bold text-white text-sm">Apex Local Labs</div>
+        <div class="font-bold text-white text-sm">GetApexLocal</div>
         <p class="text-slate-400 mt-1">High-performance offline Windows utilities replacing SaaS subscriptions.</p>
         <p class="text-slate-400 mt-1">Dallas, Texas • Founder: Shawn Montgomery</p>
       </div>
@@ -1256,7 +1256,7 @@ def build_sitemap(pages, brand_kit):
 
 def main():
     print("=" * 70)
-    print("Apex Local Labs - Programmatic SEO Generator (60 High-Intent Pages)")
+    print("GetApexLocal - Programmatic SEO Generator (60 High-Intent Pages)")
     print("=" * 70)
 
     with open(BRAND_KIT_FILE, "r", encoding="utf-8") as f:

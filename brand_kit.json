@@ -1,7 +1,7 @@
 {
   "company": {
-    "name": "Apex Local Labs",
-    "legal_name": "Apex Local Labs",
+    "name": "GetApexLocal",
+    "legal_name": "GetApexLocal.com",
     "founder": "Shawn Montgomery",
     "email": "shawnmontgomery970@gmail.com",
     "website": "https://getapexlocal.com/",
@@ -43,8 +43,17 @@
       "url": "https://getapexlocal.com/",
       "tagline": "All 6 offline Windows desktop utilities in one complete workstation bundle.",
       "description": "Get all 6 offline Windows utilities: CutFlow Pro, ClipBounty Studio, AgencyPixel Hunter Pro, ShowBuilder Pro, PalletProfit Pro, and DataScrubber Pro. Replace over $700/month in recurring subscriptions with a single lifetime commercial license.",
-      "categories": ["Productivity", "Video Editing", "Lead Generation", "E-Commerce", "Developer Tools"],
-      "os": ["Windows 10", "Windows 11"]
+      "categories": [
+        "Productivity",
+        "Video Editing",
+        "Lead Generation",
+        "E-Commerce",
+        "Developer Tools"
+      ],
+      "os": [
+        "Windows 10",
+        "Windows 11"
+      ]
     },
     "cutflow_pro": {
       "name": "CutFlow Pro",
@@ -54,9 +63,30 @@
       "url": "https://getapexlocal.com/cutflow-pro",
       "tagline": "High-performance offline silence remover & jump cut video editor for Windows.",
       "description": "CutFlow Pro is a lightweight, 100% offline desktop video editing utility for Windows that automatically detects and eliminates silent pauses from video and audio tracks in seconds. Built for YouTubers, course creators, and podcasters, it eliminates recurring cloud subscription fees (Descript, Recut, TimeBolt) by processing video locally on your machine with zero cloud upload wait times, zero monthly token limits, and complete data privacy. Includes non-destructive XML timeline exports for Premiere Pro, DaVinci Resolve, and Final Cut Pro.",
-      "categories": ["Video Editing", "Content Creation", "Audio & Video", "Podcasting", "Productivity"],
-      "competitor_alternatives": ["Descript", "CapCut", "Adobe Premiere Pro", "DaVinci Resolve", "Recut", "TimeBolt", "Final Cut Pro"],
-      "tags": ["silence remover", "jump cuts", "video editing", "offline utility", "davinci resolve xml", "premiere pro xml"],
+      "categories": [
+        "Video Editing",
+        "Content Creation",
+        "Audio & Video",
+        "Podcasting",
+        "Productivity"
+      ],
+      "competitor_alternatives": [
+        "Descript",
+        "CapCut",
+        "Adobe Premiere Pro",
+        "DaVinci Resolve",
+        "Recut",
+        "TimeBolt",
+        "Final Cut Pro"
+      ],
+      "tags": [
+        "silence remover",
+        "jump cuts",
+        "video editing",
+        "offline utility",
+        "davinci resolve xml",
+        "premiere pro xml"
+      ],
       "image": "C:/Users/Shawn/.gemini/antigravity/brain/17b779cd-1adb-419f-a2f4-d5ddcfed911a/new_app_screenshots/CutFlow_Pro_UI.png"
     },
     "clipbounty_studio": {
@@ -67,9 +97,29 @@
       "url": "https://getapexlocal.com/clipbounty-studio",
       "tagline": "High-speed offline 9:16 vertical split-screen viral shorts generator for Windows.",
       "description": "ClipBounty Studio is a dedicated Windows desktop utility that turns long-form horizontal videos into viral 9:16 vertical shorts, reels, and TikToks locally on your PC. It automates top-and-bottom split-screen video rendering (e.g. podcast/gameplay, reaction/hook, or two camera angles) with hardware acceleration. Eliminate recurring monthly SaaS bills from online clip generators (Opus Clip, Vidyo.ai, CapCut Pro) with zero cloud queue delays and zero watermark limits.",
-      "categories": ["Video Editing", "Shorts Automation", "TikTok", "Content Creation", "Social Media"],
-      "competitor_alternatives": ["Opus Clip", "Vidyo.ai", "CapCut Pro", "Klap", "Munch", "Vizard"],
-      "tags": ["vertical video", "split screen", "shorts generator", "tiktok clippers", "reels automation", "offline video tool"],
+      "categories": [
+        "Video Editing",
+        "Shorts Automation",
+        "TikTok",
+        "Content Creation",
+        "Social Media"
+      ],
+      "competitor_alternatives": [
+        "Opus Clip",
+        "Vidyo.ai",
+        "CapCut Pro",
+        "Klap",
+        "Munch",
+        "Vizard"
+      ],
+      "tags": [
+        "vertical video",
+        "split screen",
+        "shorts generator",
+        "tiktok clippers",
+        "reels automation",
+        "offline video tool"
+      ],
       "image": "C:/Users/Shawn/.gemini/antigravity/brain/17b779cd-1adb-419f-a2f4-d5ddcfed911a/new_app_screenshots/ClipBounty_Studio_UI.png"
     },
     "agencypixel_hunter_pro": {
@@ -80,9 +130,30 @@
       "url": "https://getapexlocal.com/agencypixel-hunter-pro",
       "tagline": "Offline B2B tracking pixel & marketing stack scanner for Windows.",
       "description": "AgencyPixel Hunter Pro is a high-speed, 100% client-side Windows desktop utility for marketing agencies, cold outreach teams, and B2B sales professionals. It scans target prospect websites in real-time to detect advertising pixels (Meta, TikTok, Google Tag Manager, LinkedIn), analytics platforms, CMS architectures (Shopify, WordPress, Webflow), and contact metadata locally on your PC. Replace recurring monthly data credit subscriptions (BuiltWith, Wappalyzer, Apollo, SimilarTech) with an unlimited, zero-token desktop scanner.",
-      "categories": ["Lead Generation", "Marketing", "B2B Sales", "SEO", "Developer Tools"],
-      "competitor_alternatives": ["BuiltWith", "Wappalyzer", "SimilarTech", "Hunter.io", "Apollo.io", "Clearbit", "ZoomInfo"],
-      "tags": ["pixel finder", "technographics", "lead generation", "agency prospecting", "cms detection", "shopify scanner"],
+      "categories": [
+        "Lead Generation",
+        "Marketing",
+        "B2B Sales",
+        "SEO",
+        "Developer Tools"
+      ],
+      "competitor_alternatives": [
+        "BuiltWith",
+        "Wappalyzer",
+        "SimilarTech",
+        "Hunter.io",
+        "Apollo.io",
+        "Clearbit",
+        "ZoomInfo"
+      ],
+      "tags": [
+        "pixel finder",
+        "technographics",
+        "lead generation",
+        "agency prospecting",
+        "cms detection",
+        "shopify scanner"
+      ],
       "image": "C:/Users/Shawn/.gemini/antigravity/brain/17b779cd-1adb-419f-a2f4-d5ddcfed911a/new_app_screenshots/AgencyPixel_Hunter_Pro_UI.png"
     },
     "showbuilder_pro": {
@@ -93,9 +164,26 @@
       "url": "https://getapexlocal.com/showbuilder-pro",
       "tagline": "Instant Whatnot & eBay livestream manifest-to-CSV catalog generator.",
       "description": "ShowBuilder Pro transforms liquidation manifests, wholesale invoices, and inventory spreadsheets into compliant bulk upload CSV catalogs for Whatnot and eBay live sellers. Automatically generates compliant SKUs, optimized auction titles, starting bids, and package weights in seconds.",
-      "categories": ["E-Commerce", "Reselling", "Whatnot", "eBay", "Inventory Management"],
-      "competitor_alternatives": ["Vendoo", "List Perfectly", "Crosslist", "Custom Spreadsheets"],
-      "tags": ["whatnot csv", "ebay batch upload", "livestream selling", "manifest builder", "reseller inventory"],
+      "categories": [
+        "E-Commerce",
+        "Reselling",
+        "Whatnot",
+        "eBay",
+        "Inventory Management"
+      ],
+      "competitor_alternatives": [
+        "Vendoo",
+        "List Perfectly",
+        "Crosslist",
+        "Custom Spreadsheets"
+      ],
+      "tags": [
+        "whatnot csv",
+        "ebay batch upload",
+        "livestream selling",
+        "manifest builder",
+        "reseller inventory"
+      ],
       "image": "C:/Users/Shawn/.gemini/antigravity/brain/17b779cd-1adb-419f-a2f4-d5ddcfed911a/new_app_screenshots/ShowBuilder_Pro_UI.png"
     },
     "palletprofit_pro": {
@@ -106,9 +194,24 @@
       "url": "https://getapexlocal.com/palletprofit-pro",
       "tagline": "Liquidation pallet manifest recovery modeling & max safe auction bid calculator.",
       "description": "PalletProfit Pro parses raw manifests from liquidation platforms (B-Stock, BULQ, Liquidation.com) to model true recovery value. Features condition-weighted salvage depreciation, freight shipping fee estimation, eBay/Whatnot seller commission deductions, and real-time Maximum Safe Auction Bid modeling.",
-      "categories": ["Liquidation", "Finance", "E-Commerce", "Bidding Calculator", "Reselling"],
-      "competitor_alternatives": ["Custom Excel Macros", "Monthly Liquidation SaaS"],
-      "tags": ["pallet profit", "liquidation manifest", "auction bid calculator", "b stock analyzer", "resale roi"],
+      "categories": [
+        "Liquidation",
+        "Finance",
+        "E-Commerce",
+        "Bidding Calculator",
+        "Reselling"
+      ],
+      "competitor_alternatives": [
+        "Custom Excel Macros",
+        "Monthly Liquidation SaaS"
+      ],
+      "tags": [
+        "pallet profit",
+        "liquidation manifest",
+        "auction bid calculator",
+        "b stock analyzer",
+        "resale roi"
+      ],
       "image": "C:/Users/Shawn/.gemini/antigravity/brain/17b779cd-1adb-419f-a2f4-d5ddcfed911a/new_app_screenshots/PalletProfit_Pro_UI.png"
     },
     "datascrubber_pro": {
@@ -119,9 +222,26 @@
       "url": "https://getapexlocal.com/datascrubber-pro",
       "tagline": "Offline 50k+ row CSV lead cleaning, deduplication & phone normalizer.",
       "description": "DataScrubber Pro is a high-speed client-side CSV lead cleaner, deduplicator, and E.164 phone normalizer. Cleans 50,000+ prospect rows in under 2 seconds without cloud upload row limits or token caps. Pre-formatted CRM export profiles for GoHighLevel, Instantly, Smartlead, and HubSpot.",
-      "categories": ["Data Cleaning", "Lead Generation", "Cold Email", "CRM Tools", "Productivity"],
-      "competitor_alternatives": ["Clay", "NeverBounce", "ZeroBounce", "OpenRefine"],
-      "tags": ["csv deduplication", "phone normalizer", "e164", "cold email lead cleaner", "gohighlevel lead format"],
+      "categories": [
+        "Data Cleaning",
+        "Lead Generation",
+        "Cold Email",
+        "CRM Tools",
+        "Productivity"
+      ],
+      "competitor_alternatives": [
+        "Clay",
+        "NeverBounce",
+        "ZeroBounce",
+        "OpenRefine"
+      ],
+      "tags": [
+        "csv deduplication",
+        "phone normalizer",
+        "e164",
+        "cold email lead cleaner",
+        "gohighlevel lead format"
+      ],
       "image": "C:/Users/Shawn/.gemini/antigravity/brain/17b779cd-1adb-419f-a2f4-d5ddcfed911a/new_app_screenshots/DataScrubber_Pro_UI.png"
     }
   }
