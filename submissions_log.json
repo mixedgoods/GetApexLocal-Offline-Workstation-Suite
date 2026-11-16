@@ -1,6 +1,6 @@
 {
   "created_at": "2026-11-16T16:57:00.350301Z",
-  "total_submitted": 23,
+  "total_submitted": 24,
   "submissions": [
     {
       "domain": "github.io",
@@ -222,6 +222,15 @@
       "status": "live",
       "submitted_at": "2026-11-16T19:47:31.595856+00:00",
       "notes": "DR 91 Global Developer Network; 100% Live Organization Profile: dev.to/getapexlocal; CTA links to getapexlocal.com"
+    },
+    {
+      "domain": "publishing-center.softonic.com",
+      "name": "Softonic Publishing Center",
+      "submission_url": "https://publishing-center.softonic.com/applications/dashboard",
+      "product_submitted": "CutFlow Pro v1.0.0",
+      "status": "submitted",
+      "submitted_at": "2026-11-16T20:10:31.319428+00:00",
+      "notes": "DR 86 Premier Global Desktop Software Directory; Developer: Get Apex Local; CutFlow-Pro-Setup-1.0.0-x64.exe and 1080p screenshot attached; Status: UNDER REVIEW"
     }
   ]
 }
