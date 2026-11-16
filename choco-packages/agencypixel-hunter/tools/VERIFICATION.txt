@@ -1,0 +1,6 @@
+VERIFICATION
+Verification is intended to assist the Chocolatey moderators.
+
+Package: agencypixel-hunter
+URL: https://getapexlocal.com/downloads/AgencyPixel-Hunter-Pro-Setup-2.4.0.exe
+SHA256: 9f461399f52650d24318c06b1a0d1d9e969e0a7308cce1fe65f176fa48111a01

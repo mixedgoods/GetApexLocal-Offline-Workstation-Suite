@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<package xmlns="http://schemas.microsoft.com/packaging/2015/06/nuspec.xsd">
+  <metadata>
+    <id>clipbounty-studio</id>
+    <version>1.0.0</version>
+    <title>ClipBounty Studio</title>
+    <authors>GetApexLocal</authors>
+    <owners>GetApexLocal</owners>
+    <projectUrl>https://getapexlocal.com/clipbounty-studio</projectUrl>
+    <iconUrl>https://getapexlocal.com/favicon.svg</iconUrl>
+    <licenseUrl>https://getapexlocal.com/clipbounty-studio</licenseUrl>
+    <requireLicenseAcceptance>false</requireLicenseAcceptance>
+    <projectSourceUrl>https://github.com/mixedgoods/GetApexLocal-Offline-Workstation-Suite</projectSourceUrl>
+    <docsUrl>https://getapexlocal.com/clipbounty-studio</docsUrl>
+    <tags>ai-clipper youtube-shorts tiktok reels auto-caption split-screen offline-ai</tags>
+    <summary>Local GPU AI viral hook clipper and 9:16 vertical video formatter.</summary>
+    <description><![CDATA[
+ClipBounty Studio runs local GPU AI speech recognition, viral hook detection, and auto-captioning directly on your PC or Mac. Batch-slice long-form podcasts, gaming streams, and tutorials into high-retention 9:16 vertical Shorts with split-screen gameplay and dynamic subtitle animations.
+
+### Features & Capabilities:
+- 100% Offline: Zero cloud uploads, zero privacy leaks.
+- High Performance: Native hardware-accelerated processing.
+- Lifetime License: No recurring monthly subscriptions.
+
+Official Website: https://getapexlocal.com
+    ]]></description>
+    <releaseNotes>https://getapexlocal.com/clipbounty-studio</releaseNotes>
+  </metadata>
+  <files>
+    <file src="tools\**" target="tools" />
+  </files>
+</package>

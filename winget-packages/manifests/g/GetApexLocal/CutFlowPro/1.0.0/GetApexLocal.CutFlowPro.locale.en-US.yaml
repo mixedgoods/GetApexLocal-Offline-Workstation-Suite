@@ -1,0 +1,29 @@
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.6.0.schema.json
+
+PackageIdentifier: GetApexLocal.CutFlowPro
+PackageVersion: 1.0.0
+PackageLocale: en-US
+Publisher: GetApexLocal
+PublisherUrl: https://getapexlocal.com
+PublisherSupportUrl: https://getapexlocal.com
+Author: GetApexLocal
+PackageName: CutFlow Pro
+PackageUrl: https://getapexlocal.com/cutflow-pro
+License: Proprietary
+LicenseUrl: https://getapexlocal.com/cutflow-pro
+Copyright: Copyright (c) 2026 GetApexLocal.com
+ShortDescription: GPU-accelerated offline video silence remover and XML timeline generator.
+Description: CutFlow Pro is a high-performance offline desktop workstation tool for creators and editors. It automatically detects decibel thresholds locally, trims dead air, silences, and breathing pauses with frame-accurate precision, and exports native XML/EDL timelines for Adobe Premiere Pro, DaVinci Resolve, and Final Cut Pro. 100% offline local processing with zero monthly cloud fees.
+Moniker: cutflow
+Tags:
+- video-editing
+- silence-remover
+- dead-air
+- premiere-pro
+- davinci-resolve
+- creator-tools
+- offline
+ReleaseNotesUrl: https://getapexlocal.com/cutflow-pro
+PurchaseUrl: https://getapexlocal.com/cutflow-pro
+ManifestType: defaultLocale
+ManifestVersion: 1.6.0

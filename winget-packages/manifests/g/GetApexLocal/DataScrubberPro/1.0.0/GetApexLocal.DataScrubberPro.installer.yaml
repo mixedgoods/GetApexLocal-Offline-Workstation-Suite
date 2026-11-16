@@ -1,0 +1,25 @@
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.6.0.schema.json
+
+PackageIdentifier: GetApexLocal.DataScrubberPro
+PackageVersion: 1.0.0
+InstallerLocale: en-US
+Platform:
+- Windows.Desktop
+MinimumOSVersion: 10.0.0.0
+InstallerType: inno
+Scope: user
+InstallModes:
+- interactive
+- silent
+- silentWithProgress
+InstallerSwitches:
+  Silent: /VERYSILENT /SUPPRESSMSGBOXES /NORESTART
+  SilentWithProgress: /SILENT /SUPPRESSMSGBOXES /NORESTART
+UpgradeBehavior: install
+ReleaseDate: 2026-11-16
+Installers:
+- Architecture: x64
+  InstallerUrl: https://getapexlocal.com/downloads/DataScrubber-Pro-Setup-1.0.0-x64.exe
+  InstallerSha256: 458053a109503a5f0ecd148eeaa785c910928967b24023eb7e5fa733fea8328a
+ManifestType: installer
+ManifestVersion: 1.6.0

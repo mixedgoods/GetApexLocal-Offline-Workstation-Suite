@@ -1,0 +1,29 @@
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.6.0.schema.json
+
+PackageIdentifier: GetApexLocal.ShowBuilderPro
+PackageVersion: 1.0.0
+PackageLocale: en-US
+Publisher: GetApexLocal
+PublisherUrl: https://getapexlocal.com
+PublisherSupportUrl: https://getapexlocal.com
+Author: GetApexLocal
+PackageName: ShowBuilder Pro
+PackageUrl: https://getapexlocal.com/showbuilder-pro
+License: Proprietary
+LicenseUrl: https://getapexlocal.com/showbuilder-pro
+Copyright: Copyright (c) 2026 GetApexLocal.com
+ShortDescription: Live auction stream prep tool, thermal barcode generator, and Whatnot CSV builder.
+Description: ShowBuilder Pro lets live commerce sellers prep 500 auction lots in under 2 minutes. Auto-generates sequential SKUs, prints thermal barcode labels, formats starting bid prices, and exports ready-to-upload CSV files for Whatnot, eBay Live, and TikTok Shop streams without manual phone typing.
+Moniker: showbuilder
+Tags:
+- whatnot
+- live-selling
+- ebay-live
+- stream-prep
+- barcode-scanner
+- sku-generator
+- live-commerce
+ReleaseNotesUrl: https://getapexlocal.com/showbuilder-pro
+PurchaseUrl: https://getapexlocal.com/showbuilder-pro
+ManifestType: defaultLocale
+ManifestVersion: 1.6.0

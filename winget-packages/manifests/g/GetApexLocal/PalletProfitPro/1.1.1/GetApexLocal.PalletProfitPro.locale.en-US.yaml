@@ -1,0 +1,29 @@
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.6.0.schema.json
+
+PackageIdentifier: GetApexLocal.PalletProfitPro
+PackageVersion: 1.1.1
+PackageLocale: en-US
+Publisher: GetApexLocal
+PublisherUrl: https://getapexlocal.com
+PublisherSupportUrl: https://getapexlocal.com
+Author: GetApexLocal
+PackageName: PalletProfit Pro
+PackageUrl: https://getapexlocal.com/palletprofit-pro
+License: Proprietary
+LicenseUrl: https://getapexlocal.com/palletprofit-pro
+Copyright: Copyright (c) 2026 GetApexLocal.com
+ShortDescription: Instant 50,000-row wholesale liquidation manifest profit & max-bid calculator.
+Description: PalletProfit Pro connects offline to calculate unit profitability, condition salvage recovery rates, and platform commission cuts across massive 50,000-row wholesale liquidation manifests (B-Stock, BULQ, Direct Liquidation) in 0.4 seconds. Lock in profitable auction bid ceilings with zero spreadsheet lag.
+Moniker: palletprofit
+Tags:
+- wholesale-liquidation
+- pallet-roi
+- b-stock
+- manifest-scorer
+- reseller
+- ebay
+- whatnot
+ReleaseNotesUrl: https://getapexlocal.com/palletprofit-pro
+PurchaseUrl: https://getapexlocal.com/palletprofit-pro
+ManifestType: defaultLocale
+ManifestVersion: 1.6.0

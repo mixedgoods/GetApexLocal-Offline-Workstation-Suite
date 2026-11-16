@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<package xmlns="http://schemas.microsoft.com/packaging/2015/06/nuspec.xsd">
+  <metadata>
+    <id>showbuilder-pro</id>
+    <version>1.0.0</version>
+    <title>ShowBuilder Pro</title>
+    <authors>GetApexLocal</authors>
+    <owners>GetApexLocal</owners>
+    <projectUrl>https://getapexlocal.com/showbuilder-pro</projectUrl>
+    <iconUrl>https://getapexlocal.com/favicon.svg</iconUrl>
+    <licenseUrl>https://getapexlocal.com/showbuilder-pro</licenseUrl>
+    <requireLicenseAcceptance>false</requireLicenseAcceptance>
+    <projectSourceUrl>https://github.com/mixedgoods/GetApexLocal-Offline-Workstation-Suite</projectSourceUrl>
+    <docsUrl>https://getapexlocal.com/showbuilder-pro</docsUrl>
+    <tags>whatnot live-selling ebay-live stream-prep barcode-scanner sku-generator live-commerce</tags>
+    <summary>Live auction stream prep tool, thermal barcode generator, and Whatnot CSV builder.</summary>
+    <description><![CDATA[
+ShowBuilder Pro lets live commerce sellers prep 500 auction lots in under 2 minutes. Auto-generates sequential SKUs, prints thermal barcode labels, formats starting bid prices, and exports ready-to-upload CSV files for Whatnot, eBay Live, and TikTok Shop streams without manual phone typing.
+
+### Features & Capabilities:
+- 100% Offline: Zero cloud uploads, zero privacy leaks.
+- High Performance: Native hardware-accelerated processing.
+- Lifetime License: No recurring monthly subscriptions.
+
+Official Website: https://getapexlocal.com
+    ]]></description>
+    <releaseNotes>https://getapexlocal.com/showbuilder-pro</releaseNotes>
+  </metadata>
+  <files>
+    <file src="tools\**" target="tools" />
+  </files>
+</package>

@@ -1,0 +1,29 @@
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.6.0.schema.json
+
+PackageIdentifier: GetApexLocal.ClipBountyStudio
+PackageVersion: 1.0.0
+PackageLocale: en-US
+Publisher: GetApexLocal
+PublisherUrl: https://getapexlocal.com
+PublisherSupportUrl: https://getapexlocal.com
+Author: GetApexLocal
+PackageName: ClipBounty Studio
+PackageUrl: https://getapexlocal.com/clipbounty-studio
+License: Proprietary
+LicenseUrl: https://getapexlocal.com/clipbounty-studio
+Copyright: Copyright (c) 2026 GetApexLocal.com
+ShortDescription: Local GPU AI viral hook clipper and 9:16 vertical video formatter.
+Description: ClipBounty Studio runs local GPU AI speech recognition, viral hook detection, and auto-captioning directly on your PC or Mac. Batch-slice long-form podcasts, gaming streams, and tutorials into high-retention 9:16 vertical Shorts with split-screen gameplay and dynamic subtitle animations.
+Moniker: clipbounty
+Tags:
+- ai-clipper
+- youtube-shorts
+- tiktok
+- reels
+- auto-caption
+- split-screen
+- offline-ai
+ReleaseNotesUrl: https://getapexlocal.com/clipbounty-studio
+PurchaseUrl: https://getapexlocal.com/clipbounty-studio
+ManifestType: defaultLocale
+ManifestVersion: 1.6.0

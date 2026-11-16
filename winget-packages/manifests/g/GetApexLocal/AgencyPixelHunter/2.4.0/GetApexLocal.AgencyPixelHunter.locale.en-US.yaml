@@ -1,0 +1,29 @@
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.6.0.schema.json
+
+PackageIdentifier: GetApexLocal.AgencyPixelHunter
+PackageVersion: 2.4.0
+PackageLocale: en-US
+Publisher: GetApexLocal
+PublisherUrl: https://getapexlocal.com
+PublisherSupportUrl: https://getapexlocal.com
+Author: GetApexLocal
+PackageName: AgencyPixel Hunter Pro
+PackageUrl: https://getapexlocal.com/agencypixel-hunter-pro
+License: Proprietary
+LicenseUrl: https://getapexlocal.com/agencypixel-hunter-pro
+Copyright: Copyright (c) 2026 GetApexLocal.com
+ShortDescription: Multi-threaded website scanner detecting Meta Pixel, GA4, CAPI, and tracking leaks.
+Description: AgencyPixel Hunter Pro is an enterprise client acquisition and marketing tech scanner for digital agencies. Scan thousands of e-commerce and local business websites simultaneously to audit missing Meta Pixels, broken GA4 tags, server-side CAPI gaps, and Klaviyo scripts in seconds.
+Moniker: agencypixel
+Tags:
+- ad-tracking
+- meta-pixel
+- ga4
+- capi
+- lead-generation
+- agency-tools
+- offline-scanner
+ReleaseNotesUrl: https://getapexlocal.com/agencypixel-hunter-pro
+PurchaseUrl: https://getapexlocal.com/agencypixel-hunter-pro
+ManifestType: defaultLocale
+ManifestVersion: 1.6.0

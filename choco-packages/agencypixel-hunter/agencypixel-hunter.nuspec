@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<package xmlns="http://schemas.microsoft.com/packaging/2015/06/nuspec.xsd">
+  <metadata>
+    <id>agencypixel-hunter</id>
+    <version>2.4.0</version>
+    <title>AgencyPixel Hunter Pro</title>
+    <authors>GetApexLocal</authors>
+    <owners>GetApexLocal</owners>
+    <projectUrl>https://getapexlocal.com/agencypixel-hunter-pro</projectUrl>
+    <iconUrl>https://getapexlocal.com/favicon.svg</iconUrl>
+    <licenseUrl>https://getapexlocal.com/agencypixel-hunter-pro</licenseUrl>
+    <requireLicenseAcceptance>false</requireLicenseAcceptance>
+    <projectSourceUrl>https://github.com/mixedgoods/GetApexLocal-Offline-Workstation-Suite</projectSourceUrl>
+    <docsUrl>https://getapexlocal.com/agencypixel-hunter-pro</docsUrl>
+    <tags>ad-tracking meta-pixel ga4 capi lead-generation agency-tools offline-scanner</tags>
+    <summary>Multi-threaded website scanner detecting Meta Pixel, GA4, CAPI, and tracking leaks.</summary>
+    <description><![CDATA[
+AgencyPixel Hunter Pro is an enterprise client acquisition and marketing tech scanner for digital agencies. Scan thousands of e-commerce and local business websites simultaneously to audit missing Meta Pixels, broken GA4 tags, server-side CAPI gaps, and Klaviyo scripts in seconds.
+
+### Features & Capabilities:
+- 100% Offline: Zero cloud uploads, zero privacy leaks.
+- High Performance: Native hardware-accelerated processing.
+- Lifetime License: No recurring monthly subscriptions.
+
+Official Website: https://getapexlocal.com
+    ]]></description>
+    <releaseNotes>https://getapexlocal.com/agencypixel-hunter-pro</releaseNotes>
+  </metadata>
+  <files>
+    <file src="tools\**" target="tools" />
+  </files>
+</package>

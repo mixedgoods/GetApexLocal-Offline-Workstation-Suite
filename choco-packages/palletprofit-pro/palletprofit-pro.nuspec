@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<package xmlns="http://schemas.microsoft.com/packaging/2015/06/nuspec.xsd">
+  <metadata>
+    <id>palletprofit-pro</id>
+    <version>1.1.1</version>
+    <title>PalletProfit Pro</title>
+    <authors>GetApexLocal</authors>
+    <owners>GetApexLocal</owners>
+    <projectUrl>https://getapexlocal.com/palletprofit-pro</projectUrl>
+    <iconUrl>https://getapexlocal.com/favicon.svg</iconUrl>
+    <licenseUrl>https://getapexlocal.com/palletprofit-pro</licenseUrl>
+    <requireLicenseAcceptance>false</requireLicenseAcceptance>
+    <projectSourceUrl>https://github.com/mixedgoods/GetApexLocal-Offline-Workstation-Suite</projectSourceUrl>
+    <docsUrl>https://getapexlocal.com/palletprofit-pro</docsUrl>
+    <tags>wholesale-liquidation pallet-roi b-stock manifest-scorer reseller ebay whatnot</tags>
+    <summary>Instant 50,000-row wholesale liquidation manifest profit &amp; max-bid calculator.</summary>
+    <description><![CDATA[
+PalletProfit Pro connects offline to calculate unit profitability, condition salvage recovery rates, and platform commission cuts across massive 50,000-row wholesale liquidation manifests (B-Stock, BULQ, Direct Liquidation) in 0.4 seconds. Lock in profitable auction bid ceilings with zero spreadsheet lag.
+
+### Features &amp; Capabilities:
+- 100% Offline: Zero cloud uploads, zero privacy leaks.
+- High Performance: Native hardware-accelerated processing.
+- Lifetime License: No recurring monthly subscriptions.
+
+Official Website: https://getapexlocal.com
+    ]]></description>
+    <releaseNotes>https://getapexlocal.com/palletprofit-pro</releaseNotes>
+  </metadata>
+  <files>
+    <file src="tools\**" target="tools" />
+  </files>
+</package>

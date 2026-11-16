@@ -1,0 +1,25 @@
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.6.0.schema.json
+
+PackageIdentifier: GetApexLocal.AgencyPixelHunter
+PackageVersion: 2.4.0
+InstallerLocale: en-US
+Platform:
+- Windows.Desktop
+MinimumOSVersion: 10.0.0.0
+InstallerType: inno
+Scope: user
+InstallModes:
+- interactive
+- silent
+- silentWithProgress
+InstallerSwitches:
+  Silent: /VERYSILENT /SUPPRESSMSGBOXES /NORESTART
+  SilentWithProgress: /SILENT /SUPPRESSMSGBOXES /NORESTART
+UpgradeBehavior: install
+ReleaseDate: 2026-11-16
+Installers:
+- Architecture: x64
+  InstallerUrl: https://getapexlocal.com/downloads/AgencyPixel-Hunter-Pro-Setup-2.4.0.exe
+  InstallerSha256: 9f461399f52650d24318c06b1a0d1d9e969e0a7308cce1fe65f176fa48111a01
+ManifestType: installer
+ManifestVersion: 1.6.0

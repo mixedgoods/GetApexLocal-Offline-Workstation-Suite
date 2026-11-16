@@ -1,0 +1,6 @@
+VERIFICATION
+Verification is intended to assist the Chocolatey moderators.
+
+Package: showbuilder-pro
+URL: https://getapexlocal.com/downloads/ShowBuilder-Pro-Setup-1.0.0-x64.exe
+SHA256: 810e9e63b5de18740989d4e37fac855ec2c211051953e22b10e8abbbb8db458c

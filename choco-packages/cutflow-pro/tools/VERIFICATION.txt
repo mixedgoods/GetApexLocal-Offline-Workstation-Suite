@@ -1,0 +1,6 @@
+VERIFICATION
+Verification is intended to assist the Chocolatey moderators.
+
+Package: cutflow-pro
+URL: https://getapexlocal.com/downloads/CutFlow-Pro-Setup-1.0.0-x64.exe
+SHA256: 057575d4e6033f3e38c2309eb5770ea328b636c4d3f3e88e8d45e80f865a4228

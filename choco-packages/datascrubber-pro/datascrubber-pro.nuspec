@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<package xmlns="http://schemas.microsoft.com/packaging/2015/06/nuspec.xsd">
+  <metadata>
+    <id>datascrubber-pro</id>
+    <version>1.0.0</version>
+    <title>DataScrubber Pro</title>
+    <authors>GetApexLocal</authors>
+    <owners>GetApexLocal</owners>
+    <projectUrl>https://getapexlocal.com/datascrubber-pro</projectUrl>
+    <iconUrl>https://getapexlocal.com/favicon.svg</iconUrl>
+    <licenseUrl>https://getapexlocal.com/datascrubber-pro</licenseUrl>
+    <requireLicenseAcceptance>false</requireLicenseAcceptance>
+    <projectSourceUrl>https://github.com/mixedgoods/GetApexLocal-Offline-Workstation-Suite</projectSourceUrl>
+    <docsUrl>https://getapexlocal.com/datascrubber-pro</docsUrl>
+    <tags>csv-cleaner lead-generation cold-email deduplication phone-formatter data-hygiene offline</tags>
+    <summary>Offline 2M+ row CSV lead list cleaner, phone formatter, and deduplicator.</summary>
+    <description><![CDATA[
+DataScrubber Pro cleans and deduplicates multi-gigabyte CSV lead lists locally on your Windows machine in under 5 seconds. Standardizes US phone numbers into E.164, fixes malformed capitalization, removes invalid email syntax, and protects sender domains from bounce burn with 100% offline privacy.
+
+### Features & Capabilities:
+- 100% Offline: Zero cloud uploads, zero privacy leaks.
+- High Performance: Native hardware-accelerated processing.
+- Lifetime License: No recurring monthly subscriptions.
+
+Official Website: https://getapexlocal.com
+    ]]></description>
+    <releaseNotes>https://getapexlocal.com/datascrubber-pro</releaseNotes>
+  </metadata>
+  <files>
+    <file src="tools\**" target="tools" />
+  </files>
+</package>

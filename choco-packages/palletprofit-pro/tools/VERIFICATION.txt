@@ -1,0 +1,6 @@
+VERIFICATION
+Verification is intended to assist the Chocolatey moderators.
+
+Package: palletprofit-pro
+URL: https://getapexlocal.com/downloads/PalletProfit-Pro-Setup-1.1.1-x64.exe
+SHA256: 632af8a31461b7d116fb4b6b649bb9ce08badd53f3171bf1d9c3d24efd80e501

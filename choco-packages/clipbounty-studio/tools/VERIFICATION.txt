@@ -1,0 +1,6 @@
+VERIFICATION
+Verification is intended to assist the Chocolatey moderators.
+
+Package: clipbounty-studio
+URL: https://getapexlocal.com/downloads/ClipBounty-Pro-Setup-1.0.0-x64.exe
+SHA256: 042ea67c050a5b2491e0d5500c00b3131b2a8a856af7ae01f34232852a65ae8c

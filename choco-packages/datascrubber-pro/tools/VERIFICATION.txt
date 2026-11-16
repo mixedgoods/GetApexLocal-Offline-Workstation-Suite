@@ -1,0 +1,6 @@
+VERIFICATION
+Verification is intended to assist the Chocolatey moderators.
+
+Package: datascrubber-pro
+URL: https://getapexlocal.com/downloads/DataScrubber-Pro-Setup-1.0.0-x64.exe
+SHA256: 458053a109503a5f0ecd148eeaa785c910928967b24023eb7e5fa733fea8328a
