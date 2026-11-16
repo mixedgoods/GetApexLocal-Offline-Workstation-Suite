@@ -1,0 +1,3 @@
+[console_scripts]
+apexlocal = getapexlocal.cli:main
+getapexlocal = getapexlocal.cli:main

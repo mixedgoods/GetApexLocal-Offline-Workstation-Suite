@@ -1,0 +1,36 @@
+{
+  "name": "getapexlocal-cli",
+  "version": "1.0.0",
+  "description": "Official CLI companion for GetApexLocal.com offline workstation tools. Fast terminal audits for CSV data hygiene, marketing pixel leaks, and media integrity.",
+  "main": "index.js",
+  "bin": {
+    "getapexlocal": "bin/cli.js",
+    "apexlocal": "bin/cli.js"
+  },
+  "keywords": [
+    "getapexlocal",
+    "offline-tools",
+    "video-editor",
+    "silence-remover",
+    "csv-cleaner",
+    "pixel-auditor",
+    "whatnot-calculator",
+    "cutflow",
+    "clipbounty",
+    "datascrubber",
+    "palletprofit"
+  ],
+  "author": "GetApexLocal <shawnmontgomery970@gmail.com> (https://getapexlocal.com)",
+  "license": "MIT",
+  "homepage": "https://getapexlocal.com",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/mixedgoods/GetApexLocal-Offline-Workstation-Suite.git"
+  },
+  "bugs": {
+    "url": "https://github.com/mixedgoods/GetApexLocal-Offline-Workstation-Suite/issues"
+  },
+  "engines": {
+    "node": ">=16.0.0"
+  }
+}

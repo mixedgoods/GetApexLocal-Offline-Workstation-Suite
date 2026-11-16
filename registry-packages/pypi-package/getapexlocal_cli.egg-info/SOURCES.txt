@@ -1,0 +1,10 @@
+LICENSE
+README.md
+pyproject.toml
+getapexlocal/__init__.py
+getapexlocal/cli.py
+getapexlocal_cli.egg-info/PKG-INFO
+getapexlocal_cli.egg-info/SOURCES.txt
+getapexlocal_cli.egg-info/dependency_links.txt
+getapexlocal_cli.egg-info/entry_points.txt
+getapexlocal_cli.egg-info/top_level.txt
