@@ -1,6 +1,6 @@
 {
   "created_at": "2026-11-16T16:57:00.350301Z",
-  "total_submitted": 27,
+  "total_submitted": 34,
   "submissions": [
     {
       "domain": "github.io",
@@ -258,6 +258,76 @@
       "status": "submitted",
       "submitted_at": "2026-11-16T20:44:00.710019+00:00",
       "notes": "DR 84 Premier Global Tech & Venture Database; Official Company Profile Request Submitted: pitchbook.com/request-your-pitchbook-profile; Confirmation: Thank you! A member of our team will be in touch with you shortly."
+    },
+    {
+      "name": "Feedough",
+      "domain": "feedough.com",
+      "dr": 71,
+      "submission_url": "https://www.feedough.com/submit-your-startup/",
+      "status": "submitted",
+      "pricing": "free",
+      "submitted_at": "2026-11-16T21:47:27.824406+00:00",
+      "notes": "Official startup review submission received. Confirmation receipt emailed to shawnmontgomery970@gmail.com"
+    },
+    {
+      "name": "LaunchingNext",
+      "domain": "launchingnext.com",
+      "dr": 66,
+      "submission_url": "https://www.launchingnext.com/submit/",
+      "status": "submitted",
+      "pricing": "free",
+      "submitted_at": "2026-11-16T21:48:50.197960+00:00",
+      "notes": "Submission received on free discovery queue. Confirmation: https://www.launchingnext.com/thanks/"
+    },
+    {
+      "name": "ToolPilot.ai",
+      "domain": "toolpilot.ai",
+      "dr": 78,
+      "submission_url": "https://www.toolpilot.ai/pages/submit-your-ai-tool",
+      "status": "submitted",
+      "pricing": "free",
+      "submitted_at": "2026-11-16T22:52:53.535557+00:00",
+      "notes": "Free tier with verified reciprocal backlink on getapexlocal.com/partners.html. Confirmation: https://www.toolpilot.ai/pages/thank-you"
+    },
+    {
+      "name": "One Page Love",
+      "domain": "onepagelove.com",
+      "dr": 79,
+      "submission_url": "https://onepagelove.com/submit",
+      "status": "submitted",
+      "pricing": "free",
+      "submitted_at": "2026-11-16T22:57:13.594417+00:00",
+      "notes": "Free editorial review submission received. Confirmed: \u2713 Submission received"
+    },
+    {
+      "name": "Ecomm Design",
+      "domain": "ecomm.design",
+      "dr": 71,
+      "submission_url": "https://ecomm.design/submit/",
+      "status": "submitted",
+      "pricing": "free",
+      "submitted_at": "2026-11-16T23:00:22.626485+00:00",
+      "notes": "Free editorial queue confirmed. Receipt: Great! Thanks for filling out my form!"
+    },
+    {
+      "name": "Freebie Supply",
+      "domain": "freebiesupply.com",
+      "dr": 73,
+      "submission_url": "https://freebiesupply.com/submit-freebie/",
+      "status": "submitted",
+      "pricing": "free",
+      "submitted_at": "2026-11-16T23:03:20.893403+00:00",
+      "notes": "Free resource submission confirmed via Wufoo form. Receipt: Thanks for filling out my form!"
+    },
+    {
+      "name": "StartupBuffer",
+      "domain": "startupbuffer.com",
+      "dr": 69,
+      "submission_url": "https://startupbuffer.com/site/submit",
+      "status": "submitted",
+      "pricing": "free",
+      "submitted_at": "2026-11-16T23:07:41.022805+00:00",
+      "notes": "Free editorial queue submitted and confirmed. Receipt: Your submission is in. Private edit link: https://startupbuffer.com/site/resume/4dd525e78f1609c899f3f33e3c39948935912770aac5eb13b7d5c368245e50d9"
     }
   ]
 }
