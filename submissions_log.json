@@ -150,11 +150,12 @@
     {
       "domain": "10015.io",
       "name": "10015 Product Finder",
-      "submission_url": "https://10015.io/product-finder/submit",
-      "product_submitted": "AgencyPixel Hunter Pro",
-      "status": "queued",
+      "submission_url": "https://10015.io/profile/products",
+      "product_submitted": "ClipBounty Studio",
+      "status": "submitted",
       "submitted_at": "2026-11-16T17:06:23.798377+00:00",
-      "notes": "DR 53 Dofollow Product Discovery Directory"
+      "notes": "Verified in 100% Free Review Queue; publisher Shawn Montgomery; links to getapexlocal.com/clipbounty-studio & Whop",
+      "updated_at": "2026-11-16T17:23:05.145998+00:00"
     }
   ]
 }
