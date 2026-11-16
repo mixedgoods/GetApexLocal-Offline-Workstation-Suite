@@ -1,0 +1,17 @@
+# Dependencies
+node_modules/
+__pycache__/
+*.pyc
+
+# Environment & credentials
+.env
+*.env
+*.pem
+credentials.json
+
+# Build outputs & temp logs
+dist/
+build/
+*.log
+.DS_Store
+Thumbs.db

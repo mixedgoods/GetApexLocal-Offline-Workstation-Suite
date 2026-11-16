@@ -1,0 +1,106 @@
+{
+  "created_at": "2026-11-16T16:57:00.350301Z",
+  "total_submitted": 10,
+  "submissions": [
+    {
+      "domain": "sourceforge.net",
+      "name": "SourceForge",
+      "submission_url": "https://sourceforge.net/p/add_project",
+      "product_submitted": "CutFlow Pro & Suite",
+      "status": "live",
+      "submitted_at": "2026-11-16T16:57:00.357531Z",
+      "notes": "DR 93 do-follow link live",
+      "updated_at": "2026-11-16T16:57:13.867107+00:00"
+    },
+    {
+      "domain": "alternativeto.net",
+      "name": "AlternativeTo",
+      "submission_url": "https://alternativeto.net/software/cutflow-pro/",
+      "product_submitted": "CutFlow Pro & Suite",
+      "status": "live",
+      "submitted_at": "2026-11-16T16:57:00.365327Z",
+      "notes": "3 products live + creator profile",
+      "updated_at": "2026-11-16T16:57:13.878403+00:00"
+    },
+    {
+      "domain": "f6s.com",
+      "name": "F6S",
+      "submission_url": "https://www.f6s.com/apex-local-labs",
+      "product_submitted": "Apex Local Labs Suite",
+      "status": "live",
+      "submitted_at": "2026-11-16T16:57:00.372726Z",
+      "notes": "DA 86 verified company profile",
+      "updated_at": "2026-11-16T16:57:13.889660+00:00"
+    },
+    {
+      "domain": "uneed.best",
+      "name": "Uneed.best",
+      "submission_url": "https://www.uneed.best/tool/clipbounty-studio",
+      "product_submitted": "ClipBounty Studio",
+      "status": "scheduled",
+      "submitted_at": "2026-11-16T16:57:00.381529Z",
+      "notes": "Free queue approved, live page active",
+      "updated_at": "2026-11-16T16:57:13.900434+00:00"
+    },
+    {
+      "domain": "pitchwall.co",
+      "name": "PitchWall",
+      "submission_url": "https://pitchwall.co/product/apex-local-labs-offline-windows-utilities",
+      "product_submitted": "Apex Local Labs Suite",
+      "status": "submitted",
+      "submitted_at": "2026-11-16T16:57:00.389971Z",
+      "notes": "DR 70 backlink queued",
+      "updated_at": "2026-11-16T16:57:13.912713+00:00"
+    },
+    {
+      "domain": "futuretools.io",
+      "name": "Future Tools",
+      "submission_url": "https://futuretools.io/submit-a-tool",
+      "product_submitted": "CutFlow Pro & ClipBounty",
+      "status": "submitted",
+      "submitted_at": "2026-11-16T16:57:00.398911Z",
+      "notes": "In editorial queue",
+      "updated_at": "2026-11-16T16:57:13.923951+00:00"
+    },
+    {
+      "domain": "indiehackers.com",
+      "name": "Indie Hackers",
+      "submission_url": "https://www.indiehackers.com/product/apex-local-labs",
+      "product_submitted": "Apex Local Labs Suite",
+      "status": "live",
+      "submitted_at": "2026-11-16T16:57:00.408321Z",
+      "notes": "Live in Products DB",
+      "updated_at": "2026-11-16T16:57:13.935568+00:00"
+    },
+    {
+      "domain": "producthunt.com",
+      "name": "Product Hunt",
+      "submission_url": "https://www.producthunt.com/products/apex-local-labs-offline-windows-suite",
+      "product_submitted": "Apex Local Labs Suite",
+      "status": "configured",
+      "submitted_at": "2026-11-16T16:57:00.418484Z",
+      "notes": "Pre-launch page ready",
+      "updated_at": "2026-11-16T16:57:13.946407+00:00"
+    },
+    {
+      "domain": "dealfuel.com",
+      "name": "DealFuel",
+      "submission_url": "https://www.dealfuel.com/sell-with-us/",
+      "product_submitted": "The Ultimate 6-Tool Pro Bundle",
+      "status": "submitted",
+      "submitted_at": "2026-11-16T16:57:00.429168Z",
+      "notes": "Submission #11522 in review",
+      "updated_at": "2026-11-16T16:57:13.957168+00:00"
+    },
+    {
+      "domain": "betalist.com",
+      "name": "BetaList",
+      "submission_url": "https://betalist.com/submissions/202759",
+      "product_submitted": "The Ultimate 6-Tool Pro Bundle",
+      "status": "submitted",
+      "submitted_at": "2026-11-16T16:57:00.439226Z",
+      "notes": "Draft #202759 queued",
+      "updated_at": "2026-11-16T16:57:13.968861+00:00"
+    }
+  ]
+}
