@@ -134,10 +134,11 @@
       "domain": "download.cnet.com",
       "name": "CNET Download.com",
       "submission_url": "https://download.cnet.com/add-your-software/",
-      "product_submitted": "CutFlow Pro & ClipBounty",
-      "status": "queued",
+      "product_submitted": "CutFlow Pro",
+      "status": "submitted",
       "submitted_at": "2026-11-16T17:06:23.798368+00:00",
-      "notes": "DR 91 Major PC Download Directory"
+      "notes": "DR 91 Premier PC Download Directory in partnership with Softonic; 100% Submitted & In Editorial Review Queue; Developer GetApexLocal.com",
+      "updated_at": "2026-11-16T18:21:42.819110+00:00"
     },
     {
       "domain": "alternative.me",
