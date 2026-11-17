@@ -583,6 +583,28 @@
       "pricing": "free",
       "submitted_at": "2026-11-17T01:21:35.000000+00:00",
       "notes": "100% SUBMITTED B2B vendor onboarding intake queue for Get Apex Local / ClipBounty Studio ($49). Confirmation received: 'Thank you for submitting your company data'."
+    },
+    {
+      "name": "Download3k (CutFlow Pro)",
+      "domain": "download3k.com",
+      "dr": 65,
+      "submission_url": "https://www.download3k.com/submit.php",
+      "product_submitted": "CutFlow Pro ($49)",
+      "status": "submitted",
+      "pricing": "free",
+      "submitted_at": "2026-11-17T01:33:47.000000+00:00",
+      "notes": "100% SUBMITTED via official PAD 4.0 XML URL (https://getapexlocal.com/pad/cutflow-pro.xml). Confirmed receipt: 'Thank you. Your pad was submitted and will be verified shortly!'."
+    },
+    {
+      "name": "Download3k (ClipBounty Studio)",
+      "domain": "download3k.com",
+      "dr": 65,
+      "submission_url": "https://www.download3k.com/submit.php",
+      "product_submitted": "ClipBounty Studio ($49)",
+      "status": "submitted",
+      "pricing": "free",
+      "submitted_at": "2026-11-17T01:33:47.000000+00:00",
+      "notes": "100% SUBMITTED via official PAD 4.0 XML URL (https://getapexlocal.com/pad/clipbounty-studio.xml). Confirmed receipt: 'Thank you. Your pad was submitted and will be verified shortly!'."
     }
   ]
 }
