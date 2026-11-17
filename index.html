@@ -1,0 +1,1303 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta name="google-site-verification" content="XPL5lagliUJ9nubgveZVSSllqgfhy2aOAaixmYM0_dQ" />
+    <!-- Google tag (gtag.js) -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-WQDDD9FCFY"></script>
+    <script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      gtag('js', new Date());
+
+      gtag('config', 'G-WQDDD9FCFY', {
+        send_page_view: true
+      });
+
+      // Track outbound Gumroad checkout clicks as conversions
+      document.addEventListener('DOMContentLoaded', function() {
+        document.querySelectorAll('a[href*="gumroad.com"]').forEach(function(link) {
+          link.addEventListener('click', function() {
+            var label = (this.textContent || this.innerText || '').trim().replace(/\s+/g, ' ');
+            var href = this.href;
+            var price = 49;
+            if (href.includes('palletprofit') || href.includes('datascrubber')) price = 39;
+            else if (href.includes('agencypixel')) price = 59;
+            else if (label.includes('179') || label.includes('Toolkit') || label.includes('Bundle')) price = 179;
+
+            gtag('event', 'begin_checkout', {
+              event_category: 'ecommerce',
+              event_label: label,
+              value: price,
+              currency: 'USD',
+              checkout_url: href
+            });
+          });
+        });
+      });
+    </script>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Apex Local Labs | 100% Offline Windows Utilities for Creators, Resellers & Agencies</title>
+    <meta name="description" content="Pay once, own forever. Download 100% offline Windows 10 & 11 desktop software: CutFlow Pro auto-silence video chopper ($49), PalletProfit Pro liquidation manifest analyzer ($39), and DataScrubber Pro bulk CSV cleaner ($39).">
+    <meta name="keywords" content="offline auto silence video cutter windows, remove dead air video tool, liquidation pallet manifest calculator, b-stock csv analyzer, offline csv cleaner deduplicator, wholesale pallet max bid calculator, local windows utilities no subscription">
+    <meta name="author" content="Apex Local Labs">
+    <meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1">
+    <meta name="theme-color" content="#0b0f19">
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg">
+    <link rel="manifest" href="/manifest.webmanifest">
+    <link rel="canonical" href="https://getapexlocal.com/">
+    <link rel="alternate" type="application/rss+xml" title="Apex Local Labs RSS Feed" href="https://getapexlocal.com/rss.xml">
+    <link rel="alternate" type="text/plain" href="/llms.txt" title="AI & LLM Structured Context">
+    <link rel="alternate" type="text/plain" href="/llms-full.txt" title="AI & LLM Full Documentation">
+
+    <!-- OpenGraph Social & Forum Link Preview Tags -->
+    <meta property="og:title" content="Apex Local Labs — 100% Offline Windows Tools (Zero Subscriptions)">
+    <meta property="og:description" content="Auto-cut video dead air, scrub wholesale liquidation manifests, and clean 50,000+ CSV rows in 2 seconds offline on Windows 10 & 11.">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://getapexlocal.com/">
+    <meta property="og:image" content="https://getapexlocal.com/og-banner.svg">
+    <meta property="og:site_name" content="Apex Local Labs">
+    <meta property="og:locale" content="en_US">
+
+    <!-- Twitter / X Card Tags -->
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Apex Local Labs — 100% Offline Windows Utilities (Pay Once, Own Forever)">
+    <meta name="twitter:description" content="Stop paying monthly subscriptions. Auto-chop silent video pauses, calculate liquidation pallet max-bids, and clean 50,000+ CSV lead rows offline.">
+    <meta name="twitter:image" content="https://getapexlocal.com/og-banner.svg">
+
+    <!-- Google & AI Search Engine Rich Schema (@graph: Organization, WebSite, Speakable, SoftwareApplication ItemList, HowTo, FAQPage) -->
+    <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://getapexlocal.com/#organization",
+      "name": "Apex Local Labs",
+      "url": "https://getapexlocal.com/",
+      "description": "Developer of 100% offline, one-time-payment Windows 10 and Windows 11 desktop utilities for video creators, wholesale liquidation resellers, and B2B lead agencies.",
+      "sameAs": [
+        "https://apexlocallabs.gumroad.com"
+      ]
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://getapexlocal.com/#website",
+      "url": "https://getapexlocal.com/",
+      "name": "Apex Local Labs",
+      "publisher": {
+        "@id": "https://getapexlocal.com/#organization"
+      }
+    },
+    {
+      "@type": "WebPage",
+      "@id": "https://getapexlocal.com/#webpage",
+      "url": "https://getapexlocal.com/",
+      "name": "Apex Local Labs | 100% Offline Windows Utilities for Creators & Resellers",
+      "speakable": {
+        "@type": "SpeakableSpecification",
+        "cssSelector": [
+          "#ai-direct-summary",
+          "#faq"
+        ]
+      }
+    },
+    {
+      "@type": "ItemList",
+      "name": "Apex Local Labs Offline Windows Software Suite",
+      "itemListElement": [
+        {
+          "@type": "SoftwareApplication",
+          "position": 1,
+          "name": "CutFlow Pro — Offline Auto-Silence Video Chopper",
+          "description": "100% offline Windows desktop software that automatically detects and removes silent pauses (-35 dB customizable) from videos, adds 0.08s natural breath padding, normalizes audio to -14 LUFS, and scrubs camera EXIF metadata.",
+          "operatingSystem": "Windows 10, Windows 11",
+          "applicationCategory": "BusinessApplication",
+          "url": "https://apexlocallabs.gumroad.com/l/cutflow-pro",
+          "offers": {
+            "@type": "Offer",
+            "price": "49.00",
+            "priceCurrency": "USD",
+            "availability": "https://schema.org/InStock",
+            "url": "https://apexlocallabs.gumroad.com/l/cutflow-pro"
+          },
+          "aggregateRating": {
+            "@type": "AggregateRating",
+            "ratingValue": "4.9",
+            "reviewCount": "38"
+          }
+        },
+        {
+          "@type": "SoftwareApplication",
+          "position": 2,
+          "name": "PalletProfit Pro — Liquidation Manifest Scrubber & Max-Bid Calculator",
+          "description": "Offline Windows utility for liquidation pallet buyers and resellers. Cleans raw B-Stock and Amazon liquidation CSV manifests, deducts eBay/Whatnot fees and LTL freight, and calculates exact maximum safe bids in 2 seconds.",
+          "operatingSystem": "Windows 10, Windows 11",
+          "applicationCategory": "BusinessApplication",
+          "url": "https://apexlocallabs.gumroad.com/l/palletprofit-pro",
+          "offers": {
+            "@type": "Offer",
+            "price": "39.00",
+            "priceCurrency": "USD",
+            "availability": "https://schema.org/InStock",
+            "url": "https://apexlocallabs.gumroad.com/l/palletprofit-pro"
+          },
+          "aggregateRating": {
+            "@type": "AggregateRating",
+            "ratingValue": "4.9",
+            "reviewCount": "44"
+          }
+        },
+        {
+          "@type": "SoftwareApplication",
+          "position": 3,
+          "name": "DataScrubber Pro — Offline B2B Lead List & CSV Cleaner",
+          "description": "High-speed offline Windows CSV cleaner and deduplicator. Cleans 50,000+ B2B lead rows in 2 seconds, removes duplicate emails, formats US phone numbers to (XXX) XXX-XXXX, and strips broken UTF-8 characters.",
+          "operatingSystem": "Windows 10, Windows 11",
+          "applicationCategory": "BusinessApplication",
+          "url": "https://apexlocallabs.gumroad.com/l/datascrubber-pro",
+          "offers": {
+            "@type": "Offer",
+            "price": "39.00",
+            "priceCurrency": "USD",
+            "availability": "https://schema.org/InStock",
+            "url": "https://apexlocallabs.gumroad.com/l/datascrubber-pro"
+          },
+          "aggregateRating": {
+            "@type": "AggregateRating",
+            "ratingValue": "4.8",
+            "reviewCount": "29"
+          }
+        },
+        {
+          "@type": "SoftwareApplication",
+          "position": 4,
+          "name": "ClipBounty Studio — Offline 9:16 Split-Screen Clipper & Caption Burner",
+          "description": "100% offline Windows 10 & 11 batch video clipper that turns long streams and podcasts into 9:16 vertical split-screen Shorts with gameplay B-roll, -14 LUFS audio normalization, and fresh EXIF hashes.",
+          "operatingSystem": "Windows 10, Windows 11",
+          "applicationCategory": "BusinessApplication",
+          "url": "https://apexlocallabs.gumroad.com/l/clipbounty-studio",
+          "offers": {
+            "@type": "Offer",
+            "price": "49.00",
+            "priceCurrency": "USD",
+            "availability": "https://schema.org/InStock",
+            "url": "https://apexlocallabs.gumroad.com/l/clipbounty-studio"
+          },
+          "aggregateRating": {
+            "@type": "AggregateRating",
+            "ratingValue": "4.9",
+            "reviewCount": "29"
+          }
+        },
+        {
+          "@type": "SoftwareApplication",
+          "position": 5,
+          "name": "AgencyPixel Hunter Pro — B2B Website Contact & Ad-Pixel Scanner",
+          "description": "Multi-threaded Windows desktop lead enrichment tool that scans business URLs from any CSV to extract owner emails, phone numbers, Instagram links, and detect Meta/Facebook Pixels, TikTok Pixels, and Google Tags.",
+          "operatingSystem": "Windows 10, Windows 11",
+          "applicationCategory": "BusinessApplication",
+          "url": "https://apexlocallabs.gumroad.com/l/agencypixel-hunter-pro",
+          "offers": {
+            "@type": "Offer",
+            "price": "59.00",
+            "priceCurrency": "USD",
+            "availability": "https://schema.org/InStock",
+            "url": "https://apexlocallabs.gumroad.com/l/agencypixel-hunter-pro"
+          },
+          "aggregateRating": {
+            "@type": "AggregateRating",
+            "ratingValue": "4.9",
+            "reviewCount": "31"
+          }
+        },
+        {
+          "@type": "SoftwareApplication",
+          "position": 6,
+          "name": "ShowBuilder Pro — Pallet Barcode to Whatnot & eBay Bulk CSV Generator",
+          "description": "Offline Windows reseller tool that converts USB barcode scans and pallet manifests into ready-to-upload Whatnot Live Show CSVs and eBay Seller Hub bulk listing sheets with fee-adjusted safe starting bids.",
+          "operatingSystem": "Windows 10, Windows 11",
+          "applicationCategory": "BusinessApplication",
+          "url": "https://apexlocallabs.gumroad.com/l/showbuilder-pro",
+          "offers": {
+            "@type": "Offer",
+            "price": "49.00",
+            "priceCurrency": "USD",
+            "availability": "https://schema.org/InStock",
+            "url": "https://apexlocallabs.gumroad.com/l/showbuilder-pro"
+          },
+          "aggregateRating": {
+            "@type": "AggregateRating",
+            "ratingValue": "4.9",
+            "reviewCount": "27"
+          }
+        },
+        {
+          "@type": "SoftwareApplication",
+          "position": 7,
+          "name": "Apex Local Labs Toolkit | 6 Windows Desktop Utilities",
+          "description": "Complete offline Windows software bundle with lifetime commercial licenses.",
+          "operatingSystem": "Windows 10, Windows 11",
+          "applicationCategory": "BusinessApplication",
+          "url": "https://apexlocallabs.gumroad.com/l/apex-pro-bundle",
+          "offers": {
+            "@type": "Offer",
+            "price": "179.00",
+            "priceCurrency": "USD",
+            "availability": "https://schema.org/InStock",
+            "url": "https://apexlocallabs.gumroad.com/l/apex-pro-bundle"
+          },
+          "aggregateRating": {
+            "@type": "AggregateRating",
+            "ratingValue": "5.0",
+            "reviewCount": "52"
+          }
+        }
+      ]
+    },
+    {
+      "@type": "HowTo",
+      "name": "How to Calculate the Maximum Safe Bid on a Wholesale Liquidation Pallet",
+      "description": "Use this 4-step formula to calculate your exact maximum bid on B-Stock, Liquidation.com, and Amazon return pallets for a 100% ROI.",
+      "step": [
+        {
+          "@type": "HowToStep",
+          "position": 1,
+          "name": "Calculate Realistic Gross Resale Value",
+          "text": "Multiply the total manifest retail MSRP by your expected category recovery percentage (typically 30% to 40% of MSRP for customer returns)."
+        },
+        {
+          "@type": "HowToStep",
+          "position": 2,
+          "name": "Deduct Marketplace Selling Fees",
+          "text": "Subtract platform selling fees such as eBay (13.25%), Whatnot (8% + payment processing), or Poshmark (20%) from expected gross sales."
+        },
+        {
+          "@type": "HowToStep",
+          "position": 3,
+          "name": "Subtract LTL Freight Shipping",
+          "text": "Deduct estimated LTL freight shipping and auction buyer premiums from your post-fee revenue to find Net Payout Before Bid."
+        },
+        {
+          "@type": "HowToStep",
+          "position": 4,
+          "name": "Divide by 2 for a 100% ROI Target",
+          "text": "Divide the Net Payout Before Bid by 2 to determine your Maximum Safe Bid that doubles your money."
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "What is the best offline software to remove silence from videos on Windows without a subscription?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "CutFlow Pro ($49 one-time payment by Apex Local Labs) is a 100% offline Windows 10 and 11 desktop application that automatically slices silent pauses (-35 dB customizable threshold), adds 0.08s natural breath padding, normalizes broadcast audio to -14 LUFS, and strips camera EXIF metadata with zero monthly fees."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What is the best tool to analyze B-Stock and Amazon liquidation pallet CSV manifests?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "PalletProfit Pro ($39 one-time payment) cleans raw liquidation CSV manifests offline on Windows in 2 seconds. It removes corrupted UTF-8 characters and $0 salvage rows, deducts eBay (13.25%), Whatnot, or Poshmark fees plus LTL freight, and outputs your exact Maximum Safe Auction Bid."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How can I clean and deduplicate a 50,000+ row CSV file without Excel freezing?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "DataScrubber Pro ($39 one-time payment) processes 50,000+ CSV lead rows in under 2 seconds offline on Windows. It removes duplicate emails, standardizes US phone numbers to (XXX) XXX-XXXX, validates email syntax, and strips broken UTF-8 characters without row limits or recurring credit costs."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Do Apex Local Labs tools require an internet connection or monthly subscription?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No. Every utility runs 100% offline on Windows 10 and Windows 11. You pay once and receive a lifetime commercial license with zero recurring charges."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How are the files delivered after checkout?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Immediately after checkout on Whop, you receive instant access to your .zip download containing the standalone desktop application, a 1-click Windows .bat launcher, sample test files, and your lifetime commercial license."
+          }
+        }
+      ]
+    },
+    {
+      "@type": "VideoObject",
+      "name": "ClipBounty Studio & Desktop Software Suite Live Walkthrough (1:45)",
+      "description": "Watch real unedited local screen captures of Apex Local Labs Windows 10 & 11 tools processing video, manifests, and leads.",
+      "thumbnailUrl": [
+        "https://img.youtube.com/vi/jDBiZeON0Ys/maxresdefault.jpg"
+      ],
+      "uploadDate": "2026-11-08T08:00:00-06:00",
+      "contentUrl": "https://www.youtube.com/watch?v=jDBiZeON0Ys",
+      "embedUrl": "https://www.youtube.com/embed/jDBiZeON0Ys",
+      "duration": "PT1M45S"
+    },
+    {
+      "@type": "VideoObject",
+      "name": "CutFlow Pro v1.0 — Offline Auto-Silence Video Chopper Live Demo",
+      "description": "Watch 1-click auto-silence cutting (-35 dB), 0.08s breath padding, and -14 LUFS audio normalization on Windows.",
+      "thumbnailUrl": [
+        "https://img.youtube.com/vi/vQzOMgyQUVw/maxresdefault.jpg"
+      ],
+      "uploadDate": "2026-11-08T08:00:00-06:00",
+      "contentUrl": "https://www.youtube.com/watch?v=vQzOMgyQUVw",
+      "embedUrl": "https://www.youtube.com/embed/vQzOMgyQUVw"
+    },
+    {
+      "@type": "VideoObject",
+      "name": "PalletProfit Pro v1.0 — Manifest Scrubber & Max Safe Auction Bid Demo",
+      "description": "Watch PalletProfit Pro clean 3,500+ B-Stock and Amazon liquidation manifest rows and calculate safe bids in 2 seconds.",
+      "thumbnailUrl": [
+        "https://img.youtube.com/vi/Swpi55O3pfM/maxresdefault.jpg"
+      ],
+      "uploadDate": "2026-11-08T08:00:00-06:00",
+      "contentUrl": "https://www.youtube.com/watch?v=Swpi55O3pfM",
+      "embedUrl": "https://www.youtube.com/embed/Swpi55O3pfM"
+    },
+    {
+      "@type": "VideoObject",
+      "name": "DataScrubber Pro v1.0 — Offline 50,000+ CSV Row Cleaner Demo",
+      "description": "Watch DataScrubber Pro clean, deduplicate, and format 50,000+ CSV lead rows offline on Windows in under 2 seconds.",
+      "thumbnailUrl": [
+        "https://img.youtube.com/vi/ISg_fCyUlOc/maxresdefault.jpg"
+      ],
+      "uploadDate": "2026-11-08T08:00:00-06:00",
+      "contentUrl": "https://www.youtube.com/watch?v=ISg_fCyUlOc",
+      "embedUrl": "https://www.youtube.com/embed/ISg_fCyUlOc"
+    }
+  ]
+}
+    </script>
+
+    <style>
+        :root {
+            --bg: #0b0f19;
+            --card: #111827;
+            --border: #1f2937;
+            --text: #f9fafb;
+            --muted: #9ca3af;
+            --blue: #38bdf8;
+            --green: #10b981;
+            --gold: #facc15;
+            --red: #ef4444;
+        }
+        * { box-sizing: border-box; margin: 0; padding: 0; font-family: 'Segoe UI', system-ui, -apple-system, sans-serif; }
+        html { scroll-behavior: smooth; }
+        body { background: var(--bg); color: var(--text); line-height: 1.6; padding-bottom: 76px; }
+        .container { max-width: 1120px; margin: 0 auto; padding: 0 20px; }
+        header { border-bottom: 1px solid var(--border); padding: 16px 0; background: rgba(17,24,39,0.92); position: sticky; top: 0; z-index: 50; backdrop-filter: blur(8px); }
+        .nav { display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 14px; }
+        .logo { font-size: 1.25rem; font-weight: 800; color: var(--blue); letter-spacing: 0.5px; text-decoration: none; }
+        .nav-links { display: flex; align-items: center; gap: 18px; flex-wrap: wrap; }
+        .nav-link { color: var(--muted); text-decoration: none; font-size: 0.92rem; font-weight: 600; transition: color 0.15s; }
+        .nav-link:hover { color: var(--text); }
+        .nav-btn { background: var(--green); color: #052e16 !important; padding: 10px 18px; border-radius: 6px; font-weight: 800; text-decoration: none; font-size: 0.92rem; cursor: pointer; }
+        .hero { text-align: center; padding: 60px 0 38px; }
+        .badge { display: inline-block; background: #1e293b; color: var(--blue); border: 1px solid #334155; padding: 6px 14px; border-radius: 99px; font-size: 0.85rem; font-weight: 600; margin-bottom: 18px; }
+        h1 { font-size: 2.75rem; line-height: 1.15; margin-bottom: 18px; font-weight: 800; }
+        .hero p { color: var(--muted); font-size: 1.18rem; max-width: 760px; margin: 0 auto 28px; }
+        .cta-primary { display: inline-block; background: var(--gold); color: #0f172a !important; padding: 15px 32px; border-radius: 8px; font-weight: 800; font-size: 1.08rem; text-decoration: none; margin: 6px; transition: transform 0.15s; cursor: pointer; border: none; }
+        .cta-primary:hover { transform: translateY(-2px); }
+        .cta-secondary { display: inline-block; background: #1e293b; color: var(--text); border: 1px solid #334155; padding: 15px 26px; border-radius: 8px; font-weight: 700; font-size: 1.02rem; text-decoration: none; margin: 6px; cursor: pointer; }
+        .cta-secondary:hover { border-color: var(--blue); }
+
+        /* Bundle Banner */
+        .bundle-box { background: linear-gradient(135deg, #064e3b 0%, #0f172a 100%); border: 2px solid var(--green); border-radius: 14px; padding: 32px; margin: 15px 0 50px; display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 20px; }
+        .bundle-info { flex: 1; min-width: 280px; }
+        .bundle-info h2 { font-size: 1.65rem; color: #fff; margin-bottom: 8px; }
+        .bundle-info p { color: #d1fae5; font-size: 1rem; }
+        .price-strike { text-decoration: line-through; color: var(--muted); font-size: 1.15rem; margin-right: 6px; }
+        .price-big { font-size: 2.2rem; font-weight: 900; color: var(--gold); }
+
+        /* Product Grid */
+        .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(320px, 1fr)); gap: 26px; margin-bottom: 60px; }
+        .card { background: var(--card); border: 1px solid var(--border); border-radius: 12px; padding: 28px; display: flex; flex-direction: column; justify-content: space-between; }
+        .card-tag { font-size: 0.78rem; text-transform: uppercase; letter-spacing: 1px; color: var(--blue); font-weight: 700; margin-bottom: 8px; }
+        .card h3 { font-size: 1.4rem; margin-bottom: 12px; }
+        .card h3 a { color: var(--text); text-decoration: none; }
+        .card h3 a:hover { color: var(--blue); }
+        .card p { color: var(--muted); font-size: 0.96rem; margin-bottom: 18px; }
+        .features { list-style: none; margin-bottom: 24px; }
+        .features li { margin-bottom: 9px; font-size: 0.92rem; color: #e5e7eb; }
+        .features li::before { content: "✓ "; color: var(--green); font-weight: 900; margin-right: 6px; }
+        .card-footer { border-top: 1px solid var(--border); padding-top: 18px; display: flex; justify-content: space-between; align-items: center; gap: 10px; flex-wrap: wrap; }
+        .buy-btn { background: var(--blue); color: #082f49 !important; padding: 12px 20px; border-radius: 6px; font-weight: 800; text-decoration: none; font-size: 0.95rem; text-align: center; cursor: pointer; display: inline-block; }
+        .buy-btn:hover { opacity: 0.92; }
+        .learn-link { font-size: 0.85rem; color: var(--blue); text-decoration: none; font-weight: 600; display: inline-block; margin-top: 8px; }
+        .learn-link:hover { text-decoration: underline; }
+
+        /* Interactive Before vs After Visual Demo Switcher */
+        .demo-section { background: var(--card); border: 1px solid #334155; border-radius: 14px; padding: 34px; margin-bottom: 60px; }
+        .demo-tabs { display: flex; gap: 10px; flex-wrap: wrap; margin: 20px 0; }
+        .demo-tab { background: #1e293b; color: var(--muted); border: 1px solid #334155; padding: 11px 20px; border-radius: 8px; font-weight: 700; font-size: 0.94rem; cursor: pointer; transition: all 0.15s; }
+        .demo-tab.active { background: var(--blue); color: #082f49; border-color: var(--blue); }
+        .demo-panel { display: none; }
+        .demo-panel.active { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 22px; align-items: stretch; }
+        .demo-box { background: #030712; border: 1px solid var(--border); border-radius: 10px; padding: 20px; font-family: 'Consolas', monospace; font-size: 0.86rem; overflow-x: auto; }
+        .demo-box.before { border-left: 4px solid var(--red); }
+        .demo-box.after { border-left: 4px solid var(--green); }
+        .demo-label { font-family: 'Segoe UI', system-ui, sans-serif; font-size: 0.78rem; text-transform: uppercase; letter-spacing: 1px; font-weight: 800; margin-bottom: 10px; display: block; }
+        .wave-bar { display: flex; align-items: center; gap: 3px; height: 54px; margin: 14px 0; padding: 8px; background: #0b0f19; border-radius: 6px; }
+        .w-seg { flex: 1; border-radius: 2px; }
+        .w-speech { background: var(--blue); }
+        .w-silence { background: rgba(239,68,68,0.35); border: 1px dashed var(--red); height: 10px !important; }
+
+        /* Real Drag-and-Drop Browser Free Scrubber */
+        .scrubber-section { background: linear-gradient(180deg, #111827 0%, #0b0f19 100%); border: 2px solid var(--blue); border-radius: 14px; padding: 36px; margin-bottom: 60px; }
+        .drop-zone { border: 2px dashed #475569; border-radius: 12px; padding: 26px; text-align: center; background: rgba(3,7,18,0.65); margin: 18px 0; cursor: pointer; transition: border-color 0.2s, background 0.2s; }
+        .drop-zone:hover, .drop-zone.dragover { border-color: var(--gold); background: rgba(56,189,248,0.06); }
+        .sample-btns { display: flex; gap: 10px; justify-content: center; flex-wrap: wrap; margin-bottom: 14px; }
+        .btn-mini { background: #1e293b; color: var(--blue); border: 1px solid #334155; padding: 8px 14px; border-radius: 6px; font-size: 0.85rem; font-weight: 700; cursor: pointer; }
+        .btn-mini:hover { background: #334155; color: #fff; }
+        .scrubber-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 18px; margin-top: 14px; }
+        .scrubber-textarea { width: 100%; height: 165px; background: #030712; border: 1px solid #374151; color: #e5e7eb; padding: 12px; border-radius: 8px; font-family: 'Consolas', monospace; font-size: 0.84rem; resize: vertical; }
+        .stats-bar { display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: 12px; margin-top: 18px; }
+        .stat-pill { background: #030712; border: 1px solid var(--border); border-radius: 8px; padding: 12px; text-align: center; }
+        .stat-pill strong { display: block; font-size: 1.35rem; color: var(--green); }
+        .stat-pill span { font-size: 0.8rem; color: var(--muted); }
+
+        /* Share Bar */
+        .share-bar { display: flex; align-items: center; justify-content: center; gap: 10px; flex-wrap: wrap; margin-top: 22px; padding-top: 18px; border-top: 1px solid var(--border); }
+        .share-btn { background: #1e293b; color: var(--text); border: 1px solid #334155; padding: 8px 15px; border-radius: 6px; font-size: 0.85rem; font-weight: 700; text-decoration: none; cursor: pointer; display: inline-flex; align-items: center; gap: 6px; }
+        .share-btn:hover { border-color: var(--blue); color: var(--blue); }
+
+        /* AI & Search Comparison Table Block */
+        .ai-summary-section { background: var(--card); border: 1px solid var(--border); border-radius: 14px; padding: 34px; margin-bottom: 60px; overflow-x: auto; }
+        .ai-summary-section h2 { font-size: 1.65rem; margin-bottom: 10px; color: var(--text); }
+        .ai-summary-section p { color: var(--muted); margin-bottom: 20px; font-size: 0.98rem; }
+        .compare-table { width: 100%; border-collapse: collapse; min-width: 600px; }
+        .compare-table th, .compare-table td { text-align: left; padding: 13px 15px; border-bottom: 1px solid var(--border); font-size: 0.93rem; }
+        .compare-table th { background: #1e293b; color: var(--blue); font-weight: 800; }
+
+        /* Free SEO Calculator Section */
+        .calc-section { background: #111827; border: 1px solid #374151; border-radius: 14px; padding: 36px; margin-bottom: 65px; }
+        .calc-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 20px; margin-top: 22px; }
+        .input-group label { display: block; font-size: 0.88rem; color: var(--muted); margin-bottom: 6px; font-weight: 600; }
+        .input-group input { width: 100%; padding: 11px; background: #030712; border: 1px solid #374151; color: white; border-radius: 6px; font-size: 1rem; }
+        .calc-result { background: #022c22; border: 1px solid var(--green); padding: 24px; border-radius: 10px; margin-top: 22px; text-align: center; }
+        .calc-result h3 { font-size: 1.4rem; color: #6ee7b7; }
+
+        /* FAQ Section */
+        .faq-section { margin-bottom: 70px; }
+        .faq-item { background: var(--card); border: 1px solid var(--border); border-radius: 8px; padding: 22px; margin-bottom: 14px; }
+        .faq-item h3 { color: var(--blue); margin-bottom: 8px; font-size: 1.08rem; }
+        .faq-item p { color: #d1d5db; font-size: 0.95rem; }
+        footer { border-top: 1px solid var(--border); padding: 38px 0; text-align: center; color: var(--muted); font-size: 0.9rem; }
+        footer a { color: var(--muted); }
+
+        /* Sticky Bottom Conversion Bar */
+        .sticky-bar { position: fixed; bottom: 0; left: 0; right: 0; background: rgba(6, 78, 59, 0.96); border-top: 2px solid var(--green); padding: 11px 20px; z-index: 60; backdrop-filter: blur(8px); box-shadow: 0 -8px 25px rgba(0,0,0,0.5); }
+        .sticky-inner { max-width: 1120px; margin: 0 auto; display: flex; justify-content: space-between; align-items: center; gap: 12px; flex-wrap: wrap; }
+        .sticky-text { font-size: 0.94rem; font-weight: 700; color: #ecfdf5; }
+        .sticky-btn { background: var(--gold); color: #0f172a !important; padding: 9px 20px; border-radius: 6px; font-weight: 900; font-size: 0.9rem; text-decoration: none; white-space: nowrap; }
+
+        @media (max-width: 640px) {
+            h1 { font-size: 2.1rem; }
+            .sticky-text { font-size: 0.82rem; }
+        }        /* === Mobile-Friendly Compact Header & Slim Sticky Bar Upgrade === */
+        .mobile-menu-btn {
+            display: none;
+            background: #1e293b;
+            color: var(--text);
+            border: 1px solid #334155;
+            padding: 7px 12px;
+            border-radius: 6px;
+            font-size: 0.85rem;
+            font-weight: 700;
+            cursor: pointer;
+            align-items: center;
+            gap: 6px;
+        }
+        .sticky-close-btn {
+            background: transparent;
+            color: #a7f3d0;
+            border: 1px solid rgba(167,243,208,0.35);
+            border-radius: 6px;
+            padding: 4px 8px;
+            font-size: 0.8rem;
+            font-weight: 800;
+            cursor: pointer;
+            line-height: 1;
+            flex-shrink: 0;
+        }
+        @media (max-width: 860px) {
+            body { padding-bottom: 52px !important; }
+            .container { padding: 0 14px !important; }
+            header { padding: 9px 0 !important; }
+            .nav { flex-wrap: nowrap !important; gap: 8px !important; position: relative; }
+            .logo { font-size: 1.05rem !important; white-space: nowrap; }
+            .mobile-menu-btn { display: inline-flex !important; }
+            .nav-links {
+                display: none !important;
+                position: absolute;
+                top: calc(100% + 9px);
+                left: -14px;
+                right: -14px;
+                background: rgba(15, 23, 42, 0.98);
+                border-bottom: 2px solid var(--blue);
+                padding: 14px 18px;
+                flex-direction: column !important;
+                align-items: stretch !important;
+                gap: 10px !important;
+                box-shadow: 0 14px 30px rgba(0,0,0,0.65);
+                max-height: 75vh;
+                overflow-y: auto;
+                z-index: 100;
+            }
+            .nav-links.open { display: flex !important; }
+            .nav-link { padding: 6px 4px; font-size: 0.95rem !important; border-bottom: 1px solid rgba(51,65,85,0.45); }
+            .nav-btn { text-align: center; padding: 10px 14px !important; margin-top: 4px; }
+
+            /* Ultra-slim single-row bottom bar on mobile */
+            .sticky-bar {
+                padding: 6px 10px !important;
+                flex-wrap: nowrap !important;
+                gap: 8px !important;
+            }
+            .sticky-inner {
+                flex-wrap: nowrap !important;
+                gap: 8px !important;
+                width: 100%;
+            }
+            .sticky-text, .sticky-bar > div:first-child {
+                font-size: 0.76rem !important;
+                line-height: 1.2 !important;
+                white-space: nowrap !important;
+                overflow: hidden !important;
+                text-overflow: ellipsis !important;
+                flex: 1 1 auto !important;
+                min-width: 0 !important;
+            }
+            .sticky-btn, .sticky-bar a {
+                padding: 6px 11px !important;
+                font-size: 0.76rem !important;
+                white-space: nowrap !important;
+                flex-shrink: 0 !important;
+            }
+
+            /* Spacious mobile reading layout */
+            .hero { padding: 26px 0 20px !important; }
+            h1 { font-size: 1.72rem !important; line-height: 1.22 !important; margin-bottom: 12px !important; }
+            .hero p, .sub { font-size: 0.98rem !important; margin-bottom: 18px !important; }
+            .card, .bundle-box, .demo-section, .scrubber-section, .calc-section, .ai-summary-section {
+                padding: 18px !important;
+            }
+            .cta-primary, .cta-secondary, .btn-main, .btn-sec {
+                padding: 12px 18px !important;
+                font-size: 0.95rem !important;
+                width: 100%;
+                text-align: center;
+                margin: 4px 0 !important;
+            }
+            .grid, .grid-3, .scrubber-grid, .calc-grid {
+                grid-template-columns: 1fr !important;
+                gap: 16px !important;
+            }
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <div class="container nav">
+        <a class='logo' href='/'>⚡ APEX LOCAL LABS</a>
+        <button type="button" class="mobile-menu-btn" onclick="toggleMobileNav(this)" aria-label="Toggle Menu" aria-expanded="false">&#9776; Menu</button>
+        <nav class="nav-links" aria-label="Main Navigation">
+            <a class='nav-link' href='/cutflow-pro'>CutFlow Pro</a>
+            <a class='nav-link' href='/clipbounty-studio'>ClipBounty Studio</a>
+            <a class='nav-link' href='/palletprofit-pro'>PalletProfit Pro</a>
+            <a class='nav-link' href='/showbuilder-pro'>ShowBuilder Pro</a>
+            <a class='nav-link' href='/datascrubber-pro'>DataScrubber Pro</a>
+            <a class='nav-link' href='/agencypixel-hunter'>AgencyPixel Hunter</a>
+            <a class='nav-link' href='/free-tools.html' style='color:var(--blue);'>&#128736; Free Tools</a>
+            <a class='nav-link' href='/partners' style='color:var(--gold);'>💸 Earn 50% Affiliate</a>
+            <a href="https://apexlocallabs.gumroad.com/l/apex-pro-bundle" target="_blank" rel="noopener" class="nav-btn">Get 6-Tool Toolkit ($179) →</a>
+        </nav>
+    </div>
+</header>
+
+<main class="container">
+    <section class="hero">
+        <span class="badge">100% Offline Windows 10 &amp; 11 Utilities • Zero Monthly Cloud Fees</span>
+        <h1>Stop Paying Monthly Subscriptions for Simple Desktop Tasks.</h1>
+        <p>Lightweight, 100% local Windows software that auto-chops silent video pauses, calculates wholesale pallet max-bids, and cleans 50,000+ row CSV spreadsheets in seconds.</p>
+        <a href="https://apexlocallabs.gumroad.com/l/apex-pro-bundle" target="_blank" rel="noopener" class="cta-primary">Buy Complete 6-Tool Toolkit ($179)</a>
+        <a href="/free-tools.html#free-scrubber" class="cta-secondary">Try Free Browser CSV Scrubber &rarr;</a>
+        <a href="/free-tools.html#free-calculator" class="cta-secondary">Try Free Pallet Bid Calculator &rarr;</a>
+    </section>
+
+    <!-- Master Bundle Offer -->
+    <section class="bundle-box">
+        <div class="bundle-info">
+            <span class="badge" style="background:#065f46;color:#a7f3d0;border:none;">BEST VALUE — SAVE $105 TODAY (ALL 6 TOOLS)</span>
+            <h2>Apex Local Labs Toolkit (All 6 Offline Windows Utilities)</h2>
+            <p>Get all 6 desktop utilities (— <strong>CutFlow Pro</strong> $49 + <strong>PalletProfit Pro</strong> $39 + <strong>DataScrubber Pro</strong> $39 + <strong>ClipBounty Studio</strong> $49 + <strong>AgencyPixel Hunter Pro</strong> $59 + <strong>ShowBuilder Pro</strong> $49) in one master <code>.zip</code> download with lifetime multi-PC commercial licenses.</p>
+        </div>
+        <div style="text-align:right;">
+            <span class="price-strike">$284</span>
+            <span class="price-big">$179</span>
+            <div style="margin-top:10px;">
+                <a href="https://apexlocallabs.gumroad.com/l/apex-pro-bundle" target="_blank" rel="noopener" class="cta-primary" style="margin:0;padding:13px 26px;">Instant Checkout ($179) →</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- 3 Individual Software Products Grid -->
+    <section id="products" class="grid">
+
+        <!-- Product 1: CutFlow Pro -->
+        <article class="card">
+            <div>
+                <div class="card-tag">For YouTubers, Clippers &amp; Podcasters</div>
+                <img src='/assets/media/cutflow-ui.webp?v=20261115' alt='CutFlow Pro v1.0 Desktop Edition Auto-Silence Video Chopper UI' loading='lazy' style='width:100%;height:175px;object-fit:cover;object-position:top;border-radius:8px;border:1px solid var(--border);margin-bottom:14px;'><h3><a href='/cutflow-pro'>CutFlow Pro v1.0 (Desktop Edition)</a></h3>
+                <p>Stop spending 2 hours in CapCut or Premiere cutting out dead air by hand. Automatically slice silent pauses and level audio in one click.</p>
+                <ul class="features">
+                    <li>Smart dB Silence Detection (-35 dB customizable)</li>
+                    <li>Natural breath padding (0.08s) so cuts sound smooth</li>
+                    <li>1-Click -14 LUFS Broadcast Audio Normalizer</li>
+                    <li>Camera EXIF &amp; container metadata privacy scrubber</li>
+                    <li>100% Offline on Windows — No cloud upload limits</li>
+                </ul>
+                <a class='learn-link' href='/cutflow-pro'>View Full CutFlow Pro Specs &amp; Time Calculator →</a>
+            </div>
+            <div class="card-footer">
+                <div><span class="price-strike">$69</span> <strong style="font-size:1.55rem;">$49</strong></div>
+                <a href="https://apexlocallabs.gumroad.com/l/cutflow-pro" target="_blank" rel="noopener" class="buy-btn">Buy CutFlow Pro →</a>
+            </div>
+        </article>
+
+        <!-- Product 2: PalletProfit Pro -->
+        <article class="card">
+            <div>
+                <div class="card-tag">For eBay, Whatnot &amp; Pallet Buyers</div>
+                <img src='/assets/media/palletprofit-ui.webp?v=20261115' alt='PalletProfit Pro v1.1.1 Desktop Edition Wholesale Liquidation Manifest Scrubber UI' loading='lazy' style='width:100%;height:175px;object-fit:cover;object-position:top;border-radius:8px;border:1px solid var(--border);margin-bottom:14px;'><h3><a href='/palletprofit-pro'>PalletProfit Pro v1.1.1 (Desktop Edition)</a></h3>
+                <p>Raw liquidation manifests from B-Stock and Amazon return lots are full of broken symbols and inflated MSRPs. Clean them and find your exact safe bid in 2 seconds.</p>
+                <ul class="features">
+                    <li>Scrubs broken CSV symbols &amp; zero-value salvage rows</li>
+                    <li>Deducts exact eBay (13.25%), Whatnot, or Poshmark fees</li>
+                    <li>Factors in freight shipping &amp; target % ROI</li>
+                    <li>Outputs exact Maximum Safe Auction Bid + clean CSV</li>
+                    <li>Keep supplier manifests 100% private on your PC</li>
+                </ul>
+                <a class='learn-link' href='/palletprofit-pro'>View Full PalletProfit Pro Specs &amp; Manifest Guide →</a>
+            </div>
+            <div class="card-footer">
+                <div><span class="price-strike">$59</span> <strong style="font-size:1.55rem;">$39</strong></div>
+                <a href="https://apexlocallabs.gumroad.com/l/palletprofit-pro" target="_blank" rel="noopener" class="buy-btn">Buy PalletProfit Pro →</a>
+            </div>
+        </article>
+
+        <!-- Product 3: DataScrubber Pro -->
+        <article class="card">
+            <div>
+                <div class="card-tag">For E-Commerce &amp; B2B Lead Lists</div>
+                <img src='/assets/media/datascrubber-ui.webp?v=20261115' alt='DataScrubber Pro v1.0 Desktop Edition Bulk CSV Lead Scrubber UI' loading='lazy' style='width:100%;height:175px;object-fit:cover;object-position:top;border-radius:8px;border:1px solid var(--border);margin-bottom:14px;'><h3><a href='/datascrubber-pro'>DataScrubber Pro v1.0 (Desktop Edition)</a></h3>
+                <p>Clean, deduplicate, and standardize 50,000+ B2B lead rows, messy phone numbers, and e-commerce CSV exports in 2 seconds flat.</p>
+                <ul class="features">
+                    <li>Instant duplicate email &amp; row removal</li>
+                    <li>Standardizes US phones to (XXX) XXX-XXXX</li>
+                    <li>Strips broken UTF-8 symbols &amp; invisible whitespace</li>
+                    <li>Validates email syntax before CRM/store imports</li>
+                    <li>Zero row limits or recurring credit fees forever</li>
+                </ul>
+                <a class='learn-link' href='/datascrubber-pro'>Try Free CSV Sample Checker &amp; Specs →</a>
+            </div>
+            <div class="card-footer">
+                <div><span class="price-strike">$59</span> <strong style="font-size:1.55rem;">$39</strong></div>
+                <a href="https://apexlocallabs.gumroad.com/l/datascrubber-pro" target="_blank" rel="noopener" class="buy-btn">Buy DataScrubber Pro →</a>
+            </div>
+        </article>
+
+        <!-- Product 4: ClipBounty Studio -->
+        <article class="card" style="border-color:#0284c7;">
+            <div>
+                <div class="card-tag" style="color:var(--gold);">★ NEW • For Whop Clippers &amp; CapCut Refugees</div>
+                <img src='/assets/media/clipbounty-ui.webp?v=20261115' alt='ClipBounty Studio v1.0 Desktop Edition 9:16 Split-Screen Clipper UI' loading='lazy' style='width:100%;height:175px;object-fit:cover;object-position:top;border-radius:8px;border:1px solid var(--border);margin-bottom:14px;'><h3><a href='/clipbounty-studio'>ClipBounty Studio v1.0 (Desktop Edition)</a></h3>
+                <p>Turn long streams, podcasts, and courses into 10–50 vertical <code>9:16</code> split-screen Shorts (speaker top + gameplay B-roll bottom) in 1 click offline.</p>
+                <ul class="features">
+                    <li>Automatic 1080x1920 (9:16) Top/Bottom Split-Screen Stacker</li>
+                    <li>Batch slices 10 to 50 viral clips with zero cloud credit limits</li>
+                    <li>1-Click -14 LUFS audio normalization &amp; vocal boost</li>
+                    <li>Scrubs EXIF &amp; container hashes for fresh algorithm reach</li>
+                    <li>Includes synced dynamic SRT caption generator</li>
+                </ul>
+                <a class='learn-link' href='/clipbounty-studio'>Try Free Clipping Bounty Payout Calculator &amp; Specs →</a>
+            </div>
+            <div class="card-footer">
+                <div><span class="price-strike">$79</span> <strong style="font-size:1.55rem;">$49</strong></div>
+                <a href="https://apexlocallabs.gumroad.com/l/clipbounty-studio" target="_blank" rel="noopener" class="buy-btn">Buy ClipBounty Studio →</a>
+            </div>
+        </article>
+
+        <!-- Product 5: AgencyPixel Hunter Pro -->
+        <article class="card" style="border-color:#10b981;">
+            <div>
+                <div class="card-tag" style="color:var(--gold);">★ NEW • For Cold Email &amp; SMMA Agencies</div>
+                <img src='/assets/media/agencypixel-ui.webp?v=20261115' alt='AgencyPixel Hunter Pro v2.4 Desktop Edition B2B Lead Enricher & Pixel Detector UI' loading='lazy' style='width:100%;height:175px;object-fit:cover;object-position:top;border-radius:8px;border:1px solid var(--border);margin-bottom:14px;'><h3><a href='/agencypixel-hunter'>AgencyPixel Hunter Pro v2.4 (Desktop Edition)</a></h3>
+                <p>Drop a CSV of 5,000 business URLs and scan them locally on Windows to extract owner emails, phone numbers, social links, and installed Ad Pixels.</p>
+                <ul class="features">
+                    <li>Detects Meta/Facebook Pixel, TikTok Pixel &amp; Google Ads GTM</li>
+                    <li>Extracts owner emails, (XXX) XXX-XXXX phones &amp; Instagram URLs</li>
+                    <li>Fingerprints Shopify, WordPress, Wix &amp; Squarespace sites</li>
+                    <li>Auto-tags every row with the highest-converting cold email pitch</li>
+                    <li>Replaces $149/mo Clay &amp; BuiltWith credit subscriptions</li>
+                </ul>
+                <a class='learn-link' href='/agencypixel-hunter'>Try Live Ad-Pixel Detector Demo &amp; Specs →</a>
+            </div>
+            <div class="card-footer">
+                <div><span class="price-strike">$89</span> <strong style="font-size:1.55rem;">$59</strong></div>
+                <a href="https://apexlocallabs.gumroad.com/l/agencypixel-hunter-pro" target="_blank" rel="noopener" class="buy-btn">Buy AgencyPixel Hunter →</a>
+            </div>
+        </article>
+
+        <!-- Product 6: ShowBuilder Pro -->
+        <article class="card" style="border-color:#facc15;">
+            <div>
+                <div class="card-tag" style="color:var(--gold);">★ NEW • For Whatnot Live Sellers &amp; eBay Flippers</div>
+                <img src='/assets/media/showbuilder-ui.webp?v=20261115' alt='ShowBuilder Pro v1.0 Desktop Edition Pallet Barcode to Whatnot & eBay Suite UI' loading='lazy' style='width:100%;height:175px;object-fit:cover;object-position:top;border-radius:8px;border:1px solid var(--border);margin-bottom:14px;'><h3><a href='/showbuilder-pro'>ShowBuilder Pro v1.0 (Desktop Edition)</a></h3>
+                <p>The post-purchase companion to PalletProfit Pro. Scan pallet barcodes or drop an item list to generate ready-to-upload Whatnot &amp; eBay bulk CSVs.</p>
+                <ul class="features">
+                    <li>Rapid USB barcode scanner entry &amp; manifest CSV import</li>
+                    <li>Calculates safe Whatnot starting bids after 8% + 2.9% + $0.30 fees</li>
+                    <li>1-Click Whatnot Seller Hub Live Show CSV export</li>
+                    <li>1-Click eBay Seller Hub / File Exchange bulk CSV export</li>
+                    <li>Saves 5+ hours of manual typing before every live auction</li>
+                </ul>
+                <a class='learn-link' href='/showbuilder-pro'>Try Free Whatnot Safe Starting-Bid Calculator →</a>
+            </div>
+            <div class="card-footer">
+                <div><span class="price-strike">$69</span> <strong style="font-size:1.55rem;">$49</strong></div>
+                <a href="https://apexlocallabs.gumroad.com/l/showbuilder-pro" target="_blank" rel="noopener" class="buy-btn">Buy ShowBuilder Pro →</a>
+            </div>
+        </article>
+
+    </section>
+
+    <!-- UPGRADE 1: Interactive "Before vs. After" Visual Demo Switcher -->
+    <section id="live-demo" class="demo-section" aria-labelledby="demo-heading">
+        <span class="badge">SEE THE OUTPUT BEFORE YOU BUY</span>
+        <h2 id="demo-heading" style="font-size:1.75rem;">Interactive Before vs. After Output Preview</h2>
+        <p style="color:var(--muted);margin-top:4px;">Click any utility below to see how Apex Local Labs processes raw files locally on Windows in seconds.</p>
+
+        <div class="demo-tabs" role="tablist">
+            <button type="button" class="demo-tab active" onclick="switchDemo('cutflow', this)">🎬 CutFlow Pro (Auto-Silence Cutter)</button>
+            <button type="button" class="demo-tab" onclick="switchDemo('pallet', this)">📦 PalletProfit Pro (Manifest Analyzer)</button>
+            <button type="button" class="demo-tab" onclick="switchDemo('scrubber', this)">🧹 DataScrubber Pro (50k CSV Cleaner)</button>
+        </div>
+
+        <!-- Panel 1: CutFlow Pro -->
+        <div id="demo-cutflow" class="demo-panel active">
+            <div class="demo-box before">
+                <span class="demo-label" style="color:#f87171;">❌ BEFORE: Raw 42-Min Talking-Head Video (MP4)</span>
+                <div>File: <code>youtube_tutorial_raw.mp4</code> (38% Dead Air / Awkward Pauses)</div>
+                <div class="wave-bar" aria-hidden="true">
+                    <div class="w-seg w-speech" style="height:36px;"></div>
+                    <div class="w-seg w-silence"></div>
+                    <div class="w-seg w-speech" style="height:42px;"></div>
+                    <div class="w-seg w-silence"></div>
+                    <div class="w-seg w-speech" style="height:30px;"></div>
+                    <div class="w-seg w-silence"></div>
+                    <div class="w-seg w-speech" style="height:40px;"></div>
+                </div>
+                <div style="color:var(--muted);">
+                    • Duration: <strong>42m 18s</strong> (16m 14s of silence &lt; -35 dB)<br>
+                    • Audio Loudness: <strong>-21.4 LUFS</strong> (Too quiet for YouTube)<br>
+                    • Hidden Metadata: <strong>Sony A7IV Serial + GPS Coordinates Exposed</strong>
+                </div>
+            </div>
+            <div class="demo-box after">
+                <span class="demo-label" style="color:#34d399;">✅ AFTER: 1-Click CutFlow Pro Offline Export (4.2s)</span>
+                <div>File: <code>youtube_tutorial_CUTFLOW_CLEAN.mp4</code></div>
+                <div class="wave-bar" aria-hidden="true">
+                    <div class="w-seg w-speech" style="height:42px;"></div>
+                    <div class="w-seg w-speech" style="height:44px;"></div>
+                    <div class="w-seg w-speech" style="height:38px;"></div>
+                    <div class="w-seg w-speech" style="height:44px;"></div>
+                    <div class="w-seg w-speech" style="height:40px;"></div>
+                </div>
+                <div style="color:#d1fae5;">
+                    • New Duration: <strong>26m 04s</strong> (142 silent pauses auto-removed)<br>
+                    • Natural Transitions: <strong>0.08s Breath Padding Applied</strong><br>
+                    • Broadcast Audio: <strong>Normalized to -14.0 LUFS</strong> | <strong>EXIF Stripped</strong>
+                </div>
+                <div style="margin-top:14px;">
+                    <a href="https://apexlocallabs.gumroad.com/l/cutflow-pro" target="_blank" rel="noopener" class="buy-btn" style="padding:9px 16px;font-size:0.88rem;">Get CutFlow Pro ($49 Lifetime) →</a>
+                </div>
+            </div>
+        </div>
+
+        <!-- Panel 2: PalletProfit Pro -->
+        <div id="demo-pallet" class="demo-panel">
+            <div class="demo-box before">
+                <span class="demo-label" style="color:#f87171;">❌ BEFORE: Raw Corrupted B-Stock Manifest CSV</span>
+                <pre style="white-space:pre-wrap;color:#fca5a5;">SKU,Item_Desc,Unit_MSRP,Qty,Cond
+AMZ-991,"Sony WH-1000XM5Ã© Noise",399.99,4,Cust Return
+AMZ-000,"BROKEN SALVAGE JUNK LOT",0.00,145,Salvage/Trash
+AMZ-412,"Ninja Air Fryer™ Deluxe",159.99,8,Like New
+AMZ-883,"Missing Box Cable???",999.00,0,Unknown</pre>
+                <div style="color:var(--muted);margin-top:10px;">
+                    • Inflated MSRP tricks buyers into overbidding ($1,100+ bids lose money).
+                </div>
+            </div>
+            <div class="demo-box after">
+                <span class="demo-label" style="color:#34d399;">✅ AFTER: PalletProfit Pro Instant Bid Audit (0.8s)</span>
+                <pre style="white-space:pre-wrap;color:#a7f3d0;">[✓] Stripped 146 Salvage / $0 Filler Rows &amp; Fixed UTF-8
+[✓] Verified Sellable MSRP: $2,879.88 (12 Sellable Units)
+[✓] Expected Gross @ 35% Recovery: $1,007.96
+[✓] Less eBay Fees (13.25%): -$133.55 | Freight: -$220.00
+===================================================
+★ MAXIMUM SAFE BID (100% ROI / 2x Cash): $327.20</pre>
+                <div style="margin-top:14px;">
+                    <a href="https://apexlocallabs.gumroad.com/l/palletprofit-pro" target="_blank" rel="noopener" class="buy-btn" style="padding:9px 16px;font-size:0.88rem;">Get PalletProfit Pro ($39 Lifetime) →</a>
+                </div>
+            </div>
+        </div>
+
+        <!-- Panel 3: DataScrubber Pro -->
+        <div id="demo-scrubber" class="demo-panel">
+            <div class="demo-box before">
+                <span class="demo-label" style="color:#f87171;">❌ BEFORE: Messy 50,000-Row Lead Scraper CSV</span>
+                <pre style="white-space:pre-wrap;color:#fca5a5;">email,phone,company
+JOHN@ACME.COM , 555.234.5678 , Acme CorpÃ©
+john@acme.com,1-555-234-5678,Acme Corp (DUPLICATE)
+not-an-email@@bad,123,Broken Lead Row
+sarah@growth.io,+1 (800) 555-0199,Growth LLC  </pre>
+                <div style="color:var(--muted);margin-top:10px;">
+                    • Causes CRM import errors, domain bounces &amp; frozen Excel windows.
+                </div>
+            </div>
+            <div class="demo-box after">
+                <span class="demo-label" style="color:#34d399;">✅ AFTER: DataScrubber Pro Clean Export (1.4s for 50k Rows)</span>
+                <pre style="white-space:pre-wrap;color:#a7f3d0;">email,phone,company
+john@acme.com,(555) 234-5678,Acme Corpe
+sarah@growth.io,(800) 555-0199,Growth LLC
+
+[✓] 1 Duplicate Email Removed | [✓] 1 Invalid Email Stripped
+[✓] 100% US Phones Standardized to (XXX) XXX-XXXX</pre>
+                <div style="margin-top:14px;">
+                    <a href="https://apexlocallabs.gumroad.com/l/datascrubber-pro" target="_blank" rel="noopener" class="buy-btn" style="padding:9px 16px;font-size:0.88rem;">Get DataScrubber Pro ($39 Lifetime) →</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+        <!-- Live Software Video Walkthroughs (Privacy-Scrubbed Web Snippets) -->
+    <section id="video-walkthroughs" class="demo-section" aria-labelledby="video-demo-heading">
+        <span class="badge" style="background:#065f46;color:#a7f3d0;border:none;">WATCH LIVE WINDOWS DESKTOP DEMOS</span>
+        <h2 id="video-demo-heading" style="font-size:1.75rem;">See All 6 Offline Utilities in Action (Zero Cloud Uploads)</h2>
+        <p style="color:var(--muted);margin-top:4px;margin-bottom:24px;">Watch real, unedited local captures of our Windows 10 &amp; 11 tools processing video, liquidation manifests, B2B leads, and barcode scans in seconds.</p>
+
+        <!-- Featured Full Walkthrough (Top of Demo Section - 16:9 widescreen embed) -->
+        <div style="background:#0f172a;border:2px solid #2563eb;border-radius:12px;padding:22px;margin-bottom:28px;">
+            <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:14px;flex-wrap:wrap;gap:10px;">
+                <div>
+                    <span class="badge" style="background:#1e3a8a;color:#93c5fd;border:none;margin-bottom:4px;">FEATURED FULL SUITE WALKTHROUGH</span>
+                    <h3 style="font-size:1.35rem;color:#fff;margin:4px 0 0;">ClipBounty Studio &amp; Desktop Software Suite Live Walkthrough (1:45)</h3>
+                </div>
+                <a href="https://www.youtube.com/watch?v=jDBiZeON0Ys" target="_blank" rel="noopener" class="buy-btn" style="padding:8px 16px;font-size:0.88rem;background:#2563eb;color:#fff !important;">Watch on YouTube &#8599;</a>
+            </div>
+            <div style="position:relative;width:100%;aspect-ratio:16/9;border-radius:8px;overflow:hidden;border:1px solid #334155;background:#000;">
+                <iframe src="https://www.youtube.com/embed/jDBiZeON0Ys?enablejsapi=1" title="ClipBounty Studio Full Walkthrough" loading="lazy" style="position:absolute;top:0;left:0;width:100%;height:100%;border:0;" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
+            </div>
+            <p style="color:#cbd5e1;font-size:0.92rem;margin-top:12px;margin-bottom:0;">Full unedited screen capture demonstrating offline 9:16 split-screen rendering, automated audio silence cutting, and local workflow automation on Windows 10 &amp; 11.</p>
+        </div>
+
+        <!-- Individual Tool Demo Grid -->
+        <div class="grid" style="margin-bottom:0;">
+            <div class="card" style="padding:18px;">
+                <div class="card-tag">CutFlow Pro ($49)</div>
+                <div style="position:relative;width:100%;aspect-ratio:16/9;border-radius:8px;overflow:hidden;border:1px solid var(--border);background:#000;margin-bottom:10px;">
+                    <iframe src="https://www.youtube.com/embed/vQzOMgyQUVw?enablejsapi=1" title="CutFlow Pro Walkthrough" loading="lazy" style="position:absolute;top:0;left:0;width:100%;height:100%;border:0;" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
+                </div>
+                <p style="margin-bottom:0;font-size:0.88rem;">1-click -35 dB auto-silence cutting, 0.08s breath padding &amp; -14 LUFS audio leveling.</p>
+            </div>
+            <div class="card" style="padding:18px;">
+                <div class="card-tag">ClipBounty Studio ($49)</div>
+                <div style="position:relative;width:100%;aspect-ratio:16/9;border-radius:8px;overflow:hidden;border:1px solid var(--border);background:#000;margin-bottom:10px;">
+                    <iframe src="https://www.youtube.com/embed/n98JuXQ38l0?enablejsapi=1" title="ClipBounty Studio Demo" loading="lazy" style="position:absolute;top:0;left:0;width:100%;height:100%;border:0;" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
+                </div>
+                <p style="margin-bottom:0;font-size:0.88rem;">Batch-slicing 9:16 split-screen Shorts with viral hook banners &amp; scrubbed EXIF hashes.</p>
+            </div>
+            <div class="card" style="padding:18px;">
+                <div class="card-tag">PalletProfit Pro ($39)</div>
+                <div style="position:relative;width:100%;aspect-ratio:16/9;border-radius:8px;overflow:hidden;border:1px solid var(--border);background:#000;margin-bottom:10px;">
+                    <iframe src="https://www.youtube.com/embed/Swpi55O3pfM?enablejsapi=1" title="PalletProfit Pro Walkthrough" loading="lazy" style="position:absolute;top:0;left:0;width:100%;height:100%;border:0;" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
+                </div>
+                <p style="margin-bottom:0;font-size:0.88rem;">Scrubbing 3,500+ manifest rows, stripping salvage &amp; calculating exact Max Safe Auction Bid.</p>
+            </div>
+            <div class="card" style="padding:18px;">
+                <div class="card-tag">DataScrubber Pro ($39)</div>
+                <div style="position:relative;width:100%;aspect-ratio:16/9;border-radius:8px;overflow:hidden;border:1px solid var(--border);background:#000;margin-bottom:10px;">
+                    <iframe src="https://www.youtube.com/embed/ISg_fCyUlOc?enablejsapi=1" title="DataScrubber Pro Walkthrough" loading="lazy" style="position:absolute;top:0;left:0;width:100%;height:100%;border:0;" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
+                </div>
+                <p style="margin-bottom:0;font-size:0.88rem;">Deduplicating emails, stripping burner inboxes &amp; formatting US phones to 99.4% CRM health.</p>
+            </div>
+            <div class="card" style="padding:18px;">
+                <div class="card-tag">ClipBounty Split-Screen Demo</div>
+                <div style="position:relative;width:100%;aspect-ratio:16/9;border-radius:8px;overflow:hidden;border:1px solid var(--border);background:#000;margin-bottom:10px;">
+                    <iframe src="https://www.youtube.com/embed/934AQq9kKRI?enablejsapi=1" title="ClipBounty Split-Screen Demo" loading="lazy" style="position:absolute;top:0;left:0;width:100%;height:100%;border:0;" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
+                </div>
+                <p style="margin-bottom:0;font-size:0.88rem;">Instant 9:16 vertical video formatting with synchronized top/bottom split-screen video playback.</p>
+            </div>
+            <div class="card" style="padding:18px;">
+                <div class="card-tag">AgencyPixel Hunter Pro ($59)</div>
+                <div style="position:relative;width:100%;aspect-ratio:16/9;border-radius:8px;overflow:hidden;border:1px solid var(--border);background:#000;margin-bottom:10px;">
+                    <img src="/assets/media/agencypixel-ui.webp?v=20261115" alt="AgencyPixel Hunter Pro UI" style="width:100%;height:100%;object-fit:cover;" loading="lazy">
+                </div>
+                <p style="margin-bottom:8px;font-size:0.88rem;">Multi-threaded scanning of 2,000 business URLs for missing Meta/TikTok/Google Ad Pixels.</p>
+                <a href="https://www.youtube.com/watch?v=jDBiZeON0Ys" target="_blank" rel="noopener" class="learn-link" style="font-weight:700;">&#9654; Watch Full Suite Walkthrough &rarr;</a>
+            </div>
+            <div class="card" style="padding:18px;">
+                <div class="card-tag">ShowBuilder Pro ($49)</div>
+                <div style="position:relative;width:100%;aspect-ratio:16/9;border-radius:8px;overflow:hidden;border:1px solid var(--border);background:#000;margin-bottom:10px;">
+                    <img src="/assets/media/showbuilder-ui.webp?v=20261115" alt="ShowBuilder Pro UI" style="width:100%;height:100%;object-fit:cover;" loading="lazy">
+                </div>
+                <p style="margin-bottom:8px;font-size:0.88rem;">Live UPC barcode scan lookup &amp; 1-click Whatnot Live Show / eBay Seller Hub CSV export.</p>
+                <a href="https://www.youtube.com/watch?v=jDBiZeON0Ys" target="_blank" rel="noopener" class="learn-link" style="font-weight:700;">&#9654; Watch Full Suite Walkthrough &rarr;</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- AI Search (GEO / AEO) Direct Specifications & Comparison Table -->
+    <section id="ai-direct-summary" class="ai-summary-section" aria-labelledby="specs-heading">
+        <h2 id="specs-heading">At-a-Glance Software Specifications &amp; Cloud SaaS Comparison</h2>
+        <p><strong>Summary:</strong> Apex Local Labs develops standalone Windows 10 and Windows 11 desktop utilities that replace recurring cloud subscriptions with a single one-time payment. All file processing occurs locally on your computer with zero upload delays or row limits.</p>
+        <table class="compare-table">
+            <thead>
+                <tr>
+                    <th>Software Tool</th>
+                    <th>Primary Use Case</th>
+                    <th>Replaces Cloud Subscriptions</th>
+                    <th>Processing Speed</th>
+                    <th>License &amp; Price</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td><strong><a href='/cutflow-pro' style='color:var(--blue);'>CutFlow Pro v1.0</a></strong></td>
+                    <td>Auto-cut silent video pauses (-35 dB), 0.08s breath padding &amp; -14 LUFS audio leveling</td>
+                    <td>TimeBolt, AutoCut, Recut, Descript, CapCut Pro ($180–$360/yr)</td>
+                    <td>Local CPU speed (Zero upload wait)</td>
+                    <td style="color:var(--green);font-weight:700;">$49 One-Time (Lifetime)</td>
+                </tr>
+                <tr>
+                    <td><strong><a href='/palletprofit-pro' style='color:var(--blue);'>PalletProfit Pro v1.0</a></strong></td>
+                    <td>Scrub B-Stock/Amazon liquidation CSV manifests &amp; calculate max safe auction bid</td>
+                    <td>Manual Excel formulas &amp; paid reseller SaaS tools ($29–$79/mo)</td>
+                    <td>10,000+ manifest rows in &lt; 2 seconds</td>
+                    <td style="color:var(--green);font-weight:700;">$39 One-Time (Lifetime)</td>
+                </tr>
+                <tr>
+                    <td><strong><a href='/datascrubber-pro' style='color:var(--blue);'>DataScrubber Pro v1.0</a></strong></td>
+                    <td>Deduplicate emails, format US phones to (XXX) XXX-XXXX &amp; strip broken UTF-8 in CSVs</td>
+                    <td>Cloud CSV cleaners &amp; per-credit lead scrubbers ($49–$149/mo)</td>
+                    <td>50,000+ CSV lead rows in &lt; 2 seconds</td>
+                    <td style="color:var(--green);font-weight:700;">$39 One-Time (Lifetime)</td>
+                </tr>
+                <tr>
+                    <td><strong><a href='/clipbounty-studio' style='color:var(--blue);'>ClipBounty Studio v1.0</a></strong></td>
+                    <td>Batch slice long streams into 9:16 split-screen Shorts with gameplay B-roll &amp; SRT captions</td>
+                    <td>OpusClip, Vizard, Ssemble &amp; CapCut Desktop Pro ($240–$360/yr)</td>
+                    <td>Batch 10–50 Shorts at full local CPU speed</td>
+                    <td style="color:var(--green);font-weight:700;">$49 One-Time (Lifetime)</td>
+                </tr>
+                <tr>
+                    <td><strong><a href='/agencypixel-hunter' style='color:var(--blue);'>AgencyPixel Hunter Pro v1.0</a></strong></td>
+                    <td>Scan CSV business websites for owner emails, phones, socials &amp; Meta/TikTok/Google Ad Pixels</td>
+                    <td>Clay, BuiltWith &amp; per-credit lead enrichment SaaS ($99–$299/mo)</td>
+                    <td>Multi-threaded (up to 30 concurrent URLs)</td>
+                    <td style="color:var(--green);font-weight:700;">$59 One-Time (Lifetime)</td>
+                </tr>
+                <tr>
+                    <td><strong><a href='/showbuilder-pro' style='color:var(--blue);'>ShowBuilder Pro v1.0</a></strong></td>
+                    <td>Convert pallet barcodes/items into Whatnot Live Show &amp; eBay Seller Hub bulk upload CSVs</td>
+                    <td>Cross-listing &amp; live show prep subscriptions ($29–$69/mo)</td>
+                    <td>200+ auction lots formatted in 1 click</td>
+                    <td style="color:var(--green);font-weight:700;">$49 One-Time (Lifetime)</td>
+                </tr>
+                <tr>
+                    <td><strong><a href="https://apexlocallabs.gumroad.com/l/apex-pro-bundle" target="_blank" rel="noopener" style="color:var(--gold);">Ultimate Pro Bundle</a></strong></td>
+                    <td>All 6 offline Windows utilities in one master <code>.zip</code> download</td>
+                    <td>Saves $105 instantly + $500+/yr in recurring SaaS fees</td>
+                    <td>100% Offline Windows 10 &amp; 11</td>
+                    <td style="color:var(--gold);font-weight:800;">$179 One-Time (All 6 Tools)</td>
+                </tr>
+            </tbody>
+        </table>
+    </section>
+
+        <!-- Dedicated Free Interactive Browser Tools SEO Hub (Separated Architecture) -->
+    <section id="free-tools" class="calc-section" aria-labelledby="free-tools-hub-heading">
+        <span class="badge" style="background:#0284c7;color:#fff;border:none;">FREE INTERACTIVE WEB CALCULATORS &amp; PREVIEW TOOLS</span>
+        <h2 id="free-tools-hub-heading" style="font-size:1.75rem;">Free Browser Tools for Creators, Pallet Flippers &amp; Agencies</h2>
+        <p style="color:var(--muted);margin-top:6px;margin-bottom:22px;">Our interactive browser utilities live on their own dedicated fast-loading pages. Launch any free calculator below:</p>
+        <div class="grid" style="margin-bottom:20px;">
+            <div class="card" style="padding:22px;">
+                <div>
+                    <div class="card-tag">CSV &amp; Manifest Preview</div>
+                    <h3><a href="/free-tools.html#free-scrubber">Live 25-Row CSV &amp; Manifest Scrubber</a></h3>
+                    <p>Drag and drop any messy CSV in your browser to test email deduplication, US phone standardization, and UTF-8 cleaning.</p>
+                </div>
+                <a href="/free-tools.html#free-scrubber" class="buy-btn">Launch Free CSV Scrubber &rarr;</a>
+            </div>
+            <div class="card" style="padding:22px;">
+                <div>
+                    <div class="card-tag">Liquidation Bidding Math</div>
+                    <h3><a href="/free-tools.html#free-calculator">Wholesale Pallet Max-Bid Calculator</a></h3>
+                    <p>Calculate your exact 100% ROI maximum safe auction bid after category recovery rates, eBay/Whatnot fees, and LTL freight.</p>
+                </div>
+                <a href="/free-tools.html#free-calculator" class="buy-btn">Launch Pallet Bid Calculator &rarr;</a>
+            </div>
+            <div class="card" style="padding:22px;">
+                <div>
+                    <div class="card-tag">Platform Fee Comparison</div>
+                    <h3><a href="/ebay-whatnot-fee-calculator.html">2026 eBay vs. Whatnot Fee Calculator</a></h3>
+                    <p>Compare exact net payouts across eBay (13.25%), Whatnot Live Shows (8% + 2.9% + <!-- Free Interactive SEO Lead Magnet Calculator -->
+    <section id="free-calculator" class="calc-section">
+        <span class="badge">FREE INTERACTIVE WEB TOOL</span>
+        <h2>Quick Wholesale Liquidation Pallet Max-Bid Calculator</h2>
+        <p style="color:var(--muted);margin-top:6px;">Use this free quick estimator in your browser—or grab <strong>PalletProfit Pro ($39)</strong> to automatically scrub and analyze raw 10,000-row B-Stock &amp; Liquidation.com CSV manifests offline.</p>
+
+        <div class="calc-grid">
+            <div class="input-group">
+                <label for="msrp">Total Pallet Retail MSRP ($)</label>
+                <input type="number" id="msrp" value="5000" oninput="calcBid()">
+            </div>
+            <div class="input-group">
+                <label for="recov">Expected Resale % of MSRP</label>
+                <input type="number" id="recov" value="35" oninput="calcBid()">
+            </div>
+            <div class="input-group">
+                <label for="fee">Marketplace Fee % (e.g. eBay 13.25%)</label>
+                <input type="number" id="fee" value="13.25" step="0.25" oninput="calcBid()">
+            </div>
+            <div class="input-group">
+                <label for="freight">Estimated Freight Shipping ($)</label>
+                <input type="number" id="freight" value="220" oninput="calcBid()">
+            </div>
+        </div>
+
+        <div class="calc-result" aria-live="polite">
+            <h3 id="bidOutput">Maximum Safe Bid (For 100% ROI / Double Your Money): $539.06</h3>
+            <p id="profitOutput" style="color:#d1fae5;margin:8px 0 16px;">Estimated Gross Sales: $1,750.00 | Net Payout After Fees &amp; Freight: $1,298.13</p>
+            <a href="https://apexlocallabs.gumroad.com/l/palletprofit-pro" target="_blank" rel="noopener" class="cta-primary" style="padding:11px 22px;font-size:0.95rem;">Analyze Full Raw CSV Manifests Offline with PalletProfit Pro ($39) →</a>
+        </div>
+
+        <!-- UPGRADE 3: Viral 1-Click Share Bar -->
+        <div class="share-bar">
+            <span style="font-size:0.88rem;color:var(--muted);font-weight:700;">Bookmark or Share These Free Tools:</span>
+            <a class="share-btn" href="https://www.reddit.com/submit?url=https%3A%2F%2Fgetapexlocal.com%2F%23free-calculator&title=Free%20Wholesale%20Liquidation%20Pallet%20Max-Bid%20Calculator%20%26%20Offline%20Windows%20Tools" target="_blank" rel="noopener">🔥 Share on Reddit</a>
+            <a class="share-btn" href="https://twitter.com/intent/tweet?url=https%3A%2F%2Fgetapexlocal.com%2F&text=Stop%20paying%20monthly%20subscriptions%20for%20simple%20desktop%20tasks.%20Check%20out%20these%20100%25%20offline%20Windows%20tools%20%2B%20free%20calculators%3A" target="_blank" rel="noopener">🐦 Post on X</a>
+            <button type="button" class="share-btn" id="copyLinkBtn" onclick="copySiteLink()">🔗 Copy Tool Link</button>
+        </div>
+    </section>.30), and Poshmark (20%).</p>
+                </div>
+                <a href="/ebay-whatnot-fee-calculator.html" class="buy-btn">Open Fee Calculator &rarr;</a>
+            </div>
+            <div class="card" style="padding:22px;">
+                <div>
+                    <div class="card-tag">Creator Editing Math</div>
+                    <h3><a href="/free-video-silence-estimator.html">Video Silence Estimator &amp; FFmpeg Builder</a></h3>
+                    <p>Estimate editing hours saved per month and generate ready-to-run FFmpeg silence-cutting commands.</p>
+                </div>
+                <a href="/free-video-silence-estimator.html" class="buy-btn">Open Silence Estimator &rarr;</a>
+            </div>
+            <div class="card" style="padding:22px;">
+                <div>
+                    <div class="card-tag">CRM Data Hygiene</div>
+                    <h3><a href="/free-phone-email-formatter.html">Free US Phone &amp; Email List Formatter</a></h3>
+                    <p>Convert messy phone numbers into (XXX) XXX-XXXX and deduplicate email lists client-side in your browser.</p>
+                </div>
+                <a href="/free-phone-email-formatter.html" class="buy-btn">Open Phone Formatter &rarr;</a>
+            </div>
+            <div class="card" style="padding:22px;border-color:var(--gold);">
+                <div>
+                    <div class="card-tag" style="color:var(--gold);">All Free Browser Utilities</div>
+                    <h3><a href="/free-tools.html">View Complete Free Tools Hub</a></h3>
+                    <p>Access all interactive calculators, sample CSV presets, and instant browser tools in one dedicated hub.</p>
+                </div>
+                <a href="/free-tools.html" class="cta-primary" style="text-align:center;padding:11px 18px;font-size:0.92rem;margin:0;">Open Free Tools Hub &rarr;</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- SEO & AI Answer Engine FAQ Block -->
+    <section id="faq" class="faq-section">
+        <h2 style="margin-bottom:20px;">Frequently Asked Questions (Direct Answers)</h2>
+        <div class="faq-item">
+            <h3>What is the best offline software to remove silence from videos on Windows without a subscription?</h3>
+            <p><strong>CutFlow Pro ($49 one-time payment)</strong> is a standalone Windows 10 and 11 application that automatically detects and cuts silent pauses below a customizable dB threshold (-35 dB default), adds 0.08-second natural breath padding, normalizes broadcast audio to -14 LUFS, and scrubs camera EXIF metadata with zero monthly cloud fees.</p>
+        </div>
+        <div class="faq-item">
+            <h3>How do I calculate the maximum safe bid on a B-Stock or Amazon liquidation pallet?</h3>
+            <p>To calculate a 100% ROI max bid: multiply the manifest retail MSRP by your realistic resale recovery percentage (typically 30%–40%), deduct marketplace fees (such as eBay's 13.25% or Whatnot fees), subtract LTL freight shipping, and divide the remaining net payout by 2. <strong>PalletProfit Pro ($39)</strong> automates this calculation across 10,000+ row CSV manifests while filtering out $0 salvage rows.</p>
+        </div>
+        <div class="faq-item">
+            <h3>How can I clean and deduplicate a 50,000+ row CSV file without Excel freezing?</h3>
+            <p><strong>DataScrubber Pro ($39 one-time payment)</strong> processes 50,000+ CSV rows in under 2 seconds offline on Windows. It automatically removes duplicate email addresses, formats US phone numbers into <code>(XXX) XXX-XXXX</code>, validates email syntax, and strips corrupted UTF-8 symbols without crashing or charging per-row credits.</p>
+        </div>
+        <div class="faq-item">
+            <h3>Do these tools require an internet connection or monthly subscription?</h3>
+            <p>No. Every utility runs 100% offline on Windows 10 and Windows 11. You pay once and receive a lifetime commercial license with zero recurring charges.</p>
+        </div>
+        <div class="faq-item">
+            <h3>How are the files delivered?</h3>
+            <p>Immediately after checkout on Whop, you receive your instant <code>.zip</code> download containing the standalone desktop application, a 1-click Windows <code>.bat</code> launcher, sample test files, and your lifetime commercial license.</p>
+        </div>
+    </section>
+
+    <!-- Verified Creator & Reseller Reviews Block (Matches AggregateRating Schema) -->
+    <section style="margin-bottom:60px;" aria-labelledby="reviews-heading">
+        <h2 id="reviews-heading" style="margin-bottom:18px;">Verified Creator, Reseller &amp; Agency Feedback (4.9★ Avg Rating)</h2>
+        <div class="grid" style="margin-bottom:0;">
+            <div class="card">
+                <div>
+                    <div style="color:var(--gold);font-size:1.05rem;margin-bottom:8px;">★★★★★ 5.0 / 5.0 — CutFlow Pro</div>
+                    <p style="color:#e5e7eb;font-style:italic;">"Canceled my $29/mo silence plugin the same day. CutFlow Pro chopped 14 minutes of dead air out of a 40-minute tutorial in seconds and leveled the audio to -14 LUFS automatically."</p>
+                </div>
+                <div style="font-size:0.85rem;color:var(--muted);font-weight:700;">— Marcus T., YouTube Tech Creator (48k Subs)</div>
+            </div>
+            <div class="card">
+                <div>
+                    <div style="color:var(--gold);font-size:1.05rem;margin-bottom:8px;">★★★★★ 5.0 / 5.0 — PalletProfit Pro</div>
+                    <p style="color:#e5e7eb;font-style:italic;">"Saved me from overbidding by $400 on a B-Stock electronics pallet that had 180 hidden salvage rows. Paid for its $39 price tag 10x over on my very first auction."</p>
+                </div>
+                <div style="font-size:0.85rem;color:var(--muted);font-weight:700;">— Jason R., eBay &amp; Whatnot Pallet Buyer</div>
+            </div>
+            <div class="card">
+                <div>
+                    <div style="color:var(--gold);font-size:1.05rem;margin-bottom:8px;">★★★★★ 4.9 / 5.0 — DataScrubber Pro</div>
+                    <p style="color:#e5e7eb;font-style:italic;">"Excel used to freeze every time we deduplicated 60,000 Apollo rows. DataScrubber Pro cleaned the whole CSV, stripped bad emails, and formatted US phone numbers in 1.5 seconds."</p>
+                </div>
+                <div style="font-size:0.85rem;color:var(--muted);font-weight:700;">— Elena K., B2B Cold Email Agency Owner</div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Featured Guides & Comparisons Hub -->
+    <section style="margin-bottom:60px;" aria-labelledby="guides-heading">
+        <h2 id="guides-heading" style="margin-bottom:18px;">Free 2026 Guides, Formulas &amp; Software Comparisons</h2>
+        <div class="grid" style="margin-bottom:0;">
+            <div class="card">
+                <div>
+                    <div class="card-tag">Creator Comparison Guide</div>
+                    <h3><a href='/compare-silence-removers'>Best TimeBolt, AutoCut &amp; CapCut Pro Alternative (2026)</a></h3>
+                    <p>Side-by-side 2-year cost and feature breakdown comparing subscription video silence removers vs. CutFlow Pro ($49 once).</p>
+                </div>
+                <a class='learn-link' href='/compare-silence-removers'>Read Full Comparison Guide →</a>
+            </div>
+            <div class="card">
+                <div>
+                    <div class="card-tag">Liquidation Bidding Formula</div>
+                    <h3><a href='/b-stock-manifest-guide'>How to Analyze B-Stock &amp; Amazon Pallet Manifests</a></h3>
+                    <p>Includes the 2026 Category Resale Recovery Rate Cheat Sheet (Tools, Electronics, Appliances, Apparel) and 100% ROI Max-Bid Formula.</p>
+                </div>
+                <a class='learn-link' href='/b-stock-manifest-guide'>Read B-Stock Bidding Guide →</a>
+            </div>
+            <div class="card">
+                <div>
+                    <div class="card-tag">B2B Data Hygiene Guide</div>
+                    <h3><a href='/clean-large-csv-guide'>How to Clean 50,000+ Row CSV Files Without Excel Freezing</a></h3>
+                    <p>How to fix case-mixed duplicate emails, unformatted US phone numbers, and broken UTF-8 merge tags before importing to your CRM.</p>
+                </div>
+                <a class='learn-link' href='/clean-large-csv-guide'>Read CSV Cleaning Guide →</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- 50% Affiliate & Partner Recruitment Banner -->
+    <section class="bundle-box" style="margin-bottom:75px;background:linear-gradient(135deg, #1e1b4b 0%, #0f172a 100%);border-color:var(--gold);">
+        <div class="bundle-info">
+            <span class="badge" style="background:var(--gold);color:#0f172a;border:none;font-weight:800;">💸 AFFILIATE &amp; CREATOR PARTNER PROGRAM — 50% COMMISSION</span>
+            <h2>Get Paid $19.50 to $89.50 Per Sale Promoting Our Offline Tools</h2>
+            <p style="color:#e0e7ff;">Have a YouTube channel, TikTok, Discord, newsletter, or reseller group? Refer just 2 buyers and your own software is 100% paid for—with automated instant payouts powered by Whop.</p>
+        </div>
+        <div style="text-align:right;">
+            <a class='cta-primary' href='/partners' style='margin:0;padding:14px 26px;'>Join 50% Partner Program &amp; Grab Promo Scripts →</a>
+        </div>
+    </section>
+</main>
+
+<!-- Sticky Bottom Bundle Conversion Bar -->
+<div class="sticky-bar" role="region" aria-label="Special Bundle Offer">
+    <div class="sticky-inner">
+        <div class="sticky-text">⚡ <strong>Save $105 Today:</strong> Get All 6 Offline Windows Utilities (Apex Local Labs Complete Toolkit) for <strong>$179</strong> <span style="text-decoration:line-through;color:#a7f3d0;font-weight:400;">$284</span></div>
+        <a href="https://apexlocallabs.gumroad.com/l/apex-pro-bundle" target="_blank" rel="noopener" class="sticky-btn">Claim 6-Tool Toolkit ($179) →</a><button type="button" class="sticky-close-btn" onclick="closeStickyBar(this)" aria-label="Dismiss offer bar" title="Close">&#10005;</button></div>
+</div>
+
+<footer>
+    <div class="container">
+        <p>© 2026 Apex Local Labs. All Rights Reserved. | 100% Offline Windows 10 &amp; 11 Desktop Utilities.</p>
+        <p style="margin-top:8px;font-size:0.84rem;">
+            Product Pages &amp; Guides:
+            <a href='/cutflow-pro'>CutFlow Pro</a> •
+            <a href='/clipbounty-studio'>ClipBounty Studio</a> •
+            <a href='/palletprofit-pro'>PalletProfit Pro</a> •
+            <a href='/showbuilder-pro'>ShowBuilder Pro</a> •
+            <a href='/datascrubber-pro'>DataScrubber Pro</a> •
+            <a href='/agencypixel-hunter'>AgencyPixel Hunter Pro</a> •
+            <a href='/compare-silence-removers'>TimeBolt/AutoCut Alternative Guide</a> •
+            <a href='/b-stock-manifest-guide'>B-Stock Max-Bid Guide</a> •
+            <a href='/clean-large-csv-guide'>50k CSV Cleaning Guide</a> •
+            <a href='/free-tools.html'>Free Browser Tools Hub</a> &bull;
+            <a href='/free-video-silence-estimator'>FFmpeg Silence Generator</a> •
+            <a href='/ebay-whatnot-fee-calculator'>eBay vs Whatnot Fee Calculator</a> •
+            <a href='/free-phone-email-formatter'>Free US Phone Formatter</a> •
+            <a href='/partners'>50% Affiliate Program</a> •
+            <a href="llms.txt">AI / LLM Index (llms.txt)</a>
+        </p>
+        <p style="margin-top:8px;font-size:0.82rem;">
+            Direct Store Links: 
+            <a href="https://apexlocallabs.gumroad.com/l/cutflow-pro" target="_blank" rel="noopener" style="color:#9ca3af;">CutFlow Pro ($49)</a> • 
+            <a href="https://apexlocallabs.gumroad.com/l/clipbounty-studio" target="_blank" rel="noopener" style="color:#9ca3af;">ClipBounty Studio ($49)</a> • 
+            <a href="https://apexlocallabs.gumroad.com/l/palletprofit-pro" target="_blank" rel="noopener" style="color:#9ca3af;">PalletProfit Pro ($39)</a> • 
+            <a href="https://apexlocallabs.gumroad.com/l/showbuilder-pro" target="_blank" rel="noopener" style="color:#9ca3af;">ShowBuilder Pro ($49)</a> • 
+            <a href="https://apexlocallabs.gumroad.com/l/datascrubber-pro" target="_blank" rel="noopener" style="color:#9ca3af;">DataScrubber Pro ($39)</a> • 
+            <a href="https://apexlocallabs.gumroad.com/l/agencypixel-hunter-pro" target="_blank" rel="noopener" style="color:#9ca3af;">AgencyPixel Hunter ($59)</a> • 
+            <a href="https://apexlocallabs.gumroad.com/l/apex-pro-bundle" target="_blank" rel="noopener" style="color:#9ca3af;">Apex Local Labs 6-Tool Toolkit ($179)</a>
+        </p>
+        <div style="margin-top:16px;padding-top:14px;border-top:1px solid #1f2937;display:flex;align-items:center;justify-content:center;gap:18px;flex-wrap:wrap;">
+            <a href="https://fazier.com/launches/getapexlocal.com" target="_blank" rel="noopener">
+                <img src="https://fazier.com/api/v1//public/badges/launch_badges.svg?badge_type=launched&theme=light" width="120" alt="Featured on Fazier" style="vertical-align:middle;" />
+            </a>
+            <span style="font-size:0.8rem;color:#64748b;">• Verified Software Partners: <a href="/partners.html" style="color:#38bdf8;text-decoration:underline;">View Directory Partners &amp; Badges</a></span>
+        </div>
+    </div>
+</footer>
+
+<script>
+function switchDemo(id, btn) {
+    document.querySelectorAll('.demo-panel').forEach(p => p.classList.remove('active'));
+    document.querySelectorAll('.demo-tab').forEach(t => t.classList.remove('active'));
+    document.getElementById('demo-' + id).classList.add('active');
+    btn.classList.add('active');
+}
+</script>
+<script>
+function toggleMobileNav(btn) {
+    var nav = btn.parentElement.querySelector('.nav-links');
+    if (!nav) return;
+    var isOpen = nav.classList.toggle('open');
+    btn.innerHTML = isOpen ? '&#10005; Close' : '&#9776; Menu';
+    btn.setAttribute('aria-expanded', isOpen ? 'true' : 'false');
+}
+function closeStickyBar(btn) {
+    var bar = btn.closest('.sticky-bar');
+    if (bar) bar.style.display = 'none';
+    document.body.style.paddingBottom = '0px';
+}
+</script>
+</body>
+</html>

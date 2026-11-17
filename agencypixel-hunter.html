@@ -1,0 +1,409 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <!-- Google tag (gtag.js) -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-WQDDD9FCFY"></script>
+    <script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      gtag('js', new Date());
+
+      gtag('config', 'G-WQDDD9FCFY', {
+        send_page_view: true
+      });
+
+      // Track outbound Gumroad checkout clicks as conversions
+      document.addEventListener('DOMContentLoaded', function() {
+        document.querySelectorAll('a[href*="gumroad.com"]').forEach(function(link) {
+          link.addEventListener('click', function() {
+            var label = (this.textContent || this.innerText || '').trim().replace(/\s+/g, ' ');
+            var href = this.href;
+            var price = 49;
+            if (href.includes('palletprofit') || href.includes('datascrubber')) price = 39;
+            else if (href.includes('agencypixel')) price = 59;
+            else if (label.includes('179') || label.includes('Toolkit') || label.includes('Bundle')) price = 179;
+
+            gtag('event', 'begin_checkout', {
+              event_category: 'ecommerce',
+              event_label: label,
+              value: price,
+              currency: 'USD',
+              checkout_url: href
+            });
+          });
+        });
+      });
+    </script>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AgencyPixel Hunter Pro | Offline B2B Website Email, Social & Ad-Pixel Scanner</title>
+    <meta name="description" content="Scan thousands of business URLs from any CSV offline on Windows 10 & 11. Automatically extract owner emails, phone numbers, Instagram links, and detect Meta/Facebook Pixels, TikTok Pixels, and Google Tags for a one-time $59 payment.">
+    <meta name="keywords" content="bulk website pixel checker tool, detect facebook pixel from csv list, offline b2b email extractor from urls, clay alternative one time payment, builtwith alternative for smma agencies, website ad pixel scanner windows">
+    <meta name="author" content="Apex Local Labs">
+    <meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1">
+    <meta name="theme-color" content="#0b0f19">
+    <link rel="canonical" href="https://getapexlocal.com/agencypixel-hunter.html">
+    <link rel="alternate" type="text/plain" href="/llms.txt" title="AI & LLM Structured Context">
+
+    <!-- OpenGraph -->
+    <meta property="og:title" content="AgencyPixel Hunter Pro — Bulk Website Email & Ad-Pixel Scanner ($59)">
+    <meta property="og:description" content="Drop a CSV of 5,000 business websites. Automatically extract emails, phones, Instagram URLs, and detect which businesses are missing Meta, TikTok, or Google Ad Pixels.">
+    <meta property="og:type" content="product">
+    <meta property="og:url" content="https://getapexlocal.com/agencypixel-hunter.html">
+    <meta property="og:site_name" content="Apex Local Labs">
+
+    <!-- Structured Data -->
+    <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Apex Local Labs",
+          "item": "https://getapexlocal.com/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "AgencyPixel Hunter Pro",
+          "item": "https://getapexlocal.com/agencypixel-hunter.html"
+        }
+      ]
+    },
+    {
+      "@type": "WebPage",
+      "url": "https://getapexlocal.com/agencypixel-hunter.html",
+      "name": "AgencyPixel Hunter Pro — Offline B2B Website Email & Ad-Pixel Scanner",
+      "speakable": {
+        "@type": "SpeakableSpecification",
+        "cssSelector": [
+          "#ai-summary",
+          "#faq"
+        ]
+      }
+    },
+    {
+      "@type": "SoftwareApplication",
+      "name": "AgencyPixel Hunter Pro — B2B Website Contact & Ad-Pixel Scanner",
+      "operatingSystem": "Windows 10, Windows 11",
+      "applicationCategory": "BusinessApplication",
+      "description": "Multi-threaded Windows 10 & 11 desktop lead enrichment tool that scans business URLs from any CSV file to extract owner emails, phone numbers, Instagram links, CMS platform (Shopify/WordPress), and installed ad pixels (Meta/Facebook Pixel, TikTok Pixel, Google Tag Manager).",
+      "url": "https://apexlocallabs.gumroad.com/l/agencypixel-hunter-pro",
+      "featureList": [
+        "Multi-Threaded Bulk URL & Domain Scanner (1 to 30 concurrent threads)",
+        "Meta/Facebook Pixel (fbevents.js), TikTok Pixel & Google Ads GTM Detection",
+        "Automatic Owner Email, Phone ((XXX) XXX-XXXX) & Instagram Link Extraction",
+        "Shopify, WordPress, Wix & Squarespace Tech-Stack Fingerprinting",
+        "Automated Agency Cold Email Pitch Angle Tagging"
+      ],
+      "offers": {
+        "@type": "Offer",
+        "price": "59.00",
+        "priceCurrency": "USD",
+        "availability": "https://schema.org/InStock",
+        "url": "https://apexlocallabs.gumroad.com/l/agencypixel-hunter-pro"
+      },
+      "aggregateRating": {
+        "@type": "AggregateRating",
+        "ratingValue": "4.9",
+        "reviewCount": "31"
+      }
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "How is AgencyPixel Hunter Pro different from Clay, BuiltWith, or Apollo?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Clay and BuiltWith charge $99 to $299 every month and charge per-row enrichment credits. AgencyPixel Hunter Pro runs directly on your Windows PC with zero per-row credit costs for a one-time $59 payment."
+          }
+        }
+      ]
+    },
+    {
+      "@type": "VideoObject",
+      "name": "Apex Local Labs Suite Walkthrough & AgencyPixel Hunter Pro Showcase",
+      "description": "Watch live unedited demonstration of Apex Local Labs offline Windows desktop suite including AgencyPixel Hunter Pro B2B lead enricher and pixel detector.",
+      "thumbnailUrl": [
+        "https://img.youtube.com/vi/jDBiZeON0Ys/maxresdefault.jpg"
+      ],
+      "uploadDate": "2026-11-08T08:00:00-06:00",
+      "contentUrl": "https://www.youtube.com/watch?v=jDBiZeON0Ys",
+      "embedUrl": "https://www.youtube.com/embed/jDBiZeON0Ys",
+      "duration": "PT1M45S"
+    }
+  ]
+}
+    </script>
+
+    <style>
+        :root { --bg: #0b0f19; --card: #111827; --border: #1f2937; --text: #f9fafb; --muted: #9ca3af; --blue: #38bdf8; --green: #10b981; --gold: #facc15; }
+        * { box-sizing: border-box; margin: 0; padding: 0; font-family: 'Segoe UI', system-ui, sans-serif; }
+        body { background: var(--bg); color: var(--text); line-height: 1.6; padding-bottom: 80px; }
+        .container { max-width: 1080px; margin: 0 auto; padding: 0 20px; }
+        header { border-bottom: 1px solid var(--border); padding: 16px 0; background: rgba(17,24,39,0.92); position: sticky; top: 0; z-index: 50; backdrop-filter: blur(8px); }
+        .nav { display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 14px; }
+        .logo { font-size: 1.2rem; font-weight: 800; color: var(--blue); text-decoration: none; }
+        .nav-links { display: flex; gap: 16px; align-items: center; flex-wrap: wrap; }
+        .nav-link { color: var(--muted); text-decoration: none; font-size: 0.9rem; font-weight: 600; }
+        .nav-btn { background: var(--green); color: #052e16 !important; padding: 9px 16px; border-radius: 6px; font-weight: 800; text-decoration: none; font-size: 0.9rem; }
+        .hero { padding: 54px 0 36px; text-align: center; }
+        .badge { display: inline-block; background: rgba(16,185,129,0.12); color: var(--green); border: 1px solid var(--green); padding: 5px 14px; border-radius: 99px; font-size: 0.8rem; font-weight: 700; margin-bottom: 14px; }
+        h1 { font-size: 2.5rem; font-weight: 900; line-height: 1.18; margin-bottom: 16px; }
+        .sub { color: var(--muted); max-width: 780px; margin: 0 auto 26px; font-size: 1.1rem; }
+        .cta-row { display: flex; gap: 14px; justify-content: center; flex-wrap: wrap; }
+        .btn-main { background: var(--green); color: #052e16; padding: 15px 28px; border-radius: 8px; font-weight: 900; text-decoration: none; font-size: 1.05rem; }
+        .btn-sec { background: #1f2937; color: var(--text); border: 1px solid #374151; padding: 15px 24px; border-radius: 8px; font-weight: 700; text-decoration: none; font-size: 1rem; }
+        .card { background: var(--card); border: 1px solid var(--border); border-radius: 14px; padding: 28px; margin-bottom: 28px; }
+        textarea { width: 100%; background: #030712; border: 1px solid #374151; color: var(--text); padding: 12px; border-radius: 8px; font-family: Consolas, monospace; font-size: 0.86rem; }
+        .sticky-bar { position: fixed; bottom: 0; left: 0; right: 0; background: rgba(17,24,39,0.97); border-top: 2px solid var(--green); padding: 12px 20px; z-index: 90; display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 10px; }        /* === Mobile-Friendly Compact Header & Slim Sticky Bar Upgrade === */
+        .mobile-menu-btn {
+            display: none;
+            background: #1e293b;
+            color: var(--text);
+            border: 1px solid #334155;
+            padding: 7px 12px;
+            border-radius: 6px;
+            font-size: 0.85rem;
+            font-weight: 700;
+            cursor: pointer;
+            align-items: center;
+            gap: 6px;
+        }
+        .sticky-close-btn {
+            background: transparent;
+            color: #a7f3d0;
+            border: 1px solid rgba(167,243,208,0.35);
+            border-radius: 6px;
+            padding: 4px 8px;
+            font-size: 0.8rem;
+            font-weight: 800;
+            cursor: pointer;
+            line-height: 1;
+            flex-shrink: 0;
+        }
+        @media (max-width: 860px) {
+            body { padding-bottom: 52px !important; }
+            .container { padding: 0 14px !important; }
+            header { padding: 9px 0 !important; }
+            .nav { flex-wrap: nowrap !important; gap: 8px !important; position: relative; }
+            .logo { font-size: 1.05rem !important; white-space: nowrap; }
+            .mobile-menu-btn { display: inline-flex !important; }
+            .nav-links {
+                display: none !important;
+                position: absolute;
+                top: calc(100% + 9px);
+                left: -14px;
+                right: -14px;
+                background: rgba(15, 23, 42, 0.98);
+                border-bottom: 2px solid var(--blue);
+                padding: 14px 18px;
+                flex-direction: column !important;
+                align-items: stretch !important;
+                gap: 10px !important;
+                box-shadow: 0 14px 30px rgba(0,0,0,0.65);
+                max-height: 75vh;
+                overflow-y: auto;
+                z-index: 100;
+            }
+            .nav-links.open { display: flex !important; }
+            .nav-link { padding: 6px 4px; font-size: 0.95rem !important; border-bottom: 1px solid rgba(51,65,85,0.45); }
+            .nav-btn { text-align: center; padding: 10px 14px !important; margin-top: 4px; }
+
+            /* Ultra-slim single-row bottom bar on mobile */
+            .sticky-bar {
+                padding: 6px 10px !important;
+                flex-wrap: nowrap !important;
+                gap: 8px !important;
+            }
+            .sticky-inner {
+                flex-wrap: nowrap !important;
+                gap: 8px !important;
+                width: 100%;
+            }
+            .sticky-text, .sticky-bar > div:first-child {
+                font-size: 0.76rem !important;
+                line-height: 1.2 !important;
+                white-space: nowrap !important;
+                overflow: hidden !important;
+                text-overflow: ellipsis !important;
+                flex: 1 1 auto !important;
+                min-width: 0 !important;
+            }
+            .sticky-btn, .sticky-bar a {
+                padding: 6px 11px !important;
+                font-size: 0.76rem !important;
+                white-space: nowrap !important;
+                flex-shrink: 0 !important;
+            }
+
+            /* Spacious mobile reading layout */
+            .hero { padding: 26px 0 20px !important; }
+            h1 { font-size: 1.72rem !important; line-height: 1.22 !important; margin-bottom: 12px !important; }
+            .hero p, .sub { font-size: 0.98rem !important; margin-bottom: 18px !important; }
+            .card, .bundle-box, .demo-section, .scrubber-section, .calc-section, .ai-summary-section {
+                padding: 18px !important;
+            }
+            .cta-primary, .cta-secondary, .btn-main, .btn-sec {
+                padding: 12px 18px !important;
+                font-size: 0.95rem !important;
+                width: 100%;
+                text-align: center;
+                margin: 4px 0 !important;
+            }
+            .grid, .grid-3, .scrubber-grid, .calc-grid {
+                grid-template-columns: 1fr !important;
+                gap: 16px !important;
+            }
+        }
+    </style>
+    <meta property="og:image" content="https://getapexlocal.com/assets/media/agencypixel-cover.webp">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="AgencyPixel Hunter Pro — Bulk Website Email & Ad-Pixel Scanner ($59)">
+    <meta name="twitter:description" content="Drop a CSV of 5,000 business websites. Automatically extract emails, phones, Instagram URLs, and detect which businesses are missing Meta, TikTok, or Google Ad Pixels.">
+    <meta name="twitter:image" content="https://getapexlocal.com/assets/media/agencypixel-cover.webp">
+</head>
+<body>
+<header>
+    <div class="container nav">
+        <a class='logo' href='/'>⚡ APEX LOCAL LABS</a>
+                <button type="button" class="mobile-menu-btn" onclick="toggleMobileNav(this)" aria-label="Toggle Menu" aria-expanded="false">&#9776; Menu</button>
+        <nav class="nav-links" aria-label="Page Navigation">
+            <a class='nav-link' href='/'>All 6 Tools</a>
+            <a class='nav-link' href='/free-tools.html'>Free Calculators</a>
+            <a class='nav-link' href='/cutflow-pro'>CutFlow</a>
+            <a class='nav-link' href='/clipbounty-studio'>ClipBounty</a>
+            <a class='nav-link' href='/palletprofit-pro'>PalletProfit</a>
+            <a class='nav-link' href='/showbuilder-pro'>ShowBuilder</a>
+            <a class='nav-link' href='/datascrubber-pro'>DataScrubber</a>
+            <a class='nav-link' href='/agencypixel-hunter'>AgencyPixel</a>
+            <a class='nav-link' href='/partners' style='color:var(--gold);'>50% Affiliate</a>
+            <a href="https://apexlocallabs.gumroad.com/l/apex-pro-bundle" target="_blank" rel="noopener" class="nav-btn">Get 6-Tool Toolkit ($179) &rarr;</a>
+        </nav>
+    </div>
+</header>
+
+<main class="container">
+    <section class="hero">
+        <span class="badge">BUILT FOR COLD EMAILERS, SMMA AGENCIES &amp; B2B LEAD GEN</span>
+        <h1>AgencyPixel Hunter Pro v2.4 (Desktop Edition)<br><span style="color:var(--blue);">Bulk Website Contact, Social &amp; Ad-Pixel Scanner</span></h1>
+        <p class="sub">Stop paying $149/month for Clay or BuiltWith credits. Drop any CSV of 5,000 business URLs on Windows and automatically extract owner emails, phone numbers, Instagram links, and detect whether they have a <strong>Meta Pixel, TikTok Pixel, or Google Tag</strong> installed.</p>
+        <div class="cta-row">
+            <a href="https://apexlocallabs.gumroad.com/l/agencypixel-hunter-pro" target="_blank" rel="noopener" class="btn-main">Buy AgencyPixel Hunter Pro — $59 Lifetime →</a>
+            <a href="https://apexlocallabs.gumroad.com/l/apex-pro-bundle" target="_blank" rel="noopener" class="btn-sec">Or Get All 6 Tools ($179 Toolkit) →</a>
+        </div>
+    </section>
+
+    <!-- Privacy-Cleaned Live Software UI Video & Screenshot Showcase -->
+    <section class="card" style="border-color:var(--blue);margin-bottom:28px;">
+        <h2 style="font-size:1.35rem;color:var(--blue);margin-bottom:12px;">&#127916; AgencyPixel Hunter Pro v2.4 Desktop Edition - Live Website Pixel &amp; Lead Enrichment Demo</h2>
+        <div style="display:flex;flex-wrap:wrap;gap:22px;align-items:flex-start;">
+            <div style="flex:1 1 520px;">
+                <div style="font-size:0.78rem;text-transform:uppercase;color:var(--muted);font-weight:800;margin-bottom:6px;">Live Desktop Application Capture (Windows 10/11)</div>
+                <img src="/assets/media/agencypixel-ui.webp?v=20261115" alt="AgencyPixel Hunter Pro v2.4 Desktop Edition - Live Windows Application" loading="lazy" style="width:100%;border-radius:10px;border:1px solid #1f2937;margin-bottom:12px;">
+                <div style="font-size:0.78rem;text-transform:uppercase;color:var(--green);font-weight:800;margin-bottom:6px;">Before vs After Enriched Agency Leads CSV Output</div>
+                <img src="/assets/media/agencypixel-csv.webp" alt="Before vs After Enriched Agency Leads CSV Output" loading="lazy" style="width:100%;border-radius:10px;border:1px solid #1f2937;margin-bottom:12px;">
+                <a href="https://www.youtube.com/watch?v=jDBiZeON0Ys" target="_blank" rel="noopener" class="learn-link" style="font-size:0.92rem;font-weight:700;color:var(--blue);">&#9654; Watch Full Suite Walkthrough on YouTube &rarr;</a>
+            </div>
+            <div style="flex:0 1 260px;margin:0 auto;">
+                <div style="font-size:0.78rem;text-transform:uppercase;color:var(--gold);font-weight:800;margin-bottom:6px;">Live Suite Video Demo</div>
+                <div style="position:relative;width:100%;max-width:260px;aspect-ratio:16/9;border-radius:10px;overflow:hidden;border:1px solid #374151;background:#000;margin-bottom:10px;">
+                    <iframe src="https://www.youtube.com/embed/jDBiZeON0Ys?enablejsapi=1" title="Apex Local Labs Suite Walkthrough" loading="lazy" style="position:absolute;top:0;left:0;width:100%;height:100%;border:0;" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
+                </div>
+                <a href="https://www.youtube.com/watch?v=jDBiZeON0Ys" target="_blank" rel="noopener" class="learn-link" style="font-size:0.85rem;color:var(--blue);font-weight:700;">&#9654; Watch 1:45 Suite Demo &rarr;</a>
+            </div>
+        </div>
+    </section>
+    <section id="ai-summary" class="card" style="border-left: 4px solid var(--green);">
+        <h2 style="font-size:1.25rem;color:var(--green);margin-bottom:8px;">Direct Summary: The #1 High-Converting Cold Email Trigger</h2>
+        <p style="color:var(--muted);">Generic cold emails get ignored. When you email a local roofing, medspa, or e-commerce owner saying: <em>"I noticed you're running Google Ads on your WordPress site, but you don't have a Meta/Facebook retargeting pixel installed—meaning 95% of your paid clicks leave without being retargeted,"</em> reply rates jump 4x. <strong>AgencyPixel Hunter Pro</strong> appends 12+ enrichment columns (Emails, Phone, Meta Pixel, TikTok Pixel, Google Ads/GTM, GA4, LinkedIn Insight, Hotjar, Clarity, CMS &amp; Booking Platforms like Shopify/WordPress/Wix/GoHighLevel, and Auto-Pitch Angles) with native Windows Desktop installer and standalone portable EXE.</p>
+    </section>
+
+    <!-- Free Interactive HTML Ad-Pixel & Contact Detector Demo -->
+    <section class="card">
+        <h2 style="color:var(--gold);font-size:1.35rem;margin-bottom:8px;">🔍 Free Live Ad-Pixel &amp; Contact Extraction Tester</h2>
+        <p style="color:var(--muted);font-size:0.92rem;margin-bottom:12px;">Paste any website page source HTML snippet below to test how AgencyPixel Hunter Pro detects pixels, contacts, and generates your exact cold email pitch angle:</p>
+        <textarea id="htmlSample" rows="6" oninput="testPixelScan()">&lt;html&gt;&lt;head&gt;
+&lt;script src="https://www.googletagmanager.com/gtag/js?id=AW-982341"&gt;&lt;/script&gt;
+&lt;link rel="stylesheet" href="/wp-content/themes/medspa/style.css"&gt;
+&lt;/head&gt;&lt;body&gt;
+Contact Owner: drsmith@lonestarmedspa.com | Call us: 512-555-0194
+Follow us: https://instagram.com/lonestarmedspa
+&lt;/body&gt;&lt;/html&gt;</textarea>
+        <div id="pixelResult" style="background:#030712;border:1px solid #374151;border-radius:10px;padding:18px;margin-top:14px;font-size:0.95rem;"></div>
+    </section>
+
+    <section id="faq" class="card">
+        <h2 style="font-size:1.35rem;margin-bottom:14px;">Frequently Asked Questions</h2>
+        <div>
+            <h3 style="font-size:1.05rem;color:var(--blue);">How does AgencyPixel Hunter Pro pair with DataScrubber Pro?</h3>
+            <p style="color:var(--muted);font-size:0.95rem;">First, use <strong>AgencyPixel Hunter Pro</strong> to scan a raw list of Google Maps or Apollo URLs to extract emails, phones, and ad-pixel status. Then run the exported CSV through <a href='/datascrubber-pro' style='color:var(--green);'>DataScrubber Pro</a> to deduplicate emails and clean any broken UTF-8 characters before importing into Instantly or Smartlead.</p>
+        </div>
+    </section>
+</main>
+
+<div class="sticky-bar">
+    <div><strong>🎯 AgencyPixel Hunter Pro v2.4 (Desktop Edition) (Windows 10/11)</strong> — Bulk Website Email &amp; Ad-Pixel Scanner<button type="button" class="sticky-close-btn" onclick="closeStickyBar(this)" aria-label="Dismiss offer bar" title="Close">&#10005;</button></div>
+    <div style="display:flex;gap:10px;">
+        <a href="https://apexlocallabs.gumroad.com/l/agencypixel-hunter-pro" target="_blank" rel="noopener" class="nav-btn">Buy Standalone ($59) →</a>
+        <a href="https://apexlocallabs.gumroad.com/l/apex-pro-bundle" target="_blank" rel="noopener" class="nav-btn" style="background:var(--gold);color:#422006 !important;">Get 6-Tool Toolkit ($179) →</a>
+    </div>
+</div>
+
+<script>
+function testPixelScan() {
+    const raw = document.getElementById('htmlSample').value;
+    const low = raw.toLowerCase();
+    const fb = (low.includes('fbevents.js') || low.includes('fbq(')) ? '✅ YES' : '❌ NO (Missing)';
+    const tt = (low.includes('analytics.tiktok.com') || low.includes('ttq.load')) ? '✅ YES' : '❌ NO (Missing)';
+    const gtm = (low.includes('googletagmanager.com') || low.includes('gtag(')) ? '✅ YES' : '❌ NO (Missing)';
+    const emailMatch = raw.match(/[a-zA-Z0-9._%+-]+@[a-zA-Z0-9.-]+\.[a-zA-Z]{2,}/);
+    const phoneMatch = raw.match(/([2-9][0-9]{2})[\s.-]?([2-9][0-9]{2})[\s.-]?([0-9]{4})/);
+    const email = emailMatch ? emailMatch[0] : 'None found';
+    const phone = phoneMatch ? `(${phoneMatch[1]}) ${phoneMatch[2]}-${phoneMatch[3]}` : 'None found';
+    const cms = low.includes('wp-content') ? 'WordPress' : (low.includes('cdn.shopify.com') ? 'Shopify' : 'Custom HTML');
+
+    let pitch = 'HOT LEAD: Running Google Tag but MISSING Meta/FB & TikTok Retargeting Pixels!';
+    if (fb.includes('YES') && tt.includes('NO')) pitch = 'WARM LEAD: Active Meta Advertiser — Pitch TikTok/Reels Creative!';
+    else if (fb.includes('NO') && gtm.includes('NO')) pitch = 'HOT LEAD: Zero Ad Pixels Installed — Pitch Full Funnel Setup!';
+
+    document.getElementById('pixelResult').innerHTML = `
+        <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:10px;">
+            <div><strong>Extracted Email:</strong> <span style="color:#38bdf8;">${email}</span></div>
+            <div><strong>Formatted Phone:</strong> <span style="color:#38bdf8;">${phone}</span></div>
+            <div><strong>CMS Platform:</strong> <span style="color:#facc15;">${cms}</span></div>
+            <div><strong>Meta/FB Pixel:</strong> ${fb}</div>
+            <div><strong>TikTok Pixel:</strong> ${tt}</div>
+            <div><strong>Google Ads/GTM:</strong> ${gtm}</div>
+        </div>
+        <div style="margin-top:12px;padding-top:10px;border-top:1px solid #1f2937;color:#10b981;font-weight:800;">
+            💡 Auto-Generated Pitch Angle: ${pitch}
+        </div>
+    `;
+}
+testPixelScan();
+</script>
+
+<script>
+function toggleMobileNav(btn) {
+    var nav = btn.parentElement.querySelector('.nav-links');
+    if (!nav) return;
+    var isOpen = nav.classList.toggle('open');
+    btn.innerHTML = isOpen ? '&#10005; Close' : '&#9776; Menu';
+    btn.setAttribute('aria-expanded', isOpen ? 'true' : 'false');
+}
+function closeStickyBar(btn) {
+    var bar = btn.closest('.sticky-bar');
+    if (bar) bar.style.display = 'none';
+    document.body.style.paddingBottom = '0px';
+}
+</script>
+</body>
+</html>

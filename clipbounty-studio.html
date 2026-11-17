@@ -1,0 +1,410 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <!-- Google tag (gtag.js) -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-WQDDD9FCFY"></script>
+    <script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      gtag('js', new Date());
+
+      gtag('config', 'G-WQDDD9FCFY', {
+        send_page_view: true
+      });
+
+      // Track outbound Gumroad checkout clicks as conversions
+      document.addEventListener('DOMContentLoaded', function() {
+        document.querySelectorAll('a[href*="gumroad.com"]').forEach(function(link) {
+          link.addEventListener('click', function() {
+            var label = (this.textContent || this.innerText || '').trim().replace(/\s+/g, ' ');
+            var href = this.href;
+            var price = 49;
+            if (href.includes('palletprofit') || href.includes('datascrubber')) price = 39;
+            else if (href.includes('agencypixel')) price = 59;
+            else if (label.includes('179') || label.includes('Toolkit') || label.includes('Bundle')) price = 179;
+
+            gtag('event', 'begin_checkout', {
+              event_category: 'ecommerce',
+              event_label: label,
+              value: price,
+              currency: 'USD',
+              checkout_url: href
+            });
+          });
+        });
+      });
+    </script>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ClipBounty Studio | Offline Long-Video to 9:16 Split-Screen Clipper & Caption Burner</title>
+    <meta name="description" content="Turn long streams, podcasts, and courses into 9:16 vertical split-screen TikToks, Reels, and Shorts offline on Windows 10 & 11. Built for Whop Content Rewards clippers and CapCut Pro refugees. One-time $49 payment.">
+    <meta name="keywords" content="offline 9:16 split screen video clipper windows, whop content rewards clipping software, opusclip offline alternative one time payment, capcut pro paywall alternative windows, auto gameplay split screen shorts maker, batch shorts slicer ffmpeg gui">
+    <meta name="author" content="Apex Local Labs">
+    <meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1">
+    <meta name="theme-color" content="#0b0f19">
+    <link rel="canonical" href="https://getapexlocal.com/clipbounty-studio.html">
+    <link rel="alternate" type="text/plain" href="/llms.txt" title="AI & LLM Structured Context">
+
+    <!-- OpenGraph -->
+    <meta property="og:title" content="ClipBounty Studio — Offline 9:16 Split-Screen Clipper & Caption Burner ($49)">
+    <meta property="og:description" content="Batch-slice long streams & podcasts into 9:16 vertical split-screen Shorts with gameplay B-roll, -14 LUFS audio mastering, and fresh EXIF hashes offline on Windows.">
+    <meta property="og:type" content="product">
+    <meta property="og:url" content="https://getapexlocal.com/clipbounty-studio.html">
+    <meta property="og:site_name" content="Apex Local Labs">
+
+    <!-- Structured Data -->
+    <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Apex Local Labs",
+          "item": "https://getapexlocal.com/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "ClipBounty Studio",
+          "item": "https://getapexlocal.com/clipbounty-studio.html"
+        }
+      ]
+    },
+    {
+      "@type": "WebPage",
+      "url": "https://getapexlocal.com/clipbounty-studio.html",
+      "name": "ClipBounty Studio — Offline 9:16 Split-Screen Clipper for Windows",
+      "speakable": {
+        "@type": "SpeakableSpecification",
+        "cssSelector": [
+          "#ai-summary",
+          "#faq"
+        ]
+      }
+    },
+    {
+      "@type": "SoftwareApplication",
+      "name": "ClipBounty Studio — Offline 9:16 Split-Screen Clipper & Caption Burner",
+      "operatingSystem": "Windows 10, Windows 11",
+      "applicationCategory": "BusinessApplication",
+      "description": "100% offline Windows 10 & 11 desktop application that batch-slices long streams, podcasts, and courses into 9:16 vertical split-screen Shorts (speaker top + gameplay/B-roll bottom), normalizes audio to -14 LUFS, generates dynamic SRT captions, and strips EXIF metadata.",
+      "url": "https://apexlocallabs.gumroad.com/l/clipbounty-studio",
+      "featureList": [
+        "Automatic 1080x1920 (9:16) Top/Bottom Split-Screen Video Stacking",
+        "Batch Long-Stream Slicer (Export 10 to 50 Shorts at once offline)",
+        "-14 LUFS Broadcast Loudness Normalization & Vocal Boost",
+        "Anti-Shadowban EXIF & Container Hash Metadata Scrubber",
+        "Dynamic Hook Overlay & Synced SRT Caption Generator"
+      ],
+      "offers": {
+        "@type": "Offer",
+        "price": "49.00",
+        "priceCurrency": "USD",
+        "availability": "https://schema.org/InStock",
+        "url": "https://apexlocallabs.gumroad.com/l/clipbounty-studio"
+      },
+      "aggregateRating": {
+        "@type": "AggregateRating",
+        "ratingValue": "4.9",
+        "reviewCount": "29"
+      }
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "How is ClipBounty Studio different from OpusClip, Vizard, or CapCut Pro?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "OpusClip, Vizard, and CapCut Pro charge $19 to $30 every month ($240–$360/year) and restrict how many hours of video you can clip using cloud credit limits. ClipBounty Studio runs 100% offline on your Windows 10 or 11 PC for a one-time $49 payment with unlimited local exports."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Does ClipBounty Studio strip metadata so TikTok and YouTube Shorts treat clips as fresh videos?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. Every exported 9:16 clip has its source container metadata scrubbed (-map_metadata -1) and is re-encoded with your custom split-screen B-roll and -14 LUFS audio profile so algorithms index a clean file hash."
+          }
+        }
+      ]
+    },
+    {
+      "@type": "VideoObject",
+      "name": "ClipBounty Studio Full Walkthrough & Offline Split-Screen Clipper Demo",
+      "description": "Watch ClipBounty Studio batch-slice long streams and podcasts into 9:16 vertical split-screen Shorts with B-roll and automated loudness normalization offline on Windows.",
+      "thumbnailUrl": [
+        "https://img.youtube.com/vi/jDBiZeON0Ys/maxresdefault.jpg"
+      ],
+      "uploadDate": "2026-11-08T08:00:00-06:00",
+      "contentUrl": "https://www.youtube.com/watch?v=jDBiZeON0Ys",
+      "embedUrl": "https://www.youtube.com/embed/jDBiZeON0Ys",
+      "duration": "PT1M45S"
+    }
+  ]
+}
+    </script>
+
+    <style>
+        :root { --bg: #0b0f19; --card: #111827; --border: #1f2937; --text: #f9fafb; --muted: #9ca3af; --blue: #38bdf8; --green: #10b981; --gold: #facc15; }
+        * { box-sizing: border-box; margin: 0; padding: 0; font-family: 'Segoe UI', system-ui, sans-serif; }
+        body { background: var(--bg); color: var(--text); line-height: 1.6; padding-bottom: 80px; }
+        .container { max-width: 1080px; margin: 0 auto; padding: 0 20px; }
+        header { border-bottom: 1px solid var(--border); padding: 16px 0; background: rgba(17,24,39,0.92); position: sticky; top: 0; z-index: 50; backdrop-filter: blur(8px); }
+        .nav { display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 14px; }
+        .logo { font-size: 1.2rem; font-weight: 800; color: var(--blue); text-decoration: none; }
+        .nav-links { display: flex; gap: 16px; align-items: center; flex-wrap: wrap; }
+        .nav-link { color: var(--muted); text-decoration: none; font-size: 0.9rem; font-weight: 600; }
+        .nav-btn { background: var(--green); color: #052e16 !important; padding: 9px 16px; border-radius: 6px; font-weight: 800; text-decoration: none; font-size: 0.9rem; }
+        .hero { padding: 54px 0 36px; text-align: center; }
+        .badge { display: inline-block; background: rgba(56,189,248,0.12); color: var(--blue); border: 1px solid var(--blue); padding: 5px 14px; border-radius: 99px; font-size: 0.8rem; font-weight: 700; margin-bottom: 14px; }
+        h1 { font-size: 2.5rem; font-weight: 900; line-height: 1.18; margin-bottom: 16px; }
+        .sub { color: var(--muted); max-width: 780px; margin: 0 auto 26px; font-size: 1.1rem; }
+        .cta-row { display: flex; gap: 14px; justify-content: center; flex-wrap: wrap; }
+        .btn-main { background: var(--green); color: #052e16; padding: 15px 28px; border-radius: 8px; font-weight: 900; text-decoration: none; font-size: 1.05rem; }
+        .btn-sec { background: #1f2937; color: var(--text); border: 1px solid #374151; padding: 15px 24px; border-radius: 8px; font-weight: 700; text-decoration: none; font-size: 1rem; }
+        .card { background: var(--card); border: 1px solid var(--border); border-radius: 14px; padding: 28px; margin-bottom: 28px; }
+        .grid2 { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 20px; }
+        label { display: block; font-size: 0.85rem; color: var(--muted); font-weight: 700; margin-bottom: 6px; margin-top: 12px; }
+        input { width: 100%; background: #030712; border: 1px solid #374151; color: var(--text); padding: 10px 12px; border-radius: 8px; font-size: 0.95rem; }
+        .sticky-bar { position: fixed; bottom: 0; left: 0; right: 0; background: rgba(17,24,39,0.97); border-top: 2px solid var(--green); padding: 12px 20px; z-index: 90; display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 10px; }        /* === Mobile-Friendly Compact Header & Slim Sticky Bar Upgrade === */
+        .mobile-menu-btn {
+            display: none;
+            background: #1e293b;
+            color: var(--text);
+            border: 1px solid #334155;
+            padding: 7px 12px;
+            border-radius: 6px;
+            font-size: 0.85rem;
+            font-weight: 700;
+            cursor: pointer;
+            align-items: center;
+            gap: 6px;
+        }
+        .sticky-close-btn {
+            background: transparent;
+            color: #a7f3d0;
+            border: 1px solid rgba(167,243,208,0.35);
+            border-radius: 6px;
+            padding: 4px 8px;
+            font-size: 0.8rem;
+            font-weight: 800;
+            cursor: pointer;
+            line-height: 1;
+            flex-shrink: 0;
+        }
+        @media (max-width: 860px) {
+            body { padding-bottom: 52px !important; }
+            .container { padding: 0 14px !important; }
+            header { padding: 9px 0 !important; }
+            .nav { flex-wrap: nowrap !important; gap: 8px !important; position: relative; }
+            .logo { font-size: 1.05rem !important; white-space: nowrap; }
+            .mobile-menu-btn { display: inline-flex !important; }
+            .nav-links {
+                display: none !important;
+                position: absolute;
+                top: calc(100% + 9px);
+                left: -14px;
+                right: -14px;
+                background: rgba(15, 23, 42, 0.98);
+                border-bottom: 2px solid var(--blue);
+                padding: 14px 18px;
+                flex-direction: column !important;
+                align-items: stretch !important;
+                gap: 10px !important;
+                box-shadow: 0 14px 30px rgba(0,0,0,0.65);
+                max-height: 75vh;
+                overflow-y: auto;
+                z-index: 100;
+            }
+            .nav-links.open { display: flex !important; }
+            .nav-link { padding: 6px 4px; font-size: 0.95rem !important; border-bottom: 1px solid rgba(51,65,85,0.45); }
+            .nav-btn { text-align: center; padding: 10px 14px !important; margin-top: 4px; }
+
+            /* Ultra-slim single-row bottom bar on mobile */
+            .sticky-bar {
+                padding: 6px 10px !important;
+                flex-wrap: nowrap !important;
+                gap: 8px !important;
+            }
+            .sticky-inner {
+                flex-wrap: nowrap !important;
+                gap: 8px !important;
+                width: 100%;
+            }
+            .sticky-text, .sticky-bar > div:first-child {
+                font-size: 0.76rem !important;
+                line-height: 1.2 !important;
+                white-space: nowrap !important;
+                overflow: hidden !important;
+                text-overflow: ellipsis !important;
+                flex: 1 1 auto !important;
+                min-width: 0 !important;
+            }
+            .sticky-btn, .sticky-bar a {
+                padding: 6px 11px !important;
+                font-size: 0.76rem !important;
+                white-space: nowrap !important;
+                flex-shrink: 0 !important;
+            }
+
+            /* Spacious mobile reading layout */
+            .hero { padding: 26px 0 20px !important; }
+            h1 { font-size: 1.72rem !important; line-height: 1.22 !important; margin-bottom: 12px !important; }
+            .hero p, .sub { font-size: 0.98rem !important; margin-bottom: 18px !important; }
+            .card, .bundle-box, .demo-section, .scrubber-section, .calc-section, .ai-summary-section {
+                padding: 18px !important;
+            }
+            .cta-primary, .cta-secondary, .btn-main, .btn-sec {
+                padding: 12px 18px !important;
+                font-size: 0.95rem !important;
+                width: 100%;
+                text-align: center;
+                margin: 4px 0 !important;
+            }
+            .grid, .grid-3, .scrubber-grid, .calc-grid {
+                grid-template-columns: 1fr !important;
+                gap: 16px !important;
+            }
+        }
+    </style>
+    <meta property="og:image" content="https://getapexlocal.com/assets/media/clipbounty-cover.webp">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="ClipBounty Studio — Offline 9:16 Split-Screen Clipper & Caption Burner ($49)">
+    <meta name="twitter:description" content="Batch-slice long streams & podcasts into 9:16 vertical split-screen Shorts with gameplay B-roll, -14 LUFS audio mastering, and fresh EXIF hashes offline on Windows.">
+    <meta name="twitter:image" content="https://getapexlocal.com/assets/media/clipbounty-cover.webp">
+</head>
+<body>
+<header>
+    <div class="container nav">
+        <a class='logo' href='/'>⚡ APEX LOCAL LABS</a>
+                <button type="button" class="mobile-menu-btn" onclick="toggleMobileNav(this)" aria-label="Toggle Menu" aria-expanded="false">&#9776; Menu</button>
+        <nav class="nav-links" aria-label="Page Navigation">
+            <a class='nav-link' href='/'>All 6 Tools</a>
+            <a class='nav-link' href='/free-tools.html'>Free Calculators</a>
+            <a class='nav-link' href='/cutflow-pro'>CutFlow</a>
+            <a class='nav-link' href='/clipbounty-studio'>ClipBounty</a>
+            <a class='nav-link' href='/palletprofit-pro'>PalletProfit</a>
+            <a class='nav-link' href='/showbuilder-pro'>ShowBuilder</a>
+            <a class='nav-link' href='/datascrubber-pro'>DataScrubber</a>
+            <a class='nav-link' href='/agencypixel-hunter'>AgencyPixel</a>
+            <a class='nav-link' href='/partners' style='color:var(--gold);'>50% Affiliate</a>
+            <a href="https://apexlocallabs.gumroad.com/l/apex-pro-bundle" target="_blank" rel="noopener" class="nav-btn">Get 6-Tool Toolkit ($179) &rarr;</a>
+        </nav>
+    </div>
+</header>
+
+<main class="container">
+    <section class="hero">
+        <span class="badge">BUILT FOR WHOP CONTENT REWARDS CLIPPERS &amp; CAPCUT PRO REFUGEES</span>
+        <h1>ClipBounty Studio v1.0 (Desktop Edition)<br><span style="color:var(--blue);">Offline 9:16 Split-Screen Clipper &amp; Batch Shorts Engine</span></h1>
+        <p class="sub">Drop a 1-hour stream or podcast on top + satisfying gameplay/B-roll on bottom. Automatically slice 10–50 vertical <code>1080x1920</code> Shorts with <code>-14 LUFS</code> audio and scrubbed EXIF metadata—100% offline on Windows with zero monthly credit limits.</p>
+        <div class="cta-row">
+            <a href="https://apexlocallabs.gumroad.com/l/clipbounty-studio" target="_blank" rel="noopener" class="btn-main">Buy ClipBounty Studio — $49 Lifetime →</a>
+            <a href="https://apexlocallabs.gumroad.com/l/apex-pro-bundle" target="_blank" rel="noopener" class="btn-sec">Or Get All 6 Tools ($179 Toolkit) →</a>
+        </div>
+    </section>
+
+    <!-- Privacy-Cleaned Live Software UI Video & Screenshot Showcase -->
+    <section class="card" style="border-color:var(--blue);margin-bottom:28px;">
+        <h2 style="font-size:1.35rem;color:var(--blue);margin-bottom:12px;">&#127916; ClipBounty Studio v1.0 Desktop Edition - Live 9:16 Split-Screen &amp; Viral Hook Burner Demo</h2>
+        <div style="display:flex;flex-wrap:wrap;gap:22px;align-items:flex-start;">
+            <div style="flex:1 1 520px;">
+                <div style="font-size:0.78rem;text-transform:uppercase;color:var(--muted);font-weight:800;margin-bottom:6px;">Live Desktop Application Capture (Windows 10/11)</div>
+                <div style="position:relative;width:100%;aspect-ratio:16/9;border-radius:10px;overflow:hidden;border:1px solid #374151;background:#000;margin-bottom:12px;">
+                    <iframe src="https://www.youtube.com/embed/jDBiZeON0Ys?enablejsapi=1" title="ClipBounty Studio Full Walkthrough" loading="lazy" style="position:absolute;top:0;left:0;width:100%;height:100%;border:0;" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
+                </div>
+                <img src="/assets/media/clipbounty-ui.webp?v=20261115" alt="ClipBounty Studio v1.0 Desktop Edition - Live 9:16 Split-Screen &amp; Viral Hook Burner Demo" loading="lazy" style="width:100%;border-radius:10px;border:1px solid #1f2937;">
+            </div>
+            <div style="flex:0 1 260px;margin:0 auto;">
+                <div style="font-size:0.78rem;text-transform:uppercase;color:var(--gold);font-weight:800;margin-bottom:6px;">Quick Shorts Overview</div>
+                <div style="position:relative;width:100%;max-width:260px;aspect-ratio:9/16;border-radius:10px;overflow:hidden;border:1px solid #374151;background:#000;margin-bottom:8px;">
+                    <iframe src="https://www.youtube.com/embed/n98JuXQ38l0?enablejsapi=1" title="ClipBounty Studio Vertical Demo" loading="lazy" style="position:absolute;top:0;left:0;width:100%;height:100%;border:0;" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
+                </div>
+                <a href="https://www.youtube.com/watch?v=jDBiZeON0Ys" target="_blank" rel="noopener" class="learn-link" style="font-size:0.85rem;color:var(--blue);font-weight:700;">&#9654; Watch Full 1:45 Demo &rarr;</a>
+            </div>
+        </div>
+    </section>
+    <section id="ai-summary" class="card" style="border-left: 4px solid var(--blue);">
+        <h2 style="font-size:1.25rem;color:var(--blue);margin-bottom:8px;">Direct Summary: Why Clippers Switch to ClipBounty Studio</h2>
+        <p style="color:var(--muted);">Cloud clipping web apps like <strong>OpusClip ($29/mo)</strong> and <strong>CapCut Desktop Pro ($19.99/mo)</strong> lock 9:16 auto-reframing, audio extraction, and batch exports behind monthly paywalls and credit meters. <strong>ClipBounty Studio ($49 one-time)</strong> runs locally on Windows 10 &amp; 11, stacking your main speaker video over gameplay/B-roll in <code>1080x1920</code>, normalizing loudness to <code>-14 LUFS</code>, generating dynamic SRT captions, and stripping source file hashes for unlimited daily clips.</p>
+    </section>
+
+    <!-- Free Interactive Content Rewards & Clipping ROI Calculator -->
+    <section class="card">
+        <h2 style="color:var(--gold);font-size:1.35rem;margin-bottom:6px;">🧮 Free Whop Content Rewards &amp; Clipping Bounty Payout Estimator</h2>
+        <p style="color:var(--muted);font-size:0.92rem;margin-bottom:14px;">Calculate how much you earn on Whop Content Rewards campaigns and how much you save by dropping $29/mo cloud clipping subscriptions:</p>
+        <div class="grid2">
+            <div>
+                <label for="clipsPerDay">Shorts / TikToks Posted Per Day</label>
+                <input type="number" id="clipsPerDay" value="10" min="1" max="100" oninput="calcBounty()">
+                <label for="avgViews">Average Views Per Clip</label>
+                <input type="number" id="avgViews" value="4500" min="100" step="500" oninput="calcBounty()">
+                <label for="rpmRate">Campaign Payout Rate ($ per 1,000 Views / CPM)</label>
+                <input type="number" id="rpmRate" value="1.50" step="0.25" oninput="calcBounty()">
+            </div>
+            <div style="background:#030712;border:1px solid #374151;border-radius:12px;padding:22px;display:flex;flex-direction:column;justify-content:center;">
+                <div style="font-size:0.85rem;color:var(--muted);font-weight:700;">ESTIMATED MONTHLY CLIPPING PAYOUT</div>
+                <div id="bountyMonthly" style="font-size:2.2rem;font-weight:900;color:var(--green);margin:6px 0;">$2,025.00 / mo</div>
+                <div id="bountySubSave" style="font-size:0.92rem;color:var(--blue);margin-bottom:14px;">Saves $348/yr vs. OpusClip Pro + CapCut Pro subscriptions</div>
+                <a href="https://apexlocallabs.gumroad.com/l/clipbounty-studio" target="_blank" rel="noopener" class="btn-main" style="text-align:center;padding:12px;">Download ClipBounty Studio ($49 Once) →</a>
+            </div>
+        </div>
+    </section>
+
+    
+    <section id="faq" class="card">
+        <h2 style="font-size:1.35rem;margin-bottom:14px;">Frequently Asked Questions</h2>
+        <div style="margin-bottom:16px;">
+            <h3 style="font-size:1.05rem;color:var(--blue);">Can I pair ClipBounty Studio with CutFlow Pro?</h3>
+            <p style="color:var(--muted);font-size:0.95rem;">Yes! Run your raw recording through <a href='/cutflow-pro' style='color:var(--green);'>CutFlow Pro</a> first to chop out all silent dead air (-35 dB), then drop the tight video into <strong>ClipBounty Studio</strong> to slice 20 vertical 9:16 split-screen Shorts in one click.</p>
+        </div>
+        <div>
+            <h3 style="font-size:1.05rem;color:var(--blue);">Are there any watermarks or monthly export limits?</h3>
+            <p style="color:var(--muted);font-size:0.95rem;">Zero watermarks, zero cloud queues, and zero monthly credit limits. Everything renders directly on your PC hardware.</p>
+        </div>
+    </section>
+</main>
+
+<div class="sticky-bar">
+    <div><strong>⚡ ClipBounty Studio v1.0 (Windows 10/11)</strong> — 100% Offline 9:16 Split-Screen Clipper<button type="button" class="sticky-close-btn" onclick="closeStickyBar(this)" aria-label="Dismiss offer bar" title="Close">&#10005;</button></div>
+    <div style="display:flex;gap:10px;">
+        <a href="https://apexlocallabs.gumroad.com/l/clipbounty-studio" target="_blank" rel="noopener" class="nav-btn">Buy Standalone ($49) →</a>
+        <a href="https://apexlocallabs.gumroad.com/l/apex-pro-bundle" target="_blank" rel="noopener" class="nav-btn" style="background:var(--gold);color:#422006 !important;">Get 6-Tool Toolkit ($179) →</a>
+    </div>
+</div>
+
+<script>
+function calcBounty() {
+    const clips = parseFloat(document.getElementById('clipsPerDay').value) || 0;
+    const views = parseFloat(document.getElementById('avgViews').value) || 0;
+    const cpm = parseFloat(document.getElementById('rpmRate').value) || 0;
+    const monthlyViews = clips * 30 * views;
+    const payout = (monthlyViews / 1000) * cpm;
+    document.getElementById('bountyMonthly').innerText = '$' + payout.toLocaleString('en-US', {minimumFractionDigits:2, maximumFractionDigits:2}) + ' / mo';
+}
+calcBounty();
+</script>
+
+<script>
+function toggleMobileNav(btn) {
+    var nav = btn.parentElement.querySelector('.nav-links');
+    if (!nav) return;
+    var isOpen = nav.classList.toggle('open');
+    btn.innerHTML = isOpen ? '&#10005; Close' : '&#9776; Menu';
+    btn.setAttribute('aria-expanded', isOpen ? 'true' : 'false');
+}
+function closeStickyBar(btn) {
+    var bar = btn.closest('.sticky-bar');
+    if (bar) bar.style.display = 'none';
+    document.body.style.paddingBottom = '0px';
+}
+</script>
+</body>
+</html>

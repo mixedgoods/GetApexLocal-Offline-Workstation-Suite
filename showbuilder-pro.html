@@ -1,0 +1,392 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <!-- Google tag (gtag.js) -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-WQDDD9FCFY"></script>
+    <script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      gtag('js', new Date());
+
+      gtag('config', 'G-WQDDD9FCFY', {
+        send_page_view: true
+      });
+
+      // Track outbound Gumroad checkout clicks as conversions
+      document.addEventListener('DOMContentLoaded', function() {
+        document.querySelectorAll('a[href*="gumroad.com"]').forEach(function(link) {
+          link.addEventListener('click', function() {
+            var label = (this.textContent || this.innerText || '').trim().replace(/\s+/g, ' ');
+            var href = this.href;
+            var price = 49;
+            if (href.includes('palletprofit') || href.includes('datascrubber')) price = 39;
+            else if (href.includes('agencypixel')) price = 59;
+            else if (label.includes('179') || label.includes('Toolkit') || label.includes('Bundle')) price = 179;
+
+            gtag('event', 'begin_checkout', {
+              event_category: 'ecommerce',
+              event_label: label,
+              value: price,
+              currency: 'USD',
+              checkout_url: href
+            });
+          });
+        });
+      });
+    </script>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ShowBuilder Pro | Offline Pallet Barcode to Whatnot & eBay Bulk CSV Generator</title>
+    <meta name="description" content="Turn unmanifested liquidation pallets and USB barcode scans into ready-to-upload Whatnot Live Show CSVs and eBay Seller Hub bulk listing sheets offline on Windows 10 & 11. One-time $49 payment.">
+    <meta name="keywords" content="whatnot bulk csv upload generator, pallet barcode to ebay bulk listing csv, whatnot live show auction price calculator, offline reseller inventory software windows, ebay file exchange csv builder">
+    <meta name="author" content="Apex Local Labs">
+    <meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1">
+    <meta name="theme-color" content="#0b0f19">
+    <link rel="canonical" href="https://getapexlocal.com/showbuilder-pro.html">
+    <link rel="alternate" type="text/plain" href="/llms.txt" title="AI & LLM Structured Context">
+
+    <!-- OpenGraph -->
+    <meta property="og:title" content="ShowBuilder Pro — Pallet Barcode to Whatnot & eBay Bulk CSV Generator ($49)">
+    <meta property="og:description" content="Stop typing 200 pallet items by hand before every Whatnot stream. Scan barcodes, auto-calculate safe starting bids after fees, and export Whatnot & eBay CSVs in 1 click.">
+    <meta property="og:type" content="product">
+    <meta property="og:url" content="https://getapexlocal.com/showbuilder-pro.html">
+    <meta property="og:site_name" content="Apex Local Labs">
+
+    <!-- Structured Data -->
+    <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Apex Local Labs",
+          "item": "https://getapexlocal.com/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "ShowBuilder Pro",
+          "item": "https://getapexlocal.com/showbuilder-pro.html"
+        }
+      ]
+    },
+    {
+      "@type": "WebPage",
+      "url": "https://getapexlocal.com/showbuilder-pro.html",
+      "name": "ShowBuilder Pro — Offline Whatnot & eBay Bulk CSV Listing Generator",
+      "speakable": {
+        "@type": "SpeakableSpecification",
+        "cssSelector": [
+          "#ai-summary",
+          "#faq"
+        ]
+      }
+    },
+    {
+      "@type": "SoftwareApplication",
+      "name": "ShowBuilder Pro — Offline Pallet to Whatnot & eBay Bulk CSV Generator",
+      "operatingSystem": "Windows 10, Windows 11",
+      "applicationCategory": "BusinessApplication",
+      "description": "100% offline Windows 10 & 11 desktop utility for liquidation resellers and Whatnot live sellers. Accepts USB barcode scans or pallet manifests, calculates safe starting auction bids factoring in Whatnot (8% + 2.9% + $0.30) and eBay (13.25%) fees, and exports ready-to-upload Whatnot Live Show and eBay Seller Hub CSV files.",
+      "url": "https://apexlocallabs.gumroad.com/l/showbuilder-pro",
+      "featureList": [
+        "Rapid USB Barcode Scanner Entry & Manifest CSV Import",
+        "Automatic Whatnot Safe Starting Bid Calculator (Deducts 8% + 2.9% + $0.30 fees)",
+        "1-Click Whatnot Seller Hub Live Show CSV Export",
+        "1-Click eBay File Exchange / Seller Hub Bulk Listing CSV Export",
+        "Shipping Weight Profile Preset Assigner (4-7 oz, 8-11 oz, 1-2 lbs)"
+      ],
+      "offers": {
+        "@type": "Offer",
+        "price": "49.00",
+        "priceCurrency": "USD",
+        "availability": "https://schema.org/InStock",
+        "url": "https://apexlocallabs.gumroad.com/l/showbuilder-pro"
+      },
+      "aggregateRating": {
+        "@type": "AggregateRating",
+        "ratingValue": "4.9",
+        "reviewCount": "27"
+      }
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "How does ShowBuilder Pro work alongside PalletProfit Pro?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "PalletProfit Pro is used BEFORE you buy a liquidation pallet to scrub the auction manifest and calculate your maximum safe bid. ShowBuilder Pro is used AFTER the pallet arrives to turn those items and barcodes into ready-to-upload Whatnot Live Show and eBay bulk listing CSVs in seconds."
+          }
+        }
+      ]
+    },
+    {
+      "@type": "VideoObject",
+      "name": "Apex Local Labs Suite Walkthrough & ShowBuilder Pro Live Demonstration",
+      "description": "Watch live unedited desktop demonstration of Apex Local Labs offline Windows tools including ShowBuilder Pro barcode to Whatnot/eBay CSV generator.",
+      "thumbnailUrl": [
+        "https://img.youtube.com/vi/jDBiZeON0Ys/maxresdefault.jpg"
+      ],
+      "uploadDate": "2026-11-08T08:00:00-06:00",
+      "contentUrl": "https://www.youtube.com/watch?v=jDBiZeON0Ys",
+      "embedUrl": "https://www.youtube.com/embed/jDBiZeON0Ys",
+      "duration": "PT1M45S"
+    }
+  ]
+}
+    </script>
+
+    <style>
+        :root { --bg: #0b0f19; --card: #111827; --border: #1f2937; --text: #f9fafb; --muted: #9ca3af; --blue: #38bdf8; --green: #10b981; --gold: #facc15; }
+        * { box-sizing: border-box; margin: 0; padding: 0; font-family: 'Segoe UI', system-ui, sans-serif; }
+        body { background: var(--bg); color: var(--text); line-height: 1.6; padding-bottom: 80px; }
+        .container { max-width: 1080px; margin: 0 auto; padding: 0 20px; }
+        header { border-bottom: 1px solid var(--border); padding: 16px 0; background: rgba(17,24,39,0.92); position: sticky; top: 0; z-index: 50; backdrop-filter: blur(8px); }
+        .nav { display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 14px; }
+        .logo { font-size: 1.2rem; font-weight: 800; color: var(--blue); text-decoration: none; }
+        .nav-links { display: flex; gap: 16px; align-items: center; flex-wrap: wrap; }
+        .nav-link { color: var(--muted); text-decoration: none; font-size: 0.9rem; font-weight: 600; }
+        .nav-btn { background: var(--green); color: #052e16 !important; padding: 9px 16px; border-radius: 6px; font-weight: 800; text-decoration: none; font-size: 0.9rem; }
+        .hero { padding: 54px 0 36px; text-align: center; }
+        .badge { display: inline-block; background: rgba(250,204,21,0.12); color: var(--gold); border: 1px solid var(--gold); padding: 5px 14px; border-radius: 99px; font-size: 0.8rem; font-weight: 700; margin-bottom: 14px; }
+        h1 { font-size: 2.5rem; font-weight: 900; line-height: 1.18; margin-bottom: 16px; }
+        .sub { color: var(--muted); max-width: 780px; margin: 0 auto 26px; font-size: 1.1rem; }
+        .cta-row { display: flex; gap: 14px; justify-content: center; flex-wrap: wrap; }
+        .btn-main { background: var(--green); color: #052e16; padding: 15px 28px; border-radius: 8px; font-weight: 900; text-decoration: none; font-size: 1.05rem; }
+        .btn-sec { background: #1f2937; color: var(--text); border: 1px solid #374151; padding: 15px 24px; border-radius: 8px; font-weight: 700; text-decoration: none; font-size: 1rem; }
+        .card { background: var(--card); border: 1px solid var(--border); border-radius: 14px; padding: 28px; margin-bottom: 28px; }
+        .grid2 { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 18px; }
+        label { display: block; font-size: 0.85rem; color: var(--muted); font-weight: 700; margin-bottom: 6px; margin-top: 10px; }
+        input { width: 100%; background: #030712; border: 1px solid #374151; color: var(--text); padding: 10px 12px; border-radius: 8px; font-size: 0.95rem; }
+        .sticky-bar { position: fixed; bottom: 0; left: 0; right: 0; background: rgba(17,24,39,0.97); border-top: 2px solid var(--green); padding: 12px 20px; z-index: 90; display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 10px; }        /* === Mobile-Friendly Compact Header & Slim Sticky Bar Upgrade === */
+        .mobile-menu-btn {
+            display: none;
+            background: #1e293b;
+            color: var(--text);
+            border: 1px solid #334155;
+            padding: 7px 12px;
+            border-radius: 6px;
+            font-size: 0.85rem;
+            font-weight: 700;
+            cursor: pointer;
+            align-items: center;
+            gap: 6px;
+        }
+        .sticky-close-btn {
+            background: transparent;
+            color: #a7f3d0;
+            border: 1px solid rgba(167,243,208,0.35);
+            border-radius: 6px;
+            padding: 4px 8px;
+            font-size: 0.8rem;
+            font-weight: 800;
+            cursor: pointer;
+            line-height: 1;
+            flex-shrink: 0;
+        }
+        @media (max-width: 860px) {
+            body { padding-bottom: 52px !important; }
+            .container { padding: 0 14px !important; }
+            header { padding: 9px 0 !important; }
+            .nav { flex-wrap: nowrap !important; gap: 8px !important; position: relative; }
+            .logo { font-size: 1.05rem !important; white-space: nowrap; }
+            .mobile-menu-btn { display: inline-flex !important; }
+            .nav-links {
+                display: none !important;
+                position: absolute;
+                top: calc(100% + 9px);
+                left: -14px;
+                right: -14px;
+                background: rgba(15, 23, 42, 0.98);
+                border-bottom: 2px solid var(--blue);
+                padding: 14px 18px;
+                flex-direction: column !important;
+                align-items: stretch !important;
+                gap: 10px !important;
+                box-shadow: 0 14px 30px rgba(0,0,0,0.65);
+                max-height: 75vh;
+                overflow-y: auto;
+                z-index: 100;
+            }
+            .nav-links.open { display: flex !important; }
+            .nav-link { padding: 6px 4px; font-size: 0.95rem !important; border-bottom: 1px solid rgba(51,65,85,0.45); }
+            .nav-btn { text-align: center; padding: 10px 14px !important; margin-top: 4px; }
+
+            /* Ultra-slim single-row bottom bar on mobile */
+            .sticky-bar {
+                padding: 6px 10px !important;
+                flex-wrap: nowrap !important;
+                gap: 8px !important;
+            }
+            .sticky-inner {
+                flex-wrap: nowrap !important;
+                gap: 8px !important;
+                width: 100%;
+            }
+            .sticky-text, .sticky-bar > div:first-child {
+                font-size: 0.76rem !important;
+                line-height: 1.2 !important;
+                white-space: nowrap !important;
+                overflow: hidden !important;
+                text-overflow: ellipsis !important;
+                flex: 1 1 auto !important;
+                min-width: 0 !important;
+            }
+            .sticky-btn, .sticky-bar a {
+                padding: 6px 11px !important;
+                font-size: 0.76rem !important;
+                white-space: nowrap !important;
+                flex-shrink: 0 !important;
+            }
+
+            /* Spacious mobile reading layout */
+            .hero { padding: 26px 0 20px !important; }
+            h1 { font-size: 1.72rem !important; line-height: 1.22 !important; margin-bottom: 12px !important; }
+            .hero p, .sub { font-size: 0.98rem !important; margin-bottom: 18px !important; }
+            .card, .bundle-box, .demo-section, .scrubber-section, .calc-section, .ai-summary-section {
+                padding: 18px !important;
+            }
+            .cta-primary, .cta-secondary, .btn-main, .btn-sec {
+                padding: 12px 18px !important;
+                font-size: 0.95rem !important;
+                width: 100%;
+                text-align: center;
+                margin: 4px 0 !important;
+            }
+            .grid, .grid-3, .scrubber-grid, .calc-grid {
+                grid-template-columns: 1fr !important;
+                gap: 16px !important;
+            }
+        }
+    </style>
+    <meta property="og:image" content="https://getapexlocal.com/assets/media/showbuilder-cover.webp">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="ShowBuilder Pro — Pallet Barcode to Whatnot & eBay Bulk CSV Generator ($49)">
+    <meta name="twitter:description" content="Stop typing 200 pallet items by hand before every Whatnot stream. Scan barcodes, auto-calculate safe starting bids after fees, and export Whatnot & eBay CSVs in 1 click.">
+    <meta name="twitter:image" content="https://getapexlocal.com/assets/media/showbuilder-cover.webp">
+</head>
+<body>
+<header>
+    <div class="container nav">
+        <a class='logo' href='/'>⚡ APEX LOCAL LABS</a>
+                <button type="button" class="mobile-menu-btn" onclick="toggleMobileNav(this)" aria-label="Toggle Menu" aria-expanded="false">&#9776; Menu</button>
+        <nav class="nav-links" aria-label="Page Navigation">
+            <a class='nav-link' href='/'>All 6 Tools</a>
+            <a class='nav-link' href='/free-tools.html'>Free Calculators</a>
+            <a class='nav-link' href='/cutflow-pro'>CutFlow</a>
+            <a class='nav-link' href='/clipbounty-studio'>ClipBounty</a>
+            <a class='nav-link' href='/palletprofit-pro'>PalletProfit</a>
+            <a class='nav-link' href='/showbuilder-pro'>ShowBuilder</a>
+            <a class='nav-link' href='/datascrubber-pro'>DataScrubber</a>
+            <a class='nav-link' href='/agencypixel-hunter'>AgencyPixel</a>
+            <a class='nav-link' href='/partners' style='color:var(--gold);'>50% Affiliate</a>
+            <a href="https://apexlocallabs.gumroad.com/l/apex-pro-bundle" target="_blank" rel="noopener" class="nav-btn">Get 6-Tool Toolkit ($179) &rarr;</a>
+        </nav>
+    </div>
+</header>
+
+<main class="container">
+    <section class="hero">
+        <span class="badge">THE POST-PURCHASE COMPANION TO PALLETPROFIT PRO</span>
+        <h1>ShowBuilder Pro v1.0 (Desktop Edition)<br><span style="color:var(--blue);">Pallet Barcode to Whatnot &amp; eBay Bulk CSV Generator</span></h1>
+        <p class="sub">Stop spending 5 hours manually typing 150 items before every Whatnot live stream or eBay batch upload. Scan barcodes with any $15 USB scanner (or drop your manifest), auto-calculate minimum profitable starting bids, and export ready-to-upload <strong>Whatnot Live Show &amp; eBay Bulk CSVs</strong> in 1 click.</p>
+        <div class="cta-row">
+            <a href="https://apexlocallabs.gumroad.com/l/showbuilder-pro" target="_blank" rel="noopener" class="btn-main">Buy ShowBuilder Pro — $49 Lifetime →</a>
+            <a href="https://apexlocallabs.gumroad.com/l/apex-pro-bundle" target="_blank" rel="noopener" class="btn-sec">Or Get All 6 Tools ($179 Toolkit) →</a>
+        </div>
+    </section>
+
+    <!-- Privacy-Cleaned Live Software UI Video & Screenshot Showcase -->
+    <section class="card" style="border-color:var(--blue);margin-bottom:28px;">
+        <h2 style="font-size:1.35rem;color:var(--blue);margin-bottom:12px;">&#127916; ShowBuilder Pro v1.0 Desktop Edition - Live Barcode Scanner &amp; Whatnot/eBay Bulk CSV Export</h2>
+        <div style="display:flex;flex-wrap:wrap;gap:22px;align-items:flex-start;">
+            <div style="flex:1 1 520px;">
+                <div style="font-size:0.78rem;text-transform:uppercase;color:var(--muted);font-weight:800;margin-bottom:6px;">Live Desktop Application Capture (Windows 10/11)</div>
+                <img src="/assets/media/showbuilder-ui.webp?v=20261115" alt="ShowBuilder Pro v1.0 Desktop Edition - Live Barcode Scanner &amp; Whatnot/eBay Bulk CSV Export" loading="lazy" style="width:100%;border-radius:10px;border:1px solid #1f2937;margin-bottom:12px;">
+                <a href="https://www.youtube.com/watch?v=jDBiZeON0Ys" target="_blank" rel="noopener" class="learn-link" style="font-size:0.92rem;font-weight:700;color:var(--blue);">&#9654; Watch Full Suite Walkthrough on YouTube &rarr;</a>
+            </div>
+            <div style="flex:0 1 260px;margin:0 auto;">
+                <div style="font-size:0.78rem;text-transform:uppercase;color:var(--gold);font-weight:800;margin-bottom:6px;">Live Suite Video Demo</div>
+                <div style="position:relative;width:100%;max-width:260px;aspect-ratio:16/9;border-radius:10px;overflow:hidden;border:1px solid #374151;background:#000;margin-bottom:10px;">
+                    <iframe src="https://www.youtube.com/embed/jDBiZeON0Ys?enablejsapi=1" title="Apex Local Labs Suite Walkthrough" loading="lazy" style="position:absolute;top:0;left:0;width:100%;height:100%;border:0;" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
+                </div>
+                <a href="https://www.youtube.com/watch?v=jDBiZeON0Ys" target="_blank" rel="noopener" class="learn-link" style="font-size:0.85rem;color:var(--blue);font-weight:700;">&#9654; Watch 1:45 Suite Demo &rarr;</a>
+            </div>
+        </div>
+        <div style="margin-top:18px;">
+            <div style="font-size:0.8rem;text-transform:uppercase;color:var(--green);font-weight:800;margin-bottom:8px;">Side-by-Side Exported Spreadsheet Output (.CSV)</div>
+            <img src="/assets/media/showbuilder-csv.webp" alt="Exported Clean CSV Comparison" loading="lazy" style="width:100%;border-radius:10px;border:1px solid #374151;">
+        </div>
+    </section>
+    <section id="ai-summary" class="card" style="border-left: 4px solid var(--gold);">
+        <h2 style="font-size:1.25rem;color:var(--gold);margin-bottom:8px;">Direct Summary: Never Lose Money on $1 Whatnot Starts Again</h2>
+        <p style="color:var(--muted);">Most Whatnot sellers lose money on liquidation pallets because they run blindly at $1 starts without calculating unit cost recovery after Whatnot's <code>8% commission + 2.9% + $0.30 payment processing fee</code>. <strong>ShowBuilder Pro ($49 one-time)</strong> distributes your total pallet cost across your items weighted by retail MSRP, calculates the exact break-even and 2x ROI starting bid for every lot, and outputs formatted Whatnot Seller Hub &amp; eBay File Exchange CSV sheets offline on Windows 10 &amp; 11.</p>
+    </section>
+
+    <!-- Free Interactive Whatnot Safe Starting Bid Calculator -->
+    <section class="card">
+        <h2 style="color:var(--blue);font-size:1.35rem;margin-bottom:8px;">📦 Free Whatnot Live Show Safe Starting-Bid Calculator</h2>
+        <div class="grid2">
+            <div>
+                <label for="pCost">Total Pallet / Box Cost Paid ($)</label>
+                <input type="number" id="pCost" value="480" oninput="calcShow()">
+                <label for="numItems">Total Sellable Items in Show</label>
+                <input type="number" id="numItems" value="60" oninput="calcShow()">
+                <label for="targetMult">Target ROI Multiplier (2.0 = Double Your Money)</label>
+                <input type="number" id="targetMult" value="2.0" step="0.1" oninput="calcShow()">
+            </div>
+            <div style="background:#030712;border:1px solid #374151;border-radius:12px;padding:22px;display:flex;flex-direction:column;justify-content:center;">
+                <div style="font-size:0.85rem;color:var(--muted);font-weight:700;">MINIMUM SAFE STARTING BID PER ITEM (AFTER WHATNOT FEES)</div>
+                <div id="safeStartBid" style="font-size:2.2rem;font-weight:900;color:var(--green);margin:6px 0;">$19 / item</div>
+                <div id="breakEvenBid" style="font-size:0.92rem;color:var(--gold);margin-bottom:14px;">Break-Even Floor Bid: $10 / item (Cost per unit: $8.00)</div>
+                <a href="https://apexlocallabs.gumroad.com/l/showbuilder-pro" target="_blank" rel="noopener" class="btn-main" style="text-align:center;padding:12px;">Download ShowBuilder Pro ($49 Once) →</a>
+            </div>
+        </div>
+    </section>
+</main>
+
+<div class="sticky-bar">
+    <div><strong>📦 ShowBuilder Pro v1.0 (Windows 10/11)</strong> — Whatnot &amp; eBay Bulk CSV Generator<button type="button" class="sticky-close-btn" onclick="closeStickyBar(this)" aria-label="Dismiss offer bar" title="Close">&#10005;</button></div>
+    <div style="display:flex;gap:10px;">
+        <a href="https://apexlocallabs.gumroad.com/l/showbuilder-pro" target="_blank" rel="noopener" class="nav-btn">Buy Standalone ($49) →</a>
+        <a href="https://apexlocallabs.gumroad.com/l/apex-pro-bundle" target="_blank" rel="noopener" class="nav-btn" style="background:var(--gold);color:#422006 !important;">Get 6-Tool Toolkit ($179) →</a>
+    </div>
+</div>
+
+<script>
+function calcShow() {
+    const cost = parseFloat(document.getElementById('pCost').value) || 0;
+    const count = Math.max(1, parseFloat(document.getElementById('numItems').value) || 1);
+    const mult = parseFloat(document.getElementById('targetMult').value) || 2.0;
+    const unitCost = cost / count;
+    const breakEven = Math.ceil((unitCost + 0.30) / (1 - 0.109));
+    const targetStart = Math.ceil(((unitCost * mult) + 0.30) / (1 - 0.109));
+    document.getElementById('safeStartBid').innerText = '$' + targetStart + ' / item';
+    document.getElementById('breakEvenBid').innerText = `Break-Even Floor Bid: $${breakEven} / item (Unit Cost: $${unitCost.toFixed(2)})`;
+}
+calcShow();
+</script>
+
+<script>
+function toggleMobileNav(btn) {
+    var nav = btn.parentElement.querySelector('.nav-links');
+    if (!nav) return;
+    var isOpen = nav.classList.toggle('open');
+    btn.innerHTML = isOpen ? '&#10005; Close' : '&#9776; Menu';
+    btn.setAttribute('aria-expanded', isOpen ? 'true' : 'false');
+}
+function closeStickyBar(btn) {
+    var bar = btn.closest('.sticky-bar');
+    if (bar) bar.style.display = 'none';
+    document.body.style.paddingBottom = '0px';
+}
+</script>
+</body>
+</html>
