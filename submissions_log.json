@@ -528,6 +528,17 @@
       "pricing": "free",
       "submitted_at": "2026-11-17T00:41:49.000000+00:00",
       "notes": "100% SUBMITTED vendor profile for Get Apex Local under Standard Free Listing tier. Onboarding link dispatched to shawn@getapexlocal.com."
+    },
+    {
+      "name": "AI Tools Directory",
+      "domain": "aitoolsdirectory.com",
+      "dr": 50,
+      "submission_url": "https://aitoolsdirectory.com/tool-submitted",
+      "product_submitted": "ClipBounty Studio ($49)",
+      "status": "submitted",
+      "pricing": "free",
+      "submitted_at": "2026-11-17T01:01:55.000000+00:00",
+      "notes": "100% SUBMITTED free editorial intake queue for ClipBounty Studio ($49 one-time). Redirected to confirmation portal: https://aitoolsdirectory.com/tool-submitted (Mission accomplished)."
     }
   ]
 }
