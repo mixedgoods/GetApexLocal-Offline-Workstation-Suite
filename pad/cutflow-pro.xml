@@ -1,0 +1,76 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<XML_DIZ_INFO>
+  <MASTER_PAD_VERSION_INFO>
+    <PAD_VERSION>4.0</PAD_VERSION>
+  </MASTER_PAD_VERSION_INFO>
+  <Company_Info>
+    <Company_Name>Get Apex Local</Company_Name>
+    <Address_1>123 Innovation Way</Address_1>
+    <City_Town>Denver</City_Town>
+    <State_Province>CO</State_Province>
+    <Zip_Postal_Code>80202</Zip_Postal_Code>
+    <Country>United States</Country>
+    <Company_WebSite_URL>https://getapexlocal.com</Company_WebSite_URL>
+    <Contact_Info>
+      <Author_First_Name>Shawn</Author_First_Name>
+      <Author_Last_Name>Montgomery</Author_Last_Name>
+      <Author_Email>shawn@getapexlocal.com</Author_Email>
+      <Contact_First_Name>Shawn</Contact_First_Name>
+      <Contact_Last_Name>Montgomery</Contact_Last_Name>
+      <Contact_Email>shawn@getapexlocal.com</Contact_Email>
+    </Contact_Info>
+    <Support_Info>
+      <Support_Email>support@getapexlocal.com</Support_Email>
+      <Support_URL>https://getapexlocal.com</Support_URL>
+    </Support_Info>
+  </Company_Info>
+  <Program_Info>
+    <Program_Name>CutFlow Pro</Program_Name>
+    <Program_Version>1.0.0</Program_Version>
+    <Program_Release_Month>11</Program_Release_Month>
+    <Program_Release_Day>16</Program_Release_Day>
+    <Program_Release_Year>2026</Program_Release_Year>
+    <Program_Cost_Dollars>49.00</Program_Cost_Dollars>
+    <Program_Type>Commercial</Program_Type>
+    <Program_Release_Status>Major Update</Program_Release_Status>
+    <Program_Install_Support>Install and Uninstall</Program_Install_Support>
+    <Program_OS_Support>Win10 x64, Win11 x64, Windows 10, Windows 11</Program_OS_Support>
+    <Program_Language>English</Program_Language>
+    <File_Info>
+      <File_Size_Bytes>74000000</File_Size_Bytes>
+      <File_Size_MB>70.57</File_Size_MB>
+    </File_Info>
+    <Expire_Info>
+      <Has_Expire_Info>N</Has_Expire_Info>
+    </Expire_Info>
+  </Program_Info>
+  <Program_Descriptions>
+    <English>
+      <Keywords>video editor, silence remover, jump cut generator, video trimmer, offline video editor, dead air cutter</Keywords>
+      <Char_Desc_45>Offline video silence and dead air trimmer.</Char_Desc_45>
+      <Char_Desc_80>High-speed offline Windows video silence trimmer with automatic jump cuts.</Char_Desc_80>
+      <Char_Desc_250>CutFlow Pro is a 100% offline desktop application for Windows that automatically detects and deletes silent pauses, dead air, and filler gaps from long video recordings with hardware GPU acceleration.</Char_Desc_250>
+      <Char_Desc_450>CutFlow Pro is a 100% offline desktop application for Windows that automatically detects and deletes silent pauses, dead air, and filler gaps from long video recordings. Runs locally on your GPU with zero cloud latency and no monthly subscriptions. Features waveform visualization, customizable silence thresholds, timeline zoom, lossless cut export, and multi-track audio preservation for podcasters and creators.</Char_Desc_450>
+      <Char_Desc_2000>CutFlow Pro is a 100% offline desktop workstation software engineered specifically for creators, podcasters, educators, and video editors who want to eliminate dead air, silent pauses, and ums/ahs without paying recurring SaaS cloud subscriptions.
+
+Key Features:
+- 100% Offline Processing: All video and audio analysis runs locally on your PC. Zero cloud uploads, zero queue latency, and complete privacy.
+- High-Speed GPU Acceleration: Utilizes NVENC/CUDA hardware decoding and encoding for lightning-fast cut detection and render exports.
+- Smart Silence Trimmer: Automatic decibel and duration threshold adjustments to effortlessly create jump cuts from long recordings.
+- Visual Timeline & Lossless Export: Interactive waveform scrubber, real-time preview player, and lossless cutting mode to preserve original video quality.
+- Lifetime License: Buy once, use forever. No monthly SaaS rent.</Char_Desc_2000>
+    </English>
+  </Program_Descriptions>
+  <Web_Info>
+    <Application_URLs>
+      <Application_Info_URL>https://getapexlocal.com/cutflow-pro</Application_Info_URL>
+      <Application_Order_URL>https://getapexlocal.com/cutflow-pro</Application_Order_URL>
+      <Application_Screenshot_URL>https://getapexlocal.com/assets/images/cutflow-pro-mockup.png</Application_Screenshot_URL>
+      <Application_Icon_URL>https://getapexlocal.com/assets/images/cutflow-pro-icon.png</Application_Icon_URL>
+      <Application_XML_File_URL>https://getapexlocal.com/pad/cutflow-pro.xml</Application_XML_File_URL>
+    </Application_URLs>
+    <Download_URLs>
+      <Primary_Download_URL>https://getapexlocal.com/downloads/CutFlow-Pro-Setup-1.0.0-x64.exe</Primary_Download_URL>
+    </Download_URLs>
+  </Web_Info>
+</XML_DIZ_INFO>
