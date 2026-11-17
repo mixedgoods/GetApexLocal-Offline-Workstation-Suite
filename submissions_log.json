@@ -605,6 +605,50 @@
       "pricing": "free",
       "submitted_at": "2026-11-17T01:33:47.000000+00:00",
       "notes": "100% SUBMITTED via official PAD 4.0 XML URL (https://getapexlocal.com/pad/clipbounty-studio.xml). Confirmed receipt: 'Thank you. Your pad was submitted and will be verified shortly!'."
+    },
+    {
+      "name": "Download3k (PalletProfit Pro)",
+      "domain": "download3k.com",
+      "dr": 65,
+      "submission_url": "https://www.download3k.com/submit.php",
+      "product_submitted": "PalletProfit Pro ($39)",
+      "status": "submitted",
+      "pricing": "free",
+      "submitted_at": "2026-11-17T01:35:18.000000+00:00",
+      "notes": "100% SUBMITTED via official PAD 4.0 XML URL (https://getapexlocal.com/pad/palletprofit-pro.xml). Confirmed receipt: 'Thank you. Your pad was submitted and will be verified shortly!'."
+    },
+    {
+      "name": "Download3k (ShowBuilder Pro)",
+      "domain": "download3k.com",
+      "dr": 65,
+      "submission_url": "https://www.download3k.com/submit.php",
+      "product_submitted": "ShowBuilder Pro ($49)",
+      "status": "submitted",
+      "pricing": "free",
+      "submitted_at": "2026-11-17T01:35:18.000000+00:00",
+      "notes": "100% SUBMITTED via official PAD 4.0 XML URL (https://getapexlocal.com/pad/showbuilder-pro.xml). Confirmed receipt: 'Thank you. Your pad was submitted and will be verified shortly!'."
+    },
+    {
+      "name": "Download3k (AgencyPixel Hunter Pro)",
+      "domain": "download3k.com",
+      "dr": 65,
+      "submission_url": "https://www.download3k.com/submit.php",
+      "product_submitted": "AgencyPixel Hunter Pro ($59)",
+      "status": "submitted",
+      "pricing": "free",
+      "submitted_at": "2026-11-17T01:35:18.000000+00:00",
+      "notes": "100% SUBMITTED via official PAD 4.0 XML URL (https://getapexlocal.com/pad/agencypixel-hunter-pro.xml). Confirmed receipt: 'Thank you. Your pad was submitted and will be verified shortly!'."
+    },
+    {
+      "name": "Download3k (DataScrubber Pro)",
+      "domain": "download3k.com",
+      "dr": 65,
+      "submission_url": "https://www.download3k.com/submit.php",
+      "product_submitted": "DataScrubber Pro ($39)",
+      "status": "submitted",
+      "pricing": "free",
+      "submitted_at": "2026-11-17T01:35:18.000000+00:00",
+      "notes": "100% SUBMITTED via official PAD 4.0 XML URL (https://getapexlocal.com/pad/datascrubber-pro.xml). Confirmed receipt: 'Thank you. Your pad was submitted and will be verified shortly!'."
     }
   ]
 }
