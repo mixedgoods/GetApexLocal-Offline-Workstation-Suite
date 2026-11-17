@@ -1,6 +1,6 @@
 {
   "created_at": "2026-11-16T16:57:00.350301Z",
-  "total_submitted": 45,
+  "total_submitted": 47,
   "submissions": [
     {
       "domain": "github.io",
@@ -449,6 +449,28 @@
       "pricing": "free",
       "submitted_at": "2026-11-17T00:10:09.000000+00:00",
       "notes": "Free badge listing queue submitted and confirmed. Reciprocal Postmake badge embedded on getapexlocal.com/partners.html. Receipt: Thanks! We'll review your submission and get back to you soon."
+    },
+    {
+      "name": "SourceForge (ShowBuilder Pro)",
+      "domain": "sourceforge.net",
+      "dr": 93,
+      "submission_url": "https://sourceforge.net/projects/showbuilder-pro/",
+      "product_submitted": "ShowBuilder Pro ($49)",
+      "status": "live",
+      "pricing": "free",
+      "submitted_at": "2026-11-17T00:24:28.000000+00:00",
+      "notes": "100% LIVE public project page on SourceForge (DR 93). Full metadata, features, tags, and dofollow link to getapexlocal.com/showbuilder-pro."
+    },
+    {
+      "name": "SnapFiles",
+      "domain": "snapfiles.com",
+      "dr": 78,
+      "submission_url": "https://www.snapfiles.com/feedback/send_feedback.php",
+      "product_submitted": "CutFlow Pro ($49)",
+      "status": "submitted",
+      "pricing": "free",
+      "submitted_at": "2026-11-17T00:24:28.000000+00:00",
+      "notes": "Canonical developer submission form submitted with direct installer link and $49 commercial pricing. Receipt: Thank you for contacting us. Your comments have been sent to the appropriate contact."
     }
   ]
 }
