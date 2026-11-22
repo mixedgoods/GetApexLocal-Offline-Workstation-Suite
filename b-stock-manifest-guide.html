@@ -1,0 +1,635 @@
+<!DOCTYPE html>
+
+<html lang="en">
+<head>
+<script defer="" src="/site-config.js"></script>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>How to Analyze B-Stock &amp; Amazon Liquidation Pallet Manifests (2026 Max-Bid Formula)</title>
+<meta content="Learn the exact formula to calculate your maximum safe bid on B-Stock, Liquidation.com, and Amazon return pallets. Includes category MSRP recovery rates and offline CSV manifest scrubber." name="description"/>
+<meta content="how to analyze liquidation manifest, b-stock max bid calculator formula, amazon return pallet recovery rate, liquidation.com csv spreadsheet calculator, whatnot pallet profit formula" name="keywords"/>
+<meta content="GetApexLocal.com" name="author"/>
+<meta content="index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1" name="robots"/>
+<meta content="#0b0f19" name="theme-color"/>
+<link href="https://getapexlocal.com/b-stock-manifest-guide" rel="canonical"/>
+<link href="/llms.txt" rel="alternate" title="AI &amp; LLM Structured Context" type="text/plain"/>
+<!-- OpenGraph -->
+<meta content="How to Calculate Max Safe Bids on B-Stock &amp; Amazon Liquidation Pallets (2026 Guide)" property="og:title"/>
+<meta content="Never overbid on a liquidation pallet again. Use our category recovery cheat sheet and 4-step max-bid formula." property="og:description"/>
+<meta content="article" property="og:type"/>
+<meta content="https://getapexlocal.com/b-stock-manifest-guide" property="og:url"/>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Article",
+      "headline": "How to Analyze B-Stock & Amazon Liquidation Pallet Manifests (2026 Max-Bid Formula)",
+      "author": {
+        "@type": "Organization",
+        "name": "GetApexLocal.com"
+      },
+      "publisher": {
+        "@type": "Organization",
+        "name": "GetApexLocal.com"
+      },
+      "datePublished": "2026-10-31",
+      "dateModified": "2026-10-31"
+    },
+    {
+      "@type": "HowTo",
+      "name": "How to Calculate Your Maximum Safe Auction Bid on a Liquidation Pallet",
+      "step": [
+        {
+          "@type": "HowToStep",
+          "position": 1,
+          "name": "Strip $0 Salvage Rows from the Manifest CSV",
+          "text": "Remove broken, unsellable, or $0 salvage rows from the raw B-Stock or Amazon CSV manifest so they do not inflate unit counts."
+        },
+        {
+          "@type": "HowToStep",
+          "position": 2,
+          "name": "Multiply Verified MSRP by Category Recovery %",
+          "text": "Apply a realistic resale percentage (25% to 42% of MSRP depending on category and condition) to calculate Expected Gross Sales."
+        },
+        {
+          "@type": "HowToStep",
+          "position": 3,
+          "name": "Deduct Marketplace Fees & LTL Freight",
+          "text": "Subtract eBay (13.25%), Whatnot, or Poshmark selling fees and LTL freight shipping costs."
+        },
+        {
+          "@type": "HowToStep",
+          "position": 4,
+          "name": "Divide Net Payout by 2 for 100% ROI",
+          "text": "Divide the net payout before bid by 2 to get your Maximum Safe Auction Bid."
+        }
+      ]
+    },
+    {
+      "@type": "VideoObject",
+      "name": "PalletProfit Pro Live Walkthrough — B-Stock Manifest Scrubber & Max Safe Bid Calculator",
+      "description": "Watch PalletProfit Pro clean a 3,500-row B-Stock manifest, remove salvage rows, deduct marketplace fees, and calculate the maximum safe auction bid in 2 seconds.",
+      "thumbnailUrl": [
+        "https://img.youtube.com/vi/Swpi55O3pfM/maxresdefault.jpg"
+      ],
+      "uploadDate": "2026-11-08T08:00:00-06:00",
+      "contentUrl": "https://www.youtube.com/watch?v=Swpi55O3pfM",
+      "embedUrl": "https://www.youtube.com/embed/Swpi55O3pfM"
+    }
+  ]
+}
+</script>
+<style>
+        :root {
+            --bg: #07050d;
+            --card: #120e1e;
+            --border: #271e3d;
+            --text: #f4f4f8;
+            --muted: #9590a8;
+            --blue: #00f0ff;
+            --green: #00ff88;
+            --gold: #ffb800;
+            --pink: #ff2a8d;
+            --purple: #9d4edd;
+            --red: #ff2a8d;
+            --glow-cyan: 0 0 16px rgba(0, 240, 255, 0.45);
+            --glow-pink: 0 0 16px rgba(255, 42, 141, 0.45);
+            --glow-green: 0 0 16px rgba(0, 255, 136, 0.45);
+        }
+        * { box-sizing: border-box; margin: 0; padding: 0; font-family: 'Segoe UI', system-ui, -apple-system, sans-serif; }
+        body {
+            background-color: var(--bg);
+            color: var(--text);
+            line-height: 1.6;
+            padding-bottom: 76px;
+            background-image: 
+                radial-gradient(circle at 12% 8%, rgba(255, 42, 141, 0.08) 0%, transparent 45%),
+                radial-gradient(circle at 88% 85%, rgba(0, 240, 255, 0.08) 0%, transparent 45%),
+                linear-gradient(rgba(255, 255, 255, 0.018) 1px, transparent 1px),
+                linear-gradient(90deg, rgba(255, 255, 255, 0.018) 1px, transparent 1px);
+            background-size: 100% 100%, 100% 100%, 40px 40px, 40px 40px;
+            background-attachment: fixed;
+        }
+        .container { max-width: 1020px; margin: 0 auto; padding: 0 20px; }
+        header { border-bottom: 1px solid var(--border); padding: 16px 0; background: rgba(17,24,39,0.92); position: sticky; top: 0; z-index: 50; backdrop-filter: blur(8px); }
+        .nav { display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 14px; }
+        .logo { font-size: 1.2rem; font-weight: 800; color: var(--blue); text-decoration: none; }
+        .nav-links { display: flex; align-items: center; gap: 16px; flex-wrap: wrap; }
+        .nav-link { color: var(--muted); text-decoration: none; font-size: 0.9rem; font-weight: 600; }
+        .nav-link:hover { color: var(--text); }
+        .nav-btn { background: var(--green); color: #052e16 !important; padding: 9px 16px; border-radius: 6px; font-weight: 800; text-decoration: none; font-size: 0.9rem; }
+        .hero { padding: 55px 0 35px; }
+        .badge { display: inline-block; background: #1e293b; color: var(--blue); border: 1px solid #334155; padding: 6px 14px; border-radius: 99px; font-size: 0.84rem; font-weight: 600; margin-bottom: 14px; }
+        h1 { font-size: 2.4rem; line-height: 1.18; margin-bottom: 16px; font-weight: 800; }
+        h2 { font-size: 1.65rem; margin: 36px 0 14px; color: var(--blue); }
+        p { color: #d1d5db; margin-bottom: 16px; font-size: 1.02rem; }
+        .cta-box { background: linear-gradient(135deg, #064e3b 0%, #111827 100%); border: 2px solid var(--green); border-radius: 12px; padding: 26px; margin: 28px 0; display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 18px; }
+        .btn-gold { display: inline-block; background: var(--gold); color: #0f172a !important; padding: 13px 26px; border-radius: 8px; font-weight: 800; text-decoration: none; font-size: 1rem; }
+        .btn-blue { display: inline-block; background: var(--blue); color: #082f49 !important; padding: 12px 22px; border-radius: 8px; font-weight: 800; text-decoration: none; font-size: 0.95rem; }
+        table { width: 100%; border-collapse: collapse; margin: 22px 0; background: var(--card); border-radius: 10px; overflow: hidden; }
+        th, td { padding: 14px 16px; text-align: left; border-bottom: 1px solid var(--border); font-size: 0.94rem; }
+        th { background: #1e293b; color: var(--blue); font-weight: 800; }
+        .formula-box { background: #030712; border-left: 4px solid var(--gold); padding: 20px; border-radius: 8px; font-family: monospace; font-size: 1rem; color: #fef08a; margin: 20px 0; }
+        .sticky-bar { position: fixed; bottom: 0; left: 0; right: 0; background: rgba(6, 78, 59, 0.96); border-top: 2px solid var(--green); padding: 11px 20px; z-index: 60; }
+        .sticky-inner { max-width: 1020px; margin: 0 auto; display: flex; justify-content: space-between; align-items: center; gap: 12px; flex-wrap: wrap; }
+        footer { border-top: 1px solid var(--border); padding: 35px 0; text-align: center; color: var(--muted); font-size: 0.9rem; margin-top: 50px; }
+        footer a { color: var(--muted); }        /* === Mobile-Friendly Compact Header & Slim Sticky Bar Upgrade === */
+        .mobile-menu-btn {
+            display: none;
+            background: #1e293b;
+            color: var(--text);
+            border: 1px solid #334155;
+            padding: 7px 12px;
+            border-radius: 6px;
+            font-size: 0.85rem;
+            font-weight: 700;
+            cursor: pointer;
+            align-items: center;
+            gap: 6px;
+        }
+        .sticky-close-btn {
+            background: transparent;
+            color: #a7f3d0;
+            border: 1px solid rgba(167,243,208,0.35);
+            border-radius: 6px;
+            padding: 4px 8px;
+            font-size: 0.8rem;
+            font-weight: 800;
+            cursor: pointer;
+            line-height: 1;
+            flex-shrink: 0;
+        }
+        @media (max-width: 860px) {
+            body { padding-bottom: 52px !important; }
+            .container { padding: 0 14px !important; }
+            header { padding: 9px 0 !important; }
+            .nav { flex-wrap: nowrap !important; gap: 8px !important; position: relative; }
+            .logo { font-size: 1.05rem !important; white-space: nowrap; }
+            .mobile-menu-btn { display: inline-flex !important; }
+            .nav-links {
+                display: none !important;
+                position: absolute;
+                top: calc(100% + 9px);
+                left: -14px;
+                right: -14px;
+                background: rgba(15, 23, 42, 0.98);
+                border-bottom: 2px solid var(--blue);
+                padding: 14px 18px;
+                flex-direction: column !important;
+                align-items: stretch !important;
+                gap: 10px !important;
+                box-shadow: 0 14px 30px rgba(0,0,0,0.65);
+                max-height: 75vh;
+                overflow-y: auto;
+                z-index: 100;
+            }
+            .nav-links.open { display: flex !important; }
+            .nav-link { padding: 6px 4px; font-size: 0.95rem !important; border-bottom: 1px solid rgba(51,65,85,0.45); }
+            .nav-btn { text-align: center; padding: 10px 14px !important; margin-top: 4px; }
+
+            /* Ultra-slim single-row bottom bar on mobile */
+            .sticky-bar {
+                padding: 6px 10px !important;
+                flex-wrap: nowrap !important;
+                gap: 8px !important;
+            }
+            .sticky-inner {
+                flex-wrap: nowrap !important;
+                gap: 8px !important;
+                width: 100%;
+            }
+            .sticky-text, .sticky-bar > div:first-child {
+                font-size: 0.76rem !important;
+                line-height: 1.2 !important;
+                white-space: nowrap !important;
+                overflow: hidden !important;
+                text-overflow: ellipsis !important;
+                flex: 1 1 auto !important;
+                min-width: 0 !important;
+            }
+            .sticky-btn, .sticky-bar a {
+                padding: 6px 11px !important;
+                font-size: 0.76rem !important;
+                white-space: nowrap !important;
+                flex-shrink: 0 !important;
+            }
+
+            /* Spacious mobile reading layout */
+            .hero { padding: 26px 0 20px !important; }
+            h1 { font-size: 1.72rem !important; line-height: 1.22 !important; margin-bottom: 12px !important; }
+            .hero p, .sub { font-size: 0.98rem !important; margin-bottom: 18px !important; }
+            .card, .bundle-box, .demo-section, .scrubber-section, .calc-section, .ai-summary-section {
+                padding: 18px !important;
+            }
+            .cta-primary, .cta-secondary, .btn-main, .btn-sec {
+                padding: 12px 18px !important;
+                font-size: 0.95rem !important;
+                width: 100%;
+                text-align: center;
+                margin: 4px 0 !important;
+            }
+            .grid, .grid-3, .scrubber-grid, .calc-grid {
+                grid-template-columns: 1fr !important;
+                gap: 16px !important;
+            }
+        }
+    
+        /* GTA 6 VICE CITY TACTICAL HUD ENHANCEMENTS */
+        header { border-bottom: 1px solid rgba(0, 240, 255, 0.2) !important; padding: 16px 0; background: rgba(9, 7, 16, 0.94) !important; position: sticky; top: 0; z-index: 50; backdrop-filter: blur(14px) !important; }
+        .logo { font-size: 1.25rem; font-weight: 800; color: var(--blue) !important; text-shadow: 0 0 12px rgba(0, 240, 255, 0.4); letter-spacing: 0.5px; text-decoration: none; }
+        .badge { display: inline-block; background: rgba(0, 240, 255, 0.1) !important; color: var(--blue) !important; border: 1px solid rgba(0, 240, 255, 0.3) !important; padding: 6px 14px; border-radius: 6px !important; font-size: 0.85rem; font-weight: 700; margin-bottom: 18px; font-family: 'Consolas', monospace; text-transform: uppercase; }
+        .card { background: var(--card) !important; border: 1px solid var(--border) !important; border-radius: 12px; transition: transform 0.2s, border-color 0.2s, box-shadow 0.2s !important; position: relative; }
+        .card:hover { border-color: var(--blue) !important; box-shadow: 0 0 20px rgba(0, 240, 255, 0.22) !important; transform: translateY(-3px) !important; }
+        .cta-primary { display: inline-block; background: linear-gradient(135deg, #00f0ff 0%, #0284c7 100%) !important; color: #07050d !important; padding: 15px 32px; border-radius: 8px; font-weight: 800; font-size: 1.08rem; text-decoration: none; margin: 6px; transition: transform 0.15s, box-shadow 0.15s !important; cursor: pointer; border: none; box-shadow: var(--glow-cyan) !important; }
+        .cta-primary:hover { transform: translateY(-2px) !important; box-shadow: 0 0 25px rgba(0, 240, 255, 0.7) !important; }
+        .cta-secondary { display: inline-block; background: rgba(18, 14, 30, 0.85) !important; color: var(--text) !important; border: 1px solid var(--border) !important; padding: 15px 26px; border-radius: 8px; font-weight: 700; font-size: 1.02rem; text-decoration: none; margin: 6px; cursor: pointer; transition: all 0.15s !important; }
+        .cta-secondary:hover { border-color: var(--pink) !important; box-shadow: var(--glow-pink) !important; }
+        .buy-btn { background: linear-gradient(135deg, var(--blue) 0%, #0284c7 100%) !important; color: #07050d !important; padding: 12px 20px; border-radius: 6px; font-weight: 800; text-decoration: none; font-size: 0.95rem; text-align: center; cursor: pointer; display: inline-block; transition: all 0.15s !important; box-shadow: 0 0 12px rgba(0, 240, 255, 0.25) !important; }
+        .buy-btn:hover { box-shadow: 0 0 20px rgba(0, 240, 255, 0.6) !important; transform: translateY(-1px) !important; }
+        .bundle-box { background: linear-gradient(135deg, rgba(18,14,30,0.96) 0%, rgba(9,7,16,0.98) 100%) !important; border: 2px solid var(--green) !important; box-shadow: 0 0 25px rgba(0,255,136,0.22) !important; }
+
+    
+        /* TACTICAL HUD TABS / PILLS FOR NAV LINKS - HIGH CONTRAST FIX */
+        .nav-links { display: flex; align-items: center; gap: 0.6rem; flex-wrap: wrap; }
+        .nav-link, .nav-links a {
+            background: rgba(255, 255, 255, 0.06);
+            border: 1px solid var(--border-card);
+            color: #cbd5e1 !important;
+            padding: 0.5rem 0.95rem;
+            border-radius: 6px;
+            font-weight: 700;
+            font-size: 0.82rem;
+            text-transform: uppercase;
+            letter-spacing: 0.8px;
+            text-decoration: none;
+            transition: all 0.2s;
+        }
+        .nav-link:hover, .nav-links a:hover, .nav-link.active {
+            background: rgba(0, 240, 255, 0.18) !important;
+            border-color: var(--neon-cyan) !important;
+            color: #ffffff !important;
+            box-shadow: 0 0 14px rgba(0, 240, 255, 0.4) !important;
+            transform: translateY(-1px);
+        }
+
+        /* DEDICATED HIGH-CONTRAST AFFILIATE TAB */
+        .nav-links a[href*="partners"], a.nav-affiliate {
+            background: rgba(0, 255, 136, 0.12) !important;
+            border: 1px solid #00ff88 !important;
+            color: #00ff88 !important;
+            font-weight: 900 !important;
+            text-shadow: 0 0 8px rgba(0, 255, 136, 0.35) !important;
+        }
+        .nav-links a[href*="partners"]:hover, a.nav-affiliate:hover {
+            background: rgba(0, 255, 136, 0.28) !important;
+            border-color: #00ff88 !important;
+            color: #ffffff !important;
+            box-shadow: 0 0 16px rgba(0, 255, 136, 0.6) !important;
+        }
+
+        /* PRIMARY ACTION BUTTON IN HEADER (CRISP WHITE TEXT, NO GRAY WASH-OUT) */
+        .nav-links a.nav-btn, .nav-btn {
+            background: linear-gradient(90deg, #ff2a8d, #ff5e00) !important;
+            color: #ffffff !important;
+            text-shadow: 0 1px 2px rgba(0, 0, 0, 0.8) !important;
+            box-shadow: 0 0 18px rgba(255, 42, 141, 0.6) !important;
+            padding: 0.6rem 1.3rem !important;
+            border-radius: 6px !important;
+            font-weight: 900 !important;
+            font-size: 0.84rem !important;
+            text-transform: uppercase !important;
+            letter-spacing: 1px !important;
+            text-decoration: none;
+            border: 1px solid rgba(255, 255, 255, 0.3) !important;
+            transition: all 0.25s ease;
+            display: inline-flex;
+            align-items: center;
+        }
+        .nav-links a.nav-btn:hover, .nav-btn:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 0 25px rgba(255, 42, 141, 0.85) !important;
+            border-color: #ffffff !important;
+        }
+
+    
+        /* MOBILE NAV BUTTON & RESPONSIVE RULES */
+        .mobile-menu-btn {
+            display: none !important;
+            background: rgba(255, 255, 255, 0.08);
+            border: 1px solid var(--border-card);
+            color: #fff;
+            padding: 8px 14px;
+            border-radius: 6px;
+            font-size: 0.88rem;
+            font-weight: 800;
+            cursor: pointer;
+            text-transform: uppercase;
+            letter-spacing: 0.5px;
+        }
+
+        @media (max-width: 900px) {
+            .mobile-menu-btn {
+                display: inline-flex !important;
+                align-items: center;
+                gap: 6px;
+                margin-left: auto;
+            }
+            .nav-links {
+                display: none !important;
+                width: 100% !important;
+                flex-direction: column !important;
+                align-items: stretch !important;
+                gap: 8px !important;
+                padding-top: 14px !important;
+                border-top: 1px solid var(--border-card) !important;
+                margin-top: 10px !important;
+            }
+            .nav-links.open {
+                display: flex !important;
+            }
+            .nav-link, .nav-links a {
+                text-align: center !important;
+                padding: 10px 14px !important;
+            }
+        }
+
+    
+        /* ==========================================================================
+           INTERACTIVE BEFORE VS AFTER & PRODUCT UI SHOWCASE STYLES
+           ========================================================================== */
+        
+        /* DEMO SECTION */
+        .demo-section {
+            background: var(--bg-card);
+            border: 1px solid var(--border-card);
+            border-radius: 14px;
+            padding: 2.2rem;
+            margin: 2.5rem 0 3.5rem;
+            position: relative;
+        }
+        .demo-tabs {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 0.75rem;
+            margin: 1.5rem 0 1.75rem;
+        }
+        .demo-tab {
+            background: rgba(255, 255, 255, 0.05) !important;
+            border: 1px solid var(--border-card) !important;
+            color: #cbd5e1 !important;
+            padding: 0.7rem 1.4rem !important;
+            border-radius: 6px !important;
+            font-weight: 800 !important;
+            font-size: 0.88rem !important;
+            text-transform: uppercase !important;
+            letter-spacing: 0.8px !important;
+            cursor: pointer;
+            transition: all 0.2s ease;
+        }
+        .demo-tab:hover {
+            background: rgba(0, 240, 255, 0.12) !important;
+            border-color: var(--neon-cyan) !important;
+            color: #fff !important;
+        }
+        .demo-tab.active {
+            background: rgba(0, 240, 255, 0.2) !important;
+            border-color: var(--neon-cyan) !important;
+            color: #ffffff !important;
+            box-shadow: 0 0 16px rgba(0, 240, 255, 0.4) !important;
+        }
+
+        /* PANELS - ONLY ACTIVE PANEL IS VISIBLE */
+        .demo-panel {
+            display: none !important;
+        }
+        .demo-panel.active {
+            display: grid !important;
+            grid-template-columns: repeat(auto-fit, minmax(320px, 1fr)) !important;
+            gap: 1.75rem !important;
+            align-items: stretch !important;
+            animation: fadeInPanel 0.25s ease-in-out;
+        }
+        @keyframes fadeInPanel {
+            from { opacity: 0; transform: translateY(6px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+
+        /* BEFORE / AFTER CARDS */
+        .demo-box {
+            background: #080611 !important;
+            border: 1px solid var(--border-card) !important;
+            border-radius: 10px !important;
+            padding: 1.5rem !important;
+            font-family: var(--font-mono) !important;
+            font-size: 0.88rem !important;
+            line-height: 1.6 !important;
+        }
+        .demo-box.before {
+            border-left: 4px solid var(--neon-pink) !important;
+            box-shadow: inset 0 0 15px rgba(255, 42, 141, 0.05);
+        }
+        .demo-box.after {
+            border-left: 4px solid var(--neon-green) !important;
+            background: rgba(0, 255, 136, 0.03) !important;
+            box-shadow: inset 0 0 15px rgba(0, 255, 136, 0.05);
+        }
+        .demo-label {
+            font-family: var(--font-heading) !important;
+            font-size: 0.84rem !important;
+            text-transform: uppercase !important;
+            letter-spacing: 1px !important;
+            font-weight: 800 !important;
+            margin-bottom: 0.75rem !important;
+            display: block !important;
+        }
+
+        /* WAVEFORM BARS */
+        .wave-bar {
+            display: flex !important;
+            align-items: center !important;
+            gap: 4px !important;
+            height: 58px !important;
+            margin: 1rem 0 !important;
+            padding: 8px 12px !important;
+            background: #040308 !important;
+            border: 1px solid var(--border-card) !important;
+            border-radius: 6px !important;
+        }
+        .w-seg {
+            flex: 1 !important;
+            border-radius: 2px !important;
+        }
+        .w-speech {
+            background: var(--neon-cyan) !important;
+            box-shadow: 0 0 8px rgba(0, 240, 255, 0.5) !important;
+            min-height: 20px !important;
+        }
+        .w-silence {
+            height: 4px !important;
+            background: rgba(255, 42, 141, 0.35) !important;
+            border-top: 2px dashed var(--neon-pink) !important;
+        }
+
+        /* BIG DESKTOP UI PRODUCT HERO SHOWCASE */
+        .product-ui-hero-frame {
+            max-width: 1140px;
+            margin: 2rem auto 3rem;
+            border-radius: 12px;
+            overflow: hidden;
+            border: 2px solid var(--neon-cyan);
+            box-shadow: 0 0 35px rgba(0, 240, 255, 0.25), 0 20px 50px rgba(0, 0, 0, 0.8);
+            background: #080611;
+        }
+        .ui-window-bar {
+            background: #120e1e;
+            border-bottom: 1px solid var(--border-card);
+            padding: 10px 18px;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            flex-wrap: wrap;
+            gap: 8px;
+        }
+        .ui-dots { display: flex; gap: 7px; align-items: center; }
+        .ui-dots .dot { width: 11px; height: 11px; border-radius: 50%; display: inline-block; }
+        .ui-dots .dot.red { background: #ff5f56; }
+        .ui-dots .dot.yellow { background: #ffbd2e; }
+        .ui-dots .dot.green { background: #27c93f; }
+        .ui-window-title { font-family: var(--font-mono); font-size: 0.82rem; color: #cbd5e1; font-weight: 700; letter-spacing: 0.5px; }
+        .ui-status-pill { font-family: var(--font-mono); font-size: 0.72rem; color: var(--neon-green); font-weight: 800; background: rgba(0,255,136,0.12); padding: 3px 9px; border-radius: 4px; border: 1px solid rgba(0,255,136,0.3); }
+        .product-ui-img { width: 100%; height: auto; display: block; }
+
+    </style>
+<meta content="https://getapexlocal.com/assets/media/palletprofit-ui.webp?v=20261115" property="og:image"/>
+<meta content="summary_large_image" name="twitter:card"/>
+<meta content="How to Calculate Max Safe Bids on B-Stock &amp; Amazon Liquidation Pallets (2026 Guide)" name="twitter:title"/>
+<meta content="Never overbid on a liquidation pallet again. Use our category recovery cheat sheet and 4-step max-bid formula." name="twitter:description"/>
+<meta content="https://getapexlocal.com/assets/media/palletprofit-ui.webp?v=20261115" name="twitter:image"/>
+</head>
+<body>
+<header>
+<div class="container nav">
+<a class="logo" href="/">⚡ GETAPEXLOCAL.COM</a>
+<button aria-expanded="false" aria-label="Toggle Menu" class="mobile-menu-btn" onclick="toggleMobileNav(this)" type="button">☰ Menu</button>
+<nav class="nav-links">
+<a class="nav-link" href="/">All Tools</a>
+<a class="nav-link" href="/palletprofit-pro">PalletProfit Pro ($39)</a>
+<a class="nav-link" href="/compare-silence-removers">Silence Cutters Guide</a>
+<a class="nav-link" href="/clean-large-csv-guide">CSV Cleaning Guide</a>
+<a class="nav-link" href="/partners" style="color:var(--gold);">💸 Earn 50% Affiliate</a>
+<a class="nav-btn" data-platform="gumroad" data-product="palletprofit" href="https://apexlocallabs.gumroad.com/l/palletprofit-pro" rel="noopener" target="_blank">Buy PalletProfit Pro ($39) →</a>
+</nav>
+</div>
+</header>
+<main class="container">
+<article class="hero">
+<span class="badge">WHOLESALE LIQUIDATION RESELLER GUIDE</span>
+<h1>How to Analyze B-Stock &amp; Amazon Liquidation Pallet Manifests (2026 Max-Bid Formula)</h1>
+<p><strong>Direct Answer:</strong> Never bid on a wholesale liquidation pallet using the raw "Retail MSRP" listed on the auction page. To guarantee a 100% ROI (doubling your investment), strip out $0 salvage rows, multiply sellable MSRP by a realistic category recovery rate (25%–42%), deduct marketplace selling fees (eBay 13.25% / Whatnot) and LTL freight, and divide the remaining net payout by 2.</p>
+<div class="formula-box">
+            Max Safe Bid (100% ROI) = [ (Verified MSRP × Category Recovery %) × (1 - Platform Fee %) - LTL Freight ] ÷ 2
+        </div>
+<!-- Live Video Demonstration -->
+<div style="background:var(--card);border:1px solid var(--border);border-radius:12px;padding:22px;margin:28px 0;">
+<div style="font-size:0.8rem;text-transform:uppercase;color:var(--gold);font-weight:800;margin-bottom:8px;">📺 Watch Live Desktop Software Walkthrough</div>
+<div style="position:relative;width:100%;aspect-ratio:16/9;border-radius:8px;overflow:hidden;border:1px solid var(--border);background:#000;">
+<iframe allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen="" loading="lazy" src="https://www.youtube.com/embed/Swpi55O3pfM?enablejsapi=1" style="position:absolute;top:0;left:0;width:100%;height:100%;border:0;" title="PalletProfit Pro Video Demonstration"></iframe>
+</div>
+<p style="color:var(--muted);font-size:0.9rem;margin-top:10px;margin-bottom:0;">Watch PalletProfit Pro clean a 3,500-row B-Stock manifest, remove salvage rows, and calculate the maximum safe auction bid in real time on Windows.</p>
+</div>
+<!-- Buy Now Box #1 -->
+<div class="cta-box">
+<div style="flex:1;min-width:260px;">
+<h2 style="color:#fff;font-size:1.3rem;margin-bottom:4px;">Automate This Formula on 10,000-Row CSV Manifests in 2 Seconds</h2>
+<p style="color:#d1fae5;margin:0;font-size:0.95rem;"><strong>PalletProfit Pro ($39 one-time)</strong> automatically cleans raw B-Stock &amp; Amazon CSV manifests offline on Windows, removes salvage rows, and outputs your exact Max Safe Bid.</p>
+</div>
+<div>
+<a class="btn-gold" data-platform="gumroad" data-product="palletprofit" href="https://apexlocallabs.gumroad.com/l/palletprofit-pro" rel="noopener" target="_blank">Buy PalletProfit Pro ($39) →</a>
+</div>
+</div>
+<h2>2026 Liquidation Pallet Resale Recovery Rate Cheat Sheet</h2>
+<p>Use these realistic percentages of original retail MSRP when calculating expected gross sales on customer return pallets:</p>
+<table>
+<thead>
+<tr>
+<th>Pallet Category</th>
+<th>Condition Tier</th>
+<th>Realistic Resale % of MSRP</th>
+<th>Recommended Marketplace</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Brand-Name Power Tools (DeWalt/Milwaukee)</strong></td>
+<td>Shelf Pull / Open Box</td>
+<td style="color:var(--green);font-weight:700;">42% – 50% of MSRP</td>
+<td>eBay / Facebook Marketplace</td>
+</tr>
+<tr>
+<td><strong>Consumer Electronics &amp; Audio</strong></td>
+<td>Untested Customer Returns</td>
+<td style="color:var(--green);font-weight:700;">32% – 38% of MSRP</td>
+<td>eBay (13.25% fee) / Whatnot</td>
+</tr>
+<tr>
+<td><strong>Small Kitchen Appliances (Ninja/Keurig)</strong></td>
+<td>Customer Returns</td>
+<td>30% – 35% of MSRP</td>
+<td>Whatnot / Local Bin Store</td>
+</tr>
+<tr>
+<td><strong>Apparel, Shoes &amp; Department Store</strong></td>
+<td>Overstock / Returns</td>
+<td>20% – 28% of MSRP</td>
+<td>Poshmark (20% fee) / Whatnot</td>
+</tr>
+<tr>
+<td><strong>Unmanifested / Marked "Salvage" Rows</strong></td>
+<td>Damaged / Missing Parts</td>
+<td style="color:#f87171;font-weight:700;">0% – 5% (Strip From Bid!)</td>
+<td>Parts Only / Scrap</td>
+</tr>
+</tbody>
+</table>
+<!-- Buy Now Box #2 -->
+<div class="cta-box" style="border-color:var(--gold);">
+<div style="flex:1;min-width:260px;">
+<h3 style="color:var(--gold);font-size:1.3rem;margin-bottom:4px;">Get All 6 Offline Windows Utilities in the $179 Toolkit (Save $105)</h3>
+<p style="color:#d1fae5;margin:0;font-size:0.95rem;">Save $105 today with the <strong>GetApexLocal.com 6-Tool Toolkit</strong> (100% offline Windows lifetime licenses).</p>
+</div>
+<div>
+<a class="btn-gold" data-platform="gumroad" data-product="bundle" href="https://apexlocallabs.gumroad.com/l/apex-pro-bundle" rel="noopener" target="_blank">Get All 6 Tools ($179 Toolkit) →</a>
+</div>
+</div>
+</article>
+</main>
+<div class="sticky-bar">
+<div class="sticky-inner">
+<div style="font-size:0.92rem;font-weight:700;color:#ecfdf5;">📦 <strong>PalletProfit Pro ($39 Once):</strong> Scrub raw B-Stock CSV manifests &amp; find your Max Safe Bid in 2s</div>
+<div>
+<a class="btn-gold" data-platform="gumroad" data-product="palletprofit" href="https://apexlocallabs.gumroad.com/l/palletprofit-pro" rel="noopener" style="padding:8px 16px;font-size:0.88rem;margin-right:6px;" target="_blank">Buy PalletProfit Pro ($39) →</a>
+<a class="btn-blue" data-platform="gumroad" data-product="bundle" href="https://apexlocallabs.gumroad.com/l/apex-pro-bundle" rel="noopener" style="padding:8px 16px;font-size:0.88rem;" target="_blank">Get $179 Toolkit →</a><button aria-label="Dismiss offer bar" class="sticky-close-btn" onclick="closeStickyBar(this)" title="Close" type="button">✕</button></div>
+</div>
+</div>
+<footer>
+<div class="container">
+<p>© 2026 GetApexLocal.com. | <a href="/">Home</a> • <a href="/palletprofit-pro">PalletProfit Pro</a> • <a href="/compare-silence-removers">Silence Cutters Guide</a> • <a href="/clean-large-csv-guide">CSV Cleaning Guide</a> • <a href="/partners">50% Affiliate Program</a></p>
+<p style="margin-top:10px;font-size:0.82rem;color:#9590a8;">Company &amp; Legal: <a href="/about" style="color:#00f0ff;text-decoration:none;font-weight:700;">About GetApexLocal.com</a> • <a href="/contact" style="color:#00f0ff;text-decoration:none;font-weight:700;">Contact Support</a> • <a href="/privacy-policy" style="color:#00f0ff;text-decoration:none;font-weight:700;">Privacy Policy</a> • <a href="/terms" style="color:#00f0ff;text-decoration:none;font-weight:700;">Terms &amp; Refund Policy</a> • <a href="/llms.txt" style="color:#00f0ff;text-decoration:none;font-weight:700;">AI / LLM Index</a></p></div>
+</footer>
+<script>
+function toggleMobileNav(btn) {
+    var nav = btn.parentElement.querySelector('.nav-links');
+    if (!nav) return;
+    var isOpen = nav.classList.toggle('open');
+    btn.innerHTML = isOpen ? '&#10005; Close' : '&#9776; Menu';
+    btn.setAttribute('aria-expanded', isOpen ? 'true' : 'false');
+}
+function closeStickyBar(btn) {
+    var bar = btn.closest('.sticky-bar');
+    if (bar) bar.style.display = 'none';
+    document.body.style.paddingBottom = '0px';
+}
+</script>
+</body>
+</html>

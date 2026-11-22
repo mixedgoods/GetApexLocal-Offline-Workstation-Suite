@@ -407,6 +407,32 @@
         html { scroll-behavior: smooth; }
         body { background: var(--bg); color: var(--text); line-height: 1.6; padding-bottom: 76px; }
         .container { max-width: 1120px; margin: 0 auto; padding: 0 20px; }
+        
+        /* Header Desktop Single-Row Layout Enhancement */
+        header .container.nav {
+            max-width: 1360px;
+            padding: 0 24px;
+        }
+        .nav {
+            flex-wrap: nowrap;
+            gap: 16px;
+        }
+        .nav-links {
+            gap: 12px;
+            flex-wrap: nowrap;
+        }
+        .nav-link {
+            font-size: 0.88rem;
+            white-space: nowrap;
+            padding: 4px 6px;
+        }
+        .nav-btn {
+            white-space: nowrap;
+            padding: 8px 16px;
+            font-size: 0.88rem;
+            flex-shrink: 0;
+        }
+    
         header { border-bottom: 1px solid var(--border); padding: 16px 0; background: rgba(17,24,39,0.92); position: sticky; top: 0; z-index: 50; backdrop-filter: blur(8px); }
         .nav { display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 14px; }
         .logo { font-size: 1.25rem; font-weight: 800; color: var(--blue); letter-spacing: 0.5px; text-decoration: none; }
@@ -542,7 +568,7 @@
             line-height: 1;
             flex-shrink: 0;
         }
-        @media (max-width: 860px) {
+        @media (max-width: 1040px) {
             body { padding-bottom: 52px !important; }
             .container { padding: 0 14px !important; }
             header { padding: 9px 0 !important; }
@@ -852,12 +878,14 @@
     align-items: center;
     justify-content: center;
     background: #020617;
-    overflow: auto;
-    padding: 10px;
+    overflow: hidden;
+    padding: 16px;
 }
 .ui-lightbox-body img {
-    max-width: 92vw;
-    max-height: 72vh;
+    max-width: 100%;
+    max-height: calc(86vh - 120px);
+    width: auto;
+    height: auto;
     object-fit: contain;
     border-radius: 6px;
     display: block;
@@ -1587,6 +1615,7 @@ sarah@growth.io,(800) 555-0199,Growth LLC
     <section id="ai-direct-summary" class="ai-summary-section" aria-labelledby="specs-heading">
         <h2 id="specs-heading">At-a-Glance Software Specifications &amp; Cloud SaaS Comparison</h2>
         <p><strong>Summary:</strong> Apex Local Labs develops standalone Windows 10 and Windows 11 desktop utilities that replace recurring cloud subscriptions with a single one-time payment. All file processing occurs locally on your computer with zero upload delays or row limits.</p>
+        <div style="overflow-x:auto;-webkit-overflow-scrolling:touch;width:100%;margin-top:16px;">
         <table class="compare-table">
             <thead>
                 <tr>
@@ -1649,6 +1678,7 @@ sarah@growth.io,(800) 555-0199,Growth LLC
                 </tr>
             </tbody>
         </table>
+        </div>
     </section>
 
         <!-- Dedicated Free Interactive Browser Tools SEO Hub (Separated Architecture) -->
@@ -1673,12 +1703,43 @@ sarah@growth.io,(800) 555-0199,Growth LLC
                 </div>
                 <a href="/free-tools.html#free-calculator" class="buy-btn">Launch Pallet Bid Calculator &rarr;</a>
             </div>
-            <div class="card" style="padding:22px;">
+                        <div class="card" style="padding:22px;">
                 <div>
                     <div class="card-tag">Platform Fee Comparison</div>
                     <h3><a href="/ebay-whatnot-fee-calculator.html">2026 eBay vs. Whatnot Fee Calculator</a></h3>
-                    <p>Compare exact net payouts across eBay (13.25%), Whatnot Live Shows (8% + 2.9% + <!-- Free Interactive SEO Lead Magnet Calculator -->
-    <section id="free-calculator" class="calc-section">
+                    <p>Compare exact net payouts across eBay (13.25%), Whatnot Live Shows (8% + 2.9% + $0.30), and Poshmark (20%).</p>
+                </div>
+                <a href="/ebay-whatnot-fee-calculator.html" class="buy-btn">Open Fee Calculator &rarr;</a>
+            </div>
+            <div class="card" style="padding:22px;">
+                <div>
+                    <div class="card-tag">Creator Editing Math</div>
+                    <h3><a href="/free-video-silence-estimator.html">Video Silence Estimator &amp; FFmpeg Builder</a></h3>
+                    <p>Estimate editing hours saved per month and generate ready-to-run FFmpeg silence-cutting commands.</p>
+                </div>
+                <a href="/free-video-silence-estimator.html" class="buy-btn">Open Silence Estimator &rarr;</a>
+            </div>
+            <div class="card" style="padding:22px;">
+                <div>
+                    <div class="card-tag">CRM Data Hygiene</div>
+                    <h3><a href="/free-phone-email-formatter.html">Free US Phone &amp; Email List Formatter</a></h3>
+                    <p>Convert messy phone numbers into (XXX) XXX-XXXX and deduplicate email lists client-side in your browser.</p>
+                </div>
+                <a href="/free-phone-email-formatter.html" class="buy-btn">Open Phone Formatter &rarr;</a>
+            </div>
+            <div class="card" style="padding:22px;border-color:var(--gold);">
+                <div>
+                    <div class="card-tag" style="color:var(--gold);">All Free Browser Utilities</div>
+                    <h3><a href="/free-tools.html">View Complete Free Tools Hub</a></h3>
+                    <p>Access all interactive calculators, sample CSV presets, and instant browser tools in one dedicated hub.</p>
+                </div>
+                <a href="/free-tools.html" class="cta-primary" style="text-align:center;padding:11px 18px;font-size:0.92rem;margin:0;">Open Free Tools Hub &rarr;</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Free Interactive SEO Lead Magnet Calculator -->
+<section id="free-calculator" class="calc-section">
         <span class="badge">FREE INTERACTIVE WEB TOOL</span>
         <h2>Quick Wholesale Liquidation Pallet Max-Bid Calculator</h2>
         <p style="color:var(--muted);margin-top:6px;">Use this free quick estimator in your browser—or grab <strong>PalletProfit Pro ($39)</strong> to automatically scrub and analyze raw 10,000-row B-Stock &amp; Liquidation.com CSV manifests offline.</p>
@@ -1797,36 +1858,7 @@ sarah@growth.io,(800) 555-0199,Growth LLC
             </div>
         </div>
     </section>
-.30), and Poshmark (20%).</p>
-                </div>
-                <a href="/ebay-whatnot-fee-calculator.html" class="buy-btn">Open Fee Calculator &rarr;</a>
-            </div>
-            <div class="card" style="padding:22px;">
-                <div>
-                    <div class="card-tag">Creator Editing Math</div>
-                    <h3><a href="/free-video-silence-estimator.html">Video Silence Estimator &amp; FFmpeg Builder</a></h3>
-                    <p>Estimate editing hours saved per month and generate ready-to-run FFmpeg silence-cutting commands.</p>
-                </div>
-                <a href="/free-video-silence-estimator.html" class="buy-btn">Open Silence Estimator &rarr;</a>
-            </div>
-            <div class="card" style="padding:22px;">
-                <div>
-                    <div class="card-tag">CRM Data Hygiene</div>
-                    <h3><a href="/free-phone-email-formatter.html">Free US Phone &amp; Email List Formatter</a></h3>
-                    <p>Convert messy phone numbers into (XXX) XXX-XXXX and deduplicate email lists client-side in your browser.</p>
-                </div>
-                <a href="/free-phone-email-formatter.html" class="buy-btn">Open Phone Formatter &rarr;</a>
-            </div>
-            <div class="card" style="padding:22px;border-color:var(--gold);">
-                <div>
-                    <div class="card-tag" style="color:var(--gold);">All Free Browser Utilities</div>
-                    <h3><a href="/free-tools.html">View Complete Free Tools Hub</a></h3>
-                    <p>Access all interactive calculators, sample CSV presets, and instant browser tools in one dedicated hub.</p>
-                </div>
-                <a href="/free-tools.html" class="cta-primary" style="text-align:center;padding:11px 18px;font-size:0.92rem;margin:0;">Open Free Tools Hub &rarr;</a>
-            </div>
-        </div>
-    </section>
+
 
     <!-- SEO & AI Answer Engine FAQ Block -->
     <section id="faq" class="faq-section">
@@ -1944,6 +1976,15 @@ sarah@growth.io,(800) 555-0199,Growth LLC
         </p>
 
         <p>© 2026 Apex Local Labs. All Rights Reserved. | Local Windows 10 &amp; 11 Desktop Utilities.</p>
+        <p style="margin-top:10px;font-size:0.84rem;color:#94a3b8;">
+            Company &amp; Legal: 
+            <a href="/about" style="color:#94a3b8;">About Us</a> • 
+            <a href="/contact" style="color:#94a3b8;">Contact</a> • 
+            <a href="/privacy-policy" style="color:#94a3b8;">Privacy Policy</a> • 
+            <a href="/terms" style="color:#94a3b8;">Terms &amp; Refund Policy</a> • 
+            <a href="/free" style="color:#94a3b8;">Free Tools Hub</a>
+        </p>
+
         <p style="margin-top:8px;font-size:0.84rem;">
             Product Pages &amp; Guides:
             <a href='/cutflow-pro'>CutFlow Pro</a> •
@@ -2004,19 +2045,7 @@ function closeStickyBar(btn) {
 }
 </script>
 
-    <!-- Dismissible Scroll-Triggered Retention Bar -->
-    <div id="retentionBar" style="display: none; position: fixed; bottom: 0; left: 0; right: 0; background: rgba(15, 23, 42, 0.96); border-top: 2px solid var(--blue); padding: 10px 18px; z-index: 70; backdrop-filter: blur(8px); box-shadow: 0 -8px 25px rgba(0,0,0,0.6);">
-        <div style="max-width: 1120px; margin: 0 auto; display: flex; justify-content: space-between; align-items: center; gap: 14px; flex-wrap: wrap;">
-            <div style="font-size: 0.92rem; color: #f8fafc; font-weight: 600; display: flex; align-items: center; gap: 8px;">
-                <span>🛠️</span>
-                <span>Need free browser utilities? Explore our <strong>Free Browser Tools Hub</strong> (CSV Scrubber, Pallet Bid &amp; Fee Calculators).</span>
-            </div>
-            <div style="display: flex; align-items: center; gap: 10px;">
-                <a href="/free-tools.html" class="cta-primary" style="padding: 7px 15px; font-size: 0.85rem; background: var(--blue); color: #082f49 !important; font-weight: 800; border-radius: 6px; margin: 0; text-decoration: none;">Open Free Tools Hub &rarr;</a>
-                <button type="button" onclick="dismissRetentionBar()" style="background: transparent; border: none; color: #94a3b8; font-size: 1.2rem; cursor: pointer; padding: 4px 8px; line-height: 1;" title="Dismiss">&times;</button>
-            </div>
-        </div>
-    </div>
+    
 
 
 <script>
@@ -2044,26 +2073,7 @@ document.addEventListener('DOMContentLoaded', function() {
 
 
 <script>
-// Scroll-triggered retention bar with localStorage
-function dismissRetentionBar() {
-    var bar = document.getElementById('retentionBar');
-    if (bar) bar.style.display = 'none';
-    try {
-        localStorage.setItem('apex_retention_dismissed', 'true');
-    } catch(e) {}
-}
 
-window.addEventListener('scroll', function() {
-    try {
-        if (localStorage.getItem('apex_retention_dismissed') === 'true') return;
-    } catch(e) {}
-    var bar = document.getElementById('retentionBar');
-    if (!bar) return;
-    // Show after scrolling 400px down
-    if (window.scrollY > 400) {
-        bar.style.display = 'block';
-    }
-}, { passive: true });
 
 // Scrubber Logic
 function handleFileSelect(files) {
@@ -2403,5 +2413,76 @@ function filterPersona(persona, btn) {
 }
 </script>
 
+<script>
+
+// Wholesale Pallet Max-Bid Calculator
+function calcBid() {
+    var msrpEl = document.getElementById('msrp');
+    if (!msrpEl) return;
+    var msrp = parseFloat(msrpEl.value) || 0;
+    var recov = (parseFloat(document.getElementById('recov').value) || 0) / 100;
+    var fee = (parseFloat(document.getElementById('fee').value) || 0) / 100;
+    var freight = parseFloat(document.getElementById('freight').value) || 0;
+    var gross = msrp * recov;
+    var netAfterFees = gross * (1 - fee);
+    var netBeforeBid = Math.max(0, netAfterFees - freight);
+    var maxBid = netBeforeBid / 2;
+    var bidEl = document.getElementById('bidOutput');
+    var profitEl = document.getElementById('profitOutput');
+    if (bidEl) {
+        bidEl.innerText = "Maximum Safe Bid (For 100% ROI / Double Your Money): $" + maxBid.toFixed(2);
+    }
+    if (profitEl) {
+        profitEl.innerText = "Estimated Gross Sales: $" + gross.toFixed(2) + " | Net Payout After Fees & Freight: $" + netBeforeBid.toFixed(2);
+    }
+}
+
+// 1-Click Tool Link Copy
+function copySiteLink() {
+    var url = 'https://getapexlocal.com/#free-calculator';
+    if (navigator.clipboard && navigator.clipboard.writeText) {
+        navigator.clipboard.writeText(url).then(function() {
+            var btn = document.getElementById('copyLinkBtn');
+            if (btn) {
+                var orig = btn.innerText;
+                btn.innerText = '✓ Link Copied!';
+                setTimeout(function() { btn.innerText = orig; }, 2000);
+            }
+        });
+    } else {
+        var ta = document.createElement('textarea');
+        ta.value = url;
+        document.body.appendChild(ta);
+        ta.select();
+        document.execCommand('copy');
+        document.body.removeChild(ta);
+        var btn = document.getElementById('copyLinkBtn');
+        if (btn) {
+            var orig = btn.innerText;
+            btn.innerText = '✓ Link Copied!';
+            setTimeout(function() { btn.innerText = orig; }, 2000);
+        }
+    }
+}
+
+document.addEventListener('DOMContentLoaded', function() {
+    calcBid();
+    // Auto-close mobile navigation when link is clicked
+    document.querySelectorAll('.nav-links a').forEach(function(l) {
+        l.addEventListener('click', function() {
+            var nav = document.querySelector('.nav-links');
+            var btn = document.querySelector('.mobile-menu-btn');
+            if (nav && nav.classList.contains('open')) {
+                nav.classList.remove('open');
+                if (btn) {
+                    btn.innerHTML = '&#9776; Menu';
+                    btn.setAttribute('aria-expanded', 'false');
+                }
+            }
+        });
+    });
+});
+
+</script>
 </body>
 </html>
