@@ -49,7 +49,7 @@
       <Keywords>ad tracking scanner, pixel audit tool, marketing agency lead gen, meta pixel scanner, ga4 auditor</Keywords>
       <Char_Desc_45>Bulk ad tracking pixel audit scanner.</Char_Desc_45>
       <Char_Desc_80>High-speed ad tracking pixel auditor and agency marketing lead generation tool.</Char_Desc_80>
-      <Char_Desc_250>AgencyPixel Hunter Pro is an offline desktop auditing scanner that identifies broken, missing, or misconfigured Meta, Google, and TikTok ad tracking pixels across prospective client websites.</Char_Desc_250>
+      <Char_Desc_250>AgencyPixel Hunter Pro runs locally on Windows (internet required to fetch target business URLs) to identify broken, missing, or misconfigured Meta, Google, and TikTok ad tracking pixels across prospective client websites.</Char_Desc_250>
       <Char_Desc_450>AgencyPixel Hunter Pro enables marketing agencies and freelancers to scan prospect websites in bulk, detecting missing Meta Pixel, TikTok Pixel, Google Ads tags, and GA4 events. Automatically compiles branded audit reports to pitch conversion rate optimization services.</Char_Desc_450>
       <Char_Desc_2000>AgencyPixel Hunter Pro is a high-speed desktop lead generation and technical auditing utility engineered for digital marketing agencies, media buyers, and freelance web consultants.
 
@@ -57,7 +57,7 @@ Key Features:
 - Multi-Engine Tracking Detection: Accurately scans for Meta (Facebook) Pixel, Google Analytics 4, Google Tag Manager, TikTok Pixel, Pinterest Tag, and LinkedIn Insight Tags.
 - Bulk Domain Auditing: Scan lists of hundreds of prospective business websites simultaneously to find businesses spending ad dollars with missing or misconfigured tracking.
 - Automated Audit Reports: Generates professional, client-ready PDF and HTML tracking health scorecards to demonstrate immediate client value.
-- 100% Offline & Private: Store your agency lead lists, prospect data, and scan results securely on your own hardware.
+- Local Windows Execution &amp; Privacy: Runs locally on Windows and stores your agency lead lists, prospect data, and scan results on your own hardware (requires an internet connection to fetch target business URLs).
 - No Recurring Monthly Fees: $59 one-time payment for lifetime agency use.</Char_Desc_2000>
     </English>
   </Program_Descriptions>

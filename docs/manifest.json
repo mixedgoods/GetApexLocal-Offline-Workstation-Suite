@@ -1,0 +1,16 @@
+{
+  "name": "GetApexLocal Tools & Calculators",
+  "short_name": "GetApexLocal",
+  "description": "Free browser calculators, pallet ROI estimators, clipping rewards calculators, and 100% offline Windows desktop utilities.",
+  "start_url": "/free",
+  "display": "standalone",
+  "background_color": "#0b0f19",
+  "theme_color": "#0b0f19",
+  "icons": [
+    {
+      "src": "/favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    }
+  ]
+}

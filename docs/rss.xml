@@ -1,0 +1,167 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+<channel>
+  <title>GetApexLocal.com — 100% Offline Windows Desktop Utilities</title>
+  <link>https://getapexlocal.com/</link>
+  <description>Pay-once, 100% offline Windows 10 and 11 desktop software for video creators, Whop Content Rewards clippers, liquidation pallet resellers, and B2B agencies.</description>
+  <language>en-us</language>
+  <atom:link href="https://getapexlocal.com/rss.xml" rel="self" type="application/rss+xml" />
+  <atom:link href="https://pubsubhubbub.appspot.com/" rel="hub" />
+  <item>
+    <title>GetApexLocal.com — 100% Offline Windows Desktop Utilities (No Subscriptions)</title>
+    <link>https://getapexlocal.com/</link>
+    <guid>https://getapexlocal.com/</guid>
+    <description>Pay-once, 100% offline Windows 10 &amp; 11 desktop software for video creators, Whop clippers, liquidation pallet resellers, and B2B agencies. Zero monthly subscriptions.</description>
+  </item>
+  <item>
+    <title>Free Browser Calculators, Manifest Scrubbers &amp; Clipping ROI Tools</title>
+    <link>https://getapexlocal.com/free</link>
+    <guid>https://getapexlocal.com/free</guid>
+    <description>Instant free browser calculators: Whatnot vs. eBay pallet ROI, Whop Content Rewards clipping payouts, agency tech-stack savings, and live CSV manifest preview scrubber.</description>
+  </item>
+  <item>
+    <title>GetApexLocal 50% Cash Commission Partner &amp; Affiliate Program</title>
+    <link>https://getapexlocal.com/partners</link>
+    <guid>https://getapexlocal.com/partners</guid>
+    <description>Earn 50% commission ($19.50 to $89.50 per sale) promoting GetApexLocal offline Windows utilities. Access vertical promo videos, UI screencasts, and swipe copy.</description>
+  </item>
+  <item>
+    <title>CutFlow Pro v1.0 — Offline Auto-Silence Video Chopper ($49)</title>
+    <link>https://getapexlocal.com/cutflow-pro</link>
+    <guid>https://getapexlocal.com/cutflow-pro</guid>
+    <description>Automatically slice silent pauses (-35 dB customizable) with 0.08s breath padding and -14 LUFS broadcast audio normalization offline on Windows 10 &amp; 11.</description>
+  </item>
+  <item>
+    <title>ClipBounty Studio v1.0 — Offline 9:16 Split-Screen Clipper &amp; Caption Burner ($49)</title>
+    <link>https://getapexlocal.com/clipbounty-studio</link>
+    <guid>https://getapexlocal.com/clipbounty-studio</guid>
+    <description>Batch-slice long video podcasts and streams into 10–50 vertical 9:16 split-screen Shorts with gameplay B-roll, auto-captions, and scrubbed EXIF hashes.</description>
+  </item>
+  <item>
+    <title>PalletProfit Pro v1.1.1 — Wholesale Liquidation Manifest Scrubber ($39)</title>
+    <link>https://getapexlocal.com/palletprofit-pro</link>
+    <guid>https://getapexlocal.com/palletprofit-pro</guid>
+    <description>Analyze and scrub 10,000-row B-Stock and Amazon liquidation CSV manifests offline in 2 seconds to calculate your exact maximum safe auction bid.</description>
+  </item>
+  <item>
+    <title>ShowBuilder Pro v1.0 — Pallet Barcode to Whatnot &amp; eBay Bulk CSV Generator ($49)</title>
+    <link>https://getapexlocal.com/showbuilder-pro</link>
+    <guid>https://getapexlocal.com/showbuilder-pro</guid>
+    <description>Convert handheld USB barcode scans and pallet manifests into ready-to-upload Whatnot Live Show and eBay Seller Hub bulk CSV listing sheets with fee-adjusted bids.</description>
+  </item>
+  <item>
+    <title>DataScrubber Pro v1.0 — Offline 50,000+ Row CSV Cleaner &amp; Deduplicator ($39)</title>
+    <link>https://getapexlocal.com/datascrubber-pro</link>
+    <guid>https://getapexlocal.com/datascrubber-pro</guid>
+    <description>Clean, deduplicate, and standardize 50,000+ CSV lead rows and US phone numbers offline on Windows without Excel crashing or freezing.</description>
+  </item>
+  <item>
+    <title>AgencyPixel Hunter Pro v2.4 — Offline Website Audit &amp; Ad-Pixel Scanner ($59)</title>
+    <link>https://getapexlocal.com/agencypixel-hunter</link>
+    <guid>https://getapexlocal.com/agencypixel-hunter</guid>
+    <description>Scan thousands of business URLs from any CSV on Windows to extract owner emails, phone numbers, and detect Meta, TikTok, and Google tags offline.</description>
+  </item>
+  <item>
+    <title>Whatnot vs. eBay Pallet Profit &amp; Safe Bid Embeddable Calculator Widget</title>
+    <link>https://getapexlocal.com/embed/pallet-calc</link>
+    <guid>https://getapexlocal.com/embed/pallet-calc</guid>
+    <description>Free standalone embeddable calculator widget for liquidation resellers: calculate resale recovery, platform fees, freight, and 100% ROI safe bids.</description>
+  </item>
+  <item>
+    <title>Whop Content Rewards &amp; Short-Form Clipping Payout Embeddable Calculator</title>
+    <link>https://getapexlocal.com/embed/clip-calc</link>
+    <guid>https://getapexlocal.com/embed/clip-calc</guid>
+    <description>Free standalone embeddable calculator widget for clippers: project monthly Whop reward pool earnings and annual cloud SaaS fees eliminated.</description>
+  </item>
+  <item>
+    <title>AgencyPixel Hunter Pro vs BuiltWith: Marketing Tech Stack Scanners</title>
+    <link>https://getapexlocal.com/compare/agencypixel-vs-builtwith</link>
+    <guid>https://getapexlocal.com/compare/agencypixel-vs-builtwith</guid>
+    <description>See why marketing agencies are switching from BuiltWith</description>
+  </item>
+  <item>
+    <title>AgencyPixel Hunter Pro vs Hunter.io: Agency Client Prospecting</title>
+    <link>https://getapexlocal.com/compare/agencypixel-vs-hunter</link>
+    <guid>https://getapexlocal.com/compare/agencypixel-vs-hunter</guid>
+    <description>Hunter.io finds emails; AgencyPixel Hunter Pro finds high-ticket marketing angles (missing pixels, bad tracking). Compare strategies and tools.</description>
+  </item>
+  <item>
+    <title>AgencyPixel Hunter Pro vs SimilarTech: Agency Tech Intelligence</title>
+    <link>https://getapexlocal.com/compare/agencypixel-vs-similartech</link>
+    <guid>https://getapexlocal.com/compare/agencypixel-vs-similartech</guid>
+    <description>Compare AgencyPixel Hunter Pro ($59) with SimilarTech ($199+/mo). Uncapped local tech scanning for digital agencies and cold outreach professionals.</description>
+  </item>
+  <item>
+    <title>AgencyPixel Hunter Pro vs Wappalyzer: Lead Generation Head-to-Head</title>
+    <link>https://getapexlocal.com/compare/agencypixel-vs-wappalyzer</link>
+    <guid>https://getapexlocal.com/compare/agencypixel-vs-wappalyzer</guid>
+    <description>Compare AgencyPixel Hunter Pro ($59 lifetime) and Wappalyzer ($250+/month). Find out which technographic scanner offers the best ROI for marketing agencies.</description>
+  </item>
+  <item>
+    <title>B-Stock Auction Max Bid Modeler: Pallet Profit</title>
+    <link>https://getapexlocal.com/compare/b-stock-auction-max-bid-modeler</link>
+    <guid>https://getapexlocal.com/compare/b-stock-auction-max-bid-modeler</guid>
+    <description>Model B-Stock auction profitability in real-time. Calculate landed costs, resale fees, and true Maximum Safe Bid on Windows before bidding ends.</description>
+  </item>
+  <item>
+    <title>B2B Pixel Detector for Cold Outreach: High-Ticket Angles</title>
+    <link>https://getapexlocal.com/compare/b2b-pixel-detector-for-cold-outreach</link>
+    <guid>https://getapexlocal.com/compare/b2b-pixel-detector-for-cold-outreach</guid>
+    <description>Scan prospect domains for missing Meta, Google, or TikTok tracking pixels. Pitch high-value tracking fixes to local business owners with AgencyPixel Hunter Pro.</description>
+  </item>
+  <item>
+    <title>BuiltWith Alternative: Unlimited Offline Tech Stack Scanner</title>
+    <link>https://getapexlocal.com/compare/builtwith-offline-alternative</link>
+    <guid>https://getapexlocal.com/compare/builtwith-offline-alternative</guid>
+    <description>Replace $295/month BuiltWith subscriptions. AgencyPixel Hunter Pro scans prospect websites locally for Meta, TikTok pixels, CMS, and tags for a one-time $59.</description>
+  </item>
+  <item>
+    <title>Bulk Email Deduplication for Instantly.ai: Clean CSVs</title>
+    <link>https://getapexlocal.com/compare/bulk-email-deduplication-for-instantly</link>
+    <guid>https://getapexlocal.com/compare/bulk-email-deduplication-for-instantly</guid>
+    <description>Optimize Instantly.ai campaigns with clean lead CSVs. Strip duplicates, format first names, and normalize fields locally on Windows.</description>
+  </item>
+  <item>
+    <title>Bulk Email Deduplication for Smartlead: Zero Dupes</title>
+    <link>https://getapexlocal.com/compare/bulk-email-deduplication-for-smartlead</link>
+    <guid>https://getapexlocal.com/compare/bulk-email-deduplication-for-smartlead</guid>
+    <description>Deduplicate contact CSVs before importing into Smartlead campaigns. Clean 50,000+ lead rows in 2 seconds on your Windows PC.</description>
+  </item>
+  <item>
+    <title>Bulk Phone Number E.164 Normalizer: 50k+ Rows</title>
+    <link>https://getapexlocal.com/compare/bulk-phone-number-e164-normalizer</link>
+    <guid>https://getapexlocal.com/compare/bulk-phone-number-e164-normalizer</guid>
+    <description>Convert dirty, unformatted phone columns into clean E.164 (+1XXXXXXXXXX) format. Clean 50,000+ rows in 2 seconds on your Windows PC.</description>
+  </item>
+  <item>
+    <title>BULQ Manifest Salvage Evaluator: Maximize Margin</title>
+    <link>https://getapexlocal.com/compare/bulq-manifest-salvage-evaluator</link>
+    <guid>https://getapexlocal.com/compare/bulq-manifest-salvage-evaluator</guid>
+    <description>Evaluate wholesale manifests from BULQ. Parse manifest CSVs, model condition depreciation, and calculate net ROI on Windows.</description>
+  </item>
+  <item>
+    <title>CapCut Pro Offline Alternative: Local 9:16 Shorts Generator</title>
+    <link>https://getapexlocal.com/compare/capcut-pro-offline-alternative</link>
+    <guid>https://getapexlocal.com/compare/capcut-pro-offline-alternative</guid>
+    <description>Tired of CapCut Pro cloud subscription paywalls? ClipBounty Studio renders 9:16 vertical split-screen shorts locally on Windows. Pay $49 once.</description>
+  </item>
+  <item>
+    <title>Clay Offline Alternative: Instant 50k+ CSV Cleaner &amp; Deduper</title>
+    <link>https://getapexlocal.com/compare/clay-offline-alternative</link>
+    <guid>https://getapexlocal.com/compare/clay-offline-alternative</guid>
+    <description>Stop burning monthly Clay credits just to dedupe and clean contact CSVs. DataScrubber Pro cleans 50,000+ lead rows locally in 2 seconds for a one-time $39.</description>
+  </item>
+  <item>
+    <title>ClipBounty Studio vs CapCut: Dedicated Vertical Video Comparison</title>
+    <link>https://getapexlocal.com/compare/clipbounty-vs-capcut</link>
+    <guid>https://getapexlocal.com/compare/clipbounty-vs-capcut</guid>
+    <description>Why creators use ClipBounty Studio alongside or instead of CapCut: instant split-screen templates, hardware acceleration, and no watermark fees.</description>
+  </item>
+  <item>
+    <title>ClipBounty Studio vs Klap: Vertical Video Generation Compared</title>
+    <link>https://getapexlocal.com/compare/clipbounty-vs-klap</link>
+    <guid>https://getapexlocal.com/compare/clipbounty-vs-klap</guid>
+    <description>See why content creators prefer ClipBounty Studio</description>
+  </item>
+</channel>
+</rss>

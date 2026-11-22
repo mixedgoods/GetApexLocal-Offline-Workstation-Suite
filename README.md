@@ -27,13 +27,13 @@ In an era where every basic desktop task has been converted into an overpriced m
 
 | Application | Primary Purpose | SaaS It Replaces | Price | Live Store / Specs |
 | :--- | :--- | :--- | :---: | :---: |
-| **CutFlow Pro** | Automated offline silence & pause removal with multi-track XML export | Descript ($24/mo), Recut, TimeBolt | **$49** | [Official Specs](https://getapexlocal.com/cutflow-pro) • [Whop](https://whop.com/apexlocallabs) |
-| **ClipBounty Studio** | Automated 9:16 vertical split-screen viral shorts & TikTok generator | Opus Clip ($29/mo), Vidyo.ai, CapCut Pro | **$49** | [Official Specs](https://getapexlocal.com/clipbounty-studio) • [Whop](https://whop.com/apexlocallabs) |
-| **AgencyPixel Hunter Pro** | Client-side B2B pixel, CMS & marketing tech stack enrichment scanner | BuiltWith ($295/mo), Wappalyzer, Apollo | **$59** | [Official Specs](https://getapexlocal.com/agencypixel-hunter-pro) • [Whop](https://whop.com/apexlocallabs) |
+| **CutFlow Pro** | Automated offline silence & pause removal with multi-track XML export | Descript, Recut, TimeBolt | **$49** | [Official Specs](https://getapexlocal.com/cutflow-pro) • [Whop](https://whop.com/apexlocallabs) |
+| **ClipBounty Studio** | Automated 9:16 vertical split-screen viral shorts & TikTok generator | Opus Clip, Vidyo.ai, CapCut Pro | **$49** | [Official Specs](https://getapexlocal.com/clipbounty-studio) • [Whop](https://whop.com/apexlocallabs) |
+| **AgencyPixel Hunter Pro** | Client-side B2B pixel, CMS & marketing tech stack enrichment scanner | BuiltWith, Wappalyzer, Apollo | **$59** | [Official Specs](https://getapexlocal.com/agencypixel-hunter-pro) • [Whop](https://whop.com/apexlocallabs) |
 | **ShowBuilder Pro** | Whatnot & eBay livestream auction catalog builder & CSV exporter | Vendoo, List Perfectly, Custom scripts | **$49** | [Official Specs](https://getapexlocal.com/showbuilder-pro) • [Whop](https://whop.com/apexlocallabs) |
-| **PalletProfit Pro** | Liquidation pallet manifest ROI recovery & max safe auction bid calculator | Monthly liquidation software ($79/mo) | **$39** | [Official Specs](https://getapexlocal.com/palletprofit-pro) • [Whop](https://whop.com/apexlocallabs) |
-| **DataScrubber Pro** | 50k+ row offline lead list cleaner, deduplicator & E.164 phone normalizer | Clay ($149/mo), NeverBounce, ZoomInfo | **$39** | [Official Specs](https://getapexlocal.com/datascrubber-pro) • [Whop](https://whop.com/apexlocallabs) |
-| **The Ultimate 6-Tool Bundle**| Complete commercial workstation suite containing all 6 offline utilities | $700+/mo in recurring SaaS tools | **$179** | [Bundle Storefront](https://apex-local-labs.whop.site) • [Gumroad](https://apexlocallabs.gumroad.com/l/apex-pro-bundle) |
+| **PalletProfit Pro** | Liquidation pallet manifest ROI recovery & max safe auction bid calculator | Monthly liquidation software subscriptions | **$39** | [Official Specs](https://getapexlocal.com/palletprofit-pro) • [Whop](https://whop.com/apexlocallabs) |
+| **DataScrubber Pro** | 50k+ row offline lead list cleaner, deduplicator & E.164 phone normalizer | Clay, NeverBounce, ZoomInfo | **$39** | [Official Specs](https://getapexlocal.com/datascrubber-pro) • [Whop](https://whop.com/apexlocallabs) |
+| **The Ultimate 6-Tool Bundle**| Complete commercial workstation suite containing all 6 offline utilities | Recurring SaaS subscriptions | **$179** | [Bundle Storefront](https://apex-local-labs.whop.site) • [Gumroad](https://apexlocallabs.gumroad.com/l/apex-pro-bundle) |
 
 ---
 
@@ -79,10 +79,10 @@ In an era where every basic desktop task has been converted into an overpriced m
 
 | Feature | Apex Local Labs Suite | Modern Cloud SaaS Alternatives |
 | :--- | :---: | :---: |
-| **Pricing Model** | **One-time lifetime payment ($39–$179)** | $30–$300/month recurring forever |
+| **Pricing Model** | **One-time lifetime payment ($39–$179)** | Recurring monthly subscriptions |
 | **Data Privacy** | **100% Client-Side on your local PC** | Data uploaded to third-party cloud servers |
 | **Usage Limits** | **Unlimited rows, videos & files** | Monthly token, row, or minute caps |
-| **Internet Dependency** | **Works completely offline without Wi-Fi** | Requires constant internet connection |
+| **Internet Dependency** | **Runs locally on Windows (AgencyPixel Hunter Pro requires internet access to fetch target business URLs)** | Requires constant internet connection |
 | **Rendering Speed** | **Instant GPU / Multi-core CPU hardware speed**| Restricted by cloud server queues & upload bandwidth |
 | **License Portability** | **Activates on up to 3 personal/agency PCs** | Tied to rigid single-seat monthly accounts |
 

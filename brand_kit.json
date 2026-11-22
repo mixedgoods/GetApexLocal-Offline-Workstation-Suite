@@ -42,7 +42,7 @@
       "pricing_model": "One-Time Lifetime",
       "url": "https://getapexlocal.com/",
       "tagline": "All 6 offline Windows desktop utilities in one complete workstation bundle.",
-      "description": "Get all 6 offline Windows utilities: CutFlow Pro, ClipBounty Studio, AgencyPixel Hunter Pro, ShowBuilder Pro, PalletProfit Pro, and DataScrubber Pro. Replace over $700/month in recurring subscriptions with a single lifetime commercial license.",
+      "description": "Get all 6 offline Windows utilities: CutFlow Pro, ClipBounty Studio, AgencyPixel Hunter Pro, ShowBuilder Pro, PalletProfit Pro, and DataScrubber Pro. Replace recurring subscriptions with a single lifetime commercial license.",
       "categories": [
         "Productivity",
         "Video Editing",
@@ -62,7 +62,7 @@
       "pricing_model": "One-Time Lifetime",
       "url": "https://getapexlocal.com/cutflow-pro",
       "tagline": "High-performance offline silence remover & jump cut video editor for Windows.",
-      "description": "CutFlow Pro is a lightweight, 100% offline desktop video editing utility for Windows that automatically detects and eliminates silent pauses from video and audio tracks in seconds. Built for YouTubers, course creators, and podcasters, it eliminates recurring cloud subscription fees (Descript, Recut, TimeBolt) by processing video locally on your machine with zero cloud upload wait times, zero monthly token limits, and complete data privacy. Includes non-destructive XML timeline exports for Premiere Pro, DaVinci Resolve, and Final Cut Pro.",
+      "description": "CutFlow Pro is a lightweight, 100% offline desktop video editing utility for Windows that automatically detects and eliminates silent pauses from video and audio tracks in seconds. Built for YouTubers, course creators, and podcasters, it offers a focused Windows alternative to broad subscription platforms with zero cloud upload wait times, zero monthly token limits, and complete data privacy. Includes non-destructive XML timeline exports for Premiere Pro, DaVinci Resolve, and Final Cut Pro.",
       "categories": [
         "Video Editing",
         "Content Creation",
@@ -96,7 +96,7 @@
       "pricing_model": "One-Time Lifetime",
       "url": "https://getapexlocal.com/clipbounty-studio",
       "tagline": "High-speed offline 9:16 vertical split-screen viral shorts generator for Windows.",
-      "description": "ClipBounty Studio is a dedicated Windows desktop utility that turns long-form horizontal videos into viral 9:16 vertical shorts, reels, and TikToks locally on your PC. It automates top-and-bottom split-screen video rendering (e.g. podcast/gameplay, reaction/hook, or two camera angles) with hardware acceleration. Eliminate recurring monthly SaaS bills from online clip generators (Opus Clip, Vidyo.ai, CapCut Pro) with zero cloud queue delays and zero watermark limits.",
+      "description": "ClipBounty Studio is a dedicated Windows desktop utility that turns long-form horizontal videos into viral 9:16 vertical shorts, reels, and TikToks locally on your PC. It automates top-and-bottom split-screen video rendering (e.g. podcast/gameplay, reaction/hook, or two camera angles) with hardware acceleration, offering a focused local Windows alternative for high-volume clipping with zero cloud queue delays and zero watermark limits.",
       "categories": [
         "Video Editing",
         "Shorts Automation",
@@ -129,7 +129,7 @@
       "pricing_model": "One-Time Lifetime",
       "url": "https://getapexlocal.com/agencypixel-hunter-pro",
       "tagline": "Offline B2B tracking pixel & marketing stack scanner for Windows.",
-      "description": "AgencyPixel Hunter Pro is a high-speed, 100% client-side Windows desktop utility for marketing agencies, cold outreach teams, and B2B sales professionals. It scans target prospect websites in real-time to detect advertising pixels (Meta, TikTok, Google Tag Manager, LinkedIn), analytics platforms, CMS architectures (Shopify, WordPress, Webflow), and contact metadata locally on your PC. Replace recurring monthly data credit subscriptions (BuiltWith, Wappalyzer, Apollo, SimilarTech) with an unlimited, zero-token desktop scanner.",
+      "description": "AgencyPixel Hunter Pro is a high-speed Windows desktop utility for marketing agencies, cold outreach teams, and B2B sales professionals. It scans target prospect websites multi-threaded locally to detect advertising pixels (Meta, TikTok, Google Tag Manager, LinkedIn), analytics platforms, CMS architectures (Shopify, WordPress, Webflow), and contact metadata with zero per-credit fees (requires an internet connection to fetch target business URLs).",
       "categories": [
         "Lead Generation",
         "Marketing",

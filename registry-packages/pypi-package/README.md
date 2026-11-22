@@ -70,7 +70,7 @@ Try our zero-dependency web calculators deployed across our cloud network:
 ## 🛡️ Why Offline-First?
 
 - **Zero Cloud Uploads**: Your customer lead lists, video footage, and liquidation manifests never leave your computer.
-- **Zero Subscriptions**: Never pay \$29 to \$295 per month compounding forever. Buy once, own forever.
+- **Zero Subscriptions**: Avoid recurring monthly SaaS subscription fees compounding forever. Buy once, own forever.
 - **Zero Cloud Queues**: Process files at native CPU and GPU speeds without queue delays or throttling.
 - **100% Privacy**: No tracking telemetry, no cloud accounts, and works completely offline without internet connectivity.
 

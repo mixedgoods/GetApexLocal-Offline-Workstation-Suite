@@ -1,0 +1,861 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <!-- Google tag (gtag.js) -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-WQDDD9FCFY"></script>
+    <script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      gtag('js', new Date());
+
+      gtag('config', 'G-WQDDD9FCFY', {
+        send_page_view: true
+      });
+
+      // Track outbound Gumroad checkout clicks as conversions
+      document.addEventListener('DOMContentLoaded', function() {
+        document.querySelectorAll('a[href*="gumroad.com"]').forEach(function(link) {
+          link.addEventListener('click', function() {
+            var label = (this.textContent || this.innerText || '').trim().replace(/\s+/g, ' ');
+            var href = this.href;
+            var price = 49;
+            if (href.includes('palletprofit') || href.includes('datascrubber')) price = 39;
+            else if (href.includes('agencypixel')) price = 59;
+            else if (label.includes('179') || label.includes('Toolkit') || label.includes('Bundle')) price = 179;
+
+            gtag('event', 'begin_checkout', {
+              event_category: 'ecommerce',
+              event_label: label,
+              value: price,
+              currency: 'USD',
+              checkout_url: href
+            });
+          });
+        });
+      });
+    </script>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AgencyPixel Hunter Pro | Offline Lead & Ad Pixel Scanner</title>
+    <meta name="description" content="AgencyPixel Hunter Pro ($59 lifetime). Multi-threaded scanner extracting emails, phones and Meta/TikTok/Google ad tracking pixels offline on Windows 10/11.">
+    <meta name="keywords" content="bulk website pixel checker tool, detect facebook pixel from csv list, offline b2b email extractor from urls, clay alternative one time payment, builtwith alternative for smma agencies, website ad pixel scanner windows">
+    <meta name="author" content="Apex Local Labs">
+    <meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1">
+    <meta name="theme-color" content="#0b0f19">
+    <link rel="canonical" href="https://getapexlocal.com/agencypixel-hunter">
+    <link rel="alternate" type="text/plain" href="/llms.txt" title="AI & LLM Structured Context">
+
+    <!-- OpenGraph -->
+    <meta property="og:title" content="AgencyPixel Hunter Pro — Bulk Website Email & Ad-Pixel Scanner ($59)">
+    <meta property="og:description" content="Drop a CSV of 5,000 business websites. Automatically extract emails, phones, Instagram URLs, and detect which businesses are missing Meta, TikTok, or Google Ad Pixels.">
+    <meta property="og:type" content="product">
+    <meta property="og:url" content="https://getapexlocal.com/agencypixel-hunter.html">
+    <meta property="og:site_name" content="Apex Local Labs">
+
+    <!-- Structured Data -->
+    <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Apex Local Labs",
+          "item": "https://getapexlocal.com/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "AgencyPixel Hunter Pro",
+          "item": "https://getapexlocal.com/agencypixel-hunter.html"
+        }
+      ]
+    },
+    {
+      "@type": "WebPage",
+      "url": "https://getapexlocal.com/agencypixel-hunter.html",
+      "name": "AgencyPixel Hunter Pro — Offline B2B Website Email & Ad-Pixel Scanner",
+      "speakable": {
+        "@type": "SpeakableSpecification",
+        "cssSelector": [
+          "#ai-summary",
+          "#faq"
+        ]
+      }
+    },
+    {
+      "@type": "SoftwareApplication",
+      "name": "AgencyPixel Hunter Pro — B2B Website Contact & Ad-Pixel Scanner",
+      "screenshot": "https://getapexlocal.com/assets/media/agencypixel-ui.webp",
+      "operatingSystem": "Windows 10, Windows 11",
+      "applicationCategory": "BusinessApplication",
+      "description": "Multi-threaded Windows 10 & 11 desktop lead enrichment tool that scans business URLs from any CSV file to extract owner emails, phone numbers, Instagram links, CMS platform (Shopify/WordPress), and installed ad pixels (Meta/Facebook Pixel, TikTok Pixel, Google Tag Manager).",
+      "url": "https://apexlocallabs.gumroad.com/l/agencypixel-hunter-pro",
+      "featureList": [
+        "Multi-Threaded Bulk URL & Domain Scanner (1 to 30 concurrent threads)",
+        "Meta/Facebook Pixel (fbevents.js), TikTok Pixel & Google Ads GTM Detection",
+        "Automatic Owner Email, Phone ((XXX) XXX-XXXX) & Instagram Link Extraction",
+        "Shopify, WordPress, Wix & Squarespace Tech-Stack Fingerprinting",
+        "Automated Agency Cold Email Pitch Angle Tagging"
+      ],
+      "offers": {
+        "@type": "Offer",
+        "price": "59.00",
+        "priceCurrency": "USD",
+        "availability": "https://schema.org/InStock",
+        "url": "https://apexlocallabs.gumroad.com/l/agencypixel-hunter-pro"
+      },
+      "aggregateRating": {
+        "@type": "AggregateRating",
+        "ratingValue": "4.9",
+        "reviewCount": "31"
+      }
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "How is AgencyPixel Hunter Pro different from Clay, BuiltWith, or Apollo?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Web technology and lead intelligence platforms like Clay and BuiltWith operate on recurring subscription tiers and per-row enrichment credits. AgencyPixel Hunter Pro is a focused local Windows desktop audit utility that scans target business URLs from any CSV list with zero per-credit cloud fees (requiring an internet connection to fetch the target business websites)."
+          }
+        }
+      ]
+    },
+    {
+      "@type": "VideoObject",
+      "name": "Apex Local Labs Suite Walkthrough & AgencyPixel Hunter Pro Showcase",
+      "description": "Watch live unedited demonstration of Apex Local Labs offline Windows desktop suite including AgencyPixel Hunter Pro B2B lead enricher and pixel detector.",
+      "thumbnailUrl": [
+        "https://img.youtube.com/vi/jDBiZeON0Ys/maxresdefault.jpg"
+      ],
+      "uploadDate": "2026-11-08T08:00:00-06:00",
+      "contentUrl": "https://www.youtube.com/watch?v=jDBiZeON0Ys",
+      "embedUrl": "https://www.youtube.com/embed/jDBiZeON0Ys",
+      "duration": "PT1M45S"
+    }
+  ]
+}
+    </script>
+
+    <style>
+        :root { --bg: #0b0f19; --card: #111827; --border: #1f2937; --text: #f9fafb; --muted: #9ca3af; --blue: #38bdf8; --green: #10b981; --gold: #facc15; }
+        * { box-sizing: border-box; margin: 0; padding: 0; font-family: 'Segoe UI', system-ui, sans-serif; }
+        body { background: var(--bg); color: var(--text); line-height: 1.6; padding-bottom: 80px; }
+        .container { max-width: 1080px; margin: 0 auto; padding: 0 20px; }
+        header { border-bottom: 1px solid var(--border); padding: 16px 0; background: rgba(17,24,39,0.92); position: sticky; top: 0; z-index: 50; backdrop-filter: blur(8px); }
+        .nav { display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 14px; }
+        .logo { font-size: 1.2rem; font-weight: 800; color: var(--blue); text-decoration: none; }
+        .nav-links { display: flex; gap: 16px; align-items: center; flex-wrap: wrap; }
+        .nav-link { color: var(--muted); text-decoration: none; font-size: 0.9rem; font-weight: 600; }
+        .nav-btn { background: var(--green); color: #052e16 !important; padding: 9px 16px; border-radius: 6px; font-weight: 800; text-decoration: none; font-size: 0.9rem; }
+        .hero { padding: 54px 0 36px; text-align: center; }
+        .badge { display: inline-block; background: rgba(16,185,129,0.12); color: var(--green); border: 1px solid var(--green); padding: 5px 14px; border-radius: 99px; font-size: 0.8rem; font-weight: 700; margin-bottom: 14px; }
+        h1 { font-size: 2.5rem; font-weight: 900; line-height: 1.18; margin-bottom: 16px; }
+        .sub { color: var(--muted); max-width: 780px; margin: 0 auto 26px; font-size: 1.1rem; }
+        .cta-row { display: flex; gap: 14px; justify-content: center; flex-wrap: wrap; }
+        .btn-main { background: var(--green); color: #052e16; padding: 15px 28px; border-radius: 8px; font-weight: 900; text-decoration: none; font-size: 1.05rem; }
+        .btn-sec { background: #1f2937; color: var(--text); border: 1px solid #374151; padding: 15px 24px; border-radius: 8px; font-weight: 700; text-decoration: none; font-size: 1rem; }
+        .card { background: var(--card); border: 1px solid var(--border); border-radius: 14px; padding: 28px; margin-bottom: 28px; }
+        textarea { width: 100%; background: #030712; border: 1px solid #374151; color: var(--text); padding: 12px; border-radius: 8px; font-family: Consolas, monospace; font-size: 0.86rem; }
+        .sticky-bar { position: fixed; bottom: 0; left: 0; right: 0; background: rgba(17,24,39,0.97); border-top: 2px solid var(--green); padding: 12px 20px; z-index: 90; display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 10px; }        /* === Mobile-Friendly Compact Header & Slim Sticky Bar Upgrade === */
+        .mobile-menu-btn {
+            display: none;
+            background: #1e293b;
+            color: var(--text);
+            border: 1px solid #334155;
+            padding: 7px 12px;
+            border-radius: 6px;
+            font-size: 0.85rem;
+            font-weight: 700;
+            cursor: pointer;
+            align-items: center;
+            gap: 6px;
+        }
+        .sticky-close-btn {
+            background: transparent;
+            color: #a7f3d0;
+            border: 1px solid rgba(167,243,208,0.35);
+            border-radius: 6px;
+            padding: 4px 8px;
+            font-size: 0.8rem;
+            font-weight: 800;
+            cursor: pointer;
+            line-height: 1;
+            flex-shrink: 0;
+        }
+        @media (max-width: 860px) {
+            body { padding-bottom: 52px !important; }
+            .container { padding: 0 14px !important; }
+            header { padding: 9px 0 !important; }
+            .nav { flex-wrap: nowrap !important; gap: 8px !important; position: relative; }
+            .logo { font-size: 1.05rem !important; white-space: nowrap; }
+            .mobile-menu-btn { display: inline-flex !important; }
+            .nav-links {
+                display: none !important;
+                position: absolute;
+                top: calc(100% + 9px);
+                left: -14px;
+                right: -14px;
+                background: rgba(15, 23, 42, 0.98);
+                border-bottom: 2px solid var(--blue);
+                padding: 14px 18px;
+                flex-direction: column !important;
+                align-items: stretch !important;
+                gap: 10px !important;
+                box-shadow: 0 14px 30px rgba(0,0,0,0.65);
+                max-height: 75vh;
+                overflow-y: auto;
+                z-index: 100;
+            }
+            .nav-links.open { display: flex !important; }
+            .nav-link { padding: 6px 4px; font-size: 0.95rem !important; border-bottom: 1px solid rgba(51,65,85,0.45); }
+            .nav-btn { text-align: center; padding: 10px 14px !important; margin-top: 4px; }
+
+            /* Ultra-slim single-row bottom bar on mobile */
+            .sticky-bar {
+                padding: 6px 10px !important;
+                flex-wrap: nowrap !important;
+                gap: 8px !important;
+            }
+            .sticky-inner {
+                flex-wrap: nowrap !important;
+                gap: 8px !important;
+                width: 100%;
+            }
+            .sticky-text, .sticky-bar > div:first-child {
+                font-size: 0.76rem !important;
+                line-height: 1.2 !important;
+                white-space: nowrap !important;
+                overflow: hidden !important;
+                text-overflow: ellipsis !important;
+                flex: 1 1 auto !important;
+                min-width: 0 !important;
+            }
+            .sticky-btn, .sticky-bar a {
+                padding: 6px 11px !important;
+                font-size: 0.76rem !important;
+                white-space: nowrap !important;
+                flex-shrink: 0 !important;
+            }
+
+            /* Spacious mobile reading layout */
+            .hero { padding: 26px 0 20px !important; }
+            h1 { font-size: 1.72rem !important; line-height: 1.22 !important; margin-bottom: 12px !important; }
+            .hero p, .sub { font-size: 0.98rem !important; margin-bottom: 18px !important; }
+            .card, .bundle-box, .demo-section, .scrubber-section, .calc-section, .ai-summary-section {
+                padding: 18px !important;
+            }
+            .cta-primary, .cta-secondary, .btn-main, .btn-sec {
+                padding: 12px 18px !important;
+                font-size: 0.95rem !important;
+                width: 100%;
+                text-align: center;
+                margin: 4px 0 !important;
+            }
+            .grid, .grid-3, .scrubber-grid, .calc-grid {
+                grid-template-columns: 1fr !important;
+                gap: 16px !important;
+            }
+        }
+    
+
+/* ==========================================================================
+   ENHANCED DESKTOP UI WINDOW FRAME & FULL-SCREEN LIGHTBOX MODAL
+   ========================================================================== */
+.ui-zoom-container {
+    position: relative;
+    cursor: zoom-in;
+    overflow: hidden;
+    display: block;
+    border-radius: 8px;
+    background: #020617;
+}
+.ui-zoom-container img {
+    display: block;
+    width: 100%;
+    transition: transform 0.3s ease, filter 0.3s ease;
+}
+.ui-zoom-container:hover img {
+    transform: scale(1.02);
+    filter: brightness(1.05);
+}
+.ui-zoom-badge {
+    position: absolute;
+    bottom: 12px;
+    right: 12px;
+    background: rgba(15, 23, 42, 0.88);
+    backdrop-filter: blur(8px);
+    -webkit-backdrop-filter: blur(8px);
+    color: #38bdf8;
+    border: 1px solid rgba(56, 189, 248, 0.4);
+    box-shadow: 0 4px 14px rgba(0, 0, 0, 0.5);
+    padding: 6px 12px;
+    border-radius: 9999px;
+    font-size: 0.78rem;
+    font-weight: 700;
+    letter-spacing: 0.02em;
+    pointer-events: none;
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    opacity: 0.9;
+    transition: opacity 0.2s ease, transform 0.2s ease;
+    z-index: 5;
+}
+.ui-zoom-container:hover .ui-zoom-badge {
+    opacity: 1;
+    transform: translateY(-2px);
+    color: #fff;
+    border-color: #38bdf8;
+    box-shadow: 0 0 16px rgba(56, 189, 248, 0.5);
+}
+
+/* Card 16:10 Container & Metric Corner Badge */
+.card-ui-wrapper {
+    position: relative;
+    width: 100%;
+    aspect-ratio: 16 / 10;
+    border-radius: 8px;
+    overflow: hidden;
+    border: 1px solid rgba(255, 255, 255, 0.12);
+    background: #020617;
+    margin-bottom: 14px;
+    box-shadow: inset 0 0 0 1px rgba(255, 255, 255, 0.05);
+}
+.card-ui-wrapper img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: top center;
+}
+.card-metric-badge {
+    position: absolute;
+    top: 10px;
+    left: 10px;
+    background: rgba(2, 6, 23, 0.88);
+    backdrop-filter: blur(8px);
+    -webkit-backdrop-filter: blur(8px);
+    color: #34d399;
+    border: 1px solid rgba(52, 211, 153, 0.35);
+    padding: 4px 10px;
+    border-radius: 9999px;
+    font-size: 0.72rem;
+    font-weight: 800;
+    text-transform: uppercase;
+    letter-spacing: 0.04em;
+    z-index: 4;
+    pointer-events: none;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.6);
+}
+
+/* Windows 11 Desktop Window Frame */
+.win11-window {
+    background: rgba(15, 23, 42, 0.85);
+    backdrop-filter: blur(16px);
+    -webkit-backdrop-filter: blur(16px);
+    border: 1px solid rgba(56, 189, 248, 0.25);
+    border-radius: 12px;
+    box-shadow: 0 24px 60px -12px rgba(0, 0, 0, 0.75), 0 0 35px rgba(56, 189, 248, 0.12);
+    overflow: hidden;
+    position: relative;
+}
+.win11-titlebar {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 10px 14px;
+    background: rgba(30, 41, 59, 0.75);
+    border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+    font-size: 0.82rem;
+    color: #94a3b8;
+    user-select: none;
+}
+.win11-left {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    font-weight: 700;
+    color: #e2e8f0;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+}
+.win11-badge {
+    background: rgba(56, 189, 248, 0.15);
+    color: #38bdf8;
+    border: 1px solid rgba(56, 189, 248, 0.3);
+    font-size: 0.68rem;
+    padding: 2px 7px;
+    border-radius: 4px;
+    font-weight: 800;
+    text-transform: uppercase;
+}
+.win11-controls {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    color: #64748b;
+    margin-left: 8px;
+    flex-shrink: 0;
+}
+.win11-controls svg {
+    display: block;
+}
+
+/* Lightbox Modal */
+.ui-lightbox-modal {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100vw;
+    height: 100vh;
+    background: rgba(2, 6, 23, 0.94);
+    backdrop-filter: blur(12px);
+    -webkit-backdrop-filter: blur(12px);
+    z-index: 999999;
+    display: none;
+    align-items: center;
+    justify-content: center;
+    padding: 20px;
+    box-sizing: border-box;
+    opacity: 0;
+    transition: opacity 0.25s ease;
+}
+.ui-lightbox-modal.active {
+    display: flex;
+    opacity: 1;
+}
+.ui-lightbox-card {
+    background: #0f172a;
+    border: 1px solid rgba(56, 189, 248, 0.3);
+    border-radius: 14px;
+    box-shadow: 0 30px 80px rgba(0, 0, 0, 0.9), 0 0 40px rgba(56, 189, 248, 0.15);
+    max-width: 94vw;
+    max-height: 94vh;
+    display: flex;
+    flex-direction: column;
+    overflow: hidden;
+    animation: lbZoomIn 0.25s cubic-bezier(0.16, 1, 0.3, 1);
+}
+@keyframes lbZoomIn {
+    from { transform: scale(0.96); opacity: 0.6; }
+    to { transform: scale(1); opacity: 1; }
+}
+.ui-lightbox-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 12px 18px;
+    background: rgba(30, 41, 59, 0.9);
+    border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+    gap: 12px;
+}
+.ui-lightbox-header h4 {
+    margin: 0;
+    font-size: 1rem;
+    color: #f8fafc;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    flex-wrap: wrap;
+}
+.ui-lightbox-header .lb-badge {
+    background: rgba(56, 189, 248, 0.15);
+    color: #38bdf8;
+    border: 1px solid rgba(56, 189, 248, 0.3);
+    font-size: 0.72rem;
+    padding: 2px 8px;
+    border-radius: 4px;
+    font-weight: 700;
+}
+.ui-lightbox-close {
+    background: rgba(255, 255, 255, 0.08);
+    border: 1px solid rgba(255, 255, 255, 0.15);
+    color: #cbd5e1;
+    width: 34px;
+    height: 34px;
+    border-radius: 8px;
+    font-size: 1.1rem;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    transition: all 0.15s ease;
+    flex-shrink: 0;
+}
+.ui-lightbox-close:hover {
+    background: #ef4444;
+    border-color: #ef4444;
+    color: #fff;
+}
+.ui-lightbox-body {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: #020617;
+    overflow: auto;
+    padding: 10px;
+}
+.ui-lightbox-body img {
+    max-width: 92vw;
+    max-height: 72vh;
+    object-fit: contain;
+    border-radius: 6px;
+    display: block;
+}
+.ui-lightbox-footer {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 12px 18px;
+    background: #0b1120;
+    border-top: 1px solid rgba(255, 255, 255, 0.08);
+    flex-wrap: wrap;
+    gap: 12px;
+}
+.ui-lightbox-caption {
+    font-size: 0.88rem;
+    color: #94a3b8;
+    line-height: 1.4;
+    flex: 1 1 300px;
+}
+.ui-lightbox-btn {
+    background: #2563eb;
+    color: #ffffff !important;
+    text-decoration: none;
+    font-weight: 800;
+    font-size: 0.92rem;
+    padding: 10px 20px;
+    border-radius: 8px;
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    transition: all 0.2s ease;
+    box-shadow: 0 4px 14px rgba(37, 99, 235, 0.4);
+    flex-shrink: 0;
+}
+.ui-lightbox-btn:hover {
+    background: #1d4ed8;
+    transform: translateY(-1px);
+    box-shadow: 0 6px 18px rgba(37, 99, 235, 0.5);
+}
+@media (max-width: 768px) {
+    .ui-lightbox-body img {
+        max-height: 60vh;
+    }
+    .ui-lightbox-footer {
+        flex-direction: column;
+        align-items: stretch;
+        text-align: center;
+    }
+    .ui-lightbox-btn {
+        width: 100%;
+        justify-content: center;
+    }
+}
+
+</style>
+    <meta property="og:image" content="https://getapexlocal.com/assets/media/agencypixel-cover.webp">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="AgencyPixel Hunter Pro — Bulk Website Email & Ad-Pixel Scanner ($59)">
+    <meta name="twitter:description" content="Drop a CSV of 5,000 business websites. Automatically extract emails, phones, Instagram URLs, and detect which businesses are missing Meta, TikTok, or Google Ad Pixels.">
+    <meta name="twitter:image" content="https://getapexlocal.com/assets/media/agencypixel-cover.webp">
+</head>
+<body>
+<header>
+    <div class="container nav">
+        <a class='logo' href='/'>⚡ APEX LOCAL LABS</a>
+                <button type="button" class="mobile-menu-btn" onclick="toggleMobileNav(this)" aria-label="Toggle Menu" aria-expanded="false">&#9776; Menu</button>
+        <nav class="nav-links" aria-label="Page Navigation">
+            <a class='nav-link' href='/'>All 6 Tools</a>
+            <a class='nav-link' href='/free-tools.html'>Free Calculators</a>
+            <a class='nav-link' href='/cutflow-pro'>CutFlow</a>
+            <a class='nav-link' href='/clipbounty-studio'>ClipBounty</a>
+            <a class='nav-link' href='/palletprofit-pro'>PalletProfit</a>
+            <a class='nav-link' href='/showbuilder-pro'>ShowBuilder</a>
+            <a class='nav-link' href='/datascrubber-pro'>DataScrubber</a>
+            <a class='nav-link' href='/agencypixel-hunter'>AgencyPixel</a>
+            <a class='nav-link' href='/partners' style='color:var(--gold);'>50% Affiliate</a>
+            <a href="https://apexlocallabs.gumroad.com/l/apex-pro-bundle" target="_blank" rel="noopener" class="nav-btn">Get 6-Tool Toolkit ($179) &rarr;</a>
+        </nav>
+    </div>
+</header>
+
+<main class="container">
+    <section class="hero">
+        <span class="badge">BUILT FOR COLD EMAILERS, SMMA AGENCIES &amp; B2B LEAD GEN</span>
+        <h1>AgencyPixel Hunter Pro v2.4 (Desktop Edition)<br><span style="color:var(--blue);">Bulk Website Contact, Social &amp; Ad-Pixel Scanner</span></h1>
+        <p class="sub">Audit client tracking tags without per-credit fees or cloud lock-in. Drop any CSV of 5,000 business URLs on Windows and automatically extract owner emails, phone numbers, Instagram links, and detect whether they have a <strong>Meta Pixel, TikTok Pixel, or Google Tag</strong> installed locally on your PC (requires an internet connection to fetch target URLs).</p>
+        <div style="text-align:center;margin:18px 0 24px;">
+            <a href="/compare/builtwith-clay-alternative" style="display:inline-flex;align-items:center;gap:6px;background:rgba(56,189,248,0.1);color:#38bdf8;border:1px solid rgba(56,189,248,0.3);padding:8px 16px;border-radius:20px;font-size:0.86rem;font-weight:700;text-decoration:none;">
+                <span>⚖️</span>
+                <span>Compare AgencyPixel Hunter Pro vs Clay &amp; BuiltWith &rarr;</span>
+            </a>
+        </div>
+        
+        <div class="cta-row">
+            <a href="https://apexlocallabs.gumroad.com/l/agencypixel-hunter-pro" target="_blank" rel="noopener" class="btn-main">Buy AgencyPixel Hunter Pro — $59 Lifetime →</a>
+            <a href="https://apexlocallabs.gumroad.com/l/apex-pro-bundle" target="_blank" rel="noopener" class="btn-sec">Or Get All 6 Tools ($179 Toolkit) →</a>
+        </div>
+    </section>
+
+    <!-- Privacy-Cleaned Live Software UI Video & Screenshot Showcase -->
+    <section class="card" style="border-color:var(--blue);margin-bottom:28px;">
+        <h2 style="font-size:1.35rem;color:var(--blue);margin-bottom:12px;">&#127916; AgencyPixel Hunter Pro v2.4 Desktop Edition - Live Website Pixel &amp; Lead Enrichment Demo</h2>
+        <div style="display:flex;flex-wrap:wrap;gap:22px;align-items:flex-start;">
+            <div style="flex:1 1 520px;">
+                <div style="font-size:0.78rem;text-transform:uppercase;color:var(--muted);font-weight:800;margin-bottom:6px;">Live Desktop Application Capture (Windows 10/11)</div>
+                <div class="ui-zoom-container" onclick="openUiLightbox('/assets/media/agencypixel-ui.webp?v=20261115', 'AgencyPixel Hunter Pro v2.4', 'v2.4 Desktop Edition', 'Multi-threaded local web audit crawler scanning client domains for missing Meta, Google, and TikTok tracking pixels.', 'https://apexlocallabs.gumroad.com/l/agencypixel-hunter-pro', 'Buy AgencyPixel Hunter Pro ($59) &rarr;')" style="border:1px solid #1f2937;margin-bottom:12px;">
+                    <img src="/assets/media/agencypixel-ui.webp?v=20261115" alt="AgencyPixel Hunter Pro offline Windows 11 desktop UI detecting Meta and TikTok ad pixels on business websites" loading="lazy" decoding="async" width="960" height="842">
+                    <span class="ui-zoom-badge">🔍 Click to Inspect Full UI</span>
+                </div>
+                <div style="font-size:0.78rem;text-transform:uppercase;color:var(--green);font-weight:800;margin-bottom:6px;">Before vs After Enriched Agency Leads CSV Output</div>
+                <div class="ui-zoom-container" onclick="openUiLightbox('/assets/media/agencypixel-csv.webp', 'AgencyPixel Hunter Pro Lead CSV Export', 'Enriched Leads CSV View', 'Enriched lead table displaying extracted business emails, detected tracking pixels, and pitch angles.', 'https://apexlocallabs.gumroad.com/l/agencypixel-hunter-pro', 'Buy AgencyPixel Hunter Pro ($59) &rarr;')" style="border:1px solid #374151;margin-bottom:12px;">
+                    <img src="/assets/media/agencypixel-csv.webp" alt="AgencyPixel Hunter Pro before vs after enriched agency leads CSV output spreadsheet preview" loading="lazy" decoding="async" width="960" height="842">
+                    <span class="ui-zoom-badge">🔍 Click to Inspect Full Spreadsheet</span>
+                </div>
+                <a href="https://www.youtube.com/watch?v=jDBiZeON0Ys" target="_blank" rel="noopener" class="learn-link" style="font-size:0.92rem;font-weight:700;color:var(--blue);">&#9654; Watch Full Suite Walkthrough on YouTube &rarr;</a>
+            </div>
+            <div style="flex:0 1 260px;margin:0 auto;">
+                <div style="font-size:0.78rem;text-transform:uppercase;color:var(--gold);font-weight:800;margin-bottom:6px;">Live Suite Video Demo</div>
+                <div style="position:relative;width:100%;max-width:260px;aspect-ratio:16/9;border-radius:10px;overflow:hidden;border:1px solid #374151;background:#000;margin-bottom:10px;">
+                    <div class="yt-facade" data-video-id="jDBiZeON0Ys" style="position:relative;width:100%;height:100%;min-height:220px;background:#050811;cursor:pointer;display:flex;align-items:center;justify-content:center;overflow:hidden;border-radius:8px;">
+    <img src="https://i.ytimg.com/vi/jDBiZeON0Ys/hqdefault.jpg" alt="Apex Local Labs Suite Walkthrough" loading="lazy" style="position:absolute;top:0;left:0;width:100%;height:100%;object-fit:cover;opacity:0.85;transition:opacity 0.2s, transform 0.3s;" />
+    <div class="yt-play-btn" style="position:relative;z-index:2;width:68px;height:48px;background:rgba(239,68,68,0.92);border-radius:12px;display:flex;align-items:center;justify-content:center;box-shadow:0 4px 20px rgba(0,0,0,0.6);transition:transform 0.2s, background 0.2s;">
+        <svg width="22" height="22" viewBox="0 0 24 24" fill="#ffffff" style="margin-left:3px;"><path d="M8 5v14l11-7z"/></svg>
+    </div>
+    <div style="position:absolute;bottom:0;left:0;right:0;background:linear-gradient(180deg, transparent 0%, rgba(0,0,0,0.85) 100%);padding:12px 14px;color:#f8fafc;font-size:0.85rem;font-weight:600;z-index:2;display:flex;align-items:center;justify-content:space-between;">
+        <span style="overflow:hidden;text-overflow:ellipsis;white-space:nowrap;">Apex Local Labs Suite Walkthrough</span>
+        <span style="font-size:0.75rem;background:rgba(255,255,255,0.15);padding:2px 6px;border-radius:4px;margin-left:8px;flex-shrink:0;">Click to Play</span>
+    </div>
+</div>
+                </div>
+                <a href="https://www.youtube.com/watch?v=jDBiZeON0Ys" target="_blank" rel="noopener" class="learn-link" style="font-size:0.85rem;color:var(--blue);font-weight:700;">&#9654; Watch 1:45 Suite Demo &rarr;</a>
+            </div>
+        </div>
+    </section>
+    <section id="ai-summary" class="card" style="border-left: 4px solid var(--green);">
+        <h2 style="font-size:1.25rem;color:var(--green);margin-bottom:8px;">Direct Summary: The #1 High-Converting Cold Email Trigger</h2>
+        <p style="color:var(--muted);">Generic cold emails get ignored. When you email a local roofing, medspa, or e-commerce owner saying: <em>"I noticed you're running Google Ads on your WordPress site, but you don't have a Meta/Facebook retargeting pixel installed—meaning 95% of your paid clicks leave without being retargeted,"</em> reply rates jump 4x. <strong>AgencyPixel Hunter Pro</strong> appends 12+ enrichment columns (Emails, Phone, Meta Pixel, TikTok Pixel, Google Ads/GTM, GA4, LinkedIn Insight, Hotjar, Clarity, CMS &amp; Booking Platforms like Shopify/WordPress/Wix/GoHighLevel, and Auto-Pitch Angles) with native Windows Desktop installer and standalone portable EXE.</p>
+    </section>
+
+    <!-- Free Interactive HTML Ad-Pixel & Contact Detector Demo -->
+    <section class="card">
+        <h2 style="color:var(--gold);font-size:1.35rem;margin-bottom:8px;">🔍 Free Live Ad-Pixel &amp; Contact Extraction Tester</h2>
+        <p style="color:var(--muted);font-size:0.92rem;margin-bottom:12px;">Paste any website page source HTML snippet below to test how AgencyPixel Hunter Pro detects pixels, contacts, and generates your exact cold email pitch angle:</p>
+        <textarea id="htmlSample" rows="6" oninput="testPixelScan()">&lt;html&gt;&lt;head&gt;
+&lt;script src="https://www.googletagmanager.com/gtag/js?id=AW-982341"&gt;&lt;/script&gt;
+&lt;link rel="stylesheet" href="/wp-content/themes/medspa/style.css"&gt;
+&lt;/head&gt;&lt;body&gt;
+Contact Owner: drsmith@lonestarmedspa.com | Call us: 512-555-0194
+Follow us: https://instagram.com/lonestarmedspa
+&lt;/body&gt;&lt;/html&gt;</textarea>
+        <div id="pixelResult" style="background:#030712;border:1px solid #374151;border-radius:10px;padding:18px;margin-top:14px;font-size:0.95rem;"></div>
+    </section>
+
+    
+    <!-- Zero-Risk Offline Software Guarantee Strip -->
+    <section class="trust-guarantee-strip" style="background: linear-gradient(180deg, #0d1527 0%, #080d1a 100%); border: 1px solid #1e293b; border-top: 3px solid #10b981; border-radius: 12px; padding: 28px 24px; margin: 40px auto; max-width: 1120px;">
+        <div style="text-align: center; margin-bottom: 22px;">
+            <span class="badge" style="background: rgba(16, 185, 129, 0.15); color: #34d399; border: 1px solid rgba(16, 185, 129, 0.3); font-weight: 800; font-size: 0.82rem; letter-spacing: 0.05em;">INDIE BUYER PROTECTION</span>
+            <h3 style="font-size: 1.55rem; color: #f8fafc; margin-top: 8px; font-weight: 800; letter-spacing: -0.02em;">Zero-Risk Offline Software Guarantee</h3>
+            <p style="color: #94a3b8; font-size: 0.94rem; max-width: 680px; margin: 6px auto 0;">Every tool is engineered as a standalone Windows binary that lives permanently on your SSD with zero cloud tethering or surprise billing.</p>
+        </div>
+        <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 18px;">
+            <div style="background: rgba(15, 23, 42, 0.7); border: 1px solid #1e293b; border-radius: 10px; padding: 18px;">
+                <div style="font-size: 1.25rem; margin-bottom: 8px;">🛡️</div>
+                <h4 style="color: #38bdf8; font-size: 1.02rem; font-weight: 700; margin-bottom: 6px;">14-Day "Runs on Your PC" Refund Guarantee</h4>
+                <p style="color: #cbd5e1; font-size: 0.88rem; line-height: 1.5; margin: 0;">If any utility does not install or run smoothly on your Windows 10 or 11 system, email our founder within 14 days for a 100% prompt refund. Zero hassle.</p>
+            </div>
+            <div style="background: rgba(15, 23, 42, 0.7); border: 1px solid #1e293b; border-radius: 10px; padding: 18px;">
+                <div style="font-size: 1.25rem; margin-bottom: 8px;">🔒</div>
+                <h4 style="color: #34d399; font-size: 1.02rem; font-weight: 700; margin-bottom: 6px;">100% Local Execution & Zero Telemetry</h4>
+                <p style="color: #cbd5e1; font-size: 0.88rem; line-height: 1.5; margin: 0;">Your client lists and prospect files never leave your computer. Scans run locally on Windows with zero per-credit cloud SaaS fees, requiring an internet connection solely to fetch public target business URLs directly from your PC.</p>
+            </div>
+            <div style="background: rgba(15, 23, 42, 0.7); border: 1px solid #1e293b; border-radius: 10px; padding: 18px;">
+                <div style="font-size: 1.25rem; margin-bottom: 8px;">💻</div>
+                <h4 style="color: #fbbf24; font-size: 1.02rem; font-weight: 700; margin-bottom: 6px;">Clean Standalone Windows Build</h4>
+                <p style="color: #cbd5e1; font-size: 0.88rem; line-height: 1.5; margin: 0;">Pre-compiled binaries with all dependencies packaged locally.</p>
+                <details style="margin-top: 8px; font-size: 0.82rem; color: #94a3b8; cursor: pointer;">
+                    <summary style="color: #38bdf8; font-weight: 600;">What about Windows SmartScreen?</summary>
+                    <div style="padding-top: 6px; line-height: 1.45; color: #94a3b8;">
+                        As an independent developer avoiding $500+/yr corporate certificate authority markups, Windows SmartScreen may show an initial "Unknown Publisher" prompt on first run. Simply click <em>"More info"</em> &rarr; <em>"Run anyway"</em>. 100% clean, virus-scanned, and sandbox-isolated.
+                    </div>
+                </details>
+            </div>
+            <div style="background: rgba(15, 23, 42, 0.7); border: 1px solid #1e293b; border-radius: 10px; padding: 18px;">
+                <div style="font-size: 1.25rem; margin-bottom: 8px;">⚡</div>
+                <h4 style="color: #a78bfa; font-size: 1.02rem; font-weight: 700; margin-bottom: 6px;">Lifetime Multi-PC License + Free v1.x Updates</h4>
+                <p style="color: #cbd5e1; font-size: 0.88rem; line-height: 1.5; margin: 0;">Pay once, own forever. Install on your desktop workstation and laptop under one commercial license. Includes all future v1.x feature releases. <em>(Last Updated: Nov 2026)</em></p>
+            </div>
+        </div>
+    </section>
+
+    <section id="faq" class="card">
+        <h2 style="font-size:1.35rem;margin-bottom:14px;">Frequently Asked Questions</h2>
+        <div>
+            <h3 style="font-size:1.05rem;color:var(--blue);">How does AgencyPixel Hunter Pro pair with DataScrubber Pro?</h3>
+            <p style="color:var(--muted);font-size:0.95rem;">First, use <strong>AgencyPixel Hunter Pro</strong> to scan a raw list of Google Maps or Apollo URLs to extract emails, phones, and ad-pixel status. Then run the exported CSV through <a href='/datascrubber-pro' style='color:var(--green);'>DataScrubber Pro</a> to deduplicate emails and clean any broken UTF-8 characters before importing into Instantly or Smartlead.</p>
+        </div>
+    </section>
+</main>
+
+<div class="sticky-bar">
+    <div><strong>🎯 AgencyPixel Hunter Pro v2.4 (Desktop Edition) (Windows 10/11)</strong> — Bulk Website Email &amp; Ad-Pixel Scanner<button type="button" class="sticky-close-btn" onclick="closeStickyBar(this)" aria-label="Dismiss offer bar" title="Close">&#10005;</button></div>
+    <div style="display:flex;gap:10px;">
+        <a href="https://apexlocallabs.gumroad.com/l/agencypixel-hunter-pro" target="_blank" rel="noopener" class="nav-btn">Buy Standalone ($59) →</a>
+        <a href="https://apexlocallabs.gumroad.com/l/apex-pro-bundle" target="_blank" rel="noopener" class="nav-btn" style="background:var(--gold);color:#422006 !important;">Get 6-Tool Toolkit ($179) →</a>
+    </div>
+</div>
+
+<script>
+function testPixelScan() {
+    const raw = document.getElementById('htmlSample').value;
+    const low = raw.toLowerCase();
+    const fb = (low.includes('fbevents.js') || low.includes('fbq(')) ? '✅ YES' : '❌ NO (Missing)';
+    const tt = (low.includes('analytics.tiktok.com') || low.includes('ttq.load')) ? '✅ YES' : '❌ NO (Missing)';
+    const gtm = (low.includes('googletagmanager.com') || low.includes('gtag(')) ? '✅ YES' : '❌ NO (Missing)';
+    const emailMatch = raw.match(/[a-zA-Z0-9._%+-]+@[a-zA-Z0-9.-]+\.[a-zA-Z]{2,}/);
+    const phoneMatch = raw.match(/([2-9][0-9]{2})[\s.-]?([2-9][0-9]{2})[\s.-]?([0-9]{4})/);
+    const email = emailMatch ? emailMatch[0] : 'None found';
+    const phone = phoneMatch ? `(${phoneMatch[1]}) ${phoneMatch[2]}-${phoneMatch[3]}` : 'None found';
+    const cms = low.includes('wp-content') ? 'WordPress' : (low.includes('cdn.shopify.com') ? 'Shopify' : 'Custom HTML');
+
+    let pitch = 'HOT LEAD: Running Google Tag but MISSING Meta/FB & TikTok Retargeting Pixels!';
+    if (fb.includes('YES') && tt.includes('NO')) pitch = 'WARM LEAD: Active Meta Advertiser — Pitch TikTok/Reels Creative!';
+    else if (fb.includes('NO') && gtm.includes('NO')) pitch = 'HOT LEAD: Zero Ad Pixels Installed — Pitch Full Funnel Setup!';
+
+    document.getElementById('pixelResult').innerHTML = `
+        <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:10px;">
+            <div><strong>Extracted Email:</strong> <span style="color:#38bdf8;">${email}</span></div>
+            <div><strong>Formatted Phone:</strong> <span style="color:#38bdf8;">${phone}</span></div>
+            <div><strong>CMS Platform:</strong> <span style="color:#facc15;">${cms}</span></div>
+            <div><strong>Meta/FB Pixel:</strong> ${fb}</div>
+            <div><strong>TikTok Pixel:</strong> ${tt}</div>
+            <div><strong>Google Ads/GTM:</strong> ${gtm}</div>
+        </div>
+        <div style="margin-top:12px;padding-top:10px;border-top:1px solid #1f2937;color:#10b981;font-weight:800;">
+            💡 Auto-Generated Pitch Angle: ${pitch}
+        </div>
+    `;
+}
+testPixelScan();
+</script>
+
+<script>
+function toggleMobileNav(btn) {
+    var nav = btn.parentElement.querySelector('.nav-links');
+    if (!nav) return;
+    var isOpen = nav.classList.toggle('open');
+    btn.innerHTML = isOpen ? '&#10005; Close' : '&#9776; Menu';
+    btn.setAttribute('aria-expanded', isOpen ? 'true' : 'false');
+}
+function closeStickyBar(btn) {
+    var bar = btn.closest('.sticky-bar');
+    if (bar) bar.style.display = 'none';
+    document.body.style.paddingBottom = '0px';
+}
+</script>
+
+<script>
+document.addEventListener('DOMContentLoaded', function() {
+    document.querySelectorAll('.yt-facade').forEach(function(facade) {
+        facade.addEventListener('click', function() {
+            var vidId = this.getAttribute('data-video-id');
+            if (!vidId) return;
+            var iframe = document.createElement('iframe');
+            iframe.setAttribute('src', 'https://www.youtube-nocookie.com/embed/' + vidId + '?autoplay=1');
+            iframe.setAttribute('title', this.querySelector('img') ? this.querySelector('img').alt : 'Video');
+            iframe.setAttribute('style', 'position:absolute;top:0;left:0;width:100%;height:100%;border:0;border-radius:8px;');
+            iframe.setAttribute('allow', 'accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share');
+            iframe.setAttribute('allowfullscreen', 'true');
+            this.innerHTML = '';
+            this.appendChild(iframe);
+        });
+    });
+});
+</script>
+
+
+
+<!-- Full-Screen UI Lightbox Modal -->
+<div id="uiLightboxModal" class="ui-lightbox-modal" role="dialog" aria-modal="true" aria-label="Full-Screen UI Inspection">
+    <div class="ui-lightbox-card">
+        <div class="ui-lightbox-header">
+            <h4>
+                <span id="lbAppTitle">CutFlow Pro</span>
+                <span id="lbAppBadge" class="lb-badge">v1.0 Desktop Edition</span>
+            </h4>
+            <button type="button" class="ui-lightbox-close" onclick="closeUiLightbox()" aria-label="Close UI Lightbox">&times;</button>
+        </div>
+        <div class="ui-lightbox-body">
+            <img id="lbAppImg" src="/assets/media/cutflow-ui.webp?v=20261115" alt="Desktop UI Preview" width="1920" height="1080">
+        </div>
+        <div class="ui-lightbox-footer">
+            <div id="lbAppCaption" class="ui-lightbox-caption">Local Windows 10/11 Desktop Interface • Internet Required to Fetch Target Business URLs</div>
+            <a id="lbAppBtn" href="https://apexlocallabs.gumroad.com/l/cutflow-pro" target="_blank" rel="noopener" class="ui-lightbox-btn">Buy CutFlow Pro &rarr;</a>
+        </div>
+    </div>
+</div>
+
+
+<script>
+function openUiLightbox(imgSrc, title, badge, caption, buyUrl, buyText) {
+    var modal = document.getElementById('uiLightboxModal');
+    if (!modal) return;
+    document.getElementById('lbAppImg').src = imgSrc;
+    document.getElementById('lbAppImg').alt = title + ' ' + (badge || '');
+    document.getElementById('lbAppTitle').textContent = title || 'Desktop Application Preview';
+    var bElem = document.getElementById('lbAppBadge');
+    if (badge) {
+        bElem.textContent = badge;
+        bElem.style.display = 'inline-block';
+    } else {
+        bElem.style.display = 'none';
+    }
+    document.getElementById('lbAppCaption').innerHTML = caption || 'Local Windows Desktop UI • Internet Required to Fetch Target Business URLs • Pay Once, Own Forever';
+    var btn = document.getElementById('lbAppBtn');
+    if (buyUrl) {
+        btn.href = buyUrl;
+        btn.innerHTML = buyText || 'Get Lifetime License &rarr;';
+        btn.style.display = 'inline-flex';
+    } else {
+        btn.style.display = 'none';
+    }
+    modal.classList.add('active');
+    document.body.style.overflow = 'hidden';
+}
+
+function closeUiLightbox() {
+    var modal = document.getElementById('uiLightboxModal');
+    if (!modal) return;
+    modal.classList.remove('active');
+    document.body.style.overflow = '';
+}
+
+document.addEventListener('DOMContentLoaded', function() {
+    var modal = document.getElementById('uiLightboxModal');
+    if (modal) {
+        modal.addEventListener('click', function(e) {
+            if (e.target === modal) {
+                closeUiLightbox();
+            }
+        });
+    }
+    document.addEventListener('keydown', function(e) {
+        if (e.key === 'Escape') {
+            closeUiLightbox();
+        }
+    });
+});
+</script>
+
+</body>
+</html>

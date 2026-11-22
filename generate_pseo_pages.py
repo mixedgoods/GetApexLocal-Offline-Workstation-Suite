@@ -36,13 +36,13 @@ PSEO_DATA = [
         "type": "alternative",
         "product_key": "cutflow_pro",
         "competitor": "Descript",
-        "competitor_cost": "$24 - $40/month",
+        "competitor_cost": "See current pricing ↗",
         "h1": "The Best Offline Alternative to Descript for Video Creators",
         "title": "Descript Offline Alternative: 100% Local Silence Remover | CutFlow Pro",
         "meta_desc": "Looking for an offline Descript alternative with no monthly subscriptions? CutFlow Pro automatically cuts silence locally on your PC. One-time $49 payment.",
         "primary_benefit": "Zero Cloud Uploads, Zero Transcription Hour Limits, 100% Private XML Timeline Exports",
         "faq": [
-            ("Why choose an offline alternative over Descript?", "Descript requires continuous cloud uploading, imposes strict monthly transcription hour limits, and locks you into a $240–$480/year recurring subscription. CutFlow Pro runs 100% locally on your Windows PC with a one-time $49 lifetime license and no upload waits."),
+            ("Why choose an offline alternative over Descript?", "Broad subscription platforms like Descript require continuous cloud uploading, impose monthly transcription hour limits, and operate on recurring subscription plans. CutFlow Pro is a focused local Windows silence cutter with a one-time $49 lifetime commercial license and zero upload waits."),
             ("Can I export my cuts to Premiere Pro or DaVinci Resolve?", "Yes! CutFlow Pro generates non-destructive XML timeline cut files that open natively in Premiere Pro, DaVinci Resolve, and Final Cut Pro with your original clip synchronized."),
             ("Does CutFlow Pro have file size or duration limits?", "None. Because it processes locally using your computer's CPU and GPU acceleration, you can process 4K, 8K, 2-hour podcast recordings, or multi-gigabyte footage without hitting arbitrary cloud caps.")
         ]
@@ -52,7 +52,7 @@ PSEO_DATA = [
         "type": "alternative",
         "product_key": "clipbounty_studio",
         "competitor": "CapCut Pro",
-        "competitor_cost": "$12.99/month ($155/year)",
+        "competitor_cost": "See current pricing ↗",
         "h1": "Offline CapCut Pro Alternative for Split-Screen Shorts & Reels",
         "title": "CapCut Pro Offline Alternative: Local 9:16 Shorts Generator | ClipBounty Studio",
         "meta_desc": "Tired of CapCut Pro cloud subscription paywalls? ClipBounty Studio renders 9:16 vertical split-screen shorts locally on Windows. Pay $49 once.",
@@ -68,13 +68,13 @@ PSEO_DATA = [
         "type": "alternative",
         "product_key": "agencypixel_hunter_pro",
         "competitor": "BuiltWith",
-        "competitor_cost": "$295 - $495/month",
+        "competitor_cost": "See current pricing ↗",
         "h1": "Offline BuiltWith Alternative: Unlimited B2B Pixel & Tech Scanner",
         "title": "BuiltWith Alternative: Unlimited Offline Tech Stack Scanner | AgencyPixel Hunter Pro",
-        "meta_desc": "Replace $295/month BuiltWith subscriptions. AgencyPixel Hunter Pro scans prospect websites locally for Meta, TikTok pixels, CMS, and tags for a one-time $59.",
+        "meta_desc": "Looking for a local ad-pixel & contact auditor without recurring cloud fees? AgencyPixel Hunter Pro scans prospect websites directly on Windows for Meta, TikTok pixels, CMS, and tags for a one-time $59 (requires internet connection to fetch target URLs).",
         "primary_benefit": "Unlimited Website Lookups, Zero Monthly Credit Caps, Instant Local Detection",
         "faq": [
-            ("How does AgencyPixel Hunter Pro compare to BuiltWith?", "BuiltWith charges $295 to $495 per month for limited monthly lookups and API credits. AgencyPixel Hunter Pro runs locally on Windows, inspecting client-side tags, tracking scripts, and e-commerce tech stacks with zero query limits."),
+            ("How does AgencyPixel Hunter Pro compare to BuiltWith?", "Web technology and lead intelligence platforms like BuiltWith operate on recurring subscription plans with monthly lookup caps. AgencyPixel Hunter Pro runs locally on Windows, inspecting client-side tags, tracking scripts, and e-commerce tech stacks with zero per-credit cloud fees (requires an internet connection to fetch target business URLs)."),
             ("What tracking pixels can it detect?", "It instantly identifies Meta (Facebook) Pixel, TikTok Pixel, Google Tag Manager, Google Analytics 4, LinkedIn Insight Tag, Pinterest Tag, Klaviyo, and 40+ leading ad networks."),
             ("Can I export scanned prospects to CSV?", "Yes! Export full audit reports with pixel status, CMS detection (Shopify, WordPress, Webflow), and domain tech specs directly into your cold outreach workflows.")
         ]
@@ -84,7 +84,7 @@ PSEO_DATA = [
         "type": "alternative",
         "product_key": "datascrubber_pro",
         "competitor": "Clay",
-        "competitor_cost": "$149 - $349/month",
+        "competitor_cost": "See current pricing ↗",
         "h1": "Offline Clay Alternative for High-Speed CSV Lead Cleaning",
         "title": "Clay Offline Alternative: Instant 50k+ CSV Cleaner & Deduper | DataScrubber Pro",
         "meta_desc": "Stop burning monthly Clay credits just to dedupe and clean contact CSVs. DataScrubber Pro cleans 50,000+ lead rows locally in 2 seconds for a one-time $39.",
@@ -100,7 +100,7 @@ PSEO_DATA = [
         "type": "alternative",
         "product_key": "clipbounty_studio",
         "competitor": "Opus Clip",
-        "competitor_cost": "$19 - $49/month",
+        "competitor_cost": "See current pricing ↗",
         "h1": "Offline Opus Clip Alternative: Local Vertical Video Clipper",
         "title": "Opus Clip Offline Alternative: Unlimited 9:16 Shorts | ClipBounty Studio",
         "meta_desc": "Tired of Opus Clip monthly credit limits and slow cloud rendering queues? ClipBounty Studio generates vertical split-screen shorts locally on Windows.",
@@ -116,13 +116,13 @@ PSEO_DATA = [
         "type": "alternative",
         "product_key": "cutflow_pro",
         "competitor": "Recut",
-        "competitor_cost": "$99 one-time (Mac focused)",
+        "competitor_cost": "See current pricing ↗",
         "h1": "The Ultimate Windows-Optimized Alternative to Recut",
         "title": "Recut Windows Alternative: Instant Silence Remover | CutFlow Pro",
         "meta_desc": "Looking for a fast, native Windows silence cutter that beats Recut? CutFlow Pro delivers instant audio/video waveform silence detection and XML timeline export.",
         "primary_benefit": "Native Windows 10 & 11 Performance, Multi-Format Timeline Exports, Lower One-Time Price",
         "faq": [
-            ("How does CutFlow Pro compare to Recut?", "While Recut originated on macOS, CutFlow Pro is engineered specifically for Windows hardware, offering GPU-accelerated silence cutting and direct XML exports for Premiere Pro, DaVinci Resolve, and Final Cut Pro at half the price ($49 vs $99)."),
+            ("How does CutFlow Pro compare to Recut?", "Both CutFlow Pro and Recut are local desktop video utilities that process files locally on your machine. CutFlow Pro is engineered specifically for Windows hardware, offering automatic -14 LUFS broadcast audio leveling, non-destructive XML exports for Premiere Pro and DaVinci Resolve, and an accessible $49 one-time commercial license."),
             ("Can I customize the silence threshold and padding?", "Yes, you have granular control over minimum silence duration, volume decibel threshold (-35dB to -15dB), and pre/post cut padding to ensure words are never cut off."),
             ("Does it re-encode the entire video?", "CutFlow Pro provides both ultra-fast non-destructive XML exports (zero re-encoding) and high-speed direct MP4 rendering.")
         ]
@@ -132,13 +132,13 @@ PSEO_DATA = [
         "type": "alternative",
         "product_key": "cutflow_pro",
         "competitor": "TimeBolt",
-        "competitor_cost": "$97/year or $247 Lifetime",
+        "competitor_cost": "See current pricing ↗",
         "h1": "Affordable Lifetime Alternative to TimeBolt for Windows",
         "title": "TimeBolt Alternative: High-Speed Jump Cut Software | CutFlow Pro",
-        "meta_desc": "Skip TimeBolt's $97/yr recurring plan. CutFlow Pro cuts video dead-air and silent pauses offline with Premiere & DaVinci XML exports for just $49 lifetime.",
-        "primary_benefit": "Simple 3-Click Workflow, $49 One-Time Lifetime vs $247 TimeBolt Lifetime",
+        "meta_desc": "CutFlow Pro cuts video dead-air and silent pauses offline with Premiere & DaVinci XML exports for a one-time $49 lifetime payment on Windows.",
+        "primary_benefit": "Simple 3-Click Workflow, $49 One-Time Lifetime License, 100% Offline Processing",
         "faq": [
-            ("Why choose CutFlow Pro over TimeBolt?", "TimeBolt charges $97 every year or an expensive $247 lifetime license. CutFlow Pro delivers the essential automatic silence-detection and XML timeline export capabilities for a simple, accessible $49 one-time payment."),
+            ("Why choose CutFlow Pro over TimeBolt?", "TimeBolt is a local desktop video utility offering local processing and one-time purchase options. CutFlow Pro delivers streamlined automatic silence detection and XML timeline export on Windows for an affordable $49 one-time commercial license with built-in -14 LUFS broadcast audio leveling."),
             ("Does it support multi-track audio?", "Yes, CutFlow Pro accurately analyzes multi-track audio streams to ensure jump cuts maintain perfect audio-video synchronization across all microphones.")
         ]
     },
@@ -147,13 +147,13 @@ PSEO_DATA = [
         "type": "alternative",
         "product_key": "agencypixel_hunter_pro",
         "competitor": "Wappalyzer",
-        "competitor_cost": "$250 - $450/month",
+        "competitor_cost": "See current pricing ↗",
         "h1": "Offline Wappalyzer Alternative: Zero-Credit B2B Lead Scanner",
         "title": "Wappalyzer Alternative: Offline Website Tech Scanner | AgencyPixel Hunter Pro",
         "meta_desc": "Stop paying monthly credits to inspect website technology stacks. AgencyPixel Hunter Pro scans CMS, ad pixels, and tracking tags locally with zero limits.",
         "primary_benefit": "No API Credit Quotas, Full Tracking Pixel Focus for Marketing Agencies, $59 Lifetime",
         "faq": [
-            ("Can AgencyPixel Hunter Pro replace Wappalyzer's API?", "If you are an agency owner or SDR prospecting businesses, AgencyPixel Hunter Pro gives you direct desktop inspection of any domain without burning $0.10+ per API call."),
+            ("Can AgencyPixel Hunter Pro replace Wappalyzer's API?", "If you are an agency owner or SDR prospecting businesses, AgencyPixel Hunter Pro gives you direct desktop inspection of any domain without burning per-credit API fees (requiring an internet connection to fetch target business websites)."),
             ("How does it verify ad tracking?", "It inspects DOM elements, network requests, and JavaScript global objects to detect live Meta Pixel, TikTok Events API, Google Ads Conversion Tags, and LinkedIn Insight Tags.")
         ]
     },
@@ -162,7 +162,7 @@ PSEO_DATA = [
         "type": "alternative",
         "product_key": "showbuilder_pro",
         "competitor": "Vendoo",
-        "competitor_cost": "$30 - $60/month",
+        "competitor_cost": "See current pricing ↗",
         "h1": "Offline Vendoo Alternative for Whatnot & eBay Livestream Sellers",
         "title": "Vendoo Alternative: Instant Livestream CSV Catalog Generator | ShowBuilder Pro",
         "meta_desc": "Tired of monthly cross-listing fees? ShowBuilder Pro converts liquidation invoices & manifests into compliant Whatnot & eBay bulk upload CSV catalogs.",
@@ -177,10 +177,10 @@ PSEO_DATA = [
         "type": "alternative",
         "product_key": "showbuilder_pro",
         "competitor": "List Perfectly",
-        "competitor_cost": "$29 - $69/month",
+        "competitor_cost": "See current pricing ↗",
         "h1": "Offline List Perfectly Alternative for Bulk Resellers",
         "title": "List Perfectly Alternative: Wholesale Manifest to CSV | ShowBuilder Pro",
-        "meta_desc": "Replace $350+/year List Perfectly subscriptions with ShowBuilder Pro. Convert bulk pallet manifests into formatted marketplace CSVs with zero monthly fees.",
+        "meta_desc": "Build manifest CSV catalogs without recurring subscriptions. Convert bulk pallet manifests into formatted marketplace CSVs with ShowBuilder Pro for $49.",
         "primary_benefit": "Built Specifically for Manifest Ingestion, One-Time $49 License, Zero Browser Lag",
         "faq": [
             ("Can I import inventory from wholesale manifests?", "Yes! That is ShowBuilder Pro's specialty. Upload manifests from B-Stock, Liquidation.com, or BULQ and export clean CSVs ready for eBay Batch Upload and Whatnot.")
@@ -191,7 +191,7 @@ PSEO_DATA = [
         "type": "alternative",
         "product_key": "clipbounty_studio",
         "competitor": "Vidyo.ai",
-        "competitor_cost": "$20 - $50/month",
+        "competitor_cost": "See current pricing ↗",
         "h1": "Offline Vidyo.ai Alternative for Fast Split-Screen Shorts",
         "title": "Vidyo.ai Alternative: Local 9:16 Vertical Video Clipper | ClipBounty Studio",
         "meta_desc": "Avoid Vidyo.ai monthly minute caps. ClipBounty Studio creates viral 9:16 split-screen TikTok and YouTube Shorts locally on Windows with zero cloud wait.",
@@ -205,7 +205,7 @@ PSEO_DATA = [
         "type": "alternative",
         "product_key": "clipbounty_studio",
         "competitor": "Klap",
-        "competitor_cost": "$29 - $79/month",
+        "competitor_cost": "See current pricing ↗",
         "h1": "Offline Klap Alternative for Gaming & Podcast Content Creators",
         "title": "Klap Alternative: Desktop Vertical Shorts Maker | ClipBounty Studio",
         "meta_desc": "Looking for a Klap alternative without monthly cloud limits? ClipBounty Studio provides high-speed vertical shorts generation on your PC for $49 lifetime.",
@@ -219,11 +219,11 @@ PSEO_DATA = [
         "type": "alternative",
         "product_key": "clipbounty_studio",
         "competitor": "Munch (GetMunch)",
-        "competitor_cost": "$49 - $119/month",
+        "competitor_cost": "See current pricing ↗",
         "h1": "Offline Munch Alternative for Video Repurposing",
         "title": "GetMunch Alternative: Local PC Vertical Video Generator | ClipBounty Studio",
-        "meta_desc": "Cut out expensive $49/mo Munch subscriptions. Repurpose long videos into high-engagement vertical shorts locally on Windows with ClipBounty Studio.",
-        "primary_benefit": "Save $500+/Year in Subscription Fees, Zero Cloud Rendering Throttling",
+        "meta_desc": "Repurpose long videos into high-engagement vertical shorts locally on Windows with ClipBounty Studio ($49 lifetime) with zero cloud queue delays.",
+        "primary_benefit": "Zero Monthly Subscription Fees, Zero Cloud Rendering Throttling, Local Windows Rendering",
         "faq": [
             ("Can I use this for client video editing?", "Yes! Your ClipBounty Studio purchase includes a full commercial license with no per-client or per-export fees.")
         ]
@@ -233,10 +233,10 @@ PSEO_DATA = [
         "type": "alternative",
         "product_key": "agencypixel_hunter_pro",
         "competitor": "SimilarTech",
-        "competitor_cost": "$199 - $399/month",
+        "competitor_cost": "See current pricing ↗",
         "h1": "Offline SimilarTech Alternative for B2B Agency Lead Gen",
         "title": "SimilarTech Alternative: Local Technographic Prospector | AgencyPixel Hunter Pro",
-        "meta_desc": "Replace high-priced SimilarTech plans. AgencyPixel Hunter Pro scans target domains locally for active pixels, CMS, and marketing scripts for $59 lifetime.",
+        "meta_desc": "AgencyPixel Hunter Pro scans target domains multi-threaded on Windows for active pixels, CMS, and marketing scripts for a one-time $59 payment (requires internet connection to fetch URLs).",
         "primary_benefit": "Direct Client-Side Inspection, No Stale Cached Data, Unlimited Prospecting",
         "faq": [
             ("Is the tech data live or cached?", "AgencyPixel Hunter Pro scans the live, current website in real-time, avoiding the outdated cached data common with legacy database providers.")
@@ -247,7 +247,7 @@ PSEO_DATA = [
         "type": "alternative",
         "product_key": "agencypixel_hunter_pro",
         "competitor": "Hunter.io",
-        "competitor_cost": "$49 - $149/month",
+        "competitor_cost": "See current pricing ↗",
         "h1": "Agency Tech Scanner Alternative to Hunter.io",
         "title": "Hunter.io Ad Stack Alternative: Prospect Pixel Audit | AgencyPixel Hunter Pro",
         "meta_desc": "Audit agency prospects without burning Hunter.io search credits. Identify missing Meta & Google pixels to pitch marketing retainers for $59 lifetime.",
@@ -261,7 +261,7 @@ PSEO_DATA = [
         "type": "alternative",
         "product_key": "datascrubber_pro",
         "competitor": "ZeroBounce",
-        "competitor_cost": "$150/10k contacts",
+        "competitor_cost": "See current pricing ↗",
         "h1": "Offline Pre-Cleaning Alternative to ZeroBounce",
         "title": "ZeroBounce Pre-Cleaner: Offline CSV Lead Deduplication | DataScrubber Pro",
         "meta_desc": "Deduplicate and clean lead lists before paying verification services. DataScrubber Pro scrubs 50k+ rows locally in 2 seconds for a one-time $39.",
@@ -275,7 +275,7 @@ PSEO_DATA = [
         "type": "alternative",
         "product_key": "datascrubber_pro",
         "competitor": "NeverBounce",
-        "competitor_cost": "$0.008/contact ($80/10k)",
+        "competitor_cost": "See current pricing ↗",
         "h1": "Offline CSV Lead Formatting Alternative to NeverBounce",
         "title": "NeverBounce Pre-Filter: Local CSV Lead Scrubbing | DataScrubber Pro",
         "meta_desc": "Clean, deduplicate, and normalize 50k+ prospect rows locally on Windows before upload. Save money on email validation with DataScrubber Pro.",
@@ -289,7 +289,7 @@ PSEO_DATA = [
         "type": "alternative",
         "product_key": "showbuilder_pro",
         "competitor": "Crosslist",
-        "competitor_cost": "$29 - $49/month",
+        "competitor_cost": "See current pricing ↗",
         "h1": "Offline Crosslist Alternative for Livestream & Auction Sellers",
         "title": "Crosslist Alternative: Bulk CSV Catalog Generator | ShowBuilder Pro",
         "meta_desc": "Stop paying monthly for crosslisting apps. ShowBuilder Pro builds bulk CSV catalogs from liquidation invoices for Whatnot & eBay with zero monthly fees.",
@@ -303,7 +303,7 @@ PSEO_DATA = [
         "type": "alternative",
         "product_key": "datascrubber_pro",
         "competitor": "OpenRefine",
-        "competitor_cost": "Free (Complex Java Setup)",
+        "competitor_cost": "Free / Open-Source — Visit Official Website ↗",
         "h1": "Fast Windows GUI Alternative to OpenRefine for Lead Lists",
         "title": "OpenRefine Lead Cleaning Alternative: 2-Second CSV Scrub | DataScrubber Pro",
         "meta_desc": "Skip complex OpenRefine expressions. DataScrubber Pro provides instant 1-click lead deduplication, phone normalization, and CRM formatting on Windows.",
@@ -317,7 +317,7 @@ PSEO_DATA = [
         "type": "alternative",
         "product_key": "clipbounty_studio",
         "competitor": "Vizard.ai",
-        "competitor_cost": "$16 - $32/month",
+        "competitor_cost": "See current pricing ↗",
         "h1": "Offline Vizard.ai Alternative for Windows Creators",
         "title": "Vizard.ai Alternative: Offline 9:16 Shorts Composer | ClipBounty Studio",
         "meta_desc": "Avoid Vizard.ai video upload bottlenecks. ClipBounty Studio composes 9:16 vertical split-screen clips locally with zero monthly fees.",
@@ -337,8 +337,8 @@ PSEO_DATA = [
         "competitor": "Descript",
         "h1": "CutFlow Pro vs Descript: Offline Silence Removal vs Cloud Subscription",
         "title": "CutFlow Pro vs Descript: Silence Removal Comparison (2026)",
-        "meta_desc": "Detailed comparison between CutFlow Pro ($49 one-time) and Descript ($240+/year). Compare local offline silence removal, export speeds, and privacy.",
-        "primary_benefit": "Save $200+ Every Year While Eliminating Cloud Upload Queues",
+        "meta_desc": "Detailed comparison between CutFlow Pro ($49 one-time) and Descript. Compare local offline silence removal, export speeds, and privacy.",
+        "primary_benefit": "Eliminate Recurring Monthly Fees While Eliminating Cloud Upload Queues",
         "faq": [
             ("Which tool is faster for editing raw footage?", "CutFlow Pro processes raw video locally in seconds, whereas Descript requires uploading multi-gigabyte files to the cloud before you can begin editing."),
             ("What about text-based editing?", "Descript specializes in editing via transcript text. CutFlow Pro specializes in automated silence and dead-air cutting with timeline XML exports to Premiere and DaVinci.")
@@ -351,7 +351,7 @@ PSEO_DATA = [
         "competitor": "Opus Clip",
         "h1": "ClipBounty Studio vs Opus Clip: Vertical Split-Screen Comparison",
         "title": "ClipBounty Studio vs Opus Clip: 9:16 Shorts Generation Compared",
-        "meta_desc": "Compare ClipBounty Studio ($49 lifetime) vs Opus Clip ($19-$49/mo). Learn which vertical video generator offers the best speed, value, and freedom.",
+        "meta_desc": "Compare ClipBounty Studio ($49 lifetime) vs Opus Clip. Learn which vertical video generator offers the best speed, value, and freedom.",
         "primary_benefit": "Zero Credit Caps vs 60 Minutes/Month Cloud Quotas",
         "faq": [
             ("Why choose ClipBounty Studio over Opus Clip?", "ClipBounty Studio gives you complete control over split-screen layouts without charging per-minute or watermarking your footage.")
@@ -364,8 +364,8 @@ PSEO_DATA = [
         "competitor": "BuiltWith",
         "h1": "AgencyPixel Hunter Pro vs BuiltWith: Agency Prospecting Comparison",
         "title": "AgencyPixel Hunter Pro vs BuiltWith: Marketing Tech Stack Scanners",
-        "meta_desc": "See why marketing agencies are switching from BuiltWith's $295/mo plans to AgencyPixel Hunter Pro's $59 lifetime license for client tracking audits.",
-        "primary_benefit": "$59 Lifetime License vs $3,540/Year in BuiltWith Subscriptions",
+        "meta_desc": "See why marketing agencies are choosing AgencyPixel Hunter Pro's $59 lifetime license for client tracking audits over recurring cloud platforms.",
+        "primary_benefit": "$59 One-Time Lifetime License with Zero Per-Credit Fees",
         "faq": [
             ("Can AgencyPixel Hunter Pro detect all marketing pixels?", "Yes! Meta Pixel, Google Tag Manager, TikTok, LinkedIn, Twitter, Pinterest, and major marketing automation platforms.")
         ]
@@ -416,7 +416,7 @@ PSEO_DATA = [
         "competitor": "Recut",
         "h1": "CutFlow Pro vs Recut: Windows Silence Cutting Shootout",
         "title": "CutFlow Pro vs Recut: Silence Detection & XML Export Compared",
-        "meta_desc": "CutFlow Pro ($49) vs Recut ($99). Which jump cut editor is better for Windows video editors? See speed benchmarks, timeline formats, and feature breakdown.",
+        "meta_desc": "CutFlow Pro ($49) vs Recut. Which jump cut editor is better for Windows video editors? See speed benchmarks, timeline formats, and feature breakdown.",
         "primary_benefit": "50% Lower Price Point With Dedicated Windows 10 & 11 Hardware Optimization",
         "faq": [
             ("Does CutFlow Pro support Premiere XML?", "Yes, along with DaVinci Resolve and Final Cut Pro XML files.")
@@ -429,7 +429,7 @@ PSEO_DATA = [
         "competitor": "TimeBolt",
         "h1": "CutFlow Pro vs TimeBolt: Best Silence Cutter for Content Creators",
         "title": "CutFlow Pro vs TimeBolt: 2026 Feature & Price Comparison",
-        "meta_desc": "CutFlow Pro ($49 lifetime) vs TimeBolt ($97/year). Compare automated silence removal, timeline exports, audio scrubbing, and pricing models.",
+        "meta_desc": "CutFlow Pro ($49 lifetime) vs TimeBolt. Compare automated silence removal, timeline exports, audio scrubbing, and pricing models.",
         "primary_benefit": "No Yearly Renewal Fees, Lightweight Native Desktop Binary",
         "faq": [
             ("Is there any quality loss?", "None. XML exports maintain 100% original camera raw bitrates without re-encoding.")
@@ -442,7 +442,7 @@ PSEO_DATA = [
         "competitor": "Vidyo.ai",
         "h1": "ClipBounty Studio vs Vidyo.ai: Offline vs Cloud Shorts Generator",
         "title": "ClipBounty Studio vs Vidyo.ai: Vertical Video Creator Comparison",
-        "meta_desc": "Compare ClipBounty Studio ($49 lifetime) vs Vidyo.ai ($240+/year). Uncapped rendering minutes, split-screen layouts, and complete privacy on Windows.",
+        "meta_desc": "Compare ClipBounty Studio ($49 lifetime) vs Vidyo.ai. Uncapped rendering minutes, split-screen layouts, and complete privacy on Windows.",
         "primary_benefit": "Render As Many Shorts As You Want Without Monthly Credit Restrictions",
         "faq": [
             ("Can I choose custom aspect ratios?", "ClipBounty Studio focuses exclusively on high-performing 9:16 vertical layouts for shorts, reels, and TikToks.")
@@ -468,7 +468,7 @@ PSEO_DATA = [
         "competitor": "Wappalyzer",
         "h1": "AgencyPixel Hunter Pro vs Wappalyzer: Which Is Better for Outreach?",
         "title": "AgencyPixel Hunter Pro vs Wappalyzer: Lead Generation Head-to-Head",
-        "meta_desc": "Compare AgencyPixel Hunter Pro ($59 lifetime) and Wappalyzer ($250+/month). Find out which technographic scanner offers the best ROI for marketing agencies.",
+        "meta_desc": "Compare AgencyPixel Hunter Pro ($59 lifetime) and Wappalyzer. Find out which technographic scanner offers the best ROI for marketing agencies.",
         "primary_benefit": "Unlimited Free Audits to Fuel Your Cold Email & LinkedIn Pitching",
         "faq": [
             ("Can I scan multiple URLs at once?", "Yes, queue target client domains and scan them automatically.")
@@ -520,7 +520,7 @@ PSEO_DATA = [
         "competitor": "List Perfectly",
         "h1": "ShowBuilder Pro vs List Perfectly: Wholesale Invoices to Listings",
         "title": "ShowBuilder Pro vs List Perfectly: Reseller Catalog Software",
-        "meta_desc": "ShowBuilder Pro ($49 one-time) vs List Perfectly ($29-$69/mo). Compare manifest ingestion, SKU formatting, and pricing for high-volume resellers.",
+        "meta_desc": "ShowBuilder Pro ($49 one-time) vs List Perfectly. Compare manifest ingestion, SKU formatting, and pricing for high-volume resellers.",
         "primary_benefit": "Zero Recurring Subscription Overhead for Inventory Management",
         "faq": [
             ("Can I customize starting bids?", "Yes, configure default starting bids, increments, and reserve prices automatically.")
@@ -546,7 +546,7 @@ PSEO_DATA = [
         "competitor": "CapCut Pro",
         "h1": "CutFlow Pro vs CapCut Pro: Long-Form Silence Cutting Comparison",
         "title": "CutFlow Pro vs CapCut Pro: Silence Removal & Timeline Export",
-        "meta_desc": "Compare CutFlow Pro ($49 lifetime) vs CapCut Pro ($155/year). High-precision silence detection with XML timeline exports to professional NLEs.",
+        "meta_desc": "Compare CutFlow Pro ($49 lifetime) vs CapCut Pro. High-precision silence detection with XML timeline exports to professional NLEs.",
         "primary_benefit": "True Non-Destructive XML Timelines for DaVinci Resolve & Premiere Pro",
         "faq": [
             ("Can CapCut export XML to DaVinci Resolve?", "No, CapCut locks you into its proprietary ecosystem. CutFlow Pro integrates directly into your existing pro editing timeline.")
@@ -559,7 +559,7 @@ PSEO_DATA = [
         "competitor": "Klap",
         "h1": "ClipBounty Studio vs Klap: Vertical Split-Screen Automation",
         "title": "ClipBounty Studio vs Klap: Vertical Video Generation Compared",
-        "meta_desc": "See why content creators prefer ClipBounty Studio's local Windows speed ($49 one-time) over Klap's $29/month subscription for 9:16 shorts creation.",
+        "meta_desc": "See why content creators prefer ClipBounty Studio's local Windows speed ($49 one-time) over recurring cloud subscriptions for 9:16 shorts creation.",
         "primary_benefit": "No Cloud Queues, Unlimited Exports, Full Local GPU Acceleration",
         "faq": [
             ("How fast is rendering on local hardware?", "With modern Nvidia or AMD GPUs, rendering is often 3x to 5x faster than cloud queue wait times.")
@@ -572,7 +572,7 @@ PSEO_DATA = [
         "competitor": "SimilarTech",
         "h1": "AgencyPixel Hunter Pro vs SimilarTech: Technographic Scanner Comparison",
         "title": "AgencyPixel Hunter Pro vs SimilarTech: Agency Tech Intelligence",
-        "meta_desc": "Compare AgencyPixel Hunter Pro ($59) with SimilarTech ($199+/mo). Uncapped local tech scanning for digital agencies and cold outreach professionals.",
+        "meta_desc": "Compare AgencyPixel Hunter Pro ($59) with SimilarTech. Uncapped local tech scanning for digital agencies and cold outreach professionals.",
         "primary_benefit": "Real-Time Client-Side Verification vs Stale Monthly Web Crawls",
         "faq": [
             ("Does it detect Shopify apps?", "Yes, detects major e-commerce scripts, Shopify checkout apps, and marketing widgets.")
@@ -801,7 +801,7 @@ PSEO_DATA = [
         "meta_desc": "Find businesses advertising on Facebook without proper conversion pixels installed. Pitch high-converting Facebook Ads audits with AgencyPixel Hunter Pro.",
         "primary_benefit": "Spot Hidden Tracking Errors That Cost Advertisers Thousands",
         "faq": [
-            ("Can I run this offline?", "Yes, the tool is a standalone Windows executable with direct socket inspection.")
+            ("Can I run this offline?", "AgencyPixel Hunter Pro is a standalone Windows executable with zero per-credit cloud fees; it requires an active internet connection to fetch and audit target business URLs.")
         ]
     },
     {
@@ -857,6 +857,247 @@ PSEO_DATA = [
         ]
     }
 ]
+
+
+COMPETITOR_INFO = {
+    "Descript": {
+        "pricing_html": '<a href="https://www.descript.com/pricing" target="_blank" rel="noopener noreferrer" class="text-sky-400 hover:underline">See current pricing ↗</a>',
+        "architecture": "Broad Subscription Video Platform (Cloud / Hybrid rendering)",
+        "privacy": "Requires uploading to third-party cloud servers",
+        "limits": "Monthly transcription hour limits &amp; usage tiers",
+        "os": "Mac / Windows / Web",
+        "rights": "Active subscription required"
+    },
+    "CapCut Pro": {
+        "pricing_html": '<a href="https://www.capcut.com/resource/capcut-standard-vs-pro" target="_blank" rel="noopener noreferrer" class="text-sky-400 hover:underline">See current pricing ↗</a>',
+        "architecture": "Broad Subscription Video Platform (Cloud / Hybrid video suite)",
+        "privacy": "Cloud-hosted asset storage &amp; processing",
+        "limits": "Pro feature gates &amp; export limits",
+        "os": "Windows / Mac / Mobile",
+        "rights": "Active subscription required"
+    },
+    "CapCut": {
+        "pricing_html": '<a href="https://www.capcut.com/resource/capcut-standard-vs-pro" target="_blank" rel="noopener noreferrer" class="text-sky-400 hover:underline">See current pricing ↗</a>',
+        "architecture": "Broad Subscription Video Platform (Cloud / Hybrid video suite)",
+        "privacy": "Cloud-hosted asset storage &amp; processing",
+        "limits": "Free tier watermarks / Pro paywalls",
+        "os": "Windows / Mac / Mobile",
+        "rights": "Free / Subscription tiers"
+    },
+    "Opus Clip": {
+        "pricing_html": '<a href="https://www.opus.pro/pricing" target="_blank" rel="noopener noreferrer" class="text-sky-400 hover:underline">See current pricing ↗</a>',
+        "architecture": "Broad Subscription Video Platform (Cloud processing queue)",
+        "privacy": "Video files uploaded to cloud servers",
+        "limits": "Monthly credit / minute allowances",
+        "os": "Web Browser / Cloud",
+        "rights": "Active subscription required"
+    },
+    "OpusClip": {
+        "pricing_html": '<a href="https://www.opus.pro/pricing" target="_blank" rel="noopener noreferrer" class="text-sky-400 hover:underline">See current pricing ↗</a>',
+        "architecture": "Broad Subscription Video Platform (Cloud processing queue)",
+        "privacy": "Video files uploaded to cloud servers",
+        "limits": "Monthly credit / minute allowances",
+        "os": "Web Browser / Cloud",
+        "rights": "Active subscription required"
+    },
+    "TimeBolt": {
+        "pricing_html": '<a href="https://timebolt.io/pricing" target="_blank" rel="noopener noreferrer" class="text-sky-400 hover:underline">See current pricing ↗</a>',
+        "architecture": "Local Desktop Video Utility (Offers local processing &amp; one-time purchase options)",
+        "privacy": "Local Processing (Desktop App)",
+        "limits": "Uncapped local processing",
+        "os": "Mac / Windows",
+        "rights": "Commercial license available"
+    },
+    "Recut": {
+        "pricing_html": '<a href="https://getrecut.com/" target="_blank" rel="noopener noreferrer" class="text-sky-400 hover:underline">See current pricing ↗</a>',
+        "architecture": "Local Desktop Video Utility (Offers local processing &amp; one-time purchase options)",
+        "privacy": "Local Processing (Desktop App)",
+        "limits": "Uncapped local processing",
+        "os": "Mac / Windows",
+        "rights": "Commercial license available"
+    },
+    "BuiltWith": {
+        "pricing_html": '<a href="https://builtwith.com/plans" target="_blank" rel="noopener noreferrer" class="text-sky-400 hover:underline">See current pricing ↗</a>',
+        "architecture": "Web Technology &amp; Lead Intelligence Platform",
+        "privacy": "Cloud queries &amp; third-party database lookups",
+        "limits": "Monthly lookup caps &amp; API quotas",
+        "os": "Web Browser / API",
+        "rights": "Active subscription required"
+    },
+    "Wappalyzer": {
+        "pricing_html": '<a href="https://www.wappalyzer.com/pricing/" target="_blank" rel="noopener noreferrer" class="text-sky-400 hover:underline">See current pricing ↗</a>',
+        "architecture": "Web Technology &amp; Lead Intelligence Platform",
+        "privacy": "Cloud API requests &amp; credit metering",
+        "limits": "Monthly credit quotas &amp; lookup caps",
+        "os": "Web Browser / API",
+        "rights": "Active subscription required"
+    },
+    "Clay": {
+        "pricing_html": '<a href="https://www.clay.com/pricing" target="_blank" rel="noopener noreferrer" class="text-sky-400 hover:underline">See current pricing ↗</a>',
+        "architecture": "Web Technology &amp; Lead Intelligence Platform",
+        "privacy": "Data uploaded and stored in cloud workspace",
+        "limits": "Per-credit monthly billing meters",
+        "os": "Web Browser / Cloud",
+        "rights": "Active subscription required"
+    },
+    "SimilarTech": {
+        "pricing_html": '<a href="https://www.similartech.com/pricing" target="_blank" rel="noopener noreferrer" class="text-sky-400 hover:underline">See current pricing ↗</a>',
+        "architecture": "Web Technology &amp; Lead Intelligence Platform",
+        "privacy": "Cloud lookups &amp; centralized databases",
+        "limits": "Monthly query credits &amp; plan tiers",
+        "os": "Web Browser / API",
+        "rights": "Active subscription required"
+    },
+    "Hunter.io": {
+        "pricing_html": '<a href="https://hunter.io/pricing" target="_blank" rel="noopener noreferrer" class="text-sky-400 hover:underline">See current pricing ↗</a>',
+        "architecture": "Web Technology &amp; Lead Intelligence Platform",
+        "privacy": "Centralized cloud search database",
+        "limits": "Per-search credit meters",
+        "os": "Web Browser / API",
+        "rights": "Active subscription required"
+    },
+    "NeverBounce": {
+        "pricing_html": '<a href="https://neverbounce.com/pricing" target="_blank" rel="noopener noreferrer" class="text-sky-400 hover:underline">See current pricing ↗</a>',
+        "architecture": "Cloud Email Verification Service",
+        "privacy": "Email lists uploaded to third-party verification servers",
+        "limits": "Per-email verification credits",
+        "os": "Web Browser / API",
+        "rights": "Per-credit usage"
+    },
+    "ZeroBounce": {
+        "pricing_html": '<a href="https://www.zerobounce.net/pricing/" target="_blank" rel="noopener noreferrer" class="text-sky-400 hover:underline">See current pricing ↗</a>',
+        "architecture": "Cloud Email Verification Service",
+        "privacy": "Contact lists uploaded to cloud servers",
+        "limits": "Per-contact validation credits",
+        "os": "Web Browser / API",
+        "rights": "Per-credit usage"
+    },
+    "OpenRefine": {
+        "pricing_html": '<a href="https://openrefine.org/" target="_blank" rel="noopener noreferrer" class="text-sky-400 hover:underline">Free / Open-Source — Visit Official Website ↗</a>',
+        "architecture": "Local Open-Source Data Tool (Java-based runtime)",
+        "privacy": "100% Local Processing",
+        "limits": "Requires complex expressions &amp; GREL formulas",
+        "os": "Windows / Mac / Linux (Java runtime required)",
+        "rights": "Open-Source (BSD License)"
+    },
+    "Klap": {
+        "pricing_html": '<a href="https://klap.app/pricing" target="_blank" rel="noopener noreferrer" class="text-sky-400 hover:underline">See current pricing ↗</a>',
+        "architecture": "Broad Subscription Video Platform (Cloud AI repurposing)",
+        "privacy": "Footage uploaded to third-party servers",
+        "limits": "Monthly upload &amp; video minute caps",
+        "os": "Web Browser / Cloud",
+        "rights": "Active subscription required"
+    },
+    "Vidyo.ai": {
+        "pricing_html": '<a href="https://vidyo.ai/pricing" target="_blank" rel="noopener noreferrer" class="text-sky-400 hover:underline">See current pricing ↗</a>',
+        "architecture": "Broad Subscription Video Platform (Cloud AI service)",
+        "privacy": "Video uploads to remote rendering clusters",
+        "limits": "Monthly video processing minute limits",
+        "os": "Web Browser / Cloud",
+        "rights": "Active subscription required"
+    },
+    "Vizard.ai": {
+        "pricing_html": '<a href="https://vizard.ai/pricing" target="_blank" rel="noopener noreferrer" class="text-sky-400 hover:underline">See current pricing ↗</a>',
+        "architecture": "Broad Subscription Video Platform (Cloud AI video editor)",
+        "privacy": "Cloud-hosted video storage &amp; processing",
+        "limits": "Monthly export limits &amp; credit caps",
+        "os": "Web Browser / Cloud",
+        "rights": "Active subscription required"
+    },
+    "Munch (GetMunch)": {
+        "pricing_html": '<a href="https://www.getmunch.com/pricing" target="_blank" rel="noopener noreferrer" class="text-sky-400 hover:underline">See current pricing ↗</a>',
+        "architecture": "Broad Subscription Video Platform (Cloud AI clipping)",
+        "privacy": "Video footage uploaded to cloud AI servers",
+        "limits": "Monthly minute limits &amp; tiered plans",
+        "os": "Web Browser / Cloud",
+        "rights": "Active subscription required"
+    },
+    "Vendoo": {
+        "pricing_html": '<a href="https://www.vendoo.co/pricing" target="_blank" rel="noopener noreferrer" class="text-sky-400 hover:underline">See current pricing ↗</a>',
+        "architecture": "Cloud Reseller Cross-Listing Platform",
+        "privacy": "Inventory &amp; customer data stored in cloud",
+        "limits": "Monthly item listing &amp; cross-posting quotas",
+        "os": "Browser Extension / Web App",
+        "rights": "Active subscription required"
+    },
+    "List Perfectly": {
+        "pricing_html": '<a href="https://listperfectly.com/pricing/" target="_blank" rel="noopener noreferrer" class="text-sky-400 hover:underline">See current pricing ↗</a>',
+        "architecture": "Cloud Reseller Cross-Listing Platform",
+        "privacy": "Listing catalog stored on cloud servers",
+        "limits": "Tiered monthly subscription plans",
+        "os": "Browser Extension / Web App",
+        "rights": "Active subscription required"
+    },
+    "Crosslist": {
+        "pricing_html": '<a href="https://crosslist.com/pricing/" target="_blank" rel="noopener noreferrer" class="text-sky-400 hover:underline">See current pricing ↗</a>',
+        "architecture": "Cloud Reseller Cross-Listing Platform",
+        "privacy": "Listing data stored on third-party servers",
+        "limits": "Tiered plan limits &amp; listing allowances",
+        "os": "Browser Extension / Web App",
+        "rights": "Active subscription required"
+    },
+    "Excel Manifest Spreadsheets": {
+        "pricing_html": "Free (Manual spreadsheet formulas)",
+        "architecture": "Manual Spreadsheet Grid",
+        "privacy": "Local File",
+        "limits": "Freezes / crashes on large 10,000+ line manifests",
+        "os": "Desktop / Cloud Office",
+        "rights": "Manual setup required"
+    },
+    "B-Stock Default Calculator": {
+        "pricing_html": "Free (Manual spreadsheet formulas)",
+        "architecture": "Basic Web Calculation Form",
+        "privacy": "Web Browser Input",
+        "limits": "Does not account for condition salvage or tiered freight",
+        "os": "Web Browser",
+        "rights": "Free utility"
+    }
+}
+
+APEX_PRODUCT_INFO = {
+    "cutflow_pro": {
+        "architecture": "Focused Local Windows Silence Cutter (Native FFmpeg)",
+        "privacy": "100% Local (Zero Telemetry &bull; Files never leave your PC)",
+        "limits": "Unlimited (Hardware Accelerated)",
+        "os": "Windows 10 &amp; 11 (Optimized Native App)",
+        "rights": "Full Commercial Lifetime License Included"
+    },
+    "clipbounty_studio": {
+        "architecture": "Focused Local Windows 9:16 Shorts Clipper (GPU/CPU Acceleration)",
+        "privacy": "100% Local (Zero cloud rendering queues &bull; Renders on your PC)",
+        "limits": "Unlimited (Batch 9:16 Rendering)",
+        "os": "Windows 10 &amp; 11 (Optimized Native App)",
+        "rights": "Full Commercial Lifetime License Included"
+    },
+    "agencypixel_hunter_pro": {
+        "architecture": "Focused Local Windows Bulk URL Ad-Pixel &amp; Contact Auditor",
+        "privacy": "Runs locally on Windows (target business URLs fetched directly; zero per-credit cloud fees; requires internet connection to fetch URLs)",
+        "limits": "Unlimited (Zero Per-Credit Fees)",
+        "os": "Windows 10 &amp; 11 (Optimized Native App)",
+        "rights": "Full Commercial Lifetime License Included"
+    },
+    "palletprofit_pro": {
+        "architecture": "Focused Local Liquidation Manifest Auditor (Instant Manifest Parser)",
+        "privacy": "100% Local (Bidding formulas and margins stay private on your PC)",
+        "limits": "Unlimited (10,000+ Row Manifests in Seconds)",
+        "os": "Windows 10 &amp; 11 (Optimized Native App)",
+        "rights": "Full Commercial Lifetime License Included"
+    },
+    "showbuilder_pro": {
+        "architecture": "Focused Local Whatnot &amp; eBay Barcode Manifest Engine",
+        "privacy": "100% Local (SKU generation &amp; CSV formatting on your PC)",
+        "limits": "Unlimited (Unlimited Item Catalog Generation)",
+        "os": "Windows 10 &amp; 11 (Optimized Native App)",
+        "rights": "Full Commercial Lifetime License Included"
+    },
+    "datascrubber_pro": {
+        "architecture": "Focused Local Windows CSV Cleaner &amp; Deduplicator (1-Click Lead Simplicity)",
+        "privacy": "100% Local (1-click lead cleaning without formulas or query languages &bull; Files never leave your PC)",
+        "limits": "Unlimited (50,000+ Rows in 2 Seconds)",
+        "os": "Windows 10 &amp; 11 (Optimized Native App)",
+        "rights": "Full Commercial Lifetime License Included"
+    }
+}
 
 def generate_html_page(page_data, brand_kit):
     company = brand_kit.get("company", {})
@@ -963,7 +1204,27 @@ def generate_html_page(page_data, brand_kit):
 
     # Comparison Rows
     competitor_name = page_data.get("competitor", "Cloud SaaS Competitors")
-    competitor_cost = page_data.get("competitor_cost", "$20 - $100/mo")
+    comp_info = COMPETITOR_INFO.get(competitor_name, {
+        "pricing_html": '<a href="https://getapexlocal.com/" class="text-slate-400">Recurring monthly subscriptions</a>',
+        "architecture": "Cloud-Hosted Web Application",
+        "privacy": "Requires uploading to third-party cloud servers",
+        "limits": "Monthly usage caps / credit limits",
+        "os": "Browser / Cloud Dependent",
+        "rights": "Recurring subscription required"
+    })
+    apex_info = APEX_PRODUCT_INFO.get(prod_key, {
+        "architecture": "100% Offline Desktop Executable",
+        "privacy": "100% Local (Zero Telemetry &bull; Files stay on your PC)",
+        "limits": "Unlimited (Hardware Accelerated)",
+        "os": "Windows 10 &amp; 11 (Optimized Native App)",
+        "rights": "Full Commercial Lifetime License Included"
+    })
+
+    banner_arch = (
+        "Runs Locally on Windows • Internet Required to Fetch Target Business URLs"
+        if prod_key == "agencypixel_hunter_pro"
+        else "100% Offline Windows Desktop Architecture"
+    )
 
     html_content = f"""<!DOCTYPE html>
 <html lang="en" class="dark scroll-smooth">
@@ -1005,7 +1266,7 @@ def generate_html_page(page_data, brand_kit):
 
   <!-- Top Announcement Bar -->
   <div class="bg-gradient-to-r from-emerald-600 to-teal-600 text-white text-xs font-semibold py-2 px-4 text-center">
-    ⚡ 100% Offline Windows Desktop Architecture • Zero Monthly Subscriptions • Commercial Lifetime License
+    ⚡ {banner_arch} • Zero Monthly Subscriptions • Commercial Lifetime License
   </div>
 
   <!-- Main Navigation -->
@@ -1097,34 +1358,34 @@ def generate_html_page(page_data, brand_kit):
           </thead>
           <tbody class="divide-y divide-slate-800 text-slate-300">
             <tr>
-              <td class="p-4 font-medium text-white">Pricing Structure</td>
+              <td class="p-4 font-medium text-white">Pricing Model</td>
               <td class="p-4 text-emerald-400 font-bold">{prod_price} (One-Time Lifetime)</td>
-              <td class="p-4 text-red-400 font-medium">{competitor_cost} (Every Month)</td>
+              <td class="p-4 text-slate-300 font-medium">{comp_info['pricing_html']}</td>
             </tr>
             <tr>
-              <td class="p-4 font-medium text-white">Architecture</td>
-              <td class="p-4 text-emerald-400 font-semibold">100% Offline Desktop Executable</td>
-              <td class="p-4 text-slate-400">Cloud-Hosted Web Application</td>
+              <td class="p-4 font-medium text-white">Category &amp; Architecture</td>
+              <td class="p-4 text-emerald-400 font-semibold">{apex_info['architecture']}</td>
+              <td class="p-4 text-slate-400">{comp_info['architecture']}</td>
             </tr>
             <tr>
-              <td class="p-4 font-medium text-white">Data Privacy</td>
-              <td class="p-4 text-emerald-400 font-semibold">Zero Uploads (Files Stay on Your PC)</td>
-              <td class="p-4 text-slate-400">Requires Uploading to Third-Party Servers</td>
+              <td class="p-4 font-medium text-white">Data Privacy &amp; Network</td>
+              <td class="p-4 text-emerald-400 font-semibold">{apex_info['privacy']}</td>
+              <td class="p-4 text-slate-400">{comp_info['privacy']}</td>
             </tr>
             <tr>
               <td class="p-4 font-medium text-white">Processing Limitations</td>
-              <td class="p-4 text-emerald-400 font-semibold">Unlimited (Hardware Accelerated)</td>
-              <td class="p-4 text-slate-400">Monthly Usage Caps / Credit Limits</td>
+              <td class="p-4 text-emerald-400 font-semibold">{apex_info['limits']}</td>
+              <td class="p-4 text-slate-400">{comp_info['limits']}</td>
             </tr>
             <tr>
               <td class="p-4 font-medium text-white">Operating System</td>
-              <td class="p-4 text-slate-200">Windows 10 & 11 (Optimized Native App)</td>
-              <td class="p-4 text-slate-400">Browser / Cloud Dependent</td>
+              <td class="p-4 text-slate-200">{apex_info['os']}</td>
+              <td class="p-4 text-slate-400">{comp_info['os']}</td>
             </tr>
             <tr>
               <td class="p-4 font-medium text-white">Commercial Rights</td>
-              <td class="p-4 text-emerald-400 font-semibold">Full Commercial License Included</td>
-              <td class="p-4 text-slate-400">Often Restricted to Higher Tier Tiers</td>
+              <td class="p-4 text-emerald-400 font-semibold">{apex_info['rights']}</td>
+              <td class="p-4 text-slate-400">{comp_info['rights']}</td>
             </tr>
           </tbody>
         </table>
@@ -1280,10 +1541,41 @@ def main():
     print(f"    - Head-to-Head Comparisons: {categories.get('comparison', 0)} pages")
     print(f"    - Niche & Industry Use Cases: {categories.get('use_case', 0)} pages")
 
+    # Synchronize to pseo/, docs/pseo/, compare/, docs/compare/ (preserving 4 custom compare files)
+    import shutil
+    pseo_dir = os.path.join(SUITE_DIR, "pseo")
+    docs_pseo_dir = os.path.join(SUITE_DIR, "docs", "pseo")
+    compare_dir = os.path.join(SUITE_DIR, "compare")
+    docs_compare_dir = os.path.join(SUITE_DIR, "docs", "compare")
+    os.makedirs(pseo_dir, exist_ok=True)
+    os.makedirs(docs_pseo_dir, exist_ok=True)
+    os.makedirs(compare_dir, exist_ok=True)
+    os.makedirs(docs_compare_dir, exist_ok=True)
+
+    custom_compare_files = {
+        "timebolt-alternative.html",
+        "opus-clip-alternative.html",
+        "builtwith-clay-alternative.html",
+        "b-stock-manifest-analyzer.html"
+    }
+
+    for item in PSEO_DATA:
+        fname = item["filename"]
+        src = os.path.join(OUTPUT_DIR, fname)
+        shutil.copy2(src, os.path.join(pseo_dir, fname))
+        shutil.copy2(src, os.path.join(docs_pseo_dir, fname))
+        if fname not in custom_compare_files:
+            shutil.copy2(src, os.path.join(compare_dir, fname))
+            shutil.copy2(src, os.path.join(docs_compare_dir, fname))
+
     # Build sitemap.xml
     build_sitemap(PSEO_DATA, brand_kit)
+    # Copy sitemap to docs/sitemap.xml
+    docs_sitemap = os.path.join(SUITE_DIR, "docs", "sitemap.xml")
+    shutil.copy2(SITEMAP_FILE, docs_sitemap)
     print(f"[+] Generated comprehensive XML Sitemap:")
     print(f"    {SITEMAP_FILE}")
+    print(f"    {docs_sitemap}")
 
 if __name__ == "__main__":
     main()

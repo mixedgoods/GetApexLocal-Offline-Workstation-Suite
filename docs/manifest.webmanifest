@@ -1,0 +1,16 @@
+{
+  "name": "GetApexLocal.com — 100% Offline Windows Utilities",
+  "short_name": "GetApexLocal.com",
+  "description": "100% offline Windows 10 & 11 desktop software utilities: CutFlow Pro, ClipBounty Studio, PalletProfit Pro, ShowBuilder Pro, DataScrubber Pro, and AgencyPixel Hunter Pro.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#07050d",
+  "theme_color": "#07050d",
+  "icons": [
+    {
+      "src": "/favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    }
+  ]
+}
