@@ -1,0 +1,444 @@
+/* ==========================================================================
+   GETAPEXLOCAL.COM — UNIFIED DESIGN SYSTEM
+   Applied to every page for one consistent Apex Local Labs experience.
+   ========================================================================== */
+
+/* --- Design Tokens (CSS Custom Properties) --- */
+:root {
+    --bg-dark: #07050d;
+    --bg: #07050d;
+    --bg-card: #120e1e;
+    --card: #120e1e;
+    --bg-card-hover: #191429;
+    --border-card: #271e3d;
+    --border: #271e3d;
+    --neon-pink: #ff2a8d;
+    --pink: #ff2a8d;
+    --neon-cyan: #00f0ff;
+    --blue: #00f0ff;
+    --neon-amber: #ff9900;
+    --neon-yellow: #ffb800;
+    --gold: #ffb800;
+    --neon-green: #00ff88;
+    --green: #00ff88;
+    --neon-purple: #9d4edd;
+    --purple: #9d4edd;
+    --text-main: #f4f4f8;
+    --text: #f4f4f8;
+    --text-muted: #9590a8;
+    --muted: #9590a8;
+    --font-heading: 'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, sans-serif;
+    --font-mono: 'Consolas', 'Courier New', monospace;
+    --glow-pink: 0 0 18px rgba(255, 42, 141, 0.5);
+    --glow-cyan: 0 0 18px rgba(0, 240, 255, 0.45);
+    --glow-green: 0 0 18px rgba(0, 255, 136, 0.45);
+    --glow-amber: 0 0 18px rgba(255, 153, 0, 0.45);
+    --max-width: 1180px;
+    --radius: 8px;
+    --radius-lg: 12px;
+}
+
+/* --- Global Reset & Base --- */
+*, *::before, *::after { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+
+body {
+    margin: 0;
+    padding: 0;
+    font-family: var(--font-heading);
+    background-color: var(--bg-dark);
+    color: var(--text-main);
+    line-height: 1.6;
+    overflow-x: hidden;
+    background-image:
+        radial-gradient(circle at 15% 10%, rgba(255, 42, 141, 0.08) 0%, transparent 45%),
+        radial-gradient(circle at 85% 85%, rgba(0, 240, 255, 0.07) 0%, transparent 45%),
+        linear-gradient(rgba(255, 255, 255, 0.015) 1px, transparent 1px),
+        linear-gradient(90deg, rgba(255, 255, 255, 0.015) 1px, transparent 1px);
+    background-size: 100% 100%, 100% 100%, 40px 40px, 40px 40px;
+    background-attachment: fixed;
+}
+
+/* --- Container --- */
+.u-container { max-width: var(--max-width); margin: 0 auto; padding: 0 1rem; }
+
+/* --- Unified Header --- */
+.u-header {
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    background: rgba(9, 7, 16, 0.96);
+    backdrop-filter: blur(14px);
+    -webkit-backdrop-filter: blur(14px);
+    border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+    padding: 0.55rem 1rem 0.65rem;
+}
+.u-header-inner {
+    max-width: var(--max-width);
+    margin: 0 auto;
+    padding: 0 0.5rem;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 0.8rem;
+}
+.u-logo {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    text-decoration: none;
+    font-weight: 900;
+    font-size: 1.25rem;
+    letter-spacing: 1.2px;
+    color: #fff !important;
+    text-transform: uppercase;
+}
+.u-nav-links {
+    display: flex;
+    align-items: center;
+    gap: 0.6rem;
+    flex-wrap: wrap;
+    list-style: none;
+    margin: 0;
+    padding: 0;
+}
+.u-nav-links a {
+    background: rgba(255, 255, 255, 0.06);
+    border: 1px solid var(--border-card);
+    color: #cbd5e1 !important;
+    padding: 0.5rem 0.95rem;
+    border-radius: 6px;
+    font-weight: 700;
+    font-size: 0.82rem;
+    text-transform: uppercase;
+    letter-spacing: 0.8px;
+    text-decoration: none;
+    transition: all 0.2s;
+}
+.u-nav-links a:hover {
+    background: rgba(0, 240, 255, 0.18) !important;
+    border-color: var(--neon-cyan) !important;
+    color: #ffffff !important;
+    box-shadow: 0 0 14px rgba(0, 240, 255, 0.4) !important;
+    transform: translateY(-1px);
+}
+.u-nav-links a[href*="free"],
+.u-nav-links a.u-nav-free {
+    color: var(--neon-cyan) !important;
+}
+.u-nav-links a[href*="partners"],
+.u-nav-links a.u-nav-affiliate {
+    background: rgba(0, 255, 136, 0.12) !important;
+    border: 1px solid #00ff88 !important;
+    color: #00ff88 !important;
+    font-weight: 900 !important;
+    text-shadow: 0 0 8px rgba(0, 255, 136, 0.35) !important;
+}
+.u-nav-links a[href*="partners"]:hover,
+.u-nav-links a.u-nav-affiliate:hover {
+    background: rgba(0, 255, 136, 0.28) !important;
+    border-color: #00ff88 !important;
+    color: #ffffff !important;
+    box-shadow: 0 0 16px rgba(0, 255, 136, 0.6) !important;
+}
+
+/* Mobile Menu Toggle */
+.u-mobile-menu-btn {
+    display: none !important;
+    background: rgba(255, 255, 255, 0.08);
+    border: 1px solid var(--border-card);
+    color: #fff;
+    padding: 8px 14px;
+    border-radius: 6px;
+    font-size: 0.88rem;
+    font-weight: 800;
+    cursor: pointer;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+}
+
+@media (max-width: 900px) {
+    .u-mobile-menu-btn {
+        display: inline-flex !important;
+        align-items: center;
+        gap: 6px;
+        margin-left: auto;
+    }
+    .u-nav-links {
+        display: none !important;
+        width: 100% !important;
+        flex-direction: column !important;
+        align-items: stretch !important;
+        gap: 8px !important;
+        padding-top: 14px !important;
+        border-top: 1px solid var(--border-card) !important;
+        margin-top: 10px !important;
+    }
+    .u-nav-links.open {
+        display: flex !important;
+    }
+    .u-nav-links a {
+        text-align: center !important;
+        padding: 10px 14px !important;
+    }
+}
+
+/* --- Unified Footer --- */
+.u-footer {
+    border-top: 1px solid var(--border-card);
+    background: #040308;
+    padding: 42px 0 50px;
+    margin-top: 4.5rem;
+    color: #94a3b8;
+    font-size: 0.86rem;
+    line-height: 1.65;
+}
+.u-footer a {
+    color: #38bdf8;
+    text-decoration: none;
+    transition: color 0.2s ease;
+}
+.u-footer a:hover {
+    color: var(--neon-cyan);
+    text-decoration: underline;
+}
+.u-footer .u-footer-section-title {
+    color: #cbd5e1;
+    font-weight: 700;
+    font-size: 0.84rem;
+    text-transform: uppercase;
+    letter-spacing: 0.6px;
+}
+.u-footer .u-footer-legal a {
+    color: var(--neon-cyan);
+    font-weight: 700;
+}
+.u-footer .u-footer-legal a:hover {
+    color: #ffffff;
+}
+
+/* --- Typography Consistency --- */
+h1, h2, h3, h4, h5, h6 {
+    font-family: var(--font-heading);
+    color: #fff;
+    line-height: 1.2;
+    margin-top: 0;
+}
+
+/* --- Shared Button Styles --- */
+.u-btn-primary {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 0.5rem;
+    padding: 0.9rem 2.2rem;
+    border-radius: 6px;
+    font-weight: 900;
+    font-size: 0.96rem;
+    text-transform: uppercase;
+    letter-spacing: 1.2px;
+    text-decoration: none;
+    cursor: pointer;
+    transition: all 0.25s ease;
+    border: none;
+    background: linear-gradient(90deg, var(--neon-pink), #ff5e00);
+    color: #ffffff !important;
+    box-shadow: var(--glow-pink);
+}
+.u-btn-primary:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 0 25px rgba(255, 42, 141, 0.75);
+}
+
+.u-btn-secondary {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 0.5rem;
+    padding: 0.9rem 1.8rem;
+    border-radius: 6px;
+    font-weight: 800;
+    font-size: 0.92rem;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    text-decoration: none;
+    cursor: pointer;
+    transition: all 0.25s ease;
+    background: rgba(0, 240, 255, 0.08);
+    color: var(--neon-cyan) !important;
+    border: 1px solid var(--neon-cyan);
+    box-shadow: var(--glow-cyan);
+}
+.u-btn-secondary:hover {
+    background: rgba(0, 240, 255, 0.18);
+    transform: translateY(-2px);
+    box-shadow: 0 0 25px rgba(0, 240, 255, 0.6);
+}
+
+.u-buy-btn {
+    background: linear-gradient(90deg, #ff9900, #ff5e00);
+    color: #fff !important;
+    box-shadow: 0 0 15px rgba(255, 153, 0, 0.4);
+    padding: 0.75rem 1.4rem;
+    border-radius: 6px;
+    font-weight: 900;
+    font-size: 0.88rem;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    text-decoration: none;
+    cursor: pointer;
+    transition: all 0.25s ease;
+    border: none;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+}
+.u-buy-btn:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 0 25px rgba(255, 153, 0, 0.7);
+}
+
+/* --- Card System --- */
+.u-card {
+    background: var(--bg-card);
+    border: 1px solid var(--border-card);
+    border-radius: var(--radius-lg);
+    padding: 1.75rem;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    position: relative;
+    transition: all 0.3s cubic-bezier(0.165, 0.84, 0.44, 1);
+    overflow: hidden;
+}
+.u-card::before {
+    content: '';
+    position: absolute;
+    top: 0; left: 0;
+    width: 100%; height: 3px;
+    background: linear-gradient(90deg, transparent, var(--neon-cyan), transparent);
+    opacity: 0;
+    transition: opacity 0.3s;
+}
+.u-card:hover {
+    background: var(--bg-card-hover);
+    border-color: var(--neon-cyan);
+    transform: translateY(-5px);
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.7), 0 0 20px rgba(0, 240, 255, 0.25);
+}
+.u-card:hover::before { opacity: 1; }
+
+.u-card-tag {
+    display: inline-block;
+    font-size: 0.72rem;
+    font-weight: 800;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+    padding: 4px 10px;
+    border-radius: 4px;
+    margin-bottom: 0.85rem;
+    font-family: var(--font-mono);
+    background: rgba(0, 240, 255, 0.12);
+    color: var(--neon-cyan);
+    border: 1px solid var(--neon-cyan);
+}
+
+/* --- Badge / Tag --- */
+.u-badge {
+    display: inline-block;
+    color: var(--neon-cyan);
+    background: rgba(0, 240, 255, 0.08);
+    border: 1px solid rgba(0, 240, 255, 0.35);
+    font-size: 0.82rem;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    font-weight: 800;
+    padding: 6px 16px;
+    border-radius: 4px;
+    margin-bottom: 1.25rem;
+    font-family: var(--font-mono);
+}
+
+/* --- Grid --- */
+.u-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(min(100%, 330px), 1fr));
+    gap: 1.75rem;
+    margin-bottom: 3.5rem;
+}
+
+/* --- Section Spacing --- */
+.u-section {
+    margin-bottom: 3.5rem;
+}
+
+/* --- Links --- */
+a { color: var(--neon-cyan); }
+
+/* --- Breadcrumb --- */
+.u-breadcrumb {
+    font-size: 0.82rem;
+    color: var(--text-muted);
+    margin-bottom: 1.5rem;
+    padding-top: 1rem;
+}
+.u-breadcrumb a {
+    color: var(--text-muted);
+    text-decoration: none;
+}
+.u-breadcrumb a:hover {
+    color: #fff;
+}
+.u-breadcrumb span {
+    margin: 0 0.4rem;
+    color: var(--border-card);
+}
+
+/* --- Comparison / Article Page Overrides for Tailwind pages ---
+   These selectors target Tailwind-styled content to bring visual 
+   tokens into alignment without removing Tailwind utility classes. */
+.u-tw-compat {
+    --tw-bg-dark: var(--bg-dark);
+}
+.u-tw-compat .bg-slate-950 { background-color: var(--bg-dark) !important; }
+.u-tw-compat .border-slate-800 { border-color: var(--border-card) !important; }
+.u-tw-compat .bg-slate-900\/60,
+.u-tw-compat .bg-slate-900 { background-color: var(--bg-card) !important; }
+.u-tw-compat .border-emerald-500\/20,
+.u-tw-compat .border-emerald-500\/40 { border-color: var(--neon-green) !important; }
+.u-tw-compat .text-emerald-400 { color: var(--neon-green) !important; }
+.u-tw-compat .bg-emerald-500 { background-color: var(--neon-green) !important; }
+.u-tw-compat .text-slate-950 { color: var(--bg-dark) !important; }
+.u-tw-compat .shadow-emerald-500\/20,
+.u-tw-compat .shadow-emerald-500\/25 { box-shadow: 0 0 15px rgba(0, 255, 136, 0.25) !important; }
+
+/* Force body bg for pages that set bg via Tailwind body class */
+body.bg-slate-950 { background-color: var(--bg-dark) !important; }
+
+/* --- 2x3 Grid System for 6 Products on Homepage --- */
+.u-grid-2x3 {
+    display: grid !important;
+    grid-template-columns: repeat(2, 1fr) !important;
+    gap: 1.75rem !important;
+    margin-bottom: 3.5rem !important;
+    align-items: stretch !important;
+}
+@media (max-width: 860px) {
+    .u-grid-2x3 {
+        grid-template-columns: 1fr !important;
+    }
+}
+.u-grid-2x3 .card {
+    height: 100% !important;
+    display: flex !important;
+    flex-direction: column !important;
+    justify-content: space-between !important;
+    padding: 1.75rem !important;
+}
+.u-grid-2x3 .card img {
+    width: 100% !important;
+    height: auto !important;
+    aspect-ratio: 16/9 !important;
+    object-fit: cover !important;
+}

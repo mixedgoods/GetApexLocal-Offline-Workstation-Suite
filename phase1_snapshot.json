@@ -1,0 +1,4033 @@
+{
+  "total_html_files": 282,
+  "all_unique_checkout_urls": [
+    "https://apexlocallabs.gumroad.com/affiliates",
+    "https://apexlocallabs.gumroad.com/l/agencypixel-hunter-pro",
+    "https://apexlocallabs.gumroad.com/l/apex-pro-bundle",
+    "https://apexlocallabs.gumroad.com/l/clipbounty-studio",
+    "https://apexlocallabs.gumroad.com/l/cutflow-pro",
+    "https://apexlocallabs.gumroad.com/l/datascrubber-pro",
+    "https://apexlocallabs.gumroad.com/l/palletprofit-pro",
+    "https://apexlocallabs.gumroad.com/l/showbuilder-pro",
+    "https://payhip.com/getapexlocal",
+    "https://whop.com/apexlocallabs",
+    "https://whop.com/apexlocallabs/products/official-50-affiliate-media-kit-promo-videos-ui-demos-swipe-scripts/"
+  ],
+  "checkout_urls_by_file": {
+    "agencypixel-hunter.html": [
+      "https://apexlocallabs.gumroad.com/l/agencypixel-hunter-pro",
+      "https://apexlocallabs.gumroad.com/l/apex-pro-bundle",
+      "https://apexlocallabs.gumroad.com/l/cutflow-pro"
+    ],
+    "clipbounty-studio.html": [
+      "https://apexlocallabs.gumroad.com/l/apex-pro-bundle",
+      "https://apexlocallabs.gumroad.com/l/clipbounty-studio",
+      "https://apexlocallabs.gumroad.com/l/cutflow-pro"
+    ],
+    "cutflow-pro.html": [
+      "https://apexlocallabs.gumroad.com/l/apex-pro-bundle",
+      "https://apexlocallabs.gumroad.com/l/cutflow-pro"
+    ],
+    "datascrubber-pro.html": [
+      "https://apexlocallabs.gumroad.com/l/apex-pro-bundle",
+      "https://apexlocallabs.gumroad.com/l/cutflow-pro",
+      "https://apexlocallabs.gumroad.com/l/datascrubber-pro"
+    ],
+    "index.html": [
+      "https://apexlocallabs.gumroad.com/l/agencypixel-hunter-pro",
+      "https://apexlocallabs.gumroad.com/l/apex-pro-bundle",
+      "https://apexlocallabs.gumroad.com/l/clipbounty-studio",
+      "https://apexlocallabs.gumroad.com/l/cutflow-pro",
+      "https://apexlocallabs.gumroad.com/l/datascrubber-pro",
+      "https://apexlocallabs.gumroad.com/l/palletprofit-pro",
+      "https://apexlocallabs.gumroad.com/l/showbuilder-pro"
+    ],
+    "palletprofit-pro.html": [
+      "https://apexlocallabs.gumroad.com/l/apex-pro-bundle",
+      "https://apexlocallabs.gumroad.com/l/cutflow-pro",
+      "https://apexlocallabs.gumroad.com/l/palletprofit-pro"
+    ],
+    "partners.html": [
+      "https://apexlocallabs.gumroad.com/affiliates"
+    ],
+    "showbuilder-pro.html": [
+      "https://apexlocallabs.gumroad.com/l/apex-pro-bundle",
+      "https://apexlocallabs.gumroad.com/l/cutflow-pro",
+      "https://apexlocallabs.gumroad.com/l/showbuilder-pro"
+    ],
+    "cloud-mirrors/clipper-saas-comparison/index.html": [
+      "https://payhip.com/getapexlocal",
+      "https://whop.com/apexlocallabs"
+    ],
+    "cloud-mirrors/csv-bounce-estimator/index.html": [
+      "https://payhip.com/getapexlocal",
+      "https://whop.com/apexlocallabs"
+    ],
+    "cloud-mirrors/pallet-bid-calculator/index.html": [
+      "https://payhip.com/getapexlocal",
+      "https://whop.com/apexlocallabs"
+    ],
+    "cloud-mirrors/pixel-loss-estimator/index.html": [
+      "https://payhip.com/getapexlocal",
+      "https://whop.com/apexlocallabs"
+    ],
+    "cloud-mirrors/silence-retention-calculator/index.html": [
+      "https://payhip.com/getapexlocal",
+      "https://whop.com/apexlocallabs"
+    ],
+    "cloud-mirrors/whatnot-fee-calculator/index.html": [
+      "https://payhip.com/getapexlocal",
+      "https://whop.com/apexlocallabs"
+    ],
+    "compare/b-stock-manifest-analyzer.html": [
+      "https://apexlocallabs.gumroad.com/l/apex-pro-bundle",
+      "https://apexlocallabs.gumroad.com/l/palletprofit-pro"
+    ],
+    "compare/builtwith-clay-alternative.html": [
+      "https://apexlocallabs.gumroad.com/l/agencypixel-hunter-pro",
+      "https://apexlocallabs.gumroad.com/l/apex-pro-bundle"
+    ],
+    "compare/opus-clip-alternative.html": [
+      "https://apexlocallabs.gumroad.com/l/apex-pro-bundle",
+      "https://apexlocallabs.gumroad.com/l/clipbounty-studio"
+    ],
+    "compare/timebolt-alternative.html": [
+      "https://apexlocallabs.gumroad.com/l/apex-pro-bundle",
+      "https://apexlocallabs.gumroad.com/l/cutflow-pro"
+    ],
+    "docs/agencypixel-hunter.html": [
+      "https://apexlocallabs.gumroad.com/l/agencypixel-hunter-pro",
+      "https://apexlocallabs.gumroad.com/l/apex-pro-bundle",
+      "https://apexlocallabs.gumroad.com/l/cutflow-pro"
+    ],
+    "docs/clipbounty-studio.html": [
+      "https://apexlocallabs.gumroad.com/l/apex-pro-bundle",
+      "https://apexlocallabs.gumroad.com/l/clipbounty-studio",
+      "https://apexlocallabs.gumroad.com/l/cutflow-pro"
+    ],
+    "docs/cutflow-pro.html": [
+      "https://apexlocallabs.gumroad.com/l/apex-pro-bundle",
+      "https://apexlocallabs.gumroad.com/l/cutflow-pro"
+    ],
+    "docs/datascrubber-pro.html": [
+      "https://apexlocallabs.gumroad.com/l/apex-pro-bundle",
+      "https://apexlocallabs.gumroad.com/l/cutflow-pro",
+      "https://apexlocallabs.gumroad.com/l/datascrubber-pro"
+    ],
+    "docs/index.html": [
+      "https://apexlocallabs.gumroad.com/l/agencypixel-hunter-pro",
+      "https://apexlocallabs.gumroad.com/l/apex-pro-bundle",
+      "https://apexlocallabs.gumroad.com/l/clipbounty-studio",
+      "https://apexlocallabs.gumroad.com/l/cutflow-pro",
+      "https://apexlocallabs.gumroad.com/l/datascrubber-pro",
+      "https://apexlocallabs.gumroad.com/l/palletprofit-pro",
+      "https://apexlocallabs.gumroad.com/l/showbuilder-pro"
+    ],
+    "docs/palletprofit-pro.html": [
+      "https://apexlocallabs.gumroad.com/l/apex-pro-bundle",
+      "https://apexlocallabs.gumroad.com/l/cutflow-pro",
+      "https://apexlocallabs.gumroad.com/l/palletprofit-pro"
+    ],
+    "docs/partners.html": [
+      "https://whop.com/apexlocallabs",
+      "https://whop.com/apexlocallabs/products/official-50-affiliate-media-kit-promo-videos-ui-demos-swipe-scripts/"
+    ],
+    "docs/showbuilder-pro.html": [
+      "https://apexlocallabs.gumroad.com/l/apex-pro-bundle",
+      "https://apexlocallabs.gumroad.com/l/cutflow-pro",
+      "https://apexlocallabs.gumroad.com/l/showbuilder-pro"
+    ],
+    "docs/compare/agencypixel-vs-builtwith.html": [
+      "https://payhip.com/getapexlocal"
+    ],
+    "docs/compare/agencypixel-vs-hunter.html": [
+      "https://payhip.com/getapexlocal"
+    ],
+    "docs/compare/agencypixel-vs-similartech.html": [
+      "https://payhip.com/getapexlocal"
+    ],
+    "docs/compare/agencypixel-vs-wappalyzer.html": [
+      "https://payhip.com/getapexlocal"
+    ],
+    "docs/compare/b-stock-auction-max-bid-modeler.html": [
+      "https://payhip.com/getapexlocal"
+    ],
+    "docs/compare/b-stock-manifest-analyzer.html": [
+      "https://apexlocallabs.gumroad.com/l/apex-pro-bundle",
+      "https://apexlocallabs.gumroad.com/l/palletprofit-pro"
+    ],
+    "docs/compare/b2b-pixel-detector-for-cold-outreach.html": [
+      "https://payhip.com/getapexlocal"
+    ],
+    "docs/compare/builtwith-clay-alternative.html": [
+      "https://apexlocallabs.gumroad.com/l/agencypixel-hunter-pro",
+      "https://apexlocallabs.gumroad.com/l/apex-pro-bundle"
+    ],
+    "docs/compare/builtwith-offline-alternative.html": [
+      "https://payhip.com/getapexlocal"
+    ],
+    "docs/compare/bulk-email-deduplication-for-instantly.html": [
+      "https://payhip.com/getapexlocal"
+    ],
+    "docs/compare/bulk-email-deduplication-for-smartlead.html": [
+      "https://payhip.com/getapexlocal"
+    ],
+    "docs/compare/bulk-phone-number-e164-normalizer.html": [
+      "https://payhip.com/getapexlocal"
+    ],
+    "docs/compare/bulq-manifest-salvage-evaluator.html": [
+      "https://payhip.com/getapexlocal"
+    ],
+    "docs/compare/capcut-pro-offline-alternative.html": [
+      "https://payhip.com/getapexlocal"
+    ],
+    "docs/compare/clay-offline-alternative.html": [
+      "https://payhip.com/getapexlocal"
+    ],
+    "docs/compare/clipbounty-vs-capcut.html": [
+      "https://payhip.com/getapexlocal"
+    ],
+    "docs/compare/clipbounty-vs-klap.html": [
+      "https://payhip.com/getapexlocal"
+    ],
+    "docs/compare/clipbounty-vs-opus-clip.html": [
+      "https://payhip.com/getapexlocal"
+    ],
+    "docs/compare/clipbounty-vs-vidyo-ai.html": [
+      "https://payhip.com/getapexlocal"
+    ],
+    "docs/compare/crosslist-offline-alternative.html": [
+      "https://payhip.com/getapexlocal"
+    ],
+    "docs/compare/csv-lead-cleaning-for-gohighlevel.html": [
+      "https://payhip.com/getapexlocal"
+    ],
+    "docs/compare/cutflow-pro-vs-capcut-pro.html": [
+      "https://payhip.com/getapexlocal"
+    ],
+    "docs/compare/cutflow-pro-vs-descript.html": [
+      "https://payhip.com/getapexlocal"
+    ],
+    "docs/compare/cutflow-pro-vs-recut.html": [
+      "https://payhip.com/getapexlocal"
+    ],
+    "docs/compare/cutflow-pro-vs-timebolt.html": [
+      "https://payhip.com/getapexlocal"
+    ],
+    "docs/compare/datascrubber-vs-clay.html": [
+      "https://payhip.com/getapexlocal"
+    ],
+    "docs/compare/datascrubber-vs-neverbounce.html": [
+      "https://payhip.com/getapexlocal"
+    ],
+    "docs/compare/datascrubber-vs-openrefine.html": [
+      "https://payhip.com/getapexlocal"
+    ],
+    "docs/compare/datascrubber-vs-zerobounce.html": [
+      "https://payhip.com/getapexlocal"
+    ],
+    "docs/compare/davinci-resolve-silence-cut-xml-generator.html": [
+      "https://payhip.com/getapexlocal"
+    ],
+    "docs/compare/descript-offline-alternative.html": [
+      "https://payhip.com/getapexlocal"
+    ],
+    "docs/compare/ebay-batch-csv-upload-for-liquidators.html": [
+      "https://payhip.com/getapexlocal"
+    ],
+    "docs/compare/facebook-pixel-scanner-for-lead-gen.html": [
+      "https://payhip.com/getapexlocal"
+    ],
+    "docs/compare/hunter-io-offline-alternative.html": [
+      "https://payhip.com/getapexlocal"
+    ],
+    "docs/compare/klap-offline-alternative.html": [
+      "https://payhip.com/getapexlocal"
+    ],
+    "docs/compare/liquidation-pallet-bidding-calculator.html": [
+      "https://payhip.com/getapexlocal"
+    ],
+    "docs/compare/list-perfectly-offline-alternative.html": [
+      "https://payhip.com/getapexlocal"
+    ],
+    "docs/compare/munch-offline-alternative.html": [
+      "https://payhip.com/getapexlocal"
+    ],
+    "docs/compare/neverbounce-offline-alternative.html": [
+      "https://payhip.com/getapexlocal"
+    ],
+    "docs/compare/offline-jump-cut-editor-for-course-creators.html": [
+      "https://payhip.com/getapexlocal"
+    ],
+    "docs/compare/offline-silence-remover-for-podcasters.html": [
+      "https://payhip.com/getapexlocal"
+    ],
+    "docs/compare/openrefine-offline-alternative.html": [
+      "https://payhip.com/getapexlocal"
+    ],
+    "docs/compare/opus-clip-alternative.html": [
+      "https://apexlocallabs.gumroad.com/l/apex-pro-bundle",
+      "https://apexlocallabs.gumroad.com/l/clipbounty-studio"
+    ],
+    "docs/compare/opus-clip-offline-alternative.html": [
+      "https://payhip.com/getapexlocal"
+    ],
+    "docs/compare/palletprofit-vs-bstock-calculator.html": [
+      "https://payhip.com/getapexlocal"
+    ],
+    "docs/compare/palletprofit-vs-excel-manifest-calc.html": [
+      "https://payhip.com/getapexlocal"
+    ],
+    "docs/compare/premiere-pro-jump-cut-xml-export.html": [
+      "https://payhip.com/getapexlocal"
+    ],
+    "docs/compare/recut-offline-alternative.html": [
+      "https://payhip.com/getapexlocal"
+    ],
+    "docs/compare/salvage-manifest-profit-margin-calculator.html": [
+      "https://payhip.com/getapexlocal"
+    ],
+    "docs/compare/shopify-store-detector-for-ecom-agencies.html": [
+      "https://payhip.com/getapexlocal"
+    ],
+    "docs/compare/showbuilder-pro-vs-list-perfectly.html": [
+      "https://payhip.com/getapexlocal"
+    ],
+    "docs/compare/showbuilder-pro-vs-vendoo.html": [
+      "https://payhip.com/getapexlocal"
+    ],
+    "docs/compare/similartech-offline-alternative.html": [
+      "https://payhip.com/getapexlocal"
+    ],
+    "docs/compare/split-screen-shorts-for-streamers.html": [
+      "https://payhip.com/getapexlocal"
+    ],
+    "docs/compare/tiktok-reaction-split-screen-generator.html": [
+      "https://payhip.com/getapexlocal"
+    ],
+    "docs/compare/timebolt-alternative.html": [
+      "https://apexlocallabs.gumroad.com/l/apex-pro-bundle",
+      "https://apexlocallabs.gumroad.com/l/cutflow-pro"
+    ],
+    "docs/compare/timebolt-offline-alternative.html": [
+      "https://payhip.com/getapexlocal"
+    ],
+    "docs/compare/twitch-clip-to-vertical-short-converter.html": [
+      "https://payhip.com/getapexlocal"
+    ],
+    "docs/compare/vendoo-offline-alternative.html": [
+      "https://payhip.com/getapexlocal"
+    ],
+    "docs/compare/vidyo-ai-offline-alternative.html": [
+      "https://payhip.com/getapexlocal"
+    ],
+    "docs/compare/vizard-offline-alternative.html": [
+      "https://payhip.com/getapexlocal"
+    ],
+    "docs/compare/wappalyzer-offline-alternative.html": [
+      "https://payhip.com/getapexlocal"
+    ],
+    "docs/compare/whatnot-bulk-csv-inventory-builder.html": [
+      "https://payhip.com/getapexlocal"
+    ],
+    "docs/compare/zerobounce-offline-alternative.html": [
+      "https://payhip.com/getapexlocal"
+    ],
+    "docs/pseo/agencypixel-vs-builtwith.html": [
+      "https://payhip.com/getapexlocal"
+    ],
+    "docs/pseo/agencypixel-vs-hunter.html": [
+      "https://payhip.com/getapexlocal"
+    ],
+    "docs/pseo/agencypixel-vs-similartech.html": [
+      "https://payhip.com/getapexlocal"
+    ],
+    "docs/pseo/agencypixel-vs-wappalyzer.html": [
+      "https://payhip.com/getapexlocal"
+    ],
+    "docs/pseo/b-stock-auction-max-bid-modeler.html": [
+      "https://payhip.com/getapexlocal"
+    ],
+    "docs/pseo/b2b-pixel-detector-for-cold-outreach.html": [
+      "https://payhip.com/getapexlocal"
+    ],
+    "docs/pseo/builtwith-offline-alternative.html": [
+      "https://payhip.com/getapexlocal"
+    ],
+    "docs/pseo/bulk-email-deduplication-for-instantly.html": [
+      "https://payhip.com/getapexlocal"
+    ],
+    "docs/pseo/bulk-email-deduplication-for-smartlead.html": [
+      "https://payhip.com/getapexlocal"
+    ],
+    "docs/pseo/bulk-phone-number-e164-normalizer.html": [
+      "https://payhip.com/getapexlocal"
+    ],
+    "docs/pseo/bulq-manifest-salvage-evaluator.html": [
+      "https://payhip.com/getapexlocal"
+    ],
+    "docs/pseo/capcut-pro-offline-alternative.html": [
+      "https://payhip.com/getapexlocal"
+    ],
+    "docs/pseo/clay-offline-alternative.html": [
+      "https://payhip.com/getapexlocal"
+    ],
+    "docs/pseo/clipbounty-vs-capcut.html": [
+      "https://payhip.com/getapexlocal"
+    ],
+    "docs/pseo/clipbounty-vs-klap.html": [
+      "https://payhip.com/getapexlocal"
+    ],
+    "docs/pseo/clipbounty-vs-opus-clip.html": [
+      "https://payhip.com/getapexlocal"
+    ],
+    "docs/pseo/clipbounty-vs-vidyo-ai.html": [
+      "https://payhip.com/getapexlocal"
+    ],
+    "docs/pseo/crosslist-offline-alternative.html": [
+      "https://payhip.com/getapexlocal"
+    ],
+    "docs/pseo/csv-lead-cleaning-for-gohighlevel.html": [
+      "https://payhip.com/getapexlocal"
+    ],
+    "docs/pseo/cutflow-pro-vs-capcut-pro.html": [
+      "https://payhip.com/getapexlocal"
+    ],
+    "docs/pseo/cutflow-pro-vs-descript.html": [
+      "https://payhip.com/getapexlocal"
+    ],
+    "docs/pseo/cutflow-pro-vs-recut.html": [
+      "https://payhip.com/getapexlocal"
+    ],
+    "docs/pseo/cutflow-pro-vs-timebolt.html": [
+      "https://payhip.com/getapexlocal"
+    ],
+    "docs/pseo/datascrubber-vs-clay.html": [
+      "https://payhip.com/getapexlocal"
+    ],
+    "docs/pseo/datascrubber-vs-neverbounce.html": [
+      "https://payhip.com/getapexlocal"
+    ],
+    "docs/pseo/datascrubber-vs-openrefine.html": [
+      "https://payhip.com/getapexlocal"
+    ],
+    "docs/pseo/datascrubber-vs-zerobounce.html": [
+      "https://payhip.com/getapexlocal"
+    ],
+    "docs/pseo/davinci-resolve-silence-cut-xml-generator.html": [
+      "https://payhip.com/getapexlocal"
+    ],
+    "docs/pseo/descript-offline-alternative.html": [
+      "https://payhip.com/getapexlocal"
+    ],
+    "docs/pseo/ebay-batch-csv-upload-for-liquidators.html": [
+      "https://payhip.com/getapexlocal"
+    ],
+    "docs/pseo/facebook-pixel-scanner-for-lead-gen.html": [
+      "https://payhip.com/getapexlocal"
+    ],
+    "docs/pseo/hunter-io-offline-alternative.html": [
+      "https://payhip.com/getapexlocal"
+    ],
+    "docs/pseo/klap-offline-alternative.html": [
+      "https://payhip.com/getapexlocal"
+    ],
+    "docs/pseo/liquidation-pallet-bidding-calculator.html": [
+      "https://payhip.com/getapexlocal"
+    ],
+    "docs/pseo/list-perfectly-offline-alternative.html": [
+      "https://payhip.com/getapexlocal"
+    ],
+    "docs/pseo/munch-offline-alternative.html": [
+      "https://payhip.com/getapexlocal"
+    ],
+    "docs/pseo/neverbounce-offline-alternative.html": [
+      "https://payhip.com/getapexlocal"
+    ],
+    "docs/pseo/offline-jump-cut-editor-for-course-creators.html": [
+      "https://payhip.com/getapexlocal"
+    ],
+    "docs/pseo/offline-silence-remover-for-podcasters.html": [
+      "https://payhip.com/getapexlocal"
+    ],
+    "docs/pseo/openrefine-offline-alternative.html": [
+      "https://payhip.com/getapexlocal"
+    ],
+    "docs/pseo/opus-clip-offline-alternative.html": [
+      "https://payhip.com/getapexlocal"
+    ],
+    "docs/pseo/palletprofit-vs-bstock-calculator.html": [
+      "https://payhip.com/getapexlocal"
+    ],
+    "docs/pseo/palletprofit-vs-excel-manifest-calc.html": [
+      "https://payhip.com/getapexlocal"
+    ],
+    "docs/pseo/premiere-pro-jump-cut-xml-export.html": [
+      "https://payhip.com/getapexlocal"
+    ],
+    "docs/pseo/recut-offline-alternative.html": [
+      "https://payhip.com/getapexlocal"
+    ],
+    "docs/pseo/salvage-manifest-profit-margin-calculator.html": [
+      "https://payhip.com/getapexlocal"
+    ],
+    "docs/pseo/shopify-store-detector-for-ecom-agencies.html": [
+      "https://payhip.com/getapexlocal"
+    ],
+    "docs/pseo/showbuilder-pro-vs-list-perfectly.html": [
+      "https://payhip.com/getapexlocal"
+    ],
+    "docs/pseo/showbuilder-pro-vs-vendoo.html": [
+      "https://payhip.com/getapexlocal"
+    ],
+    "docs/pseo/similartech-offline-alternative.html": [
+      "https://payhip.com/getapexlocal"
+    ],
+    "docs/pseo/split-screen-shorts-for-streamers.html": [
+      "https://payhip.com/getapexlocal"
+    ],
+    "docs/pseo/tiktok-reaction-split-screen-generator.html": [
+      "https://payhip.com/getapexlocal"
+    ],
+    "docs/pseo/timebolt-offline-alternative.html": [
+      "https://payhip.com/getapexlocal"
+    ],
+    "docs/pseo/twitch-clip-to-vertical-short-converter.html": [
+      "https://payhip.com/getapexlocal"
+    ],
+    "docs/pseo/vendoo-offline-alternative.html": [
+      "https://payhip.com/getapexlocal"
+    ],
+    "docs/pseo/vidyo-ai-offline-alternative.html": [
+      "https://payhip.com/getapexlocal"
+    ],
+    "docs/pseo/vizard-offline-alternative.html": [
+      "https://payhip.com/getapexlocal"
+    ],
+    "docs/pseo/wappalyzer-offline-alternative.html": [
+      "https://payhip.com/getapexlocal"
+    ],
+    "docs/pseo/whatnot-bulk-csv-inventory-builder.html": [
+      "https://payhip.com/getapexlocal"
+    ],
+    "docs/pseo/zerobounce-offline-alternative.html": [
+      "https://payhip.com/getapexlocal"
+    ],
+    "docs/tools/clipper-saas-comparison/index.html": [
+      "https://payhip.com/getapexlocal",
+      "https://whop.com/apexlocallabs"
+    ],
+    "docs/tools/csv-bounce-estimator/index.html": [
+      "https://payhip.com/getapexlocal",
+      "https://whop.com/apexlocallabs"
+    ],
+    "docs/tools/pallet-bid-calculator/index.html": [
+      "https://payhip.com/getapexlocal",
+      "https://whop.com/apexlocallabs"
+    ],
+    "docs/tools/pixel-loss-estimator/index.html": [
+      "https://payhip.com/getapexlocal",
+      "https://whop.com/apexlocallabs"
+    ],
+    "docs/tools/silence-retention-calculator/index.html": [
+      "https://payhip.com/getapexlocal",
+      "https://whop.com/apexlocallabs"
+    ],
+    "docs/tools/whatnot-fee-calculator/index.html": [
+      "https://payhip.com/getapexlocal",
+      "https://whop.com/apexlocallabs"
+    ],
+    "pseo/agencypixel-vs-builtwith.html": [
+      "https://payhip.com/getapexlocal"
+    ],
+    "pseo/agencypixel-vs-hunter.html": [
+      "https://payhip.com/getapexlocal"
+    ],
+    "pseo/agencypixel-vs-similartech.html": [
+      "https://payhip.com/getapexlocal"
+    ],
+    "pseo/agencypixel-vs-wappalyzer.html": [
+      "https://payhip.com/getapexlocal"
+    ],
+    "pseo/b-stock-auction-max-bid-modeler.html": [
+      "https://payhip.com/getapexlocal"
+    ],
+    "pseo/b2b-pixel-detector-for-cold-outreach.html": [
+      "https://payhip.com/getapexlocal"
+    ],
+    "pseo/builtwith-offline-alternative.html": [
+      "https://payhip.com/getapexlocal"
+    ],
+    "pseo/bulk-email-deduplication-for-instantly.html": [
+      "https://payhip.com/getapexlocal"
+    ],
+    "pseo/bulk-email-deduplication-for-smartlead.html": [
+      "https://payhip.com/getapexlocal"
+    ],
+    "pseo/bulk-phone-number-e164-normalizer.html": [
+      "https://payhip.com/getapexlocal"
+    ],
+    "pseo/bulq-manifest-salvage-evaluator.html": [
+      "https://payhip.com/getapexlocal"
+    ],
+    "pseo/capcut-pro-offline-alternative.html": [
+      "https://payhip.com/getapexlocal"
+    ],
+    "pseo/clay-offline-alternative.html": [
+      "https://payhip.com/getapexlocal"
+    ],
+    "pseo/clipbounty-vs-capcut.html": [
+      "https://payhip.com/getapexlocal"
+    ],
+    "pseo/clipbounty-vs-klap.html": [
+      "https://payhip.com/getapexlocal"
+    ],
+    "pseo/clipbounty-vs-opus-clip.html": [
+      "https://payhip.com/getapexlocal"
+    ],
+    "pseo/clipbounty-vs-vidyo-ai.html": [
+      "https://payhip.com/getapexlocal"
+    ],
+    "pseo/crosslist-offline-alternative.html": [
+      "https://payhip.com/getapexlocal"
+    ],
+    "pseo/csv-lead-cleaning-for-gohighlevel.html": [
+      "https://payhip.com/getapexlocal"
+    ],
+    "pseo/cutflow-pro-vs-capcut-pro.html": [
+      "https://payhip.com/getapexlocal"
+    ],
+    "pseo/cutflow-pro-vs-descript.html": [
+      "https://payhip.com/getapexlocal"
+    ],
+    "pseo/cutflow-pro-vs-recut.html": [
+      "https://payhip.com/getapexlocal"
+    ],
+    "pseo/cutflow-pro-vs-timebolt.html": [
+      "https://payhip.com/getapexlocal"
+    ],
+    "pseo/datascrubber-vs-clay.html": [
+      "https://payhip.com/getapexlocal"
+    ],
+    "pseo/datascrubber-vs-neverbounce.html": [
+      "https://payhip.com/getapexlocal"
+    ],
+    "pseo/datascrubber-vs-openrefine.html": [
+      "https://payhip.com/getapexlocal"
+    ],
+    "pseo/datascrubber-vs-zerobounce.html": [
+      "https://payhip.com/getapexlocal"
+    ],
+    "pseo/davinci-resolve-silence-cut-xml-generator.html": [
+      "https://payhip.com/getapexlocal"
+    ],
+    "pseo/descript-offline-alternative.html": [
+      "https://payhip.com/getapexlocal"
+    ],
+    "pseo/ebay-batch-csv-upload-for-liquidators.html": [
+      "https://payhip.com/getapexlocal"
+    ],
+    "pseo/facebook-pixel-scanner-for-lead-gen.html": [
+      "https://payhip.com/getapexlocal"
+    ],
+    "pseo/hunter-io-offline-alternative.html": [
+      "https://payhip.com/getapexlocal"
+    ],
+    "pseo/klap-offline-alternative.html": [
+      "https://payhip.com/getapexlocal"
+    ],
+    "pseo/liquidation-pallet-bidding-calculator.html": [
+      "https://payhip.com/getapexlocal"
+    ],
+    "pseo/list-perfectly-offline-alternative.html": [
+      "https://payhip.com/getapexlocal"
+    ],
+    "pseo/munch-offline-alternative.html": [
+      "https://payhip.com/getapexlocal"
+    ],
+    "pseo/neverbounce-offline-alternative.html": [
+      "https://payhip.com/getapexlocal"
+    ],
+    "pseo/offline-jump-cut-editor-for-course-creators.html": [
+      "https://payhip.com/getapexlocal"
+    ],
+    "pseo/offline-silence-remover-for-podcasters.html": [
+      "https://payhip.com/getapexlocal"
+    ],
+    "pseo/openrefine-offline-alternative.html": [
+      "https://payhip.com/getapexlocal"
+    ],
+    "pseo/opus-clip-offline-alternative.html": [
+      "https://payhip.com/getapexlocal"
+    ],
+    "pseo/palletprofit-vs-bstock-calculator.html": [
+      "https://payhip.com/getapexlocal"
+    ],
+    "pseo/palletprofit-vs-excel-manifest-calc.html": [
+      "https://payhip.com/getapexlocal"
+    ],
+    "pseo/premiere-pro-jump-cut-xml-export.html": [
+      "https://payhip.com/getapexlocal"
+    ],
+    "pseo/recut-offline-alternative.html": [
+      "https://payhip.com/getapexlocal"
+    ],
+    "pseo/salvage-manifest-profit-margin-calculator.html": [
+      "https://payhip.com/getapexlocal"
+    ],
+    "pseo/shopify-store-detector-for-ecom-agencies.html": [
+      "https://payhip.com/getapexlocal"
+    ],
+    "pseo/showbuilder-pro-vs-list-perfectly.html": [
+      "https://payhip.com/getapexlocal"
+    ],
+    "pseo/showbuilder-pro-vs-vendoo.html": [
+      "https://payhip.com/getapexlocal"
+    ],
+    "pseo/similartech-offline-alternative.html": [
+      "https://payhip.com/getapexlocal"
+    ],
+    "pseo/split-screen-shorts-for-streamers.html": [
+      "https://payhip.com/getapexlocal"
+    ],
+    "pseo/tiktok-reaction-split-screen-generator.html": [
+      "https://payhip.com/getapexlocal"
+    ],
+    "pseo/timebolt-offline-alternative.html": [
+      "https://payhip.com/getapexlocal"
+    ],
+    "pseo/twitch-clip-to-vertical-short-converter.html": [
+      "https://payhip.com/getapexlocal"
+    ],
+    "pseo/vendoo-offline-alternative.html": [
+      "https://payhip.com/getapexlocal"
+    ],
+    "pseo/vidyo-ai-offline-alternative.html": [
+      "https://payhip.com/getapexlocal"
+    ],
+    "pseo/vizard-offline-alternative.html": [
+      "https://payhip.com/getapexlocal"
+    ],
+    "pseo/wappalyzer-offline-alternative.html": [
+      "https://payhip.com/getapexlocal"
+    ],
+    "pseo/whatnot-bulk-csv-inventory-builder.html": [
+      "https://payhip.com/getapexlocal"
+    ],
+    "pseo/zerobounce-offline-alternative.html": [
+      "https://payhip.com/getapexlocal"
+    ],
+    "pseo_pages/agencypixel-vs-builtwith.html": [
+      "https://payhip.com/getapexlocal"
+    ],
+    "pseo_pages/agencypixel-vs-hunter.html": [
+      "https://payhip.com/getapexlocal"
+    ],
+    "pseo_pages/agencypixel-vs-similartech.html": [
+      "https://payhip.com/getapexlocal"
+    ],
+    "pseo_pages/agencypixel-vs-wappalyzer.html": [
+      "https://payhip.com/getapexlocal"
+    ],
+    "pseo_pages/b-stock-auction-max-bid-modeler.html": [
+      "https://payhip.com/getapexlocal"
+    ],
+    "pseo_pages/b2b-pixel-detector-for-cold-outreach.html": [
+      "https://payhip.com/getapexlocal"
+    ],
+    "pseo_pages/builtwith-offline-alternative.html": [
+      "https://payhip.com/getapexlocal"
+    ],
+    "pseo_pages/bulk-email-deduplication-for-instantly.html": [
+      "https://payhip.com/getapexlocal"
+    ],
+    "pseo_pages/bulk-email-deduplication-for-smartlead.html": [
+      "https://payhip.com/getapexlocal"
+    ],
+    "pseo_pages/bulk-phone-number-e164-normalizer.html": [
+      "https://payhip.com/getapexlocal"
+    ],
+    "pseo_pages/bulq-manifest-salvage-evaluator.html": [
+      "https://payhip.com/getapexlocal"
+    ],
+    "pseo_pages/capcut-pro-offline-alternative.html": [
+      "https://payhip.com/getapexlocal"
+    ],
+    "pseo_pages/clay-offline-alternative.html": [
+      "https://payhip.com/getapexlocal"
+    ],
+    "pseo_pages/clipbounty-vs-capcut.html": [
+      "https://payhip.com/getapexlocal"
+    ],
+    "pseo_pages/clipbounty-vs-klap.html": [
+      "https://payhip.com/getapexlocal"
+    ],
+    "pseo_pages/clipbounty-vs-opus-clip.html": [
+      "https://payhip.com/getapexlocal"
+    ],
+    "pseo_pages/clipbounty-vs-vidyo-ai.html": [
+      "https://payhip.com/getapexlocal"
+    ],
+    "pseo_pages/crosslist-offline-alternative.html": [
+      "https://payhip.com/getapexlocal"
+    ],
+    "pseo_pages/csv-lead-cleaning-for-gohighlevel.html": [
+      "https://payhip.com/getapexlocal"
+    ],
+    "pseo_pages/cutflow-pro-vs-capcut-pro.html": [
+      "https://payhip.com/getapexlocal"
+    ],
+    "pseo_pages/cutflow-pro-vs-descript.html": [
+      "https://payhip.com/getapexlocal"
+    ],
+    "pseo_pages/cutflow-pro-vs-recut.html": [
+      "https://payhip.com/getapexlocal"
+    ],
+    "pseo_pages/cutflow-pro-vs-timebolt.html": [
+      "https://payhip.com/getapexlocal"
+    ],
+    "pseo_pages/datascrubber-vs-clay.html": [
+      "https://payhip.com/getapexlocal"
+    ],
+    "pseo_pages/datascrubber-vs-neverbounce.html": [
+      "https://payhip.com/getapexlocal"
+    ],
+    "pseo_pages/datascrubber-vs-openrefine.html": [
+      "https://payhip.com/getapexlocal"
+    ],
+    "pseo_pages/datascrubber-vs-zerobounce.html": [
+      "https://payhip.com/getapexlocal"
+    ],
+    "pseo_pages/davinci-resolve-silence-cut-xml-generator.html": [
+      "https://payhip.com/getapexlocal"
+    ],
+    "pseo_pages/descript-offline-alternative.html": [
+      "https://payhip.com/getapexlocal"
+    ],
+    "pseo_pages/ebay-batch-csv-upload-for-liquidators.html": [
+      "https://payhip.com/getapexlocal"
+    ],
+    "pseo_pages/facebook-pixel-scanner-for-lead-gen.html": [
+      "https://payhip.com/getapexlocal"
+    ],
+    "pseo_pages/hunter-io-offline-alternative.html": [
+      "https://payhip.com/getapexlocal"
+    ],
+    "pseo_pages/klap-offline-alternative.html": [
+      "https://payhip.com/getapexlocal"
+    ],
+    "pseo_pages/liquidation-pallet-bidding-calculator.html": [
+      "https://payhip.com/getapexlocal"
+    ],
+    "pseo_pages/list-perfectly-offline-alternative.html": [
+      "https://payhip.com/getapexlocal"
+    ],
+    "pseo_pages/munch-offline-alternative.html": [
+      "https://payhip.com/getapexlocal"
+    ],
+    "pseo_pages/neverbounce-offline-alternative.html": [
+      "https://payhip.com/getapexlocal"
+    ],
+    "pseo_pages/offline-jump-cut-editor-for-course-creators.html": [
+      "https://payhip.com/getapexlocal"
+    ],
+    "pseo_pages/offline-silence-remover-for-podcasters.html": [
+      "https://payhip.com/getapexlocal"
+    ],
+    "pseo_pages/openrefine-offline-alternative.html": [
+      "https://payhip.com/getapexlocal"
+    ],
+    "pseo_pages/opus-clip-offline-alternative.html": [
+      "https://payhip.com/getapexlocal"
+    ],
+    "pseo_pages/palletprofit-vs-bstock-calculator.html": [
+      "https://payhip.com/getapexlocal"
+    ],
+    "pseo_pages/palletprofit-vs-excel-manifest-calc.html": [
+      "https://payhip.com/getapexlocal"
+    ],
+    "pseo_pages/premiere-pro-jump-cut-xml-export.html": [
+      "https://payhip.com/getapexlocal"
+    ],
+    "pseo_pages/recut-offline-alternative.html": [
+      "https://payhip.com/getapexlocal"
+    ],
+    "pseo_pages/salvage-manifest-profit-margin-calculator.html": [
+      "https://payhip.com/getapexlocal"
+    ],
+    "pseo_pages/shopify-store-detector-for-ecom-agencies.html": [
+      "https://payhip.com/getapexlocal"
+    ],
+    "pseo_pages/showbuilder-pro-vs-list-perfectly.html": [
+      "https://payhip.com/getapexlocal"
+    ],
+    "pseo_pages/showbuilder-pro-vs-vendoo.html": [
+      "https://payhip.com/getapexlocal"
+    ],
+    "pseo_pages/similartech-offline-alternative.html": [
+      "https://payhip.com/getapexlocal"
+    ],
+    "pseo_pages/split-screen-shorts-for-streamers.html": [
+      "https://payhip.com/getapexlocal"
+    ],
+    "pseo_pages/tiktok-reaction-split-screen-generator.html": [
+      "https://payhip.com/getapexlocal"
+    ],
+    "pseo_pages/timebolt-offline-alternative.html": [
+      "https://payhip.com/getapexlocal"
+    ],
+    "pseo_pages/twitch-clip-to-vertical-short-converter.html": [
+      "https://payhip.com/getapexlocal"
+    ],
+    "pseo_pages/vendoo-offline-alternative.html": [
+      "https://payhip.com/getapexlocal"
+    ],
+    "pseo_pages/vidyo-ai-offline-alternative.html": [
+      "https://payhip.com/getapexlocal"
+    ],
+    "pseo_pages/vizard-offline-alternative.html": [
+      "https://payhip.com/getapexlocal"
+    ],
+    "pseo_pages/wappalyzer-offline-alternative.html": [
+      "https://payhip.com/getapexlocal"
+    ],
+    "pseo_pages/whatnot-bulk-csv-inventory-builder.html": [
+      "https://payhip.com/getapexlocal"
+    ],
+    "pseo_pages/zerobounce-offline-alternative.html": [
+      "https://payhip.com/getapexlocal"
+    ],
+    "tools/clipper-saas-comparison/index.html": [
+      "https://payhip.com/getapexlocal"
+    ],
+    "tools/csv-bounce-estimator/index.html": [
+      "https://payhip.com/getapexlocal"
+    ],
+    "tools/pallet-bid-calculator/index.html": [
+      "https://payhip.com/getapexlocal"
+    ],
+    "tools/pixel-loss-estimator/index.html": [
+      "https://payhip.com/getapexlocal"
+    ],
+    "tools/silence-retention-calculator/index.html": [
+      "https://payhip.com/getapexlocal"
+    ],
+    "tools/whatnot-fee-calculator/index.html": [
+      "https://payhip.com/getapexlocal"
+    ]
+  },
+  "price_matches": {
+    "agencypixel-hunter.html": [
+      [
+        "$59",
+        8
+      ],
+      [
+        "$179",
+        3
+      ]
+    ],
+    "clipbounty-studio.html": [
+      [
+        "$49",
+        9
+      ],
+      [
+        "$179",
+        3
+      ]
+    ],
+    "cutflow-pro.html": [
+      [
+        "$49",
+        10
+      ],
+      [
+        "$39",
+        2
+      ],
+      [
+        "$179",
+        4
+      ],
+      [
+        "$105",
+        1
+      ]
+    ],
+    "datascrubber-pro.html": [
+      [
+        "$39",
+        11
+      ],
+      [
+        "$179",
+        2
+      ],
+      [
+        "$105",
+        1
+      ]
+    ],
+    "index.html": [
+      [
+        "$49",
+        30
+      ],
+      [
+        "$39",
+        27
+      ],
+      [
+        "$59",
+        9
+      ],
+      [
+        "$179",
+        9
+      ],
+      [
+        "$284",
+        2
+      ],
+      [
+        "$105",
+        4
+      ]
+    ],
+    "palletprofit-pro.html": [
+      [
+        "$39",
+        10
+      ],
+      [
+        "$179",
+        2
+      ],
+      [
+        "$105",
+        1
+      ]
+    ],
+    "partners.html": [
+      [
+        "$49",
+        11
+      ],
+      [
+        "$39",
+        9
+      ],
+      [
+        "$59",
+        5
+      ],
+      [
+        "$179",
+        8
+      ],
+      [
+        "$284",
+        1
+      ],
+      [
+        "$105",
+        1
+      ]
+    ],
+    "showbuilder-pro.html": [
+      [
+        "$49",
+        9
+      ],
+      [
+        "$179",
+        3
+      ]
+    ],
+    "cloud-mirrors/clipper-saas-comparison/index.html": [
+      [
+        "$49",
+        6
+      ],
+      [
+        "$39",
+        3
+      ],
+      [
+        "$59",
+        2
+      ],
+      [
+        "$179",
+        3
+      ]
+    ],
+    "cloud-mirrors/csv-bounce-estimator/index.html": [
+      [
+        "$49",
+        3
+      ],
+      [
+        "$39",
+        4
+      ],
+      [
+        "$59",
+        2
+      ]
+    ],
+    "cloud-mirrors/pallet-bid-calculator/index.html": [
+      [
+        "$49",
+        3
+      ],
+      [
+        "$39",
+        4
+      ],
+      [
+        "$59",
+        2
+      ]
+    ],
+    "cloud-mirrors/pixel-loss-estimator/index.html": [
+      [
+        "$49",
+        3
+      ],
+      [
+        "$39",
+        3
+      ],
+      [
+        "$59",
+        4
+      ]
+    ],
+    "cloud-mirrors/silence-retention-calculator/index.html": [
+      [
+        "$49",
+        4
+      ],
+      [
+        "$39",
+        3
+      ],
+      [
+        "$59",
+        2
+      ]
+    ],
+    "cloud-mirrors/whatnot-fee-calculator/index.html": [
+      [
+        "$49",
+        4
+      ],
+      [
+        "$39",
+        3
+      ],
+      [
+        "$59",
+        2
+      ]
+    ],
+    "compare/b-stock-manifest-analyzer.html": [
+      [
+        "$49",
+        3
+      ],
+      [
+        "$39",
+        13
+      ],
+      [
+        "$59",
+        1
+      ],
+      [
+        "$179",
+        1
+      ]
+    ],
+    "compare/builtwith-clay-alternative.html": [
+      [
+        "$49",
+        3
+      ],
+      [
+        "$39",
+        2
+      ],
+      [
+        "$59",
+        10
+      ],
+      [
+        "$179",
+        1
+      ]
+    ],
+    "compare/opus-clip-alternative.html": [
+      [
+        "$49",
+        14
+      ],
+      [
+        "$39",
+        2
+      ],
+      [
+        "$59",
+        1
+      ],
+      [
+        "$179",
+        1
+      ]
+    ],
+    "compare/timebolt-alternative.html": [
+      [
+        "$49",
+        17
+      ],
+      [
+        "$39",
+        2
+      ],
+      [
+        "$59",
+        1
+      ],
+      [
+        "$179",
+        1
+      ]
+    ],
+    "docs/agencypixel-hunter.html": [
+      [
+        "$59",
+        8
+      ],
+      [
+        "$179",
+        3
+      ]
+    ],
+    "docs/clipbounty-studio.html": [
+      [
+        "$49",
+        9
+      ],
+      [
+        "$179",
+        3
+      ]
+    ],
+    "docs/cutflow-pro.html": [
+      [
+        "$49",
+        10
+      ],
+      [
+        "$39",
+        2
+      ],
+      [
+        "$179",
+        4
+      ],
+      [
+        "$105",
+        1
+      ]
+    ],
+    "docs/datascrubber-pro.html": [
+      [
+        "$39",
+        11
+      ],
+      [
+        "$179",
+        2
+      ],
+      [
+        "$105",
+        1
+      ]
+    ],
+    "docs/index.html": [
+      [
+        "$49",
+        30
+      ],
+      [
+        "$39",
+        27
+      ],
+      [
+        "$59",
+        9
+      ],
+      [
+        "$179",
+        9
+      ],
+      [
+        "$284",
+        2
+      ],
+      [
+        "$105",
+        4
+      ]
+    ],
+    "docs/palletprofit-pro.html": [
+      [
+        "$39",
+        10
+      ],
+      [
+        "$179",
+        2
+      ],
+      [
+        "$105",
+        1
+      ]
+    ],
+    "docs/partners.html": [
+      [
+        "$49",
+        11
+      ],
+      [
+        "$39",
+        9
+      ],
+      [
+        "$59",
+        5
+      ],
+      [
+        "$179",
+        8
+      ],
+      [
+        "$284",
+        1
+      ],
+      [
+        "$105",
+        1
+      ]
+    ],
+    "docs/showbuilder-pro.html": [
+      [
+        "$49",
+        9
+      ],
+      [
+        "$179",
+        3
+      ]
+    ],
+    "docs/compare/agencypixel-vs-builtwith.html": [
+      [
+        "$59",
+        9
+      ],
+      [
+        "$179",
+        1
+      ]
+    ],
+    "docs/compare/agencypixel-vs-hunter.html": [
+      [
+        "$59",
+        5
+      ],
+      [
+        "$179",
+        1
+      ]
+    ],
+    "docs/compare/agencypixel-vs-similartech.html": [
+      [
+        "$59",
+        8
+      ],
+      [
+        "$179",
+        1
+      ]
+    ],
+    "docs/compare/agencypixel-vs-wappalyzer.html": [
+      [
+        "$59",
+        8
+      ],
+      [
+        "$179",
+        1
+      ]
+    ],
+    "docs/compare/b-stock-auction-max-bid-modeler.html": [
+      [
+        "$39",
+        5
+      ],
+      [
+        "$179",
+        1
+      ]
+    ],
+    "docs/compare/b-stock-manifest-analyzer.html": [
+      [
+        "$49",
+        3
+      ],
+      [
+        "$39",
+        13
+      ],
+      [
+        "$59",
+        1
+      ],
+      [
+        "$179",
+        1
+      ]
+    ],
+    "docs/compare/b2b-pixel-detector-for-cold-outreach.html": [
+      [
+        "$59",
+        5
+      ],
+      [
+        "$179",
+        1
+      ]
+    ],
+    "docs/compare/builtwith-clay-alternative.html": [
+      [
+        "$49",
+        3
+      ],
+      [
+        "$39",
+        2
+      ],
+      [
+        "$59",
+        10
+      ],
+      [
+        "$179",
+        1
+      ]
+    ],
+    "docs/compare/builtwith-offline-alternative.html": [
+      [
+        "$49",
+        3
+      ],
+      [
+        "$59",
+        8
+      ],
+      [
+        "$179",
+        1
+      ]
+    ],
+    "docs/compare/bulk-email-deduplication-for-instantly.html": [
+      [
+        "$39",
+        5
+      ],
+      [
+        "$179",
+        1
+      ]
+    ],
+    "docs/compare/bulk-email-deduplication-for-smartlead.html": [
+      [
+        "$39",
+        5
+      ],
+      [
+        "$179",
+        1
+      ]
+    ],
+    "docs/compare/bulk-phone-number-e164-normalizer.html": [
+      [
+        "$39",
+        5
+      ],
+      [
+        "$179",
+        1
+      ]
+    ],
+    "docs/compare/bulq-manifest-salvage-evaluator.html": [
+      [
+        "$39",
+        5
+      ],
+      [
+        "$179",
+        1
+      ]
+    ],
+    "docs/compare/capcut-pro-offline-alternative.html": [
+      [
+        "$49",
+        8
+      ],
+      [
+        "$179",
+        1
+      ]
+    ],
+    "docs/compare/clay-offline-alternative.html": [
+      [
+        "$39",
+        8
+      ],
+      [
+        "$179",
+        1
+      ]
+    ],
+    "docs/compare/clipbounty-vs-capcut.html": [
+      [
+        "$49",
+        5
+      ],
+      [
+        "$179",
+        1
+      ]
+    ],
+    "docs/compare/clipbounty-vs-klap.html": [
+      [
+        "$49",
+        8
+      ],
+      [
+        "$179",
+        1
+      ]
+    ],
+    "docs/compare/clipbounty-vs-opus-clip.html": [
+      [
+        "$49",
+        11
+      ],
+      [
+        "$179",
+        1
+      ]
+    ],
+    "docs/compare/clipbounty-vs-vidyo-ai.html": [
+      [
+        "$49",
+        8
+      ],
+      [
+        "$179",
+        1
+      ]
+    ],
+    "docs/compare/crosslist-offline-alternative.html": [
+      [
+        "$49",
+        7
+      ],
+      [
+        "$179",
+        1
+      ]
+    ],
+    "docs/compare/csv-lead-cleaning-for-gohighlevel.html": [
+      [
+        "$39",
+        5
+      ],
+      [
+        "$179",
+        1
+      ]
+    ],
+    "docs/compare/cutflow-pro-vs-capcut-pro.html": [
+      [
+        "$49",
+        8
+      ],
+      [
+        "$179",
+        1
+      ]
+    ],
+    "docs/compare/cutflow-pro-vs-descript.html": [
+      [
+        "$49",
+        8
+      ],
+      [
+        "$179",
+        1
+      ]
+    ],
+    "docs/compare/cutflow-pro-vs-recut.html": [
+      [
+        "$49",
+        8
+      ],
+      [
+        "$179",
+        1
+      ]
+    ],
+    "docs/compare/cutflow-pro-vs-timebolt.html": [
+      [
+        "$49",
+        8
+      ],
+      [
+        "$179",
+        1
+      ]
+    ],
+    "docs/compare/datascrubber-vs-clay.html": [
+      [
+        "$39",
+        5
+      ],
+      [
+        "$179",
+        1
+      ]
+    ],
+    "docs/compare/datascrubber-vs-neverbounce.html": [
+      [
+        "$39",
+        8
+      ],
+      [
+        "$179",
+        1
+      ]
+    ],
+    "docs/compare/datascrubber-vs-openrefine.html": [
+      [
+        "$39",
+        8
+      ],
+      [
+        "$179",
+        1
+      ]
+    ],
+    "docs/compare/datascrubber-vs-zerobounce.html": [
+      [
+        "$39",
+        5
+      ],
+      [
+        "$179",
+        1
+      ]
+    ],
+    "docs/compare/davinci-resolve-silence-cut-xml-generator.html": [
+      [
+        "$49",
+        5
+      ],
+      [
+        "$179",
+        1
+      ]
+    ],
+    "docs/compare/descript-offline-alternative.html": [
+      [
+        "$49",
+        10
+      ],
+      [
+        "$179",
+        1
+      ]
+    ],
+    "docs/compare/ebay-batch-csv-upload-for-liquidators.html": [
+      [
+        "$49",
+        5
+      ],
+      [
+        "$179",
+        1
+      ]
+    ],
+    "docs/compare/facebook-pixel-scanner-for-lead-gen.html": [
+      [
+        "$59",
+        5
+      ],
+      [
+        "$179",
+        1
+      ]
+    ],
+    "docs/compare/hunter-io-offline-alternative.html": [
+      [
+        "$49",
+        1
+      ],
+      [
+        "$59",
+        8
+      ],
+      [
+        "$179",
+        1
+      ]
+    ],
+    "docs/compare/klap-offline-alternative.html": [
+      [
+        "$49",
+        8
+      ],
+      [
+        "$179",
+        1
+      ]
+    ],
+    "docs/compare/liquidation-pallet-bidding-calculator.html": [
+      [
+        "$39",
+        5
+      ],
+      [
+        "$179",
+        1
+      ]
+    ],
+    "docs/compare/list-perfectly-offline-alternative.html": [
+      [
+        "$49",
+        6
+      ],
+      [
+        "$179",
+        1
+      ]
+    ],
+    "docs/compare/munch-offline-alternative.html": [
+      [
+        "$49",
+        9
+      ],
+      [
+        "$179",
+        1
+      ]
+    ],
+    "docs/compare/neverbounce-offline-alternative.html": [
+      [
+        "$39",
+        5
+      ],
+      [
+        "$179",
+        1
+      ]
+    ],
+    "docs/compare/offline-jump-cut-editor-for-course-creators.html": [
+      [
+        "$49",
+        5
+      ],
+      [
+        "$179",
+        1
+      ]
+    ],
+    "docs/compare/offline-silence-remover-for-podcasters.html": [
+      [
+        "$49",
+        5
+      ],
+      [
+        "$179",
+        1
+      ]
+    ],
+    "docs/compare/openrefine-offline-alternative.html": [
+      [
+        "$39",
+        5
+      ],
+      [
+        "$179",
+        1
+      ]
+    ],
+    "docs/compare/opus-clip-alternative.html": [
+      [
+        "$49",
+        14
+      ],
+      [
+        "$39",
+        2
+      ],
+      [
+        "$59",
+        1
+      ],
+      [
+        "$179",
+        1
+      ]
+    ],
+    "docs/compare/opus-clip-offline-alternative.html": [
+      [
+        "$49",
+        8
+      ],
+      [
+        "$179",
+        1
+      ]
+    ],
+    "docs/compare/palletprofit-vs-bstock-calculator.html": [
+      [
+        "$39",
+        8
+      ],
+      [
+        "$179",
+        1
+      ]
+    ],
+    "docs/compare/palletprofit-vs-excel-manifest-calc.html": [
+      [
+        "$39",
+        5
+      ],
+      [
+        "$179",
+        1
+      ]
+    ],
+    "docs/compare/premiere-pro-jump-cut-xml-export.html": [
+      [
+        "$49",
+        5
+      ],
+      [
+        "$179",
+        1
+      ]
+    ],
+    "docs/compare/recut-offline-alternative.html": [
+      [
+        "$49",
+        7
+      ],
+      [
+        "$179",
+        1
+      ]
+    ],
+    "docs/compare/salvage-manifest-profit-margin-calculator.html": [
+      [
+        "$39",
+        5
+      ],
+      [
+        "$179",
+        1
+      ]
+    ],
+    "docs/compare/shopify-store-detector-for-ecom-agencies.html": [
+      [
+        "$59",
+        5
+      ],
+      [
+        "$179",
+        1
+      ]
+    ],
+    "docs/compare/showbuilder-pro-vs-list-perfectly.html": [
+      [
+        "$49",
+        8
+      ],
+      [
+        "$179",
+        1
+      ]
+    ],
+    "docs/compare/showbuilder-pro-vs-vendoo.html": [
+      [
+        "$49",
+        8
+      ],
+      [
+        "$179",
+        1
+      ]
+    ],
+    "docs/compare/similartech-offline-alternative.html": [
+      [
+        "$39",
+        1
+      ],
+      [
+        "$59",
+        8
+      ],
+      [
+        "$179",
+        1
+      ]
+    ],
+    "docs/compare/split-screen-shorts-for-streamers.html": [
+      [
+        "$49",
+        8
+      ],
+      [
+        "$179",
+        1
+      ]
+    ],
+    "docs/compare/tiktok-reaction-split-screen-generator.html": [
+      [
+        "$49",
+        8
+      ],
+      [
+        "$179",
+        1
+      ]
+    ],
+    "docs/compare/timebolt-alternative.html": [
+      [
+        "$49",
+        17
+      ],
+      [
+        "$39",
+        2
+      ],
+      [
+        "$59",
+        1
+      ],
+      [
+        "$179",
+        1
+      ]
+    ],
+    "docs/compare/timebolt-offline-alternative.html": [
+      [
+        "$49",
+        11
+      ],
+      [
+        "$179",
+        1
+      ]
+    ],
+    "docs/compare/twitch-clip-to-vertical-short-converter.html": [
+      [
+        "$49",
+        5
+      ],
+      [
+        "$179",
+        1
+      ]
+    ],
+    "docs/compare/vendoo-offline-alternative.html": [
+      [
+        "$49",
+        8
+      ],
+      [
+        "$179",
+        1
+      ]
+    ],
+    "docs/compare/vidyo-ai-offline-alternative.html": [
+      [
+        "$49",
+        5
+      ],
+      [
+        "$179",
+        1
+      ]
+    ],
+    "docs/compare/vizard-offline-alternative.html": [
+      [
+        "$49",
+        5
+      ],
+      [
+        "$179",
+        1
+      ]
+    ],
+    "docs/compare/wappalyzer-offline-alternative.html": [
+      [
+        "$59",
+        6
+      ],
+      [
+        "$179",
+        1
+      ]
+    ],
+    "docs/compare/whatnot-bulk-csv-inventory-builder.html": [
+      [
+        "$49",
+        5
+      ],
+      [
+        "$179",
+        1
+      ]
+    ],
+    "docs/compare/zerobounce-offline-alternative.html": [
+      [
+        "$39",
+        8
+      ],
+      [
+        "$179",
+        1
+      ]
+    ],
+    "docs/pseo/agencypixel-vs-builtwith.html": [
+      [
+        "$59",
+        9
+      ],
+      [
+        "$179",
+        1
+      ]
+    ],
+    "docs/pseo/agencypixel-vs-hunter.html": [
+      [
+        "$59",
+        5
+      ],
+      [
+        "$179",
+        1
+      ]
+    ],
+    "docs/pseo/agencypixel-vs-similartech.html": [
+      [
+        "$59",
+        8
+      ],
+      [
+        "$179",
+        1
+      ]
+    ],
+    "docs/pseo/agencypixel-vs-wappalyzer.html": [
+      [
+        "$59",
+        8
+      ],
+      [
+        "$179",
+        1
+      ]
+    ],
+    "docs/pseo/b-stock-auction-max-bid-modeler.html": [
+      [
+        "$39",
+        5
+      ],
+      [
+        "$179",
+        1
+      ]
+    ],
+    "docs/pseo/b2b-pixel-detector-for-cold-outreach.html": [
+      [
+        "$59",
+        5
+      ],
+      [
+        "$179",
+        1
+      ]
+    ],
+    "docs/pseo/builtwith-offline-alternative.html": [
+      [
+        "$49",
+        3
+      ],
+      [
+        "$59",
+        8
+      ],
+      [
+        "$179",
+        1
+      ]
+    ],
+    "docs/pseo/bulk-email-deduplication-for-instantly.html": [
+      [
+        "$39",
+        5
+      ],
+      [
+        "$179",
+        1
+      ]
+    ],
+    "docs/pseo/bulk-email-deduplication-for-smartlead.html": [
+      [
+        "$39",
+        5
+      ],
+      [
+        "$179",
+        1
+      ]
+    ],
+    "docs/pseo/bulk-phone-number-e164-normalizer.html": [
+      [
+        "$39",
+        5
+      ],
+      [
+        "$179",
+        1
+      ]
+    ],
+    "docs/pseo/bulq-manifest-salvage-evaluator.html": [
+      [
+        "$39",
+        5
+      ],
+      [
+        "$179",
+        1
+      ]
+    ],
+    "docs/pseo/capcut-pro-offline-alternative.html": [
+      [
+        "$49",
+        8
+      ],
+      [
+        "$179",
+        1
+      ]
+    ],
+    "docs/pseo/clay-offline-alternative.html": [
+      [
+        "$39",
+        8
+      ],
+      [
+        "$179",
+        1
+      ]
+    ],
+    "docs/pseo/clipbounty-vs-capcut.html": [
+      [
+        "$49",
+        5
+      ],
+      [
+        "$179",
+        1
+      ]
+    ],
+    "docs/pseo/clipbounty-vs-klap.html": [
+      [
+        "$49",
+        8
+      ],
+      [
+        "$179",
+        1
+      ]
+    ],
+    "docs/pseo/clipbounty-vs-opus-clip.html": [
+      [
+        "$49",
+        11
+      ],
+      [
+        "$179",
+        1
+      ]
+    ],
+    "docs/pseo/clipbounty-vs-vidyo-ai.html": [
+      [
+        "$49",
+        8
+      ],
+      [
+        "$179",
+        1
+      ]
+    ],
+    "docs/pseo/crosslist-offline-alternative.html": [
+      [
+        "$49",
+        7
+      ],
+      [
+        "$179",
+        1
+      ]
+    ],
+    "docs/pseo/csv-lead-cleaning-for-gohighlevel.html": [
+      [
+        "$39",
+        5
+      ],
+      [
+        "$179",
+        1
+      ]
+    ],
+    "docs/pseo/cutflow-pro-vs-capcut-pro.html": [
+      [
+        "$49",
+        8
+      ],
+      [
+        "$179",
+        1
+      ]
+    ],
+    "docs/pseo/cutflow-pro-vs-descript.html": [
+      [
+        "$49",
+        8
+      ],
+      [
+        "$179",
+        1
+      ]
+    ],
+    "docs/pseo/cutflow-pro-vs-recut.html": [
+      [
+        "$49",
+        8
+      ],
+      [
+        "$179",
+        1
+      ]
+    ],
+    "docs/pseo/cutflow-pro-vs-timebolt.html": [
+      [
+        "$49",
+        8
+      ],
+      [
+        "$179",
+        1
+      ]
+    ],
+    "docs/pseo/datascrubber-vs-clay.html": [
+      [
+        "$39",
+        5
+      ],
+      [
+        "$179",
+        1
+      ]
+    ],
+    "docs/pseo/datascrubber-vs-neverbounce.html": [
+      [
+        "$39",
+        8
+      ],
+      [
+        "$179",
+        1
+      ]
+    ],
+    "docs/pseo/datascrubber-vs-openrefine.html": [
+      [
+        "$39",
+        8
+      ],
+      [
+        "$179",
+        1
+      ]
+    ],
+    "docs/pseo/datascrubber-vs-zerobounce.html": [
+      [
+        "$39",
+        5
+      ],
+      [
+        "$179",
+        1
+      ]
+    ],
+    "docs/pseo/davinci-resolve-silence-cut-xml-generator.html": [
+      [
+        "$49",
+        5
+      ],
+      [
+        "$179",
+        1
+      ]
+    ],
+    "docs/pseo/descript-offline-alternative.html": [
+      [
+        "$49",
+        10
+      ],
+      [
+        "$179",
+        1
+      ]
+    ],
+    "docs/pseo/ebay-batch-csv-upload-for-liquidators.html": [
+      [
+        "$49",
+        5
+      ],
+      [
+        "$179",
+        1
+      ]
+    ],
+    "docs/pseo/facebook-pixel-scanner-for-lead-gen.html": [
+      [
+        "$59",
+        5
+      ],
+      [
+        "$179",
+        1
+      ]
+    ],
+    "docs/pseo/hunter-io-offline-alternative.html": [
+      [
+        "$49",
+        1
+      ],
+      [
+        "$59",
+        8
+      ],
+      [
+        "$179",
+        1
+      ]
+    ],
+    "docs/pseo/klap-offline-alternative.html": [
+      [
+        "$49",
+        8
+      ],
+      [
+        "$179",
+        1
+      ]
+    ],
+    "docs/pseo/liquidation-pallet-bidding-calculator.html": [
+      [
+        "$39",
+        5
+      ],
+      [
+        "$179",
+        1
+      ]
+    ],
+    "docs/pseo/list-perfectly-offline-alternative.html": [
+      [
+        "$49",
+        6
+      ],
+      [
+        "$179",
+        1
+      ]
+    ],
+    "docs/pseo/munch-offline-alternative.html": [
+      [
+        "$49",
+        9
+      ],
+      [
+        "$179",
+        1
+      ]
+    ],
+    "docs/pseo/neverbounce-offline-alternative.html": [
+      [
+        "$39",
+        5
+      ],
+      [
+        "$179",
+        1
+      ]
+    ],
+    "docs/pseo/offline-jump-cut-editor-for-course-creators.html": [
+      [
+        "$49",
+        5
+      ],
+      [
+        "$179",
+        1
+      ]
+    ],
+    "docs/pseo/offline-silence-remover-for-podcasters.html": [
+      [
+        "$49",
+        5
+      ],
+      [
+        "$179",
+        1
+      ]
+    ],
+    "docs/pseo/openrefine-offline-alternative.html": [
+      [
+        "$39",
+        5
+      ],
+      [
+        "$179",
+        1
+      ]
+    ],
+    "docs/pseo/opus-clip-offline-alternative.html": [
+      [
+        "$49",
+        8
+      ],
+      [
+        "$179",
+        1
+      ]
+    ],
+    "docs/pseo/palletprofit-vs-bstock-calculator.html": [
+      [
+        "$39",
+        8
+      ],
+      [
+        "$179",
+        1
+      ]
+    ],
+    "docs/pseo/palletprofit-vs-excel-manifest-calc.html": [
+      [
+        "$39",
+        5
+      ],
+      [
+        "$179",
+        1
+      ]
+    ],
+    "docs/pseo/premiere-pro-jump-cut-xml-export.html": [
+      [
+        "$49",
+        5
+      ],
+      [
+        "$179",
+        1
+      ]
+    ],
+    "docs/pseo/recut-offline-alternative.html": [
+      [
+        "$49",
+        7
+      ],
+      [
+        "$179",
+        1
+      ]
+    ],
+    "docs/pseo/salvage-manifest-profit-margin-calculator.html": [
+      [
+        "$39",
+        5
+      ],
+      [
+        "$179",
+        1
+      ]
+    ],
+    "docs/pseo/shopify-store-detector-for-ecom-agencies.html": [
+      [
+        "$59",
+        5
+      ],
+      [
+        "$179",
+        1
+      ]
+    ],
+    "docs/pseo/showbuilder-pro-vs-list-perfectly.html": [
+      [
+        "$49",
+        8
+      ],
+      [
+        "$179",
+        1
+      ]
+    ],
+    "docs/pseo/showbuilder-pro-vs-vendoo.html": [
+      [
+        "$49",
+        8
+      ],
+      [
+        "$179",
+        1
+      ]
+    ],
+    "docs/pseo/similartech-offline-alternative.html": [
+      [
+        "$39",
+        1
+      ],
+      [
+        "$59",
+        8
+      ],
+      [
+        "$179",
+        1
+      ]
+    ],
+    "docs/pseo/split-screen-shorts-for-streamers.html": [
+      [
+        "$49",
+        8
+      ],
+      [
+        "$179",
+        1
+      ]
+    ],
+    "docs/pseo/tiktok-reaction-split-screen-generator.html": [
+      [
+        "$49",
+        8
+      ],
+      [
+        "$179",
+        1
+      ]
+    ],
+    "docs/pseo/timebolt-offline-alternative.html": [
+      [
+        "$49",
+        11
+      ],
+      [
+        "$179",
+        1
+      ]
+    ],
+    "docs/pseo/twitch-clip-to-vertical-short-converter.html": [
+      [
+        "$49",
+        5
+      ],
+      [
+        "$179",
+        1
+      ]
+    ],
+    "docs/pseo/vendoo-offline-alternative.html": [
+      [
+        "$49",
+        8
+      ],
+      [
+        "$179",
+        1
+      ]
+    ],
+    "docs/pseo/vidyo-ai-offline-alternative.html": [
+      [
+        "$49",
+        5
+      ],
+      [
+        "$179",
+        1
+      ]
+    ],
+    "docs/pseo/vizard-offline-alternative.html": [
+      [
+        "$49",
+        5
+      ],
+      [
+        "$179",
+        1
+      ]
+    ],
+    "docs/pseo/wappalyzer-offline-alternative.html": [
+      [
+        "$59",
+        6
+      ],
+      [
+        "$179",
+        1
+      ]
+    ],
+    "docs/pseo/whatnot-bulk-csv-inventory-builder.html": [
+      [
+        "$49",
+        5
+      ],
+      [
+        "$179",
+        1
+      ]
+    ],
+    "docs/pseo/zerobounce-offline-alternative.html": [
+      [
+        "$39",
+        8
+      ],
+      [
+        "$179",
+        1
+      ]
+    ],
+    "docs/tools/clipper-saas-comparison/index.html": [
+      [
+        "$49",
+        6
+      ],
+      [
+        "$39",
+        3
+      ],
+      [
+        "$59",
+        2
+      ],
+      [
+        "$179",
+        3
+      ]
+    ],
+    "docs/tools/csv-bounce-estimator/index.html": [
+      [
+        "$49",
+        3
+      ],
+      [
+        "$39",
+        4
+      ],
+      [
+        "$59",
+        2
+      ]
+    ],
+    "docs/tools/pallet-bid-calculator/index.html": [
+      [
+        "$49",
+        3
+      ],
+      [
+        "$39",
+        4
+      ],
+      [
+        "$59",
+        2
+      ]
+    ],
+    "docs/tools/pixel-loss-estimator/index.html": [
+      [
+        "$49",
+        3
+      ],
+      [
+        "$39",
+        3
+      ],
+      [
+        "$59",
+        4
+      ]
+    ],
+    "docs/tools/silence-retention-calculator/index.html": [
+      [
+        "$49",
+        4
+      ],
+      [
+        "$39",
+        3
+      ],
+      [
+        "$59",
+        2
+      ]
+    ],
+    "docs/tools/whatnot-fee-calculator/index.html": [
+      [
+        "$49",
+        4
+      ],
+      [
+        "$39",
+        3
+      ],
+      [
+        "$59",
+        2
+      ]
+    ],
+    "pseo/agencypixel-vs-builtwith.html": [
+      [
+        "$59",
+        9
+      ],
+      [
+        "$179",
+        1
+      ]
+    ],
+    "pseo/agencypixel-vs-hunter.html": [
+      [
+        "$59",
+        5
+      ],
+      [
+        "$179",
+        1
+      ]
+    ],
+    "pseo/agencypixel-vs-similartech.html": [
+      [
+        "$59",
+        8
+      ],
+      [
+        "$179",
+        1
+      ]
+    ],
+    "pseo/agencypixel-vs-wappalyzer.html": [
+      [
+        "$59",
+        8
+      ],
+      [
+        "$179",
+        1
+      ]
+    ],
+    "pseo/b-stock-auction-max-bid-modeler.html": [
+      [
+        "$39",
+        5
+      ],
+      [
+        "$179",
+        1
+      ]
+    ],
+    "pseo/b2b-pixel-detector-for-cold-outreach.html": [
+      [
+        "$59",
+        5
+      ],
+      [
+        "$179",
+        1
+      ]
+    ],
+    "pseo/builtwith-offline-alternative.html": [
+      [
+        "$49",
+        3
+      ],
+      [
+        "$59",
+        8
+      ],
+      [
+        "$179",
+        1
+      ]
+    ],
+    "pseo/bulk-email-deduplication-for-instantly.html": [
+      [
+        "$39",
+        5
+      ],
+      [
+        "$179",
+        1
+      ]
+    ],
+    "pseo/bulk-email-deduplication-for-smartlead.html": [
+      [
+        "$39",
+        5
+      ],
+      [
+        "$179",
+        1
+      ]
+    ],
+    "pseo/bulk-phone-number-e164-normalizer.html": [
+      [
+        "$39",
+        5
+      ],
+      [
+        "$179",
+        1
+      ]
+    ],
+    "pseo/bulq-manifest-salvage-evaluator.html": [
+      [
+        "$39",
+        5
+      ],
+      [
+        "$179",
+        1
+      ]
+    ],
+    "pseo/capcut-pro-offline-alternative.html": [
+      [
+        "$49",
+        8
+      ],
+      [
+        "$179",
+        1
+      ]
+    ],
+    "pseo/clay-offline-alternative.html": [
+      [
+        "$39",
+        8
+      ],
+      [
+        "$179",
+        1
+      ]
+    ],
+    "pseo/clipbounty-vs-capcut.html": [
+      [
+        "$49",
+        5
+      ],
+      [
+        "$179",
+        1
+      ]
+    ],
+    "pseo/clipbounty-vs-klap.html": [
+      [
+        "$49",
+        8
+      ],
+      [
+        "$179",
+        1
+      ]
+    ],
+    "pseo/clipbounty-vs-opus-clip.html": [
+      [
+        "$49",
+        11
+      ],
+      [
+        "$179",
+        1
+      ]
+    ],
+    "pseo/clipbounty-vs-vidyo-ai.html": [
+      [
+        "$49",
+        8
+      ],
+      [
+        "$179",
+        1
+      ]
+    ],
+    "pseo/crosslist-offline-alternative.html": [
+      [
+        "$49",
+        7
+      ],
+      [
+        "$179",
+        1
+      ]
+    ],
+    "pseo/csv-lead-cleaning-for-gohighlevel.html": [
+      [
+        "$39",
+        5
+      ],
+      [
+        "$179",
+        1
+      ]
+    ],
+    "pseo/cutflow-pro-vs-capcut-pro.html": [
+      [
+        "$49",
+        8
+      ],
+      [
+        "$179",
+        1
+      ]
+    ],
+    "pseo/cutflow-pro-vs-descript.html": [
+      [
+        "$49",
+        8
+      ],
+      [
+        "$179",
+        1
+      ]
+    ],
+    "pseo/cutflow-pro-vs-recut.html": [
+      [
+        "$49",
+        8
+      ],
+      [
+        "$179",
+        1
+      ]
+    ],
+    "pseo/cutflow-pro-vs-timebolt.html": [
+      [
+        "$49",
+        8
+      ],
+      [
+        "$179",
+        1
+      ]
+    ],
+    "pseo/datascrubber-vs-clay.html": [
+      [
+        "$39",
+        5
+      ],
+      [
+        "$179",
+        1
+      ]
+    ],
+    "pseo/datascrubber-vs-neverbounce.html": [
+      [
+        "$39",
+        8
+      ],
+      [
+        "$179",
+        1
+      ]
+    ],
+    "pseo/datascrubber-vs-openrefine.html": [
+      [
+        "$39",
+        8
+      ],
+      [
+        "$179",
+        1
+      ]
+    ],
+    "pseo/datascrubber-vs-zerobounce.html": [
+      [
+        "$39",
+        5
+      ],
+      [
+        "$179",
+        1
+      ]
+    ],
+    "pseo/davinci-resolve-silence-cut-xml-generator.html": [
+      [
+        "$49",
+        5
+      ],
+      [
+        "$179",
+        1
+      ]
+    ],
+    "pseo/descript-offline-alternative.html": [
+      [
+        "$49",
+        10
+      ],
+      [
+        "$179",
+        1
+      ]
+    ],
+    "pseo/ebay-batch-csv-upload-for-liquidators.html": [
+      [
+        "$49",
+        5
+      ],
+      [
+        "$179",
+        1
+      ]
+    ],
+    "pseo/facebook-pixel-scanner-for-lead-gen.html": [
+      [
+        "$59",
+        5
+      ],
+      [
+        "$179",
+        1
+      ]
+    ],
+    "pseo/hunter-io-offline-alternative.html": [
+      [
+        "$49",
+        1
+      ],
+      [
+        "$59",
+        8
+      ],
+      [
+        "$179",
+        1
+      ]
+    ],
+    "pseo/klap-offline-alternative.html": [
+      [
+        "$49",
+        8
+      ],
+      [
+        "$179",
+        1
+      ]
+    ],
+    "pseo/liquidation-pallet-bidding-calculator.html": [
+      [
+        "$39",
+        5
+      ],
+      [
+        "$179",
+        1
+      ]
+    ],
+    "pseo/list-perfectly-offline-alternative.html": [
+      [
+        "$49",
+        6
+      ],
+      [
+        "$179",
+        1
+      ]
+    ],
+    "pseo/munch-offline-alternative.html": [
+      [
+        "$49",
+        9
+      ],
+      [
+        "$179",
+        1
+      ]
+    ],
+    "pseo/neverbounce-offline-alternative.html": [
+      [
+        "$39",
+        5
+      ],
+      [
+        "$179",
+        1
+      ]
+    ],
+    "pseo/offline-jump-cut-editor-for-course-creators.html": [
+      [
+        "$49",
+        5
+      ],
+      [
+        "$179",
+        1
+      ]
+    ],
+    "pseo/offline-silence-remover-for-podcasters.html": [
+      [
+        "$49",
+        5
+      ],
+      [
+        "$179",
+        1
+      ]
+    ],
+    "pseo/openrefine-offline-alternative.html": [
+      [
+        "$39",
+        5
+      ],
+      [
+        "$179",
+        1
+      ]
+    ],
+    "pseo/opus-clip-offline-alternative.html": [
+      [
+        "$49",
+        8
+      ],
+      [
+        "$179",
+        1
+      ]
+    ],
+    "pseo/palletprofit-vs-bstock-calculator.html": [
+      [
+        "$39",
+        8
+      ],
+      [
+        "$179",
+        1
+      ]
+    ],
+    "pseo/palletprofit-vs-excel-manifest-calc.html": [
+      [
+        "$39",
+        5
+      ],
+      [
+        "$179",
+        1
+      ]
+    ],
+    "pseo/premiere-pro-jump-cut-xml-export.html": [
+      [
+        "$49",
+        5
+      ],
+      [
+        "$179",
+        1
+      ]
+    ],
+    "pseo/recut-offline-alternative.html": [
+      [
+        "$49",
+        7
+      ],
+      [
+        "$179",
+        1
+      ]
+    ],
+    "pseo/salvage-manifest-profit-margin-calculator.html": [
+      [
+        "$39",
+        5
+      ],
+      [
+        "$179",
+        1
+      ]
+    ],
+    "pseo/shopify-store-detector-for-ecom-agencies.html": [
+      [
+        "$59",
+        5
+      ],
+      [
+        "$179",
+        1
+      ]
+    ],
+    "pseo/showbuilder-pro-vs-list-perfectly.html": [
+      [
+        "$49",
+        8
+      ],
+      [
+        "$179",
+        1
+      ]
+    ],
+    "pseo/showbuilder-pro-vs-vendoo.html": [
+      [
+        "$49",
+        8
+      ],
+      [
+        "$179",
+        1
+      ]
+    ],
+    "pseo/similartech-offline-alternative.html": [
+      [
+        "$39",
+        1
+      ],
+      [
+        "$59",
+        8
+      ],
+      [
+        "$179",
+        1
+      ]
+    ],
+    "pseo/split-screen-shorts-for-streamers.html": [
+      [
+        "$49",
+        8
+      ],
+      [
+        "$179",
+        1
+      ]
+    ],
+    "pseo/tiktok-reaction-split-screen-generator.html": [
+      [
+        "$49",
+        8
+      ],
+      [
+        "$179",
+        1
+      ]
+    ],
+    "pseo/timebolt-offline-alternative.html": [
+      [
+        "$49",
+        11
+      ],
+      [
+        "$179",
+        1
+      ]
+    ],
+    "pseo/twitch-clip-to-vertical-short-converter.html": [
+      [
+        "$49",
+        5
+      ],
+      [
+        "$179",
+        1
+      ]
+    ],
+    "pseo/vendoo-offline-alternative.html": [
+      [
+        "$49",
+        8
+      ],
+      [
+        "$179",
+        1
+      ]
+    ],
+    "pseo/vidyo-ai-offline-alternative.html": [
+      [
+        "$49",
+        5
+      ],
+      [
+        "$179",
+        1
+      ]
+    ],
+    "pseo/vizard-offline-alternative.html": [
+      [
+        "$49",
+        5
+      ],
+      [
+        "$179",
+        1
+      ]
+    ],
+    "pseo/wappalyzer-offline-alternative.html": [
+      [
+        "$59",
+        6
+      ],
+      [
+        "$179",
+        1
+      ]
+    ],
+    "pseo/whatnot-bulk-csv-inventory-builder.html": [
+      [
+        "$49",
+        5
+      ],
+      [
+        "$179",
+        1
+      ]
+    ],
+    "pseo/zerobounce-offline-alternative.html": [
+      [
+        "$39",
+        8
+      ],
+      [
+        "$179",
+        1
+      ]
+    ],
+    "pseo_pages/agencypixel-vs-builtwith.html": [
+      [
+        "$59",
+        9
+      ],
+      [
+        "$179",
+        1
+      ]
+    ],
+    "pseo_pages/agencypixel-vs-hunter.html": [
+      [
+        "$59",
+        5
+      ],
+      [
+        "$179",
+        1
+      ]
+    ],
+    "pseo_pages/agencypixel-vs-similartech.html": [
+      [
+        "$59",
+        8
+      ],
+      [
+        "$179",
+        1
+      ]
+    ],
+    "pseo_pages/agencypixel-vs-wappalyzer.html": [
+      [
+        "$59",
+        8
+      ],
+      [
+        "$179",
+        1
+      ]
+    ],
+    "pseo_pages/b-stock-auction-max-bid-modeler.html": [
+      [
+        "$39",
+        5
+      ],
+      [
+        "$179",
+        1
+      ]
+    ],
+    "pseo_pages/b2b-pixel-detector-for-cold-outreach.html": [
+      [
+        "$59",
+        5
+      ],
+      [
+        "$179",
+        1
+      ]
+    ],
+    "pseo_pages/builtwith-offline-alternative.html": [
+      [
+        "$49",
+        3
+      ],
+      [
+        "$59",
+        8
+      ],
+      [
+        "$179",
+        1
+      ]
+    ],
+    "pseo_pages/bulk-email-deduplication-for-instantly.html": [
+      [
+        "$39",
+        5
+      ],
+      [
+        "$179",
+        1
+      ]
+    ],
+    "pseo_pages/bulk-email-deduplication-for-smartlead.html": [
+      [
+        "$39",
+        5
+      ],
+      [
+        "$179",
+        1
+      ]
+    ],
+    "pseo_pages/bulk-phone-number-e164-normalizer.html": [
+      [
+        "$39",
+        5
+      ],
+      [
+        "$179",
+        1
+      ]
+    ],
+    "pseo_pages/bulq-manifest-salvage-evaluator.html": [
+      [
+        "$39",
+        5
+      ],
+      [
+        "$179",
+        1
+      ]
+    ],
+    "pseo_pages/capcut-pro-offline-alternative.html": [
+      [
+        "$49",
+        8
+      ],
+      [
+        "$179",
+        1
+      ]
+    ],
+    "pseo_pages/clay-offline-alternative.html": [
+      [
+        "$39",
+        8
+      ],
+      [
+        "$179",
+        1
+      ]
+    ],
+    "pseo_pages/clipbounty-vs-capcut.html": [
+      [
+        "$49",
+        5
+      ],
+      [
+        "$179",
+        1
+      ]
+    ],
+    "pseo_pages/clipbounty-vs-klap.html": [
+      [
+        "$49",
+        8
+      ],
+      [
+        "$179",
+        1
+      ]
+    ],
+    "pseo_pages/clipbounty-vs-opus-clip.html": [
+      [
+        "$49",
+        11
+      ],
+      [
+        "$179",
+        1
+      ]
+    ],
+    "pseo_pages/clipbounty-vs-vidyo-ai.html": [
+      [
+        "$49",
+        8
+      ],
+      [
+        "$179",
+        1
+      ]
+    ],
+    "pseo_pages/crosslist-offline-alternative.html": [
+      [
+        "$49",
+        7
+      ],
+      [
+        "$179",
+        1
+      ]
+    ],
+    "pseo_pages/csv-lead-cleaning-for-gohighlevel.html": [
+      [
+        "$39",
+        5
+      ],
+      [
+        "$179",
+        1
+      ]
+    ],
+    "pseo_pages/cutflow-pro-vs-capcut-pro.html": [
+      [
+        "$49",
+        8
+      ],
+      [
+        "$179",
+        1
+      ]
+    ],
+    "pseo_pages/cutflow-pro-vs-descript.html": [
+      [
+        "$49",
+        8
+      ],
+      [
+        "$179",
+        1
+      ]
+    ],
+    "pseo_pages/cutflow-pro-vs-recut.html": [
+      [
+        "$49",
+        8
+      ],
+      [
+        "$179",
+        1
+      ]
+    ],
+    "pseo_pages/cutflow-pro-vs-timebolt.html": [
+      [
+        "$49",
+        8
+      ],
+      [
+        "$179",
+        1
+      ]
+    ],
+    "pseo_pages/datascrubber-vs-clay.html": [
+      [
+        "$39",
+        5
+      ],
+      [
+        "$179",
+        1
+      ]
+    ],
+    "pseo_pages/datascrubber-vs-neverbounce.html": [
+      [
+        "$39",
+        8
+      ],
+      [
+        "$179",
+        1
+      ]
+    ],
+    "pseo_pages/datascrubber-vs-openrefine.html": [
+      [
+        "$39",
+        8
+      ],
+      [
+        "$179",
+        1
+      ]
+    ],
+    "pseo_pages/datascrubber-vs-zerobounce.html": [
+      [
+        "$39",
+        5
+      ],
+      [
+        "$179",
+        1
+      ]
+    ],
+    "pseo_pages/davinci-resolve-silence-cut-xml-generator.html": [
+      [
+        "$49",
+        5
+      ],
+      [
+        "$179",
+        1
+      ]
+    ],
+    "pseo_pages/descript-offline-alternative.html": [
+      [
+        "$49",
+        10
+      ],
+      [
+        "$179",
+        1
+      ]
+    ],
+    "pseo_pages/ebay-batch-csv-upload-for-liquidators.html": [
+      [
+        "$49",
+        5
+      ],
+      [
+        "$179",
+        1
+      ]
+    ],
+    "pseo_pages/facebook-pixel-scanner-for-lead-gen.html": [
+      [
+        "$59",
+        5
+      ],
+      [
+        "$179",
+        1
+      ]
+    ],
+    "pseo_pages/hunter-io-offline-alternative.html": [
+      [
+        "$49",
+        1
+      ],
+      [
+        "$59",
+        8
+      ],
+      [
+        "$179",
+        1
+      ]
+    ],
+    "pseo_pages/klap-offline-alternative.html": [
+      [
+        "$49",
+        8
+      ],
+      [
+        "$179",
+        1
+      ]
+    ],
+    "pseo_pages/liquidation-pallet-bidding-calculator.html": [
+      [
+        "$39",
+        5
+      ],
+      [
+        "$179",
+        1
+      ]
+    ],
+    "pseo_pages/list-perfectly-offline-alternative.html": [
+      [
+        "$49",
+        6
+      ],
+      [
+        "$179",
+        1
+      ]
+    ],
+    "pseo_pages/munch-offline-alternative.html": [
+      [
+        "$49",
+        9
+      ],
+      [
+        "$179",
+        1
+      ]
+    ],
+    "pseo_pages/neverbounce-offline-alternative.html": [
+      [
+        "$39",
+        5
+      ],
+      [
+        "$179",
+        1
+      ]
+    ],
+    "pseo_pages/offline-jump-cut-editor-for-course-creators.html": [
+      [
+        "$49",
+        5
+      ],
+      [
+        "$179",
+        1
+      ]
+    ],
+    "pseo_pages/offline-silence-remover-for-podcasters.html": [
+      [
+        "$49",
+        5
+      ],
+      [
+        "$179",
+        1
+      ]
+    ],
+    "pseo_pages/openrefine-offline-alternative.html": [
+      [
+        "$39",
+        5
+      ],
+      [
+        "$179",
+        1
+      ]
+    ],
+    "pseo_pages/opus-clip-offline-alternative.html": [
+      [
+        "$49",
+        8
+      ],
+      [
+        "$179",
+        1
+      ]
+    ],
+    "pseo_pages/palletprofit-vs-bstock-calculator.html": [
+      [
+        "$39",
+        8
+      ],
+      [
+        "$179",
+        1
+      ]
+    ],
+    "pseo_pages/palletprofit-vs-excel-manifest-calc.html": [
+      [
+        "$39",
+        5
+      ],
+      [
+        "$179",
+        1
+      ]
+    ],
+    "pseo_pages/premiere-pro-jump-cut-xml-export.html": [
+      [
+        "$49",
+        5
+      ],
+      [
+        "$179",
+        1
+      ]
+    ],
+    "pseo_pages/recut-offline-alternative.html": [
+      [
+        "$49",
+        7
+      ],
+      [
+        "$179",
+        1
+      ]
+    ],
+    "pseo_pages/salvage-manifest-profit-margin-calculator.html": [
+      [
+        "$39",
+        5
+      ],
+      [
+        "$179",
+        1
+      ]
+    ],
+    "pseo_pages/shopify-store-detector-for-ecom-agencies.html": [
+      [
+        "$59",
+        5
+      ],
+      [
+        "$179",
+        1
+      ]
+    ],
+    "pseo_pages/showbuilder-pro-vs-list-perfectly.html": [
+      [
+        "$49",
+        8
+      ],
+      [
+        "$179",
+        1
+      ]
+    ],
+    "pseo_pages/showbuilder-pro-vs-vendoo.html": [
+      [
+        "$49",
+        8
+      ],
+      [
+        "$179",
+        1
+      ]
+    ],
+    "pseo_pages/similartech-offline-alternative.html": [
+      [
+        "$39",
+        1
+      ],
+      [
+        "$59",
+        8
+      ],
+      [
+        "$179",
+        1
+      ]
+    ],
+    "pseo_pages/split-screen-shorts-for-streamers.html": [
+      [
+        "$49",
+        8
+      ],
+      [
+        "$179",
+        1
+      ]
+    ],
+    "pseo_pages/tiktok-reaction-split-screen-generator.html": [
+      [
+        "$49",
+        8
+      ],
+      [
+        "$179",
+        1
+      ]
+    ],
+    "pseo_pages/timebolt-offline-alternative.html": [
+      [
+        "$49",
+        11
+      ],
+      [
+        "$179",
+        1
+      ]
+    ],
+    "pseo_pages/twitch-clip-to-vertical-short-converter.html": [
+      [
+        "$49",
+        5
+      ],
+      [
+        "$179",
+        1
+      ]
+    ],
+    "pseo_pages/vendoo-offline-alternative.html": [
+      [
+        "$49",
+        8
+      ],
+      [
+        "$179",
+        1
+      ]
+    ],
+    "pseo_pages/vidyo-ai-offline-alternative.html": [
+      [
+        "$49",
+        5
+      ],
+      [
+        "$179",
+        1
+      ]
+    ],
+    "pseo_pages/vizard-offline-alternative.html": [
+      [
+        "$49",
+        5
+      ],
+      [
+        "$179",
+        1
+      ]
+    ],
+    "pseo_pages/wappalyzer-offline-alternative.html": [
+      [
+        "$59",
+        6
+      ],
+      [
+        "$179",
+        1
+      ]
+    ],
+    "pseo_pages/whatnot-bulk-csv-inventory-builder.html": [
+      [
+        "$49",
+        5
+      ],
+      [
+        "$179",
+        1
+      ]
+    ],
+    "pseo_pages/zerobounce-offline-alternative.html": [
+      [
+        "$39",
+        8
+      ],
+      [
+        "$179",
+        1
+      ]
+    ],
+    "tools/clipper-saas-comparison/index.html": [
+      [
+        "$49",
+        6
+      ],
+      [
+        "$39",
+        3
+      ],
+      [
+        "$59",
+        2
+      ],
+      [
+        "$179",
+        3
+      ]
+    ],
+    "tools/csv-bounce-estimator/index.html": [
+      [
+        "$49",
+        3
+      ],
+      [
+        "$39",
+        4
+      ],
+      [
+        "$59",
+        2
+      ]
+    ],
+    "tools/pallet-bid-calculator/index.html": [
+      [
+        "$49",
+        3
+      ],
+      [
+        "$39",
+        4
+      ],
+      [
+        "$59",
+        2
+      ]
+    ],
+    "tools/pixel-loss-estimator/index.html": [
+      [
+        "$49",
+        3
+      ],
+      [
+        "$39",
+        3
+      ],
+      [
+        "$59",
+        4
+      ]
+    ],
+    "tools/silence-retention-calculator/index.html": [
+      [
+        "$49",
+        4
+      ],
+      [
+        "$39",
+        3
+      ],
+      [
+        "$59",
+        2
+      ]
+    ],
+    "tools/whatnot-fee-calculator/index.html": [
+      [
+        "$49",
+        4
+      ],
+      [
+        "$39",
+        3
+      ],
+      [
+        "$59",
+        2
+      ]
+    ]
+  }
+}

@@ -1,2 +1,18 @@
-/agencypixel-hunter-pro /agencypixel-hunter 301
+# Canonical domain & legacy route redirects
+https://www.getapexlocal.com/* https://getapexlocal.com/:splat 301
+/free-tools /free 301
 /free-tools.html /free 301
+/agencypixel-hunter-pro /agencypixel-hunter 301
+/agencypixel-hunter-pro.html /agencypixel-hunter 301
+
+# Gumroad vanity checkout shortcuts (302)
+/bundle https://apexlocallabs.gumroad.com/l/apex-pro-bundle 302
+/cutflow https://apexlocallabs.gumroad.com/l/cutflow-pro 302
+/pallet https://apexlocallabs.gumroad.com/l/palletprofit-pro 302
+/palletprofit https://apexlocallabs.gumroad.com/l/palletprofit-pro 302
+/scrubber https://apexlocallabs.gumroad.com/l/datascrubber-pro 302
+/datascrubber https://apexlocallabs.gumroad.com/l/datascrubber-pro 302
+/clipbounty https://apexlocallabs.gumroad.com/l/clipbounty-studio 302
+/pixel https://apexlocallabs.gumroad.com/l/agencypixel-hunter-pro 302
+/agencypixel https://apexlocallabs.gumroad.com/l/agencypixel-hunter-pro 302
+/showbuilder https://apexlocallabs.gumroad.com/l/showbuilder-pro 302

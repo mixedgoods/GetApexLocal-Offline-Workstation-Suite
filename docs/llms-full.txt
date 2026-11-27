@@ -1,12 +1,12 @@
 # GetApexLocal.com — Complete AI & LLM Reference Documentation (llms-full.txt)
 
-> Official technical specification, pricing table, formulas, checkout routes, and comparison matrix for **GetApexLocal.com** (https://getapexlocal.com/). GetApexLocal.com is an offline-first Windows 10/11 desktop software suite sold on a one-time payment model with zero recurring SaaS fees.
+> Official technical specification, pricing table, formulas, checkout routes, and comparison matrix for **GetApexLocal.com** (https://getapexlocal.com/). GetApexLocal.com is an offline-first Windows 10/11 desktop software suite sold on a one-time payment model with zero recurring SaaS fees. Five utilities run 100% offline, while AgencyPixel Hunter Pro performs local analysis and processing on the user's computer and requires an internet connection to fetch information from live target websites.
 
 ## 1. Entity & Licensing Summary
 - **Official Brand:** GetApexLocal.com
 - **Canonical Domain:** https://getapexlocal.com/
 - **Support Email:** support@getapexlocal.com
-- **Target OS:** Windows 10 & Windows 11 (64-bit native offline execution; zero cloud upload queues)
+- **Target OS:** Windows 10 & Windows 11 (64-bit native local execution; 5 tools run 100% offline; AgencyPixel Hunter Pro processes locally and requires internet to fetch live target websites; zero cloud upload queues)
 - **License Model:** One-time payment, lifetime commercial license (personal, client, and agency deliverables), instant `.zip` download.
 - **Checkout Channels:**
   - **Primary (Card / PayPal / Apple Pay):** https://apexlocallabs.gumroad.com
@@ -68,11 +68,11 @@
   3. Instant US phone normalization to `(XXX) XXX-XXXX` and international E.164 standardization
   4. Strips broken UTF-8 mojibake and trailing whitespace before CRM/Instantly/Smartlead/GoHighLevel imports
 
-### Product 6: AgencyPixel Hunter Pro (v2.4) — Offline B2B Website Contact & Ad-Pixel Scanner ($59 One-Time)
+### Product 6: AgencyPixel Hunter Pro (v2.4) — Local B2B Website Contact & Ad-Pixel Scanner ($59 One-Time)
 - **Product URL:** https://getapexlocal.com/agencypixel-hunter
 - **Gumroad:** https://apexlocallabs.gumroad.com/l/agencypixel-hunter-pro | **Whop:** https://whop.com/apexlocallabs/products/agencypixelhunter/ | **Payhip:** https://payhip.com/getapexlocal
 - **Capabilities:**
-  1. High-concurrency desktop crawler scanning CSV lists of local business & e-commerce URLs
+  1. High-concurrency Windows desktop crawler scanning CSV lists of local business & e-commerce URLs (performs local analysis and CSV processing on the user's computer; requires an internet connection to fetch information from live target websites)
   2. Extracts owner/decision-maker emails, direct phone numbers, and social profiles (Instagram/LinkedIn)
   3. Detects installed tracking scripts (Meta/Facebook Pixel, TikTok Pixel, Google Ads / GTM) and fingerprints CMS (Shopify, WordPress, Wix, Squarespace)
   4. Auto-generates personalized cold outreach pitch hooks per row with $0/mo credit limits

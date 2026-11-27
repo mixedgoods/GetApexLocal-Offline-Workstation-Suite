@@ -1,0 +1,7 @@
+# GetApexLocal.com - Authorized Digital Sellers (ads.txt)
+# Future Buyer / Ad Monetization Ready:
+# To enable Google AdSense display ads across GetApexLocal.com (or /free calculators),
+# replace pub-0000000000000000 below with your AdSense Publisher ID, uncomment the line,
+# and set the matching `adsensePublisherId` in /site-config.js.
+#
+# google.com, pub-0000000000000000, DIRECT, f08c47fec0942fa0
