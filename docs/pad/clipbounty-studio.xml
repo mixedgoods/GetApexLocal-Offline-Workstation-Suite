@@ -36,18 +36,18 @@
       <Char_Desc_45>Local 9:16 vertical split-screen video stacke</Char_Desc_45>
       <Char_Desc_80>Local 9:16 vertical split-screen video stacker and short-form clip renderer for</Char_Desc_80>
       <Char_Desc_250>Stack primary video on top and gameplay/B-roll on bottom into 1080x1920 vertical Shorts with burned captions locally on Windows—no monthly cloud credit caps.</Char_Desc_250>
-      <Char_Desc_450>Stack primary video on top and gameplay/B-roll on bottom into 1080x1920 vertical Shorts with burned captions locally on Windows—no monthly cloud credit caps. Network mode: Offline Core • Optional BYO AI API. Core video slicing, split-screen compositing, and FFmpeg rendering run 100% locally offline. Network connections occur ONLY if you explicitly use the optional URL downloader or enter your own OpenAI/Groq API key.</Char_Desc_450>
+      <Char_Desc_450>Stack primary video on top and gameplay/B-roll on bottom into 1080x1920 vertical Shorts with burned captions locally on Windows—no monthly cloud credit caps. Network mode: Offline Core • Optional BYO AI API. Core video slicing, split-screen compositing, and FFmpeg rendering run 100% locally offline. Network connections occur ONLY if you explicitly use the optional URL downloader or enter your own OpenAI/Groq API key to generate a short hook text </Char_Desc_450>
       <Char_Desc_2000>ClipBounty Studio (v1.0) by Apex Local Labs
 
 Stack primary video on top and gameplay/B-roll on bottom into 1080x1920 vertical Shorts with burned captions locally on Windows—no monthly cloud credit caps.
 
 Verified Capabilities:
 - Combines a primary horizontal/vertical clip (top pane) with secondary gameplay or B-roll footage (bottom pane) into 1080x1920 (9:16) vertical MP4 outputs.
-- Supports styled burned-in caption overlays via FFmpeg drawtext and ASS/subtitle rendering.
-- Renders locally via FFmpeg (libx264 CPU with optional AMD AMF hardware encoding support) with zero watermarks or monthly minute caps.
-- Includes optional bring-your-own-API-key hooks (OpenAI / Groq) if you choose to generate AI hook text or transcripts—completely optional and disabled unless you enter your own key.
+- Supports styled burned-in hook caption overlays (6 visual presets) via FFmpeg drawtext and .ass subtitle fallback.
+- Renders locally via FFmpeg CPU encoding (libx264 / AAC) with zero watermarks or monthly minute caps.
+- Includes optional bring-your-own-API-key hooks (OpenAI / Groq) to generate short 5-word hook text suggestions—completely optional and disabled unless you enter your own key (only a short text prompt is sent; never your video or audio files).
 
-Networking &amp;amp; Privacy: Core video slicing, split-screen compositing, and FFmpeg rendering run 100% locally offline. Network connections occur ONLY if you explicitly use the optional URL downloader or enter your own OpenAI/Groq API key.
+Networking &amp;amp; Privacy: Core video slicing, split-screen compositing, and FFmpeg rendering run 100% locally offline. Network connections occur ONLY if you explicitly use the optional URL downloader or enter your own OpenAI/Groq API key to generate a short hook text prompt (video and audio files are never uploaded to OpenAI or Groq).
 Known Limitations:
 - Does not include cloud social auto-posting, cloud team workspaces, or proprietary AI &#x27;virality scoring&#x27; like OpusClip Pro.
 - Optional AI text/caption helpers require you to supply your own OpenAI or Groq API key and internet access; core split-screen rendering requires neither.

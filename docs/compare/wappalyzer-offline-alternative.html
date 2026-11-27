@@ -95,7 +95,7 @@
           "name": "How does it verify ad tracking?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "It inspects DOM elements, network requests, and JavaScript global objects to detect live Meta Pixel, TikTok Events API, Google Ads Conversion Tags, and LinkedIn Insight Tags."
+            "text": "It sends direct HTTP/HTTPS GET requests from your Windows PC and inspects fetched public HTML markup for Meta/Facebook Pixel, TikTok Pixel, Google Tag Manager (GTM), and Google Analytics 4 (GA4) signatures, plus common CMS platforms (does not detect LinkedIn Insight Tag or server-side-only CAPI tags)."
           }
         }
       ]
@@ -287,7 +287,7 @@
             <span>How does it verify ad tracking?</span>
             <span class="text-emerald-400 font-bold ml-2">+</span>
           </h3>
-          <p class="text-slate-300 leading-relaxed text-sm">It inspects DOM elements, network requests, and JavaScript global objects to detect live Meta Pixel, TikTok Events API, Google Ads Conversion Tags, and LinkedIn Insight Tags.</p>
+          <p class="text-slate-300 leading-relaxed text-sm">It sends direct HTTP/HTTPS GET requests from your Windows PC and inspects fetched public HTML markup for Meta/Facebook Pixel, TikTok Pixel, Google Tag Manager (GTM), and Google Analytics 4 (GA4) signatures, plus common CMS platforms (does not detect LinkedIn Insight Tag or server-side-only CAPI tags).</p>
         </div>
         
       </div>

@@ -61,7 +61,7 @@
         "Preserves natural breath padding (default 0.08s) before and after speech so jump cuts sound natural instead of clipped.",
         "Normalizes output audio to -14 LUFS loudness standard using FFmpeg loudnorm in one click.",
         "Strips camera EXIF and container metadata from exported files for creator privacy.",
-        "Processes individual files or batch folders locally on your Windows CPU."
+        "Processes selected video or audio files locally on your Windows CPU (plus a pure-Python .wav fallback if FFmpeg is not yet installed)."
       ],
       "offers": {
         "@type": "Offer",
@@ -194,11 +194,11 @@
       <div class="u-grid-2">
         <div class="u-card">
           <h2>What CutFlow Pro Actually Does</h2>
-          <ul class="u-list"><li>Detects silent segments using a customizable decibel threshold (default -35 dB) and minimum silence duration.</li><li>Preserves natural breath padding (default 0.08s) before and after speech so jump cuts sound natural instead of clipped.</li><li>Normalizes output audio to -14 LUFS loudness standard using FFmpeg loudnorm in one click.</li><li>Strips camera EXIF and container metadata from exported files for creator privacy.</li><li>Processes individual files or batch folders locally on your Windows CPU.</li></ul>
+          <ul class="u-list"><li>Detects silent segments using a customizable decibel threshold (default -35 dB) and minimum silence duration.</li><li>Preserves natural breath padding (default 0.08s) before and after speech so jump cuts sound natural instead of clipped.</li><li>Normalizes output audio to -14 LUFS loudness standard using FFmpeg loudnorm in one click.</li><li>Strips camera EXIF and container metadata from exported files for creator privacy.</li><li>Processes selected video or audio files locally on your Windows CPU (plus a pure-Python .wav fallback if FFmpeg is not yet installed).</li></ul>
         </div>
         <div class="u-card">
           <h2>How It Works (Step-by-Step)</h2>
-          <ol style="padding-left:20px;margin:0;"><li style='margin-bottom:10px;color:var(--text-secondary);'>Choose a single video/audio file or a folder of recordings in CutFlow Pro.</li><li style='margin-bottom:10px;color:var(--text-secondary);'>Adjust the silence threshold (dB), minimum pause length, and breath padding (seconds).</li><li style='margin-bottom:10px;color:var(--text-secondary);'>Toggle -14 LUFS loudness normalization and metadata stripping if desired.</li><li style='margin-bottom:10px;color:var(--text-secondary);'>Click Process to render tightened, ready-to-publish or ready-to-edit MP4/audio files directly to your local export folder.</li></ol>
+          <ol style="padding-left:20px;margin:0;"><li style='margin-bottom:10px;color:var(--text-secondary);'>Choose a local video or audio file in CutFlow Pro.</li><li style='margin-bottom:10px;color:var(--text-secondary);'>Adjust the silence threshold (dB), minimum pause length, and breath padding (seconds).</li><li style='margin-bottom:10px;color:var(--text-secondary);'>Toggle -14 LUFS loudness normalization and metadata stripping if desired.</li><li style='margin-bottom:10px;color:var(--text-secondary);'>Click Process to render tightened, ready-to-publish or ready-to-edit MP4/audio files directly next to your source file.</li></ol>
         </div>
       </div>
     </div>
@@ -232,8 +232,8 @@
         <table class="u-table" aria-label="CutFlow Pro technical specifications">
           <tbody>
             <tr><th style="width:240px;">Supported Input Formats</th><td>Video: .mp4, .mov, .mkv, .avi, .webm, .flv — Audio: .wav, .mp3, .m4a, .aac, .flac, .ogg</td></tr>
-            <tr><th>Supported Output Formats</th><td>Cut &amp; loudness-normalized .mp4 video (H.264 libx264 / AAC) or cleaned audio files saved locally.</td></tr>
-            <tr><th>Hardware &amp; OS Requirements</th><td>Windows 10 or Windows 11 (64-bit), 8 GB RAM recommended (16 GB for 4K sources), local FFmpeg/FFprobe (bundled or on PATH), SSD storage for source and exported renders.</td></tr>
+            <tr><th>Supported Output Formats</th><td>Cut &amp; loudness-normalized .mp4 video (H.264 libx264 / AAC) or cleaned audio files (*_CUTFLOW.&lt;ext&gt;) saved locally.</td></tr>
+            <tr><th>Hardware &amp; OS Requirements</th><td>Windows 10 or Windows 11 (64-bit), 8 GB RAM recommended (16 GB for 4K sources), local FFmpeg/FFprobe on PATH (install free via winget install Gyan.FFmpeg; pure-Python .wav fallback included), SSD storage for source and exported renders.</td></tr>
             <tr><th>Privacy &amp; Networking Behavior</th><td>100% offline during media processing. CutFlow Pro makes zero background network calls, collects no telemetry, and never uploads your videos or audio. External links in the help ribbon open your browser only if you explicitly click them.</td></tr>
             <tr><th>Windows Installer &amp; SHA-256</th><td><code>CutFlow-Pro-Setup-1.0.0-x64.exe</code> (1.17 MB)<br><code style="font-size:0.78rem;word-break:break-all;">SHA-256: 057575d4e6033f3e38c2309eb5770ea328b636c4d3f3e88e8d45e80f865a4228</code></td></tr>
             <tr><th>Commercial License Terms</th><td>Perpetual commercial license covering the individual purchaser or purchasing business across multiple 64-bit Windows 10 and Windows 11 PCs owned or controlled by that same licensee. License rights are non-transferable and do not permit redistribution, reselling, sublicensing, or sharing installers with unrelated individuals, businesses, or third parties. See full <a href="/terms">Terms &amp; License</a>.</td></tr>

@@ -250,7 +250,7 @@ footer.site-footer { background: #070a11; border-top: 1px solid var(--card-borde
           <div class="pitch-box">
             <span class="pitch-badge">Desktop Workstation Alternative</span>
             <div class="pitch-title">DataScrubber Pro ($39 Lifetime)</div>
-            <p class="pitch-desc">Never upload raw prospect lists to expensive online cleaners. DataScrubber Pro dedupes millions of rows, formats US phone numbers, fixes broken casing, and splits multi-gigabyte CSVs offline with zero privacy risk.</p>
+            <p class="pitch-desc">Never upload raw prospect lists to expensive online cleaners. DataScrubber Pro deduplicates tens of thousands of rows locally (100,000 synthetic rows in ~6.0s in Windows benchmarks), formats US 10-digit phone numbers, fixes broken casing, and splits multi-gigabyte CSVs offline with zero privacy risk.</p>
             <a href="https://getapexlocal.com/datascrubber-pro" class="pitch-cta-btn" target="_blank" rel="noopener">
               Get DataScrubber Pro Lifetime &rarr;
             </a>
@@ -316,12 +316,12 @@ footer.site-footer { background: #070a11; border-top: 1px solid var(--card-borde
         
         <div class="faq-item">
           <h3>How many rows can DataScrubber Pro handle without crashing?</h3>
-          <p>DataScrubber Pro uses local memory-mapped stream processing to clean 2,000,000+ row CSVs (up to 8GB) in 3 to 7 seconds without memory leaks or spreadsheet lockups.</p>
+          <p>In reproducible synthetic Windows benchmarks with all 6 modules enabled, DataScrubber Pro processed 10,000 rows in ~0.68s (~12.5 MB peak Python heap), 50,000 rows in ~2.80s (~60.2 MB heap), and 100,000 rows in ~6.03s (~119.0 MB heap), writing both CLEAN and REJECTED CSVs locally without Excel lockups.</p>
         </div>
         
         <div class="faq-item">
           <h3>Can DataScrubber Pro standardize US phone number formats?</h3>
-          <p>Yes. DataScrubber Pro automatically converts messy phone entries into standard E.164, `(XXX) XXX-XXXX`, or numeric formats while removing alphabetic characters and bad extensions.</p>
+          <p>DataScrubber Pro standardizes 10-digit US/North American phone numbers into `+1XXXXXXXXXX`, `(XXX) XXX-XXXX`, `XXX-XXX-XXXX`, or digits-only format while splitting extensions into `Phone_Ext` (it does not perform global non-US E.164 normalization) and removing alphabetic characters and bad extensions.</p>
         </div>
         
     </section>

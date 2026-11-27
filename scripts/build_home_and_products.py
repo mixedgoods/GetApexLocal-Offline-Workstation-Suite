@@ -108,7 +108,7 @@ def build_homepage():
       <h3 style="font-size:1.45rem;margin-bottom:4px;">{escape(aud['title'])}</h3>
       <p class="muted" style="margin:0;font-size:0.95rem;">{escape(aud['subtitle'])}</p>
     </div>
-    <span class="u-badge-subtle">2 Windows Utilities</span>
+    <span class="u-badge-subtle">{escape(aud['group_badge'])}</span>
   </div>
   <div class="u-grid-2">
     {cards}

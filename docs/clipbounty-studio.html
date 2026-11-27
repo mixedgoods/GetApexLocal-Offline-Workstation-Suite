@@ -58,9 +58,9 @@
       "url": "https://getapexlocal.com/clipbounty-studio",
       "featureList": [
         "Combines a primary horizontal/vertical clip (top pane) with secondary gameplay or B-roll footage (bottom pane) into 1080x1920 (9:16) vertical MP4 outputs.",
-        "Supports styled burned-in caption overlays via FFmpeg drawtext and ASS/subtitle rendering.",
-        "Renders locally via FFmpeg (libx264 CPU with optional AMD AMF hardware encoding support) with zero watermarks or monthly minute caps.",
-        "Includes optional bring-your-own-API-key hooks (OpenAI / Groq) if you choose to generate AI hook text or transcripts\u2014completely optional and disabled unless you enter your own key."
+        "Supports styled burned-in hook caption overlays (6 visual presets) via FFmpeg drawtext and .ass subtitle fallback.",
+        "Renders locally via FFmpeg CPU encoding (libx264 / AAC) with zero watermarks or monthly minute caps.",
+        "Includes optional bring-your-own-API-key hooks (OpenAI / Groq) to generate short 5-word hook text suggestions\u2014completely optional and disabled unless you enter your own key (only a short text prompt is sent; never your video or audio files)."
       ],
       "offers": {
         "@type": "Offer",
@@ -102,7 +102,7 @@
           "name": "Does it require an NVIDIA GPU?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "No. ClipBounty Studio runs on standard Windows CPUs using FFmpeg libx264 (and supports AMD AMF where available)."
+            "text": "No. ClipBounty Studio renders on standard multi-core Windows CPUs using local FFmpeg libx264."
           }
         }
       ]
@@ -193,7 +193,7 @@
       <div class="u-grid-2">
         <div class="u-card">
           <h2>What ClipBounty Studio Actually Does</h2>
-          <ul class="u-list"><li>Combines a primary horizontal/vertical clip (top pane) with secondary gameplay or B-roll footage (bottom pane) into 1080x1920 (9:16) vertical MP4 outputs.</li><li>Supports styled burned-in caption overlays via FFmpeg drawtext and ASS/subtitle rendering.</li><li>Renders locally via FFmpeg (libx264 CPU with optional AMD AMF hardware encoding support) with zero watermarks or monthly minute caps.</li><li>Includes optional bring-your-own-API-key hooks (OpenAI / Groq) if you choose to generate AI hook text or transcripts—completely optional and disabled unless you enter your own key.</li></ul>
+          <ul class="u-list"><li>Combines a primary horizontal/vertical clip (top pane) with secondary gameplay or B-roll footage (bottom pane) into 1080x1920 (9:16) vertical MP4 outputs.</li><li>Supports styled burned-in hook caption overlays (6 visual presets) via FFmpeg drawtext and .ass subtitle fallback.</li><li>Renders locally via FFmpeg CPU encoding (libx264 / AAC) with zero watermarks or monthly minute caps.</li><li>Includes optional bring-your-own-API-key hooks (OpenAI / Groq) to generate short 5-word hook text suggestions—completely optional and disabled unless you enter your own key (only a short text prompt is sent; never your video or audio files).</li></ul>
         </div>
         <div class="u-card">
           <h2>How It Works (Step-by-Step)</h2>
@@ -232,8 +232,8 @@
           <tbody>
             <tr><th style="width:240px;">Supported Input Formats</th><td>Video: .mp4, .mov, .mkv, .webm; optional subtitle/JSON settings.</td></tr>
             <tr><th>Supported Output Formats</th><td>1080x1920 (9:16) vertical .mp4 video clips saved directly to your chosen Windows folder.</td></tr>
-            <tr><th>Hardware &amp; OS Requirements</th><td>Windows 10 or Windows 11 (64-bit), 8 GB+ RAM recommended, FFmpeg installed/bundled, multi-core CPU (AMD AMF supported where available).</td></tr>
-            <tr><th>Privacy &amp; Networking Behavior</th><td>Core video slicing, split-screen compositing, and FFmpeg rendering run 100% locally offline. Network connections occur ONLY if you explicitly use the optional URL downloader or enter your own OpenAI/Groq API key.</td></tr>
+            <tr><th>Hardware &amp; OS Requirements</th><td>Windows 10 or Windows 11 (64-bit), 8 GB+ RAM recommended, local FFmpeg on PATH (install free via winget install Gyan.FFmpeg), multi-core CPU.</td></tr>
+            <tr><th>Privacy &amp; Networking Behavior</th><td>Core video slicing, split-screen compositing, and FFmpeg rendering run 100% locally offline. Network connections occur ONLY if you explicitly use the optional URL downloader or enter your own OpenAI/Groq API key to generate a short hook text prompt (video and audio files are never uploaded to OpenAI or Groq).</td></tr>
             <tr><th>Windows Installer &amp; SHA-256</th><td><code>ClipBounty-Pro-Setup-1.0.0-x64.exe</code> (3.06 MB)<br><code style="font-size:0.78rem;word-break:break-all;">SHA-256: 042ea67c050a5b2491e0d5500c00b3131b2a8a856af7ae01f34232852a65ae8c</code></td></tr>
             <tr><th>Commercial License Terms</th><td>Perpetual commercial license covering the individual purchaser or purchasing business across multiple 64-bit Windows 10 and Windows 11 PCs owned or controlled by that same licensee. License rights are non-transferable and do not permit redistribution, reselling, sublicensing, or sharing installers with unrelated individuals, businesses, or third parties. See full <a href="/terms">Terms &amp; License</a>.</td></tr>
             <tr><th>Update Policy</th><td>Includes free minor updates and bug fixes for your purchased major version via Gumroad download library. See <a href="/updates">Release Notes</a>.</td></tr>
@@ -285,7 +285,7 @@
         <span class="u-eyebrow">Product FAQ</span>
         <h2>Frequently Asked Questions About ClipBounty Studio</h2>
       </div>
-      <div class="u-faq-list"><details class="u-faq-item"><summary>Does ClipBounty Studio replace OpusClip completely?</summary><div class="u-faq-body">No—they solve different workflows. OpusClip ($15–$29/mo) is a cloud AI platform with automatic moment scoring, AI B-roll, and social scheduling. ClipBounty Studio ($49 one-time) is a local Windows 9:16 split-screen and caption renderer with no monthly credit limits.</div></details><details class="u-faq-item"><summary>Are there any watermarks or monthly export limits?</summary><div class="u-faq-body">No. Once purchased, you can render unlimited local MP4 clips with zero watermarks and zero per-minute credits.</div></details><details class="u-faq-item"><summary>Do I need an OpenAI or Groq API key to use it?</summary><div class="u-faq-body">No. Core split-screen stacking, trimming, and local rendering work offline without any API key. BYO API keys are strictly optional.</div></details><details class="u-faq-item"><summary>Does it require an NVIDIA GPU?</summary><div class="u-faq-body">No. ClipBounty Studio runs on standard Windows CPUs using FFmpeg libx264 (and supports AMD AMF where available).</div></details></div>
+      <div class="u-faq-list"><details class="u-faq-item"><summary>Does ClipBounty Studio replace OpusClip completely?</summary><div class="u-faq-body">No—they solve different workflows. OpusClip ($15–$29/mo) is a cloud AI platform with automatic moment scoring, AI B-roll, and social scheduling. ClipBounty Studio ($49 one-time) is a local Windows 9:16 split-screen and caption renderer with no monthly credit limits.</div></details><details class="u-faq-item"><summary>Are there any watermarks or monthly export limits?</summary><div class="u-faq-body">No. Once purchased, you can render unlimited local MP4 clips with zero watermarks and zero per-minute credits.</div></details><details class="u-faq-item"><summary>Do I need an OpenAI or Groq API key to use it?</summary><div class="u-faq-body">No. Core split-screen stacking, trimming, and local rendering work offline without any API key. BYO API keys are strictly optional.</div></details><details class="u-faq-item"><summary>Does it require an NVIDIA GPU?</summary><div class="u-faq-body">No. ClipBounty Studio renders on standard multi-core Windows CPUs using local FFmpeg libx264.</div></details></div>
     </div>
   </section>
 

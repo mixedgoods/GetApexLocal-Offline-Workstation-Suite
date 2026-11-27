@@ -158,6 +158,8 @@ for hf in html_files:
     if re.search(r"\\Setup\.exe", txt, re.I): setup_exe_hits.append(rel)
     if re.search(r"All 6 Offline|6-Tool Offline|6 Offline Windows", txt, re.I): all6_offline_hits.append(rel)
     if re.search(r"Eligible categories \(Sports, TCG", txt, re.I): overgen_whatnot_hits.append(rel)
+    if re.search(r"Apple\s+Silicon|Windows\s+or\s+Mac|(?<!not detect )LinkedIn\s+Insight|2,000,000|memory-mapped|domains\s+offline|with\s+lifetime\s+updates|Unlimited\s+\(Hardware\s+Accelerated\)|Full\s+Local\s+GPU\s+Acceleration|international\s+phone\s+numbers\s+into\s+clean\s+E\.164", txt, re.I):
+        broken_links.append((rel, "FACTUAL_CONFLICT_FOUND"))
 
 dup_titles = {k: v for k, v in titles_seen.items() if len(v) > 1}
 dup_descs = {k: v for k, v in descs_seen.items() if len(v) > 1}
@@ -186,6 +188,28 @@ sc_txt = (DOCS / "site-config.js").read_text(encoding="utf-8")
 check("GA4 G-WQDDD9FCFY preserved with outbound click intent events (no false purchase event)",
       'ga4MeasurementId: "G-WQDDD9FCFY"' in sc_txt and 'purchase_button_click' in sc_txt and 'bundle_button_click' in sc_txt and 'sendEvent("purchase"' not in sc_txt,
       "verified")
+
+# Verify commercial pricing parity ($39/$49/$59, $284 total, $179 bundle, $105 savings) and homepage Data & Agency networking badge
+idx_txt = (DOCS / "index.html").read_text(encoding="utf-8")
+check("Homepage Data & Agency Work group badge explicitly distinguishes DataScrubber Offline vs AgencyPixel Online Scanning",
+      "DataScrubber Offline • AgencyPixel Online Scanning" in idx_txt,
+      "checked docs/index.html")
+price_checks = [
+    ("site-config.js bundle price=179", "price: 179" in sc_txt),
+    ("site-config.js individualTotal=284", "individualTotal: 284" in sc_txt),
+    ("site-config.js bundle savings=105", "savings: 105" in sc_txt),
+    ("index.html $179 / $284 / $105", "$179" in idx_txt and "$284" in idx_txt and "$105" in idx_txt),
+    ("cutflow-pro.html $49", '"price": "49.00"' in (DOCS / "cutflow-pro.html").read_text(encoding="utf-8")),
+    ("clipbounty-studio.html $49", '"price": "49.00"' in (DOCS / "clipbounty-studio.html").read_text(encoding="utf-8")),
+    ("palletprofit-pro.html $39", '"price": "39.00"' in (DOCS / "palletprofit-pro.html").read_text(encoding="utf-8")),
+    ("showbuilder-pro.html $49", '"price": "49.00"' in (DOCS / "showbuilder-pro.html").read_text(encoding="utf-8")),
+    ("datascrubber-pro.html $39", '"price": "39.00"' in (DOCS / "datascrubber-pro.html").read_text(encoding="utf-8")),
+    ("agencypixel-hunter.html $59", '"price": "59.00"' in (DOCS / "agencypixel-hunter.html").read_text(encoding="utf-8")),
+    ("partners.html $179 / $89.50", "$179" in (DOCS / "partners.html").read_text(encoding="utf-8") and "$89.50" in (DOCS / "partners.html").read_text(encoding="utf-8")),
+]
+failed_prices = [k for k, ok in price_checks if not ok]
+check("Complete commercial pricing parity across config, homepage, 6 product pages, JSON-LD, and affiliate page",
+      len(failed_prices) == 0, str(failed_prices))
 
 # Sitemap & robots check
 sm_root = ET.parse(DOCS / "sitemap.xml").getroot()

@@ -406,14 +406,14 @@ def build_retention_and_core_pages():
     # 1. /support (Post-purchase onboarding, installation, SHA-256 verification, troubleshooting, bundle upgrade, feedback)
     per_product_install_meta = {
         "cutflow": {
-            "deps": "FFmpeg/FFprobe (bundled in package or install via winget install Gyan.FFmpeg; pure-Python WAV fallback included).",
-            "out_dir": "Saved alongside your source file with _CUTFLOW appended (or your chosen export folder).",
+            "deps": "Local FFmpeg/FFprobe on Windows PATH (not bundled in the 1.17 MB installer; install free via winget install Gyan.FFmpeg; pure-Python .wav fallback included).",
+            "out_dir": "Saved alongside your source file with _CUTFLOW appended.",
             "limitation": "Outputs rendered .mp4 / audio files—does NOT export Premiere Pro (.xml) or DaVinci Resolve (.fcpxml/.edl) timelines."
         },
         "clipbounty": {
-            "deps": "FFmpeg (bundled or on Windows PATH via winget install Gyan.FFmpeg). Optional BYO OpenAI/Groq API key not required for core rendering.",
+            "deps": "Local FFmpeg/FFprobe on Windows PATH (not bundled in the 3.06 MB installer; install free via winget install Gyan.FFmpeg). Optional BYO OpenAI/Groq API key not required for core rendering.",
             "out_dir": "Auto-numbered 1080x1920 .mp4 clips saved to your chosen local Windows export folder.",
-            "limitation": "Local FFmpeg split-screen renderer; does not include cloud social auto-posting or proprietary cloud AI virality scoring."
+            "limitation": "Local FFmpeg CPU (libx264) split-screen renderer; does not include cloud social auto-posting or proprietary cloud AI virality scoring."
         },
         "palletprofit": {
             "deps": "No external dependencies required for local CSV manifests. Optional internet needed only if pasting a public Google Sheets/Drive CSV URL.",
@@ -523,7 +523,7 @@ def build_retention_and_core_pages():
           <h3>Troubleshooting Checklist</h3>
           <ul class="u-list u-list-warn" style="margin-bottom:0;">
             <li><strong>App won't start from inside ZIP:</strong> Right-click the ZIP file &rarr; <em>Extract All</em> to a normal local folder (such as <code>C:\\ApexLocal\\</code>) first.</li>
-            <li><strong>CutFlow / ClipBounty FFmpeg error:</strong> Ensure the bundled <code>ffmpeg.exe</code> remains in the app folder (or install FFmpeg on Windows PATH via <code>winget install Gyan.FFmpeg</code>) and confirm your output folder is writable.</li>
+            <li><strong>CutFlow / ClipBounty FFmpeg error:</strong> Install local FFmpeg on your Windows PATH via <code>winget install Gyan.FFmpeg</code>, restart the application, and confirm your output folder is writable.</li>
             <li><strong>Excel .xlsx manifest won't open in PalletProfit / DataScrubber:</strong> Open the file in Excel or Google Sheets and choose <em>Save As &rarr; CSV UTF-8 (.csv)</em> first.</li>
             <li><strong>ShowBuilder barcode scanner not advancing rows:</strong> Confirm your USB/Bluetooth HID scanner is configured to send a trailing <em>Enter / Carriage Return</em> keystroke.</li>
             <li><strong>AgencyPixel Hunter timeouts:</strong> Confirm your Windows PC has an active internet connection and reduce concurrent threads if your local firewall or ISP rate-limits rapid HTTP requests.</li>
@@ -599,7 +599,7 @@ def build_retention_and_core_pages():
           <table class="u-table" aria-label="Current desktop software versions">
             <thead><tr><th>Utility</th><th>Current Version</th><th>Installer File</th><th>Key Highlights</th></tr></thead>
             <tbody>
-              <tr><td><a href="/cutflow-pro">CutFlow Pro</a></td><td>v1.0</td><td><code>CutFlow-Pro-Setup-1.0.0-x64.exe</code></td><td>Local FFmpeg silence detection (-35 dB default), 0.08s breath padding, -14 LUFS loudness normalization, batch folder mode.</td></tr>
+              <tr><td><a href="/cutflow-pro">CutFlow Pro</a></td><td>v1.0</td><td><code>CutFlow-Pro-Setup-1.0.0-x64.exe</code></td><td>Local FFmpeg silence detection (-35 dB default), 0.08s breath padding, -14 LUFS loudness normalization, pure-Python WAV fallback.</td></tr>
               <tr><td><a href="/clipbounty-studio">ClipBounty Studio</a></td><td>v1.0</td><td><code>ClipBounty-Pro-Setup-1.0.0-x64.exe</code></td><td>9:16 split-screen vertical stacking, burned caption styles, FFmpeg local rendering, optional BYO OpenAI/Groq API hooks.</td></tr>
               <tr><td><a href="/palletprofit-pro">PalletProfit Pro</a></td><td>v1.1.1</td><td><code>PalletProfit-Pro-Setup-1.1.1-x64.exe</code></td><td>Auto column detection for B-Stock/Amazon/BULQ CSVs, condition classification, optional public Google Sheets URL fetch, scrubbed CSV export.</td></tr>
               <tr><td><a href="/showbuilder-pro">ShowBuilder Pro</a></td><td>v1.0</td><td><code>ShowBuilder-Pro-Setup-1.0.0-x64.exe</code></td><td>USB/Bluetooth HID barcode scanning, local custom SKU memory, Whatnot Seller Hub &amp; eBay bulk CSV export, optional OpenFoodFacts lookup.</td></tr>

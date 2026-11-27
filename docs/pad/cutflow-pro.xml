@@ -46,7 +46,7 @@ Verified Capabilities:
 - Preserves natural breath padding (default 0.08s) before and after speech so jump cuts sound natural instead of clipped.
 - Normalizes output audio to -14 LUFS loudness standard using FFmpeg loudnorm in one click.
 - Strips camera EXIF and container metadata from exported files for creator privacy.
-- Processes individual files or batch folders locally on your Windows CPU.
+- Processes selected video or audio files locally on your Windows CPU (plus a pure-Python .wav fallback if FFmpeg is not yet installed).
 
 Networking &amp;amp; Privacy: 100% offline during media processing. CutFlow Pro makes zero background network calls, collects no telemetry, and never uploads your videos or audio. External links in the help ribbon open your browser only if you explicitly click them.
 Known Limitations:

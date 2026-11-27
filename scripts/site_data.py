@@ -67,17 +67,17 @@ PRODUCTS = [
             "Preserves natural breath padding (default 0.08s) before and after speech so jump cuts sound natural instead of clipped.",
             "Normalizes output audio to -14 LUFS loudness standard using FFmpeg loudnorm in one click.",
             "Strips camera EXIF and container metadata from exported files for creator privacy.",
-            "Processes individual files or batch folders locally on your Windows CPU."
+            "Processes selected video or audio files locally on your Windows CPU (plus a pure-Python .wav fallback if FFmpeg is not yet installed)."
         ],
         "how_it_works": [
-            "Choose a single video/audio file or a folder of recordings in CutFlow Pro.",
+            "Choose a local video or audio file in CutFlow Pro.",
             "Adjust the silence threshold (dB), minimum pause length, and breath padding (seconds).",
             "Toggle -14 LUFS loudness normalization and metadata stripping if desired.",
-            "Click Process to render tightened, ready-to-publish or ready-to-edit MP4/audio files directly to your local export folder."
+            "Click Process to render tightened, ready-to-publish or ready-to-edit MP4/audio files directly next to your source file."
         ],
         "inputs": "Video: .mp4, .mov, .mkv, .avi, .webm, .flv — Audio: .wav, .mp3, .m4a, .aac, .flac, .ogg",
-        "outputs": "Cut & loudness-normalized .mp4 video (H.264 libx264 / AAC) or cleaned audio files saved locally.",
-        "requirements": "Windows 10 or Windows 11 (64-bit), 8 GB RAM recommended (16 GB for 4K sources), local FFmpeg/FFprobe (bundled or on PATH), SSD storage for source and exported renders.",
+        "outputs": "Cut & loudness-normalized .mp4 video (H.264 libx264 / AAC) or cleaned audio files (*_CUTFLOW.<ext>) saved locally.",
+        "requirements": "Windows 10 or Windows 11 (64-bit), 8 GB RAM recommended (16 GB for 4K sources), local FFmpeg/FFprobe on PATH (install free via winget install Gyan.FFmpeg; pure-Python .wav fallback included), SSD storage for source and exported renders.",
         "example_title": "Worked Example: 45-Minute Raw Screen Tutorial",
         "example_body": "A 45-minute talking-head coding tutorial with frequent thinking pauses typically contains 8 to 14 minutes of dead air. Running CutFlow Pro at -35 dB with 0.08s breath padding produces a tightened ~34-minute MP4 leveled to -14 LUFS locally—without uploading a 3 GB source file to a cloud server.",
         "limitations": [
@@ -125,9 +125,9 @@ PRODUCTS = [
         "problem": "Cloud clipping platforms like OpusClip charge $15–$29/month for capped processing minutes and expire free-tier exports, while building 9:16 split-screen layouts repeatedly by hand in desktop editors slows daily publishing.",
         "what_it_does": [
             "Combines a primary horizontal/vertical clip (top pane) with secondary gameplay or B-roll footage (bottom pane) into 1080x1920 (9:16) vertical MP4 outputs.",
-            "Supports styled burned-in caption overlays via FFmpeg drawtext and ASS/subtitle rendering.",
-            "Renders locally via FFmpeg (libx264 CPU with optional AMD AMF hardware encoding support) with zero watermarks or monthly minute caps.",
-            "Includes optional bring-your-own-API-key hooks (OpenAI / Groq) if you choose to generate AI hook text or transcripts—completely optional and disabled unless you enter your own key."
+            "Supports styled burned-in hook caption overlays (6 visual presets) via FFmpeg drawtext and .ass subtitle fallback.",
+            "Renders locally via FFmpeg CPU encoding (libx264 / AAC) with zero watermarks or monthly minute caps.",
+            "Includes optional bring-your-own-API-key hooks (OpenAI / Groq) to generate short 5-word hook text suggestions—completely optional and disabled unless you enter your own key (only a short text prompt is sent; never your video or audio files)."
         ],
         "how_it_works": [
             "Select your main source video and optional bottom-half B-roll/gameplay footage.",
@@ -136,7 +136,7 @@ PRODUCTS = [
         ],
         "inputs": "Video: .mp4, .mov, .mkv, .webm; optional subtitle/JSON settings.",
         "outputs": "1080x1920 (9:16) vertical .mp4 video clips saved directly to your chosen Windows folder.",
-        "requirements": "Windows 10 or Windows 11 (64-bit), 8 GB+ RAM recommended, FFmpeg installed/bundled, multi-core CPU (AMD AMF supported where available).",
+        "requirements": "Windows 10 or Windows 11 (64-bit), 8 GB+ RAM recommended, local FFmpeg on PATH (install free via winget install Gyan.FFmpeg), multi-core CPU.",
         "example_title": "Worked Example: Repurposing a 60-Minute Stream Segment",
         "example_body": "Instead of uploading a 4 GB stream VOD to a credit-metered cloud clipper (which consumes 60 monthly credits in one upload), drop the local MP4 and a local B-roll file into ClipBounty Studio and render clean 1080x1920 split-screen vertical clips directly from your SSD.",
         "limitations": [
@@ -145,7 +145,7 @@ PRODUCTS = [
             "Does not guarantee social media views, reach, or monetization payouts—output performance depends on your source content and publishing strategy.",
             "Windows 10/11 64-bit only."
         ],
-        "privacy_network": "Core video slicing, split-screen compositing, and FFmpeg rendering run 100% locally offline. Network connections occur ONLY if you explicitly use the optional URL downloader or enter your own OpenAI/Groq API key.",
+        "privacy_network": "Core video slicing, split-screen compositing, and FFmpeg rendering run 100% locally offline. Network connections occur ONLY if you explicitly use the optional URL downloader or enter your own OpenAI/Groq API key to generate a short hook text prompt (video and audio files are never uploaded to OpenAI or Groq).",
         "faqs": [
             ("Does ClipBounty Studio replace OpusClip completely?",
              "No—they solve different workflows. OpusClip ($15–$29/mo) is a cloud AI platform with automatic moment scoring, AI B-roll, and social scheduling. ClipBounty Studio ($49 one-time) is a local Windows 9:16 split-screen and caption renderer with no monthly credit limits."),
@@ -154,7 +154,7 @@ PRODUCTS = [
             ("Do I need an OpenAI or Groq API key to use it?",
              "No. Core split-screen stacking, trimming, and local rendering work offline without any API key. BYO API keys are strictly optional."),
             ("Does it require an NVIDIA GPU?",
-             "No. ClipBounty Studio runs on standard Windows CPUs using FFmpeg libx264 (and supports AMD AMF where available).")
+             "No. ClipBounty Studio renders on standard multi-core Windows CPUs using local FFmpeg libx264.")
         ]
     },
     {
@@ -409,18 +409,21 @@ AUDIENCES = [
         "id": "video",
         "title": "Video Creation",
         "subtitle": "Tighten long recordings and render 9:16 vertical split-screen clips locally on Windows without monthly cloud render credits.",
+        "group_badge": "CutFlow Offline • ClipBounty Offline Core",
         "products": ["cutflow", "clipbounty"]
     },
     {
         "id": "reselling",
         "title": "Reselling & Liquidation",
         "subtitle": "Clean liquidation manifests, model accurate max bids before auction close, and prep Whatnot & eBay bulk CSVs from a barcode scanner.",
+        "group_badge": "Offline Core • Optional Sheet URL / UPC",
         "products": ["palletprofit", "showbuilder"]
     },
     {
         "id": "data-agency",
         "title": "Data & Agency Work",
-        "subtitle": "Scrub and deduplicate 50,000+ row CSVs offline, and scan prospect domain lists locally for ad pixels and CMS platforms.",
+        "subtitle": "Scrub and deduplicate 50,000+ row CSVs offline, and scan live prospect domain lists from your Windows PC (internet required) for ad pixels and CMS platforms.",
+        "group_badge": "DataScrubber Offline • AgencyPixel Online Scanning",
         "products": ["datascrubber", "agencypixel"]
     }
 ]

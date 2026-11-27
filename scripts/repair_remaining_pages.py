@@ -238,6 +238,93 @@ def clean_common_html(txt, canonical_url, prod=None):
     if prod and prod["id"] == "agencypixel":
         txt = re.sub(r"100%\s*offline", "local Windows desktop (internet required to scan target websites)", txt, flags=re.I)
         txt = re.sub(r"offline\s+pixel\s+scanner", "local desktop pixel scanner (internet required to fetch target URLs)", txt, flags=re.I)
+        txt = txt.replace("scans hundreds of prospect domains offline", "scans your local CSV/TXT list of prospect domains directly from your Windows PC (internet connection required)")
+        txt = txt.replace(
+            "running completely offline on your Windows or Mac workstation.",
+            "running locally on your 64-bit Windows 10/11 PC (requires an active internet connection to fetch target websites; Windows only, no macOS build)."
+        )
+        txt = txt.replace(
+            "scans thousands of websites locally to detect if they run active ad traffic but lack basic tracking tags (Meta Pixel, Google Tag, TikTok Pixel, LinkedIn Insight).",
+            "scans your CSV/TXT list of business websites directly from your Windows PC (internet required) to detect public HTML signatures for Meta Pixel, TikTok Pixel, Google Analytics 4 (GA4), and Google Tag Manager (GTM), plus common CMS platforms."
+        )
+        txt = txt.replace(
+            "It instantly identifies Meta (Facebook) Pixel, TikTok Pixel, Google Tag Manager, Google Analytics 4, LinkedIn Insight Tag, Pinterest Tag, Klaviyo, and 40+ leading ad networks.",
+            "It inspects fetched public HTML markup to identify Meta (Facebook) Pixel, TikTok Pixel, Google Tag Manager (GTM), Google Analytics 4 (GA4), and common CMS footprints including Shopify, WordPress, Wix, Squarespace, Webflow, and HubSpot (does not detect LinkedIn Insight Tag or Pinterest/Klaviyo)."
+        )
+        txt = txt.replace(
+            "It inspects DOM elements, network requests, and JavaScript global objects to detect live Meta Pixel, TikTok Events API, Google Ads Conversion Tags, and LinkedIn Insight Tags.",
+            "It sends direct HTTP/HTTPS GET requests from your Windows PC and inspects fetched public HTML markup for Meta/Facebook Pixel, TikTok Pixel, Google Tag Manager (GTM), and Google Analytics 4 (GA4) signatures, plus common CMS platforms (does not detect LinkedIn Insight Tag or server-side-only CAPI tags)."
+        )
+
+    # 8b2. Offline-core products with optional network features should not claim blanket "100% Offline"
+    if prod and prod["id"] in ("clipbounty", "palletprofit", "showbuilder"):
+        txt = txt.replace(
+            "⚡ 100% Offline Windows Desktop Architecture • Zero Monthly Subscriptions • Commercial Lifetime License",
+            "⚡ Offline-Core Windows Desktop Architecture (Optional Network Features) • Zero Monthly Subscriptions • Perpetual Commercial License"
+        )
+    if prod and prod["id"] == "clipbounty":
+        txt = txt.replace(
+            "Yes! ClipBounty Studio operates completely offline on your Windows desktop.",
+            "Core slicing, 9:16 split-screen compositing, burned-in hook captions, and FFmpeg rendering run offline on Windows 10/11 (64-bit); internet is used only if you explicitly trigger the optional URL downloader or supply your own OpenAI/Groq API key for hook text suggestions."
+        )
+        txt = txt.replace(
+            "No Cloud Queues, Unlimited Exports, Full Local GPU Acceleration",
+            "No Cloud Queues, Unlimited Local Exports, Predictable Local FFmpeg Rendering"
+        )
+        txt = txt.replace(
+            "Offline desktop tools process directly using your local GPU with unlimited minutes.",
+            "Local Windows desktop tools process directly on your own PC via FFmpeg CPU encoding (libx264) with zero monthly minute caps."
+        )
+        txt = txt.replace(
+            "including modern Intel/AMD laptops with integrated GPUs and Apple Silicon (M1/M2/M3/M4) Macs.",
+            "including standard multi-core 64-bit Windows 10 and Windows 11 desktops and laptops (Windows 10/11 64-bit only; no macOS or Linux build)."
+        )
+    if prod and prod["id"] == "cutflow":
+        txt = txt.replace("Unlimited (Hardware Accelerated)", "Unlimited Local Renders (FFmpeg CPU libx264)")
+        txt = txt.replace(
+            "None. Because it processes locally using your computer's CPU and GPU acceleration, you can process 4K, 8K, 2-hour podcast recordings, or multi-gigabyte footage without hitting arbitrary cloud caps.",
+            "No arbitrary cloud file-size or minute caps. Because CutFlow Pro processes locally via FFmpeg CPU encoding (libx264), practical speed depends on your Windows CPU, RAM, and SSD storage."
+        )
+    if prod and prod["id"] == "datascrubber":
+        txt = txt.replace(
+            "DataScrubber Pro dedupes millions of rows, formats US phone numbers",
+            "DataScrubber Pro deduplicates tens of thousands of rows locally (100,000 synthetic rows in ~6.0s in Windows benchmarks), formats US 10-digit phone numbers"
+        )
+        txt = txt.replace(
+            "DataScrubber Pro uses local memory-mapped stream processing to clean 2,000,000+ row CSVs (up to 8GB) in 3 to 7 seconds without memory leaks or spreadsheet lockups.",
+            "In reproducible synthetic Windows benchmarks with all 6 modules enabled, DataScrubber Pro processed 10,000 rows in ~0.68s (~12.5 MB peak Python heap), 50,000 rows in ~2.80s (~60.2 MB heap), and 100,000 rows in ~6.03s (~119.0 MB heap), writing both CLEAN and REJECTED CSVs locally without Excel lockups."
+        )
+        txt = txt.replace(
+            "Yes. DataScrubber Pro automatically converts messy phone entries into standard E.164, `(XXX) XXX-XXXX`, or numeric formats while removing alphabetic characters and bad",
+            "DataScrubber Pro standardizes 10-digit US/North American phone numbers into `+1XXXXXXXXXX`, `(XXX) XXX-XXXX`, `XXX-XXX-XXXX`, or digits-only format while splitting extensions into `Phone_Ext` (it does not perform global non-US E.164 normalization) and removing alphabetic characters and bad"
+        )
+        txt = txt.replace(
+            "Yes, it automatically normalizes US and international phone numbers into clean E.164 (+1XXXXXXXXXX) format required by GoHighLevel, Twilio, and SMS dialers.",
+            "It automatically normalizes 10-digit US/North American phone numbers into clean +1XXXXXXXXXX, (XXX) XXX-XXXX, XXX-XXX-XXXX, or digits-only formats (with extension splitting) for GoHighLevel, Twilio, and US dialers—note that global non-US E.164 country codes are not normalized."
+        )
+        txt = txt.replace(
+            "DataScrubber Pro is a high-speed client-side CSV lead cleaner, deduplicator, and E.164 phone normalizer. Cleans 50,000+ prospect rows in under 2 seconds",
+            "DataScrubber Pro is a 100% offline Windows CSV lead cleaner, deduplicator, and US +1 phone normalizer. Cleans 50,000 synthetic rows in ~2.8 seconds and 100,000 rows in ~6.0 seconds"
+        )
+        txt = txt.replace("50,000 Rows Cleaned in Under 2 Seconds", "50,000 Rows in ~2.8s &amp; 100,000 Rows in ~6.0s")
+        txt = txt.replace("50,000+ Rows in 2 Seconds", "50k Rows in ~2.8s / 100k in ~6.0s")
+        txt = txt.replace("50,000+ lead rows in 2 seconds", "50,000 lead rows in ~2.8 seconds (100k in ~6.0s)")
+        txt = txt.replace("50,000+ rows in 2 seconds", "50,000 rows in ~2.8 seconds (100k in ~6.0s)")
+        txt = txt.replace("50,000+ Row CSV Lead Lists in 2 Seconds Offline", "50,000+ Row CSV Lead Lists Locally Offline")
+        txt = txt.replace("Clean 50,000+ CSV Lead Rows in 2 Seconds Flat", "Clean 50,000 Rows in ~2.8s &amp; 100,000 Rows in ~6.0s Offline")
+        txt = txt.replace("in 2 seconds locally", "locally in seconds (~2.8s for 50k rows, ~6.0s for 100k rows)")
+        txt = txt.replace("in under 2 seconds", "in ~2.8 seconds (100k rows in ~6.0s)")
+    if prod and prod["id"] == "palletprofit":
+        txt = txt.replace("10,000-Row CSV Manifests in 2 Seconds", "Large Liquidation CSV Manifests Locally")
+        txt = txt.replace("10,000-row B-Stock & Amazon liquidation manifests in 2 seconds", "multi-thousand-row B-Stock & Amazon liquidation CSV manifests locally")
+        txt = txt.replace("10,000-row B-Stock &amp; Amazon liquidation manifests in 2 seconds", "multi-thousand-row B-Stock &amp; Amazon liquidation CSV manifests locally")
+        txt = txt.replace("10,000+ Row Manifests in Seconds", "Local CSV Manifest Analysis")
+
+    # 8b3. Align lifetime updates wording to purchased major version minor updates
+    txt = txt.replace(
+        "with lifetime updates and zero subscriptions.",
+        "with free minor updates for your purchased major version and zero mandatory subscriptions."
+    )
 
     # 8c. Fix inaccurate "All 6 Offline" bundle claims (5 offline-core + AgencyPixel requires internet)
     txt = txt.replace("Get All 6 Offline Windows Utilities in the $179 Toolkit (Save $105)", f"Get All 6 Windows Desktop Utilities in the ${BUNDLE_PRICE} Toolkit (Save ${BUNDLE_SAVINGS})")
