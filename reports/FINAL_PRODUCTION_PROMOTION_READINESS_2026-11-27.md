@@ -410,3 +410,36 @@ No unresolved technical website blockers remain. The following external, owner-a
 3. **`OWNER-CONTROLLED` — Production Promotion:** When ready to promote preview `36f8e439` to `https://getapexlocal.com`, run:
    `npx.cmd --yes wrangler pages deploy docs --project-name=getapexlocal --branch=main`
    (Instant rollback deployment `5285d90b-f778-4710-b3b7-2859d04adba7` remains preserved.)
+
+---
+
+## 17. Final Last-Mile Thumbnail, GA4 Event & Release Certification Addendum (Nov 27, 2026 — 17:19 CST)
+
+### A. Checkpoint, Isolation & Production Preservation
+- **Resumed Commit:** `4e58d042f3030bcf3e4d173a6b0706c297f60107` on `overhaul/2026-11-27-complete-repair`.
+- **Fresh Pre-Edit Binary Patch:** `C:\Users\Shawn\.gemini\antigravity\brain\5d30ea39-5dab-4834-a5af-44b70c87d8c4\scratch\backup-pre-final-2026-11-27\overhaul_269bd5b_to_4e58d04.patch`.
+- **Two Other Active Antigravity Jobs:** **100% UNTOUCHED** — single dedicated sequential GetApexLocal browser worker, zero parallel browser workers, zero global `mcp_config.json` edits, zero process kills, zero shared cookie/profile resets.
+- **Preview & Website Health (`https://36f8e439.getapexlocal.pages.dev`, `36f8e439-29a3-4bfd-93f7-d5abefe17d50`):** Re-verified HTTP `200` on key routes (`/`, `/cutflow-pro`, `/support`, `/terms`, `/partners`, `/ebay-whatnot-fee-calculator`, `/tools/pallet-bid-calculator/`), homepage badge `DataScrubber Offline • AgencyPixel Online Scanning` present (`Data & Agency Work 100% Offline` absent), all three CutFlow assets (`cutflow-cover.webp`, `cutflow-cover-final.png`, `cutflow-thumbnail-final.png`) returning exact MIME types, dimensions, and SHA-256 hashes, and `node scripts/test_finance.js` passing **`16 / 16`**. No website rebuild or new deployment required.
+- **Production Preservation:** `https://getapexlocal.com` remains **100% UNTOUCHED** at rollback deployment **`5285d90b-f778-4710-b3b7-2859d04adba7`** (`/` serves legacy production `has_overhaul_badge=False`, `/support` returns HTTP `404`).
+
+### B. Completed Last-Mile Milestones
+1. **CutFlow Pro (`txxkel`) Separate `600×600` Gumroad Thumbnail — `COMPLETE` & `VERIFIED` (`reports/CUTFLOW_THUMBNAIL_FINAL_STATUS.md`):**
+   - Verified `reports/creative-assets/cutflow-pro-thumbnail-final.png` (`600 × 600`, `94,643` B, SHA-256 `E823F48B5BB39AEB3A02DF160C503BE5BA052108F30807A5170F30BF2D68945F`).
+   - Staged into `browser_sandbox/uploads/` and uploaded via `setInputFiles` into Gumroad's Thumbnail `<input type="file">` (`POST /links/txxkel/thumbnails` → HTTP `200`, hosted at `https://public-files.gumroad.com/xofe5ysgsue91me45b9uzasrxim1`).
+   - Saved (`PUT /links/txxkel` → HTTP `200`), reload-verified persistence with primary Cover (`https://public-files.gumroad.com/jjlkb3d55htr28jjt8ouv93wuv58`) untouched and primary, and verified visually in `https://gumroad.com/products` and `https://apexlocallabs.gumroad.com/l/cutflow-pro`.
+2. **GA4 Native Events, Custom Snippet Runtime Architecture & Cross-Domain Verification (`reports/GA4_GUMROAD_PURCHASE_TRACKING_FINAL.md`):**
+   - **Native Events (`VERIFIED`):** `gtag/js?id=G-WQDDD9FCFY` loads (HTTP `200`) and fires `en=page_view` (HTTP `204`) on product pages and checkout; native `view_item` and `add_to_cart` are not emitted by Gumroad.
+   - **Custom Snippets Pilot Test (`DIAGNOSED` — `UNSUPPORTED` without duplicate `gtag.js`):** Pilot-tested `GA4 Product Events - CutFlow Pro (txxkel)` on `txxkel` (`Location: Product page`). Empirically verified that Gumroad loads custom snippets inside a bare cross-origin `https://gumroad-analytics.com/txxkel?location=product` iframe with **zero `gtag.js` loaded** and **zero access to the parent `apexlocallabs.gumroad.com` DOM/CTA**. Per strict no-duplicate-`gtag.js` and no-cross-origin-DOM-access rules, removed the pilot snippet cleanly (`0` custom snippets, `G-WQDDD9FCFY` ON, `0` duplicate tags) instead of installing dead no-op Product/Receipt snippets.
+   - **Cross-Domain & `_gl=` (`BLOCKED` — 2-minute owner action):** GA4 Admin → Data Streams → GetApexLocal (`16323207084`) → **Configure tag settings** opened `<iframe title="Google Tag Manager" src="https://tagmanager.google.com/lite/...">`, which redirected to protected auth origin `https://accounts.google.com` (`401. That's an error`). Live click test from `https://getapexlocal.com/` → `https://apexlocallabs.gumroad.com/l/cutflow-pro` confirmed clean HTTP `200` navigation with `hasGl: false` (separate `cid`s across domains).
+   - **Purchase Event (`NOT TESTED`):** No fake purchase created; requires a real future transaction.
+3. **All Seven Galleries, Bundle (`nvaeer`), Pricing & Affiliates Re-Verified Read-Only (`VERIFIED`):**
+   - `7 / 7` public listings HTTP `200`, `0` broken images, exact preserved prices (`$179` / `$49` / `$49` / `$39` / `$49` / `$39` / `$59`).
+   - Complete Bundle (`nvaeer`): `1` folder (`Untitled`), `6` unique ZIPs, `0` duplicates, `Includes: 6 files · ZIP · 37.8 MB`.
+   - `7 / 7` affiliate settings enabled at `50%` (`$89.50` / `$24.50` / `$24.50` / `$19.50` / `$24.50` / `$19.50` / `$29.50` gross), Discover `10%` opted IN.
+
+### C. Final Remaining Owner Actions (0 Blocking Commercial or Website Defects)
+1. **`OPTIONAL` / `BLOCKED` — GA4 Cross-Domain Measurement (~2 minutes in desktop browser):** Open GA4 Admin → Data Streams → **GetApexLocal** (`16323207084` / `G-WQDDD9FCFY`) → **Configure tag settings** → **Configure your domains** → add `getapexlocal.com`, `apexlocallabs.gumroad.com`, and `gumroad.com`, then click **Save** and verify `_gl=` on outbound Gumroad clicks.
+2. **`NOT TESTED` (Passive Observation) — Live GA4 `purchase` Event:** Verify upon the first legitimate future customer sale (Gumroad's sales ledger remains authoritative).
+3. **`OWNER-CONTROLLED` — Production Promotion:** When ready to promote preview `36f8e439` (`docs/`) to `https://getapexlocal.com`, run:
+   `npx.cmd --yes wrangler pages deploy docs --project-name=getapexlocal --branch=main`
+   *(Instant production rollback `5285d90b-f778-4710-b3b7-2859d04adba7` remains preserved.)*

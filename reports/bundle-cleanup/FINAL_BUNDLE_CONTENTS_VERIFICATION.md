@@ -62,3 +62,10 @@ Both Folder 2 duplicates were downloaded fresh from `https://gumroad.com/product
 - Re-inspected `https://gumroad.com/products/nvaeer/edit/content` (read-only): confirmed **1 folder (`Untitled`)** containing **all 6 unique product ZIPs** and **0 duplicates**.
 - Re-inspected `https://apexlocallabs.gumroad.com/l/apex-pro-bundle` (read-only): HTTP `200`, `$179`, **`Includes: 6 files · ZIP · 37.8 MB`**, intact description, 0 broken images.
 - Both duplicate backups remain preserved in `reports/bundle-cleanup/backup/` (excluded from Git). No files were modified.
+
+---
+
+## 6. Final Last-Mile Read-Only Re-Verification (Nov 27, 2026 — 17:16 CST)
+- Re-inspected `https://gumroad.com/products/nvaeer/edit/content` (read-only; `Undo`/`Redo` disabled; zero edits): confirmed **1 folder (`Untitled`)**, **all 6 unique product ZIPs**, **0 duplicates**.
+- Re-inspected `https://apexlocallabs.gumroad.com/l/apex-pro-bundle` (read-only): HTTP `200`, `$179`, **`Includes: 6 files · ZIP · 37.8 MB`**, `0` broken images.
+- **Fresh Screenshots:** `reports/final-commercial-release-screenshots/gumroad_bundle_6_files_reverified_2026-11-27.png`, `reports/final-commercial-release-screenshots/gumroad_public_00_bundle_reverified_2026-11-27.png`.

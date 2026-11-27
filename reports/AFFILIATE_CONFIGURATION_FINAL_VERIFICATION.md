@@ -57,3 +57,10 @@ Re-inspected `https://gumroad.com/affiliates` and `https://gumroad.com/affiliate
 ## 6. Final Closeout Read-Only Recheck (Nov 27, 2026 — 15:47 CST)
 - Re-inspected `https://gumroad.com/affiliates` and `https://gumroad.com/affiliates/onboarding` read-only after completing the CutFlow Pro cover replacement.
 - Confirmed **7 / 7 products enabled at 50%**, **Discover 10% opted IN**, and **0 settings modified**.
+
+---
+
+## 7. Final Last-Mile Read-Only Recheck (Nov 27, 2026 — 17:15 CST)
+- Re-inspected `https://gumroad.com/affiliates/onboarding` and `https://gumroad.com/products` read-only after completing the CutFlow Pro 600×600 thumbnail upload and GA4 verification.
+- Confirmed **7 / 7 products enabled (`checked: true`) at 50%** (`$89.50` / `$24.50` / `$24.50` / `$19.50` / `$24.50` / `$19.50` / `$29.50` gross), exact prices preserved, Discover 10% opted IN, and **0 settings modified**.
+- **Fresh Screenshot:** `reports/final-commercial-release-screenshots/gumroad_affiliates_50pct_reverified_2026-11-27.png`

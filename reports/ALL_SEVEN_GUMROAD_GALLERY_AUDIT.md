@@ -28,7 +28,7 @@ However, the **visual cover images** across the listings are legacy UI/web-proto
 - **Public URL:** `https://apexlocallabs.gumroad.com/l/cutflow-pro`
 - **Public File Badge:** `Includes: 1 file · ZIP · 4.3 MB`
 - **Gallery Slides:** **1 slide** — **NEW PRIMARY COVER LIVE** (`https://public-files.gumroad.com/wxjmcqxifmmtfylwnhs4i8tbhbj7`, uploaded via Gumroad External link from `https://36f8e439.getapexlocal.pages.dev/assets/media/cutflow-cover-final.png`). Legacy misleading cover (`Export Timeline XML / EDL` / `GPU Encode`) **REMOVED** after verification.
-- **Thumbnail:** Empty — **BLOCKED (Optional)** because Gumroad's Thumbnail uploader has no External link option and `browser_sandbox/uploads/` is not provisioned. Verified `600×600` PNG (`reports/creative-assets/cutflow-pro-thumbnail-final.png`) is ready for 30-second owner upload.
+- **Thumbnail:** **COMPLETE & VERIFIED (Nov 27, 2026 — 16:52 CST)** — Separate `600×600` PNG (`reports/creative-assets/cutflow-pro-thumbnail-final.png`, `94,643` B, SHA-256 `E823F48B5BB39AEB3A02DF160C503BE5BA052108F30807A5170F30BF2D68945F`) uploaded via `POST /links/txxkel/thumbnails`, hosted at `https://public-files.gumroad.com/xofe5ysgsue91me45b9uzasrxim1`, saved, reload-verified, and confirmed in `https://gumroad.com/products`. See `reports/CUTFLOW_THUMBNAIL_FINAL_STATUS.md`.
 - **Updated Screenshot:** `reports/final-commercial-release-screenshots/gumroad_public_01_cutflow_gallery_updated_2026-11-27.png` *(prior pre-update screenshot preserved at `gumroad_public_01_cutflow_gallery.png`)*
 - **Visual Discrepancies Remaining:** **NONE** on primary cover (zero NLE XML/EDL, zero GPU encode, zero 3-second claims; 100% aligned with `$49` description).
 

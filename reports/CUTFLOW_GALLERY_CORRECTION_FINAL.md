@@ -39,21 +39,21 @@ All local replacement assets and pre-correction backups were independently verif
 | **Main Cover Upload (`cutflow-cover-final.png`)** | **COMPLETE & VERIFIED** | `locator.setInputFiles` returned `browser_sandbox/uploads/ is not provisioned`. Used Gumroad's native Cover dialog → **External link** with `https://36f8e439.getapexlocal.pages.dev/assets/media/cutflow-cover-final.png` (`POST /links/txxkel/asset_previews` → HTTP 200). Gumroad fetched and stored its own copy (`https://public-files.gumroad.com/jjlkb3d55htr28jjt8ouv93wuv58`), dragged to position #1, clicked **Save changes** (HTTP 200), and reload-verified persistence. |
 | **Old Misleading Cover Removal** | **COMPLETE & VERIFIED** | Only AFTER verifying the new cover was stored on Gumroad, primary, and publicly visible, removed ONLY the legacy cover (`https://public-files.gumroad.com/ir2eueddlvjpbm1me2kup6d5y0fc` showing `Export Timeline XML / EDL` / `GPU Encode`), clicked **Save changes** (HTTP 200), and reload-verified only the new cover remains. Local backup preserved in `reports/asset-backups/cutflow-pre-correction/`. |
 | **Public Listing Verification (`https://apexlocallabs.gumroad.com/l/cutflow-pro`)** | **VERIFIED** | HTTP 200, `$49` one-time, `Includes: 1 file · ZIP · 4.3 MB`, 0 broken images, 0 carousel tabs, new primary cover live (`https://public-files.gumroad.com/wxjmcqxifmmtfylwnhs4i8tbhbj7`), visually inspected clean. |
-| **Separate Thumbnail Upload (`cutflow-thumbnail-final.png`)** | **BLOCKED (Optional / Local Picker Only)** | Gumroad's separate Thumbnail section renders only `<input type="file">` with **no** External link / URL option, and `locator.setInputFiles('cutflow-thumbnail-final.png')` failed with `browser_sandbox/uploads/ is not provisioned`. Thumbnail slot remains empty; verified `600×600` PNG preserved ready for owner upload. |
+| **Separate Thumbnail Upload (`cutflow-thumbnail-final.png`)** | **COMPLETE & VERIFIED (Nov 27, 2026 — 16:52 CST)** | Staged verified `600×600` PNG (`94,643` B, SHA-256 `E823F48B5BB39AEB3A02DF160C503BE5BA052108F30807A5170F30BF2D68945F`) into `browser_sandbox/uploads/` and uploaded via `setInputFiles` into Gumroad's Thumbnail `<input type="file">` (`POST /links/txxkel/thumbnails` → HTTP `200`, hosted at `https://public-files.gumroad.com/xofe5ysgsue91me45b9uzasrxim1`). Saved (`PUT /links/txxkel` → HTTP `200`), reload-verified persistence with primary cover untouched, and verified on `https://gumroad.com/products` and `https://apexlocallabs.gumroad.com/l/cutflow-pro`. See `reports/CUTFLOW_THUMBNAIL_FINAL_STATUS.md`. |
 
 ---
 
-## 3. Exact 30-Second Owner Action for Optional Thumbnail Upload
+## 3. Remaining Owner Actions
 
-The main Gumroad cover is already **COMPLETE & LIVE**. To optionally add the separate `600×600` Thumbnail (used in customer library & Discover cards):
-1. Open `https://gumroad.com/products/txxkel/edit`.
-2. Under **Thumbnail**, upload `reports/creative-assets/cutflow-pro-thumbnail-final.png` (`600 × 600`, `94,643` B).
-3. Click **Save changes** and reload to confirm persistence.
+**NONE.** Both the CutFlow Pro primary Cover (`1280×720`) and separate Thumbnail (`600×600`) are uploaded, saved, reload-verified, and live on Gumroad (`txxkel`), with the old misleading NLE/EDL/GPU cover removed and backed up locally.
 
 ---
 
 ## 4. Evidence Screenshots
-- **NEW — Public CutFlow Gumroad listing (updated cover live, legacy cover removed):** `reports/final-commercial-release-screenshots/gumroad_public_01_cutflow_gallery_updated_2026-11-27.png`
+- **NEW — Saved Thumbnail in Editor (post-reload):** `reports/final-commercial-release-screenshots/gumroad_cutflow_thumbnail_editor_saved_2026-11-27.png`
+- **NEW — Products List displaying CutFlow Thumbnail:** `reports/final-commercial-release-screenshots/gumroad_products_list_cutflow_thumbnail_2026-11-27.png`
+- **NEW — Public CutFlow Listing (post-thumbnail upload):** `reports/final-commercial-release-screenshots/gumroad_public_01_cutflow_after_thumbnail_2026-11-27.png`
+- **Public CutFlow Gumroad listing (updated cover live, legacy cover removed):** `reports/final-commercial-release-screenshots/gumroad_public_01_cutflow_gallery_updated_2026-11-27.png`
 - Prior baseline (before update, preserved untouched): `reports/final-commercial-release-screenshots/gumroad_public_01_cutflow_gallery.png`
 - Website Preview (`36f8e439`) CutFlow desktop: `reports/final-commercial-release-screenshots/preview_36f8e439_cutflow_desktop_1440x900.png`
 - Website Preview (`36f8e439`) CutFlow mobile: `reports/final-commercial-release-screenshots/preview_36f8e439_cutflow_mobile_390x844.png`
