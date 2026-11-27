@@ -12,13 +12,15 @@
 
 ## 1. Executive Release Verdict
 
-### **VERDICT: `CONDITIONALLY READY — GUMROAD LISTING CORRECTIONS REQUIRE AUTHENTICATED OWNER ACTION`**
+### **VERDICT: `NOT READY — CUSTOMER-FACING RELEASE BLOCKER REMAINS`**
+
+*(Updated November 27, 2026 12:13 CST — See Section 13 below for the complete commercial completion audit.)*
 
 **Technical & Website Release Readiness (`docs/` on Preview `fb552571`):** **PASS (Ready for Owner Review & Promotion)**  
-Every website defect discovered at checkpoint `e5c1b24`—including the live homepage `Data & Agency Work 100% Offline` contradiction, 11 `AgencyPixel Hunter Pro` cards labeled `100% Offline Windows` on `/compare/`, `all 6 of our offline Windows utilities` on `/compare-silence-removers`, remaining ClipBounty `hardware acceleration` / `GPU-accelerated` comparison claims, and remaining DataScrubber `"in 2 seconds"` / unqualified `E.164` comparison strings—has been corrected at the source-of-truth build templates, rebuilt via `scripts/sync_pricing.py`, verified by `16/16` financial unit test groups, `96`-page static QA (`0` failures), `69` multi-viewport Playwright runs (`0` overflow, `0` JS errors, `0` broken images), `9/9` freshly inspected screenshots, and live Cloudflare preview verification (`29/29` HTTP 200 + live Playwright browser/calculator verification on `https://fb552571.getapexlocal.pages.dev`).
+Every website defect discovered at checkpoint `e5c1b24`—including the live homepage `Data & Agency Work 100% Offline` contradiction, 11 `AgencyPixel Hunter Pro` cards labeled `100% Offline Windows` on `/compare/`, `all 6 of our offline Windows utilities` on `/compare-silence-removers`, remaining ClipBounty `hardware acceleration` / `GPU-accelerated` comparison claims, and remaining DataScrubber `"in 2 seconds"` / unqualified `E.164` comparison strings—has been corrected at the source-of-truth build templates, rebuilt via `scripts/sync_pricing.py`, verified by `16/16` financial unit test groups (re-verified Nov 27, 2026 12:01 CST), `96`-page static QA (`0` failures), `69` multi-viewport Playwright runs (`0` overflow, `0` JS errors, `0` broken images), `9/9` freshly inspected screenshots, and live Cloudflare preview verification (`29/29` HTTP 200 + live Playwright browser/calculator verification on `https://fb552571.getapexlocal.pages.dev`).
 
-**Commercial Release Blocker (External Account Dependency — Not Falsely Cleared):**  
-All **seven** live public Gumroad product checkout pages (`https://apexlocallabs.gumroad.com/l/*`) still display their legacy, inaccurate marketing descriptions (blanket "100% offline" claims covering AgencyPixel Hunter Pro, false CutFlow DaVinci EDL/FCPXML and Premiere XML claims, unsupported DataScrubber "500,000+ rows in seconds" / "millions in milliseconds" / global E.164 / "spam traps" claims, unsupported PalletProfit MSRP/eBay valuation claims, unsupported AgencyPixel LinkedIn Insight Tag / active ad spend / "thousands per hour" claims, raw literal `###`/`---` Markdown characters, and missing refund/support wording). Because the Gumroad seller dashboard (`https://app.gumroad.com/products`) redirected to `https://gumroad.com/login?next=%2Fproducts` (**`NOT_AUTHENTICATED`**), live Gumroad descriptions were **not** modified. Complete, source-verified replacement copy for all seven listings is prepared and audited in `reports/gumroad-final-copy/00-COMPLETE-BUNDLE.md` through `06-AGENCYPIXEL-HUNTER-PRO.md`. **Production promotion should proceed only after the owner signs in to Gumroad and publishes the seven corrected descriptions (or in immediate lockstep with that update).**
+**Commercial Release Blocker (5 of 7 Public Gumroad Listings Still Legacy — Requires Owner Reauthentication):**  
+Live public inspection on `https://apexlocallabs.gumroad.com/l/*` confirmed that **2 of 7** listings (`apex-pro-bundle` at `$179` and `cutflow-pro` at `$49`) are updated and verified live, while **5 of 7** live public listings (`clipbounty-studio`, `palletprofit-pro`, `showbuilder-pro`, `datascrubber-pro`, and `agencypixel-hunter-pro`) still display their legacy, inaccurate marketing descriptions. Because `https://app.gumroad.com/products` redirected to `https://gumroad.com/login?next=%2Fproducts` (**`NOT_AUTHENTICATED`**) in this browser session, authenticated Gumroad updates, per-product affiliate re-checks, hosted ZIP downloads/SHA-256 verification, and Gumroad GA4 setting inspection could not proceed. Complete, source-verified replacement copy remains ready in `reports/gumroad-final-copy/02-CLIPBOUNTY-STUDIO.md` through `06-AGENCYPIXEL-HUNTER-PRO.md`. **Production promotion must remain paused until the owner signs in to Gumroad so the remaining five listings and hosted deliverables are updated and verified.**
 
 ---
 
@@ -274,3 +276,42 @@ No unresolved technical website blockers remain. The following external, owner-a
    - Review `https://fb552571.getapexlocal.pages.dev`, complete the Gumroad description updates above, run the promotion command in Section 11, and submit `https://getapexlocal.com/sitemap.xml` in Google Search Console / Bing Webmaster Tools.
 5. **Non-Blocking Future Desktop Binary Improvements:**
    - Consider obtaining an EV / Trusted Signing certificate for future desktop builds to eliminate Windows SmartScreen "Unknown Publisher" warnings, and update any legacy Whop links inside desktop app help ribbons during the next binary release cycle.
+
+---
+
+## 13. Final Commercial Completion Verification Addendum (Nov 27, 2026 — 12:13 CST)
+
+### A. Resumed Checkpoints & Execution Scope
+- **Resumed Git Commit:** `2590aa165b5f015c7ad3e9f12aa444eb7d6d92b0` on `overhaul/2026-11-27-complete-repair`.
+- **Cloudflare Preservation Re-Verified (Read-Only):** Production deployment remains `5285d90b-f778-4710-b3b7-2859d04adba7` (`main`, untouched); preview deployment remains `fb552571-673f-4eda-8c52-7ef1549cdc79` (`https://fb552571.getapexlocal.pages.dev`).
+- **Existing Technical QA Preserved & Re-Verified:**
+  - `node scripts/test_finance.js` re-executed: **16 / 16 PASS**.
+  - Website HTML parity scan across all 97 HTML files in `docs/`: `0` occurrences of `Data & Agency Work 100% Offline`, `0` `all 6 of our offline`, `0` `hardware-accelerated`/`GPU-accelerated`, `0` `500,000+ row`/`millions in milliseconds`, `0` `14-day refund`, `0` `whop.com`; `G-WQDDD9FCFY` preserved in `docs/site-config.js`; `support@getapexlocal.com` and extensionless `https://getapexlocal.com` canonicals verified.
+  - Local installer SHA-256 hashes (`docs/downloads/*.exe`) re-computed via PowerShell `Get-FileHash`: **6 / 6 EXACT MATCH** against `docs/support.html`.
+
+### B. Newly Performed Gumroad Public Listing Verification
+- **Browser Session Status:** `https://app.gumroad.com/products` redirected to `https://gumroad.com/login?next=%2Fproducts` (`NOT_AUTHENTICATED`) in this browser session. Per safety policy, authenticated actions stopped, no credentials were requested, and the login tab remains open for owner reauthentication.
+- **Public Verification Results (`reports/GUMROAD_FINAL_VERIFICATION_2026-11-27.md`):**
+  1. `apex-pro-bundle` (`$179`): **UPDATED & VERIFIED LIVE** (matches `00-COMPLETE-BUNDLE.md`).
+  2. `cutflow-pro` (`$49`): **UPDATED & VERIFIED LIVE** (matches `01-CUTFLOW-PRO.md`).
+  3. `clipbounty-studio` (`$49`): **LEGACY COPY STILL LIVE** (blocked on auth).
+  4. `palletprofit-pro` (`$39`): **LEGACY COPY STILL LIVE** (blocked on auth).
+  5. `showbuilder-pro` (`$49`): **LEGACY COPY STILL LIVE** (blocked on auth).
+  6. `datascrubber-pro` (`$39`): **LEGACY COPY STILL LIVE** (blocked on auth).
+  7. `agencypixel-hunter-pro` (`$59`): **LEGACY COPY STILL LIVE** (blocked on auth).
+- **Evidence Artifacts Created:**
+  - Execution Log: `reports/GUMROAD_COMPLETION_EXECUTION_LOG_2026-11-27.md`
+  - Public Pre-Update Snapshot: `reports/gumroad-original-descriptions/2026-11-27_public_preupdate_snapshot.md`
+  - Public Verification Report & Screenshots: `reports/GUMROAD_FINAL_VERIFICATION_2026-11-27.md` + 7 PNGs in `reports/gumroad-final-public-verification/`
+  - Affiliate Report: `reports/AFFILIATE_CONFIGURATION_FINAL_VERIFICATION.md`
+  - Hosted Download Integrity Report: `reports/GUMROAD_HOSTED_DOWNLOAD_INTEGRITY_FINAL.md`
+  - Conversion Tracking Report: `reports/GUMROAD_CONVERSION_TRACKING_FINAL.md`
+
+### C. Remaining Owner-Controlled Actions
+1. **BLOCKING — Reauthenticate Into Gumroad (`https://gumroad.com/login?next=%2Fproducts`):** Sign in within the open browser pane so the agent (or owner) can complete:
+   - Sequential updates + reload/public verification for the remaining **5** listings (`ClipBounty Studio`, `PalletProfit Pro`, `ShowBuilder Pro`, `DataScrubber Pro`, `AgencyPixel Hunter Pro`).
+   - Individual dashboard verification of all 7 affiliate settings (50% payout, enabled state).
+   - Authenticated download, safe extraction, and SHA-256 verification of all hosted Gumroad ZIP packages (6 individual + bundle).
+   - Direct inspection of Gumroad Settings -> Third-party analytics (Google Analytics Property ID field).
+2. **OPTIONAL — Gumroad GA4 Measurement ID:** Completed-purchase conversion tracking remains unconfigured/unverified until `G-WQDDD9FCFY` is intentionally saved in Gumroad Third-Party Analytics and a live transaction is verified.
+3. **OWNER APPROVAL — Production Promotion:** Only after all 7 public Gumroad listings and hosted downloads are verified complete, run `npx.cmd --yes wrangler pages deploy docs --project-name=getapexlocal --branch=main`.
