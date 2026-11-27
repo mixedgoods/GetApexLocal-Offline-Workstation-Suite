@@ -26,9 +26,14 @@ AFFILIATE_URL = "https://apexlocallabs.gumroad.com/affiliates"
 REFUND_POLICY_TITLE = "30-Day Technical Compatibility Refund Policy"
 REFUND_POLICY_SUMMARY = (
     "Every license is covered by our 30-day technical compatibility refund policy. "
-    "If a utility fails to install or run as documented on a supported 64-bit Windows 10 or Windows 11 PC, "
-    "email support@getapexlocal.com with your Gumroad receipt and error details. "
-    "If we cannot resolve the issue promptly, we issue a full 100% refund through Gumroad."
+    "Within 30 calendar days of purchase, if a utility fails to install, launch, or run its documented features on a supported 64-bit Windows 10 or Windows 11 PC, "
+    "email support@getapexlocal.com with your Gumroad receipt and error details so our support team has an opportunity to resolve the technical issue. "
+    "If a covered compatibility defect cannot be resolved under the policy, we issue a full 100% refund through Gumroad."
+)
+
+LICENSE_SUMMARY_SHORT = (
+    "Perpetual commercial license covering the individual purchaser or purchasing business across multiple 64-bit Windows 10 and Windows 11 PCs owned or controlled by that same licensee. "
+    "License rights are non-transferable and do not permit redistribution, reselling, sublicensing, or sharing installers with unrelated individuals, businesses, or third parties."
 )
 
 PRODUCTS = [
@@ -308,15 +313,15 @@ PRODUCTS = [
         ],
         "how_it_works": [
             "Select any local .csv, .tsv, or delimited .txt file.",
-            "Choose your cleaning rules (deduplication, email syntax filter, name/company normalization, phone formatting).",
-            "Run the local scrub—DataScrubber Pro processes tens of thousands of rows in seconds with zero row caps.",
+            "Choose your cleaning rules (deduplication, email syntax & typo repair, burner/role filter, name/company normalization, phone formatting).",
+            "Run the local scrub—in synthetic Windows benchmarks, DataScrubber Pro processed 10,000 rows in ~0.7s, 50,000 rows in ~2.8s, and 100,000 rows in ~6.0s (~119 MB peak Python heap; actual speed depends on hardware and columns).",
             "Open your CLEAN CSV for CRM import and review the REJECTED CSV audit log."
         ],
         "inputs": "Local .csv, .tsv, and delimited .txt files.",
-        "outputs": "Two local .csv files per run: *_CLEAN_<timestamp>.csv and *_REJECTED_<timestamp>.csv.",
+        "outputs": "Two local .csv files per run saved to DataScrubber_Exports (or your chosen folder): *_CLEAN_<timestamp>.csv and *_REJECTED_<timestamp>.csv.",
         "requirements": "Windows 10 or Windows 11 (64-bit), 4 GB+ RAM (8 GB+ recommended for 100,000+ row files).",
         "example_title": "Worked Example: Pre-Cleaning a 50,000-Row Outbound Lead Export",
-        "example_body": "Before paying a cloud email verifier per row, running a 50,000-row scraped CSV through DataScrubber Pro locally strips duplicate records, malformed addresses, and blank rows first—meaning you only pay SMTP verification fees on unique, syntactically valid contacts.",
+        "example_body": "In local synthetic testing on Windows, DataScrubber Pro scrubbed a 50,000-row dirty lead CSV (5.72 MB) in ~2.8 seconds (~60 MB peak Python heap) and a 100,000-row CSV (11.45 MB) in ~6.0 seconds (~119 MB peak Python heap) with zero errors—stripping duplicates, malformed addresses, burner domains, and blank rows before you spend paid SMTP verification credits.",
         "limitations": [
             "Performs 100% offline syntax, format, and deduplication cleaning—it does NOT perform live MX/SMTP server pinging or mailbox existence checks (use a dedicated SMTP verifier after local pre-cleaning if you need deliverability pinging).",
             "For complex multi-table joins, pivot transforms, or scripting pipelines, OpenRefine (free, open-source) or Easy Data Transform ($99–$198) offer broader general-purpose data wrangling.",

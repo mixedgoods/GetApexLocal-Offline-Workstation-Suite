@@ -4,31 +4,18 @@
     <PAD_VERSION>4.0</PAD_VERSION>
   </MASTER_PAD_VERSION_INFO>
   <Company_Info>
-    <Company_Name>Get Apex Local</Company_Name>
-    <Address_1>123 Innovation Way</Address_1>
-    <City_Town>Denver</City_Town>
-    <State_Province>CO</State_Province>
-    <Zip_Postal_Code>80202</Zip_Postal_Code>
-    <Country>United States</Country>
+    <Company_Name>Apex Local Labs</Company_Name>
     <Company_WebSite_URL>https://getapexlocal.com</Company_WebSite_URL>
-    <Contact_Info>
-      <Author_First_Name>Shawn</Author_First_Name>
-      <Author_Last_Name>Montgomery</Author_Last_Name>
-      <Author_Email>shawn@getapexlocal.com</Author_Email>
-      <Contact_First_Name>Shawn</Contact_First_Name>
-      <Contact_Last_Name>Montgomery</Contact_Last_Name>
-      <Contact_Email>shawn@getapexlocal.com</Contact_Email>
-    </Contact_Info>
     <Support_Info>
       <Support_Email>support@getapexlocal.com</Support_Email>
-      <Support_URL>https://getapexlocal.com</Support_URL>
+      <Support_URL>https://getapexlocal.com/support</Support_URL>
     </Support_Info>
   </Company_Info>
   <Program_Info>
     <Program_Name>AgencyPixel Hunter Pro</Program_Name>
     <Program_Version>2.4.0</Program_Version>
     <Program_Release_Month>11</Program_Release_Month>
-    <Program_Release_Day>16</Program_Release_Day>
+    <Program_Release_Day>27</Program_Release_Day>
     <Program_Release_Year>2026</Program_Release_Year>
     <Program_Cost_Dollars>59.00</Program_Cost_Dollars>
     <Program_Type>Commercial</Program_Type>
@@ -37,8 +24,8 @@
     <Program_OS_Support>Win10 x64, Win11 x64, Windows 10, Windows 11</Program_OS_Support>
     <Program_Language>English</Program_Language>
     <File_Info>
-      <File_Size_Bytes>69000000</File_Size_Bytes>
-      <File_Size_MB>65.80</File_Size_MB>
+      <File_Size_Bytes>1902592</File_Size_Bytes>
+      <File_Size_MB>1.81</File_Size_MB>
     </File_Info>
     <Expire_Info>
       <Has_Expire_Info>N</Has_Expire_Info>
@@ -46,31 +33,39 @@
   </Program_Info>
   <Program_Descriptions>
     <English>
-      <Keywords>ad tracking scanner, pixel audit tool, marketing agency lead gen, meta pixel scanner, ga4 auditor</Keywords>
-      <Char_Desc_45>Bulk ad tracking pixel audit scanner.</Char_Desc_45>
-      <Char_Desc_80>High-speed ad tracking pixel auditor and agency marketing lead generation tool.</Char_Desc_80>
-      <Char_Desc_250>AgencyPixel Hunter Pro is an offline desktop auditing scanner that identifies broken, missing, or misconfigured Meta, Google, and TikTok ad tracking pixels across prospective client websites.</Char_Desc_250>
-      <Char_Desc_450>AgencyPixel Hunter Pro enables marketing agencies and freelancers to scan prospect websites in bulk, detecting missing Meta Pixel, TikTok Pixel, Google Ads tags, and GA4 events. Automatically compiles branded audit reports to pitch conversion rate optimization services.</Char_Desc_450>
-      <Char_Desc_2000>AgencyPixel Hunter Pro is a high-speed desktop lead generation and technical auditing utility engineered for digital marketing agencies, media buyers, and freelance web consultants.
+      <Char_Desc_45>Multi-threaded Windows desktop ad-pixel, CMS</Char_Desc_45>
+      <Char_Desc_80>Multi-threaded Windows desktop ad-pixel, CMS, and public contact scanner for age</Char_Desc_80>
+      <Char_Desc_250>Load a CSV or TXT list of business domains on Windows, scan live websites directly from your PC to detect Meta/TikTok/Google pixels, CMS platforms, and visible contact info, and export an enriched CSV—no monthly BuiltWith or Wappalyzer subscriptions.</Char_Desc_250>
+      <Char_Desc_450>Load a CSV or TXT list of business domains on Windows, scan live websites directly from your PC to detect Meta/TikTok/Google pixels, CMS platforms, and visible contact info, and export an enriched CSV—no monthly BuiltWith or Wappalyzer subscriptions. Network mode: Local PC App • Internet Required to Scan. Requires internet connectivity to send direct HTTP/HTTPS GET requests from your Windows PC to the target websites in your CSV. Your input lists</Char_Desc_450>
+      <Char_Desc_2000>AgencyPixel Hunter Pro (v2.4.0) by Apex Local Labs
 
-Key Features:
-- Multi-Engine Tracking Detection: Accurately scans for Meta (Facebook) Pixel, Google Analytics 4, Google Tag Manager, TikTok Pixel, Pinterest Tag, and LinkedIn Insight Tags.
-- Bulk Domain Auditing: Scan lists of hundreds of prospective business websites simultaneously to find businesses spending ad dollars with missing or misconfigured tracking.
-- Automated Audit Reports: Generates professional, client-ready PDF and HTML tracking health scorecards to demonstrate immediate client value.
-- 100% Offline & Private: Store your agency lead lists, prospect data, and scan results securely on your own hardware.
-- No Recurring Monthly Fees: $59 one-time payment for lifetime agency use.</Char_Desc_2000>
+Load a CSV or TXT list of business domains on Windows, scan live websites directly from your PC to detect Meta/TikTok/Google pixels, CMS platforms, and visible contact info, and export an enriched CSV—no monthly BuiltWith or Wappalyzer subscriptions.
+
+Verified Capabilities:
+- Reads a local .csv or .txt list of business URLs/domains and scans public web pages concurrently from your Windows PC.
+- Detects installed marketing pixels &amp; analytics tags in page markup: Meta/Facebook Pixel, Google Analytics (GA4), Google Tag Manager (GTM), and TikTok Pixel.
+- Identifies common website platforms/CMS: Shopify, WordPress, Wix, Squarespace, Webflow, and HubSpot.
+- Extracts publicly visible email addresses and social profile links (such as Instagram handles) directly from scanned pages.
+- Exports an enriched .csv spreadsheet locally with zero per-domain credit charges.
+
+Networking &amp;amp; Privacy: Requires internet connectivity to send direct HTTP/HTTPS GET requests from your Windows PC to the target websites in your CSV. Your input lists and enriched CSV exports stay strictly on your local disk—nothing is uploaded to Apex Local Labs servers.
+Known Limitations:
+- REQUIRES AN ACTIVE INTERNET CONNECTION: AgencyPixel Hunter Pro runs locally on your PC (no Apex cloud servers or per-credit billing), but it MUST connect over the internet to download and inspect each target website&#x27;s public HTML.
+- Not a hosted global lead database like BuiltWith or Apollo—you supply your own list of domains to scan.
+
+License: Perpetual commercial license covering the individual purchaser or purchasing business across multiple 64-bit Windows 10 and Windows 11 PCs owned or controlled by that same licensee. License rights are non-transferable and do not permit redistribution, reselling, sublicensing, or sharing installers with unrelated individuals, businesses, or third parties.
+Price: $59.00 one-time commercial license (Windows 10/11 64-bit).</Char_Desc_2000>
     </English>
   </Program_Descriptions>
   <Web_Info>
     <Application_URLs>
-      <Application_Info_URL>https://getapexlocal.com/agencypixel-hunter-pro</Application_Info_URL>
-      <Application_Order_URL>https://getapexlocal.com/agencypixel-hunter-pro</Application_Order_URL>
-      <Application_Screenshot_URL>https://getapexlocal.com/assets/images/agencypixel-hunter-pro-mockup.png</Application_Screenshot_URL>
-      <Application_Icon_URL>https://getapexlocal.com/assets/images/agencypixel-hunter-pro-icon.png</Application_Icon_URL>
+      <Application_Info_URL>https://getapexlocal.com/agencypixel-hunter</Application_Info_URL>
+      <Application_Order_URL>https://apexlocallabs.gumroad.com/l/agencypixel-hunter-pro</Application_Order_URL>
+      <Application_Screenshot_URL>https://getapexlocal.com/assets/media/agencypixel-ui.webp</Application_Screenshot_URL>
       <Application_XML_File_URL>https://getapexlocal.com/pad/agencypixel-hunter-pro.xml</Application_XML_File_URL>
     </Application_URLs>
     <Download_URLs>
-      <Primary_Download_URL>https://getapexlocal.com/downloads/AgencyPixel-Hunter-Setup-2.4.0-x64.exe</Primary_Download_URL>
+      <Primary_Download_URL>https://getapexlocal.com/downloads/AgencyPixel-Hunter-Pro-Setup-2.4.0.exe</Primary_Download_URL>
     </Download_URLs>
   </Web_Info>
 </XML_DIZ_INFO>

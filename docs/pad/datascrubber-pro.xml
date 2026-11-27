@@ -4,31 +4,18 @@
     <PAD_VERSION>4.0</PAD_VERSION>
   </MASTER_PAD_VERSION_INFO>
   <Company_Info>
-    <Company_Name>Get Apex Local</Company_Name>
-    <Address_1>123 Innovation Way</Address_1>
-    <City_Town>Denver</City_Town>
-    <State_Province>CO</State_Province>
-    <Zip_Postal_Code>80202</Zip_Postal_Code>
-    <Country>United States</Country>
+    <Company_Name>Apex Local Labs</Company_Name>
     <Company_WebSite_URL>https://getapexlocal.com</Company_WebSite_URL>
-    <Contact_Info>
-      <Author_First_Name>Shawn</Author_First_Name>
-      <Author_Last_Name>Montgomery</Author_Last_Name>
-      <Author_Email>shawn@getapexlocal.com</Author_Email>
-      <Contact_First_Name>Shawn</Contact_First_Name>
-      <Contact_Last_Name>Montgomery</Contact_Last_Name>
-      <Contact_Email>shawn@getapexlocal.com</Contact_Email>
-    </Contact_Info>
     <Support_Info>
       <Support_Email>support@getapexlocal.com</Support_Email>
-      <Support_URL>https://getapexlocal.com</Support_URL>
+      <Support_URL>https://getapexlocal.com/support</Support_URL>
     </Support_Info>
   </Company_Info>
   <Program_Info>
     <Program_Name>DataScrubber Pro</Program_Name>
     <Program_Version>1.0.0</Program_Version>
     <Program_Release_Month>11</Program_Release_Month>
-    <Program_Release_Day>16</Program_Release_Day>
+    <Program_Release_Day>27</Program_Release_Day>
     <Program_Release_Year>2026</Program_Release_Year>
     <Program_Cost_Dollars>39.00</Program_Cost_Dollars>
     <Program_Type>Commercial</Program_Type>
@@ -37,8 +24,8 @@
     <Program_OS_Support>Win10 x64, Win11 x64, Windows 10, Windows 11</Program_OS_Support>
     <Program_Language>English</Program_Language>
     <File_Info>
-      <File_Size_Bytes>65000000</File_Size_Bytes>
-      <File_Size_MB>61.99</File_Size_MB>
+      <File_Size_Bytes>1311744</File_Size_Bytes>
+      <File_Size_MB>1.25</File_Size_MB>
     </File_Info>
     <Expire_Info>
       <Has_Expire_Info>N</Has_Expire_Info>
@@ -46,27 +33,35 @@
   </Program_Info>
   <Program_Descriptions>
     <English>
-      <Keywords>csv deduplicator, data cleaner, offline csv tool, lead list scrubber, address normalizer, email deduplication</Keywords>
-      <Char_Desc_45>High-speed offline CSV data scrubber.</Char_Desc_45>
-      <Char_Desc_80>High-speed offline CSV deduplicator, lead list cleaner, and data normalizer.</Char_Desc_80>
-      <Char_Desc_250>DataScrubber Pro is an ultra-fast offline desktop application for Windows that deduplicates, standardizes, and scrubs massive CSV and Excel lead files with zero data privacy leaks.</Char_Desc_250>
-      <Char_Desc_450>DataScrubber Pro handles millions of rows without crashing Excel. Deduplicates by email, phone, or custom fuzzy matching, standardizes phone numbers to E.164, normalizes capitalization, and splits composite address fields. 100% offline for complete data security.</Char_Desc_450>
-      <Char_Desc_2000>DataScrubber Pro is a high-performance offline desktop data cleaning utility built for sales teams, marketing agencies, database administrators, and cold outreach specialists.
+      <Char_Desc_45>100% offline Windows CSV &amp; TSV cleaner, dedup</Char_Desc_45>
+      <Char_Desc_80>100% offline Windows CSV &amp; TSV cleaner, deduplicator, and lead normalizer.</Char_Desc_80>
+      <Char_Desc_250>Deduplicate 50,000+ CSV/TSV rows, strip invisible whitespace and broken encoding artifacts, normalize names/companies/phones, validate email syntax, and split clean vs. rejected audit CSVs locally.</Char_Desc_250>
+      <Char_Desc_450>Deduplicate 50,000+ CSV/TSV rows, strip invisible whitespace and broken encoding artifacts, normalize names/companies/phones, validate email syntax, and split clean vs. rejected audit CSVs locally. Network mode: 100% Offline. 100% offline. Zero network imports, zero telemetry, zero cloud uploads. Your customer and prospect CSV files never leave your Windows computer.</Char_Desc_450>
+      <Char_Desc_2000>DataScrubber Pro (v1.0) by Apex Local Labs
 
-Key Features:
-- Ultra-Fast File Processing: Processes multi-gigabyte CSV and TSV spreadsheets containing millions of rows in seconds without memory bottlenecking.
-- Advanced Deduplication: Match and eliminate duplicate records using exact matching, fuzzy name matching, or cross-column composite keys.
-- Data Standardization: Instantly formats phone numbers to international standards, cleans malformed email syntax, and normalizes messy address records.
-- 100% Confidential: Sensitive lead lists, customer CRM databases, and proprietary vendor files never leave your workstation.
-- Lifetime License: One-time payment of $39. No monthly subscription or row-based credits.</Char_Desc_2000>
+Deduplicate 50,000+ CSV/TSV rows, strip invisible whitespace and broken encoding artifacts, normalize names/companies/phones, validate email syntax, and split clean vs. rejected audit CSVs locally.
+
+Verified Capabilities:
+- Removes exact and case-insensitive duplicate email/contact rows locally in RAM.
+- Validates email syntax and classifies malformed, role-based, or invalid entries into a separate audit file.
+- Strips invisible characters, extra whitespace, and common encoding corruption.
+- Applies smart proper-casing to contact names and normalizes company names and phone numbers.
+- Exports TWO CSV files every run: a ready-to-import CLEAN CSV and a transparent REJECTED audit CSV so you never lose track of removed rows.
+
+Networking &amp;amp; Privacy: 100% offline. Zero network imports, zero telemetry, zero cloud uploads. Your customer and prospect CSV files never leave your Windows computer.
+Known Limitations:
+- Performs 100% offline syntax, format, and deduplication cleaning—it does NOT perform live MX/SMTP server pinging or mailbox existence checks (use a dedicated SMTP verifier after local pre-cleaning if you need deliverability pinging).
+- For complex multi-table joins, pivot transforms, or scripting pipelines, OpenRefine (free, open-source) or Easy Data Transform ($99–$198) offer broader general-purpose data wrangling.
+
+License: Perpetual commercial license covering the individual purchaser or purchasing business across multiple 64-bit Windows 10 and Windows 11 PCs owned or controlled by that same licensee. License rights are non-transferable and do not permit redistribution, reselling, sublicensing, or sharing installers with unrelated individuals, businesses, or third parties.
+Price: $39.00 one-time commercial license (Windows 10/11 64-bit).</Char_Desc_2000>
     </English>
   </Program_Descriptions>
   <Web_Info>
     <Application_URLs>
       <Application_Info_URL>https://getapexlocal.com/datascrubber-pro</Application_Info_URL>
-      <Application_Order_URL>https://getapexlocal.com/datascrubber-pro</Application_Order_URL>
-      <Application_Screenshot_URL>https://getapexlocal.com/assets/images/datascrubber-pro-mockup.png</Application_Screenshot_URL>
-      <Application_Icon_URL>https://getapexlocal.com/assets/images/datascrubber-pro-icon.png</Application_Icon_URL>
+      <Application_Order_URL>https://apexlocallabs.gumroad.com/l/datascrubber-pro</Application_Order_URL>
+      <Application_Screenshot_URL>https://getapexlocal.com/assets/media/datascrubber-ui.webp</Application_Screenshot_URL>
       <Application_XML_File_URL>https://getapexlocal.com/pad/datascrubber-pro.xml</Application_XML_File_URL>
     </Application_URLs>
     <Download_URLs>

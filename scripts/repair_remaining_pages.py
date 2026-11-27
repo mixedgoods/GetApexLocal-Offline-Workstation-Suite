@@ -1,17 +1,22 @@
 # -*- coding: utf-8 -*-
 """
 Audits, repairs, and standardizes all comparison pages, guide pages, remaining
-standalone tools, sitemap.xml, llms.txt, llms-full.txt, and rss.xml.
+standalone tools, PAD XML files, sitemap.xml, llms.txt, llms-full.txt, and rss.xml.
 Also removes duplicate docs/pseo/ directory (now cleanly 301-redirected via _worker.js -> /compare/<slug>).
 """
-import re, shutil
+import json, re, shutil
+from html import escape
 from pathlib import Path
-from datetime import date
 import sys
 sys.path.insert(0, str(Path(__file__).parent))
-from site_data import SITE_URL, BRAND_NAME, SUPPORT_EMAIL, BUNDLE_PRICE, INDIVIDUAL_TOTAL, BUNDLE_SAVINGS, BUNDLE_URL, PRODUCTS, PRODUCTS_BY_ID, LAST_UPDATED
+from site_data import (
+    SITE_URL, BRAND_NAME, SUPPORT_EMAIL, BUNDLE_PRICE, INDIVIDUAL_TOTAL,
+    BUNDLE_SAVINGS, BUNDLE_URL, LICENSE_SUMMARY_SHORT, REFUND_POLICY_SUMMARY,
+    PRODUCTS, PRODUCTS_BY_ID, LAST_UPDATED
+)
 
-DOCS = Path(__file__).resolve().parent.parent / "docs"
+REPO = Path(__file__).resolve().parent.parent
+DOCS = REPO / "docs"
 
 def infer_product_for_slug(slug):
     s = slug.lower()
@@ -68,7 +73,7 @@ def clean_common_html(txt, canonical_url, prod=None):
     txt = re.sub(r'https://getapexlocal\.com/pseo/([a-z0-9-]+)(?:\.html)?', r'https://getapexlocal.com/compare/\1', txt)
     txt = re.sub(r'href="/pseo/([a-z0-9-]+)(?:\.html)?"', r'href="/compare/\1"', txt)
 
-    # 6. Fix legacy redirecting internal links
+    # 6. Fix legacy redirecting internal links & old Whop store links
     txt = txt.replace("https://getapexlocal.com/agencypixel-hunter-pro", "https://getapexlocal.com/agencypixel-hunter")
     txt = txt.replace('href="/agencypixel-hunter-pro"', 'href="/agencypixel-hunter"')
     txt = txt.replace('href="/free-tools.html"', 'href="/free"')
@@ -76,21 +81,155 @@ def clean_common_html(txt, canonical_url, prod=None):
     txt = txt.replace('href="/ebay-whatnot-fee-calculator.html"', 'href="/ebay-whatnot-fee-calculator"')
     txt = txt.replace('href="/free-video-silence-estimator.html"', 'href="/free-video-silence-estimator"')
     txt = txt.replace('href="/free-phone-email-formatter.html"', 'href="/free-phone-email-formatter"')
+    txt = txt.replace('<a href="https://whop.com/apexlocallabs" target="_blank" rel="noopener">Whop Store</a>', f'<a href="{BUNDLE_URL}" target="_blank" rel="noopener">Gumroad Store</a>')
+    txt = txt.replace('<a href="https://whop.com/apexlocallabs" target="_blank" rel="noopener">Whop Marketplace</a>', f'<a href="{BUNDLE_URL}" target="_blank" rel="noopener">Complete 6-Tool Toolkit ($179)</a>')
+    txt = re.sub(r'https://whop\.com/apexlocallabs/?', BUNDLE_URL, txt)
 
     # 7. Replace bare Gumroad storefront URLs with exact product checkout URL (or bundle URL)
     target_gumroad = prod["gumroad_url"] if prod else BUNDLE_URL
     txt = re.sub(r'href="https://apexlocallabs\.gumroad\.com/?"', f'href="{target_gumroad}"', txt)
     txt = re.sub(r"href='https://apexlocallabs\.gumroad\.com/?'", f"href='{target_gumroad}'", txt)
 
-    # 8. Fix factual defects:
-    # 8a. CutFlow Pro does NOT export Premiere/DaVinci/FCP XML timelines
-    txt = txt.replace(
-        "Includes non-destructive XML timeline exports for Premiere Pro, DaVinci Resolve, and Final Cut Pro.",
-        "Renders tightened, loudness-normalized (-14 LUFS) MP4 and audio files locally via FFmpeg ready to publish or import directly into Premiere Pro or DaVinci Resolve (does not export .xml/.edl timeline files)."
-    )
+    # 8. Fix ALL factual defects across comparison/guide/tool pages:
+    # 8a. CutFlow Pro does NOT export Premiere Pro (.xml), DaVinci Resolve (.fcpxml/.edl), or FCP XML timelines.
+    #     It renders tightened, loudness-normalized (-14 LUFS) MP4/audio output locally via FFmpeg.
+    cutflow_exact_replacements = [
+        (
+            "Includes non-destructive XML timeline exports for Premiere Pro, DaVinci Resolve, and Final Cut Pro.",
+            "Renders tightened, loudness-normalized (-14 LUFS) MP4 and audio files locally via FFmpeg ready to publish or import into any editor (does not export .xml/.fcpxml/.edl timeline files)."
+        ),
+        (
+            "Generate instant FCPXML timelines with pauses cut out for DaVinci Resolve. 100% offline desktop tool with zero subscription fees.",
+            "Compare local FFmpeg silence cutting for DaVinci Resolve workflows. CutFlow Pro ($49 once on Windows) renders tightened, -14 LUFS MP4/audio files offline (does not export .fcpxml/.edl timelines)."
+        ),
+        (
+            "Generate instant FCPXML timelines with pauses cut out for DaVinci Resolve.",
+            "Render tightened, silence-removed MP4/audio files locally via FFmpeg ready to drop into DaVinci Resolve (note: CutFlow Pro renders finished media rather than .fcpxml/.edl timelines)."
+        ),
+        (
+            "CutFlow Pro detects silent dead-air and exports an instant Premiere XML sequence locally.",
+            "CutFlow Pro detects silent dead-air and renders tightened, -14 LUFS MP4/audio files locally via FFmpeg for Windows (note: does not export native Premiere .xml sequences)."
+        ),
+        (
+            "High-precision silence detection with XML timeline exports to professional NLEs.",
+            "High-precision local FFmpeg silence detection, breath padding, and -14 LUFS audio leveling exporting ready-to-edit MP4/audio files."
+        ),
+        (
+            "True Non-Destructive XML Timelines for DaVinci Resolve & Premiere Pro",
+            "Rendered FFmpeg MP4 & Audio Output (No Cloud Upload Required)"
+        ),
+        (
+            "True Non-Destructive XML Timelines for DaVinci Resolve &amp; Premiere Pro",
+            "Rendered FFmpeg MP4 &amp; Audio Output (No Cloud Upload Required)"
+        ),
+        (
+            "automated silence and dead-air cutting with timeline XML exports to Premiere and DaVinci.",
+            "automated local FFmpeg silence cutting, adjustable threshold, breath padding, and -14 LUFS loudness leveling outputting rendered MP4/audio files (no native .xml timeline export)."
+        ),
+        (
+            "CutFlow Pro vs Recut: Silence Detection & XML Export Compared",
+            "CutFlow Pro vs Recut: Offline Silence Detection & Export Formats Compared"
+        ),
+        (
+            "CutFlow Pro vs Recut: Silence Detection &amp; XML Export Compared",
+            "CutFlow Pro vs Recut: Offline Silence Detection &amp; Export Formats Compared"
+        ),
+        (
+            "Yes, along with DaVinci Resolve and Final Cut Pro XML files.",
+            "No. CutFlow Pro v1.0 renders tightened MP4 and audio files directly via FFmpeg rather than exporting .xml, .fcpxml, or .edl timelines. If you specifically require editable XML timelines, Recut ($99–$149) or TimeBolt supports XML exports."
+        ),
+        (
+            "None. XML exports maintain 100% original camera raw bitrates without re-encoding.",
+            "CutFlow Pro renders tightened H.264 MP4 and audio files locally via FFmpeg (it does not export non-destructive XML timelines). For native XML cut markers without re-encoding, TimeBolt or Recut offers XML export."
+        ),
+        (
+            "Yes! Because it exports an XML sequence, all cuts remain standard edit points you can ripple trim or adjust in Premiere.",
+            "No—CutFlow Pro v1.0 renders finished, tightened MP4/audio output locally via FFmpeg rather than an editable Premiere XML sequence. You can still drop the tightened MP4 onto a Premiere timeline for titles, B-roll, and grading."
+        ),
+        (
+            "instant audio/video waveform silence detection and XML timeline export.",
+            "local FFmpeg silence detection, breath padding, and -14 LUFS audio normalization exporting rendered MP4/audio files."
+        ),
+        (
+            "non-destructive XML exports for Premiere Pro and DaVinci Resolve,",
+            "rendered local FFmpeg MP4/audio exports (note: does not export .xml/.edl timelines),"
+        ),
+        (
+            "CutFlow Pro provides both ultra-fast non-destructive XML exports (zero re-encoding) and high-speed direct MP4 rendering.",
+            "CutFlow Pro focuses on direct local FFmpeg MP4/audio rendering with -14 LUFS normalization (it does not export XML/EDL/FCPXML timelines)."
+        ),
+        (
+            "100% offline auto-silence video cutter with XML timeline export for Windows.",
+            "100% offline Windows auto-silence video cutter and -14 LUFS audio leveler rendering finished MP4/audio via FFmpeg."
+        ),
+        (
+            "CutFlow Pro ($49) provides automated silence removal and XML export capabilities with built-in -14 LUFS audio normalization",
+            "CutFlow Pro ($49) provides local FFmpeg automated silence removal, breath padding, and built-in -14 LUFS audio normalization (outputs rendered MP4/audio rather than XML timelines)"
+        ),
+        (
+            "No. CutFlow Pro exports non-destructive XML timeline sequences directly into Adobe Premiere Pro, DaVinci Resolve, or Final Cut Pro, preserving 100% of your camera",
+            "CutFlow Pro renders tightened H.264 MP4 and audio files locally via FFmpeg rather than exporting XML timelines. You can publish the output directly or drop the tightened MP4 into Premiere Pro or DaVinci Resolve (if you specifically need zero-re-encode XML markers, consider TimeBolt or Recut). Original source files remain untouched on your disk"
+        ),
+        (
+            "cuts video dead-air and silent pauses offline with Premiere & DaVinci XML exports for a one-time $49 lifetime payment on Windows.",
+            "cuts video dead-air and silent pauses offline via local FFmpeg with -14 LUFS audio leveling for a one-time $49 commercial license on Windows."
+        ),
+        (
+            "cuts video dead-air and silent pauses offline with Premiere &amp; DaVinci XML exports for a one-time $49 lifetime payment on Windows.",
+            "cuts video dead-air and silent pauses offline via local FFmpeg with -14 LUFS audio leveling for a one-time $49 commercial license on Windows."
+        ),
+        (
+            "delivers streamlined automatic silence detection and XML timeline export on Windows for an affordable $49 one-time commercial",
+            "delivers streamlined local FFmpeg silence detection, breath padding, and -14 LUFS rendered MP4/audio output on Windows for an affordable $49 one-time commercial"
+        ),
+        (
+            '<td class="py-4 px-4 text-sm font-bold text-emerald-400 bg-emerald-950/20">Premiere, Resolve, FCPXML</td>',
+            '<td class="py-4 px-4 text-sm font-semibold text-amber-300 bg-amber-950/20">No (Renders MP4/Audio via FFmpeg)</td>'
+        ),
+        (
+            "Does it support FCPXML 1.8+?",
+            "Does CutFlow Pro export FCPXML or EDL timelines for DaVinci Resolve?"
+        ),
+        (
+            "Yes, CutFlow Pro generates industry-standard FCPXML files compatible with DaVinci Resolve 17, 18, and 19.",
+            "No. CutFlow Pro v1.0 renders tightened, loudness-normalized (-14 LUFS) MP4 and audio files locally via FFmpeg and does not export FCPXML or EDL timelines."
+        ),
+        (
+            "Yes, standard XML/FCPXML timelines work with DaVinci Resolve 17, 18, and 19.",
+            "No. CutFlow Pro v1.0 renders tightened MP4 and audio files locally via FFmpeg and does not export XML, FCPXML, or EDL timelines."
+        ),
+        (
+            "Zero Cloud Uploads, Zero Transcription Hour Limits, 100% Private XML Timeline Exports",
+            "Zero Cloud Uploads, Zero Transcription Hour Limits, 100% Local FFmpeg MP4/Audio Exports"
+        ),
+        (
+            "CutFlow Pro detects decibel thresholds locally, trims dead air with frame accuracy, and exports native XML timelines in seconds without monthly cloud fees.",
+            "CutFlow Pro detects decibel thresholds locally, trims dead air with adjustable breath padding and -14 LUFS loudness normalization, and renders finished MP4/audio files via local FFmpeg without monthly cloud fees (does not export .xml/.edl/.fcpxml timelines)."
+        ),
+        (
+            "Yes. CutFlow Pro generates native Final Cut Pro XML (.fcpxml) and EDL timeline files that open instantly in Premiere Pro, DaVinci Resolve, and Final Cut Pro with every cut and silence ripple pre-applied.",
+            "No. CutFlow Pro v1.0 renders tightened, -14 LUFS loudness-normalized MP4 and audio files locally via FFmpeg—it does not export Premiere Pro (.xml), DaVinci Resolve (.edl), or Final Cut Pro (.fcpxml) timeline files. You can publish the rendered MP4 immediately or drop it directly onto any editor timeline."
+        ),
+    ]
+    for old, new in cutflow_exact_replacements:
+        txt = txt.replace(old, new)
+
+    # Catch any remaining generic "Premiere XML" / "FCPXML" affirmative claims for CutFlow
     txt = re.sub(
         r"(?:Premiere(?:\s+Pro)?/DaVinci\s+XML\s+export|non-destructive\s+XML\s+timeline\s+exports?)",
-        "tightened FFmpeg MP4/audio export (importable into any editor; note: no native .xml timeline export)",
+        "tightened FFmpeg MP4/audio export (importable into any editor; note: no native .xml/.edl/.fcpxml timeline export)",
+        txt,
+        flags=re.I
+    )
+    txt = re.sub(
+        r"exports?\s+(?:an?\s+)?(?:instant\s+)?(?:Premiere(?:\s+Pro)?\s+XML|FCPXML|EDL)\s+(?:timelines?|sequences?|files?)",
+        "renders tightened MP4/audio output locally via FFmpeg (does not export XML/EDL/FCPXML timelines)",
+        txt,
+        flags=re.I
+    )
+    txt = re.sub(
+        r"with\s+(?:native\s+)?(?:Premiere(?:\s+Pro)?\s*(?:&amp;|&|and)\s*DaVinci\s+)?(?:FCP)?XML\s+(?:timeline\s+)?exports?",
+        "with local FFmpeg MP4/audio rendering (does not export XML/EDL/FCPXML timelines)",
         txt,
         flags=re.I
     )
@@ -100,16 +239,39 @@ def clean_common_html(txt, canonical_url, prod=None):
         txt = re.sub(r"100%\s*offline", "local Windows desktop (internet required to scan target websites)", txt, flags=re.I)
         txt = re.sub(r"offline\s+pixel\s+scanner", "local desktop pixel scanner (internet required to fetch target URLs)", txt, flags=re.I)
 
-    # 8c. Refund policy consistency (14-day -> 30-day technical compatibility refund policy)
+    # 8c. Fix inaccurate "All 6 Offline" bundle claims (5 offline-core + AgencyPixel requires internet)
+    txt = txt.replace("Get All 6 Offline Windows Utilities in the $179 Toolkit (Save $105)", f"Get All 6 Windows Desktop Utilities in the ${BUNDLE_PRICE} Toolkit (Save ${BUNDLE_SAVINGS})")
+    txt = txt.replace("Bundle All 6 Offline Windows Utilities for $179 (Save $105)", f"Bundle All 6 Windows Desktop Utilities for ${BUNDLE_PRICE} (Save ${BUNDLE_SAVINGS})")
+    txt = txt.replace("Get all 6 offline desktop utilities", "Get all 6 Windows desktop utilities")
+    txt = txt.replace("(100% offline Windows lifetime licenses)", "(perpetual commercial Windows licenses; 5 offline-core apps + local web scanner AgencyPixel Hunter)")
+    txt = txt.replace("100% offline Windows desktop utilities engineered for high performance, ironclad privacy, and zero monthly SaaS bills.", "Practical Windows desktop utilities engineered for local control, transparent networking (5 offline-core apps + local web scanner AgencyPixel Hunter), and zero monthly SaaS bills.")
+    txt = txt.replace("GetApexLocal.com 100% offline Windows desktop utilities", "GetApexLocal.com practical Windows desktop utilities")
+    txt = txt.replace("GetApexLocal workstation tools process 100% of your data offline on your local CPU/GPU with zero privacy leaks and zero recurring bills.", "GetApexLocal Windows utilities keep your files locally on your PC (five utilities run their core workflows offline; AgencyPixel Hunter Pro requires internet to fetch target websites) with zero mandatory recurring subscriptions.")
+    txt = txt.replace("<strong>100% Offline. Zero telemetry, zero uploads</strong>", "<strong>Local files stay on your PC (5 offline-core apps; AgencyPixel fetches target URLs directly)</strong>")
+    txt = txt.replace("<strong>Works on airplanes, remote locations, no internet</strong>", "<strong>5 apps run core workflows offline; AgencyPixel requires internet to scan live websites</strong>")
+    txt = txt.replace("<strong>Hardware-accelerated C/GPU speed, unlimited runs</strong>", "<strong>Local Windows desktop execution with no per-file or per-row credit caps</strong>")
+    txt = txt.replace("<h4>Offline Tools</h4>", "<h4>Windows Utilities</h4>")
+    txt = re.sub(r"All\s+6\s+Offline\s+Windows\s+(?:Desktop\s+)?(?:Utilities|Tools)", "All 6 Windows Desktop Utilities", txt, flags=re.I)
+    txt = re.sub(r"6-Tool\s+Offline\s+Bundle", "Complete 6-Tool Windows Bundle", txt, flags=re.I)
+
+    # 8d. Refund policy consistency (14-day -> 30-day technical compatibility refund policy)
     txt = re.sub(r'14-[Dd]ay\s+(?:"Runs on Your PC"\s+)?(?:Refund\s+Guarantee|money-back\s+guarantee|refund\s+policy)', '30-Day Technical Compatibility Refund Policy', txt)
 
-    # 8d. Remove unverified claims & outdated flat Whatnot fee claims
+    # 8e. Standardize Multi-PC license copy across compare pages
+    txt = txt.replace("Lifetime Multi-PC Seat", "Multi-PC Licensee License (Your Own PCs)")
+    txt = txt.replace(
+        "Lifetime commercial multi-PC license.",
+        "Perpetual commercial license across multiple Windows 10/11 PCs owned or controlled by the purchaser or purchasing business (non-transferable)."
+    )
+
+    # 8f. Remove unverified claims & outdated flat Whatnot fee claims
     txt = txt.replace("8% + 2.9% (~10.9%)", "US tiered commission (8% std, 4% Coins) + 2.9% + $0.30 processing")
     txt = txt.replace("8.0% + 2.9% + $0.30", "US tiered commission + 2.9% + $0.30 processing")
     txt = txt.replace("Whatnot 11.5%", "Whatnot US tiered + 2.9%+$0.30")
+    txt = re.sub(r"millions\s+of\s+(?:rows|records)\s+in\s+(?:milliseconds|seconds)", "tens of thousands of rows locally in seconds (e.g., 100,000 rows in ~6s in synthetic Windows benchmarks)", txt, flags=re.I)
     txt = re.sub(r"guarantee(?:s|d)?\s+(?:a\s+)?(?:3x|5x|10x|higher\s+reply\s+rates?|viral\s+reach)", "helps streamline your workflow without promising guaranteed engagement or reply rates", txt, flags=re.I)
 
-    # 8e. Mojibake repairs (clean UTF-8 punctuation)
+    # 8g. Mojibake repairs (clean UTF-8 punctuation)
     moj_map = {
         "â€”": "—",
         "â€“": "–",
@@ -126,11 +288,11 @@ def clean_common_html(txt, canonical_url, prod=None):
     for bad, good in moj_map.items():
         txt = txt.replace(bad, good)
 
-    # 8f. Bundle price consistency ($149 stale refs -> $179 matching live Gumroad checkout)
+    # 8h. Bundle price consistency ($149 stale refs -> $179 matching live Gumroad checkout)
     txt = re.sub(r"(?:All-6|6-Tool|Complete)\s+(?:Toolkit|Bundle)[^<]{0,20}\$149", f"Complete 6-Tool Toolkit (${BUNDLE_PRICE})", txt)
     txt = txt.replace("Save $135", f"Save ${BUNDLE_SAVINGS}")
 
-    # 8g. Mobile overflow guard CSS for Tailwind / legacy pages
+    # 8i. Mobile overflow guard CSS for Tailwind / legacy pages
     overflow_css = "<style>html,body{overflow-x:clip;max-width:100%;}table{display:block;overflow-x:auto;max-width:100%;}</style>"
     if "overflow-x:clip" not in txt and "</head>" in txt:
         txt = txt.replace("</head>", f"  {overflow_css}\n</head>", 1)
@@ -158,11 +320,11 @@ def repair_all_pages():
             canonical = f"{SITE_URL}/compare/{slug}"
             prod = infer_product_for_slug(slug)
         new_txt = clean_common_html(txt, canonical, prod)
-        # On XML-titled CutFlow comparison pages, prepend a clear factual clarification banner after </h1>
+        # On XML-titled CutFlow comparison pages, ensure clear factual clarification banner after </h1>
         if f.stem in ("davinci-resolve-silence-cut-xml-generator", "premiere-pro-jump-cut-xml-export") and "Factual Scope Note:" not in new_txt:
             note = (
                 '<div style="background:#172033;border:1px solid #f59e0b;border-radius:10px;padding:14px 18px;margin:18px 0;color:#fde68a;font-size:0.92rem;">'
-                '<strong>Factual Scope Note:</strong> CutFlow Pro v1.0 renders tightened, loudness-normalized (-14 LUFS) <code>.mp4</code> and audio files locally via FFmpeg—it does <strong>not</strong> export native Premiere Pro <code>.xml</code> or DaVinci Resolve <code>.fcpxml</code> timelines. '
+                '<strong>Factual Scope Note:</strong> CutFlow Pro v1.0 renders tightened, loudness-normalized (-14 LUFS) <code>.mp4</code> and audio files locally via FFmpeg—it does <strong>not</strong> export native Premiere Pro <code>.xml</code> or DaVinci Resolve <code>.fcpxml</code> / <code>.edl</code> timelines. '
                 'If you specifically require editable XML cut markers, consider <a href="/compare/cutflow-pro-vs-timebolt" style="color:#38bdf8;text-decoration:underline;">TimeBolt</a> ($17/mo, $97/yr, or $347 lifetime) or <a href="/compare/cutflow-pro-vs-recut" style="color:#38bdf8;text-decoration:underline;">Recut</a> ($99–$149 one-time). '
                 'If you want a ready-to-drop tightened MP4 at $49 once on Windows, CutFlow Pro fits that workflow.'
                 '</div>'
@@ -187,7 +349,6 @@ def repair_all_pages():
             continue
         txt = fp.read_text(encoding="utf-8", errors="replace")
         txt = clean_common_html(txt, canonical, prod)
-        # Fix the broken pallet max-bid formula in b-stock-manifest-guide.html!
         if rel == "b-stock-manifest-guide.html":
             txt = txt.replace(
                 "Divide Net Payout by 2 for 100% ROI",
@@ -219,6 +380,114 @@ def repair_all_pages():
         txt = clean_common_html(txt, canonical, prod)
         fp.write_text(txt, encoding="utf-8")
         print(f"Repaired docs/{rel}")
+
+
+def rebuild_pad_xml_and_rss():
+    # Regenerate all 6 docs/pad/*.xml files with accurate sizes, filenames, networking disclosures, and capabilities
+    meta = json.loads((REPO / "installers_meta.json").read_text(encoding="utf-8"))
+    pad_file_map = {
+        "cutflow": "cutflow-pro.xml",
+        "clipbounty": "clipbounty-studio.xml",
+        "palletprofit": "palletprofit-pro.xml",
+        "showbuilder": "showbuilder-pro.xml",
+        "datascrubber": "datascrubber-pro.xml",
+        "agencypixel": "agencypixel-hunter-pro.xml",
+    }
+    pad_dir = DOCS / "pad"
+    pad_dir.mkdir(exist_ok=True)
+    for p in PRODUCTS:
+        fn = pad_file_map[p["id"]]
+        inst = p["installer_file"]
+        inst_meta = meta.get(inst, {})
+        size_bytes = inst_meta.get("size", 0)
+        size_mb = f"{size_bytes / (1024 * 1024):.2f}" if size_bytes else "1.00"
+        ver = p["version"].lstrip("v")
+        if ver.count(".") == 1:
+            ver += ".0"
+        desc45 = p["tagline"][:45].rstrip(" ,;-")
+        desc80 = p["tagline"][:80].rstrip(" ,;-")
+        desc250 = p["short_desc"][:250]
+        desc450 = f"{p['short_desc']} Network mode: {p['network_badge']}. {p['privacy_network']}"[:450]
+        bullets = "\n".join(f"- {b}" for b in p["what_it_does"])
+        lims = "\n".join(f"- {l}" for l in p["limitations"][:2])
+        desc2000 = (
+            f"{p['name']} ({p['version']}) by {BRAND_NAME}\n\n"
+            f"{p['short_desc']}\n\n"
+            f"Verified Capabilities:\n{bullets}\n\n"
+            f"Networking &amp; Privacy: {p['privacy_network']}\n"
+            f"Known Limitations:\n{lims}\n\n"
+            f"License: {LICENSE_SUMMARY_SHORT}\n"
+            f"Price: ${p['price']}.00 one-time commercial license (Windows 10/11 64-bit)."
+        )
+        xml = f"""<?xml version="1.0" encoding="UTF-8" ?>
+<XML_DIZ_INFO>
+  <MASTER_PAD_VERSION_INFO>
+    <PAD_VERSION>4.0</PAD_VERSION>
+  </MASTER_PAD_VERSION_INFO>
+  <Company_Info>
+    <Company_Name>{escape(BRAND_NAME)}</Company_Name>
+    <Company_WebSite_URL>{SITE_URL}</Company_WebSite_URL>
+    <Support_Info>
+      <Support_Email>{SUPPORT_EMAIL}</Support_Email>
+      <Support_URL>{SITE_URL}/support</Support_URL>
+    </Support_Info>
+  </Company_Info>
+  <Program_Info>
+    <Program_Name>{escape(p['name'])}</Program_Name>
+    <Program_Version>{escape(ver)}</Program_Version>
+    <Program_Release_Month>11</Program_Release_Month>
+    <Program_Release_Day>27</Program_Release_Day>
+    <Program_Release_Year>2026</Program_Release_Year>
+    <Program_Cost_Dollars>{p['price']}.00</Program_Cost_Dollars>
+    <Program_Type>Commercial</Program_Type>
+    <Program_Release_Status>Major Update</Program_Release_Status>
+    <Program_Install_Support>Install and Uninstall</Program_Install_Support>
+    <Program_OS_Support>Win10 x64, Win11 x64, Windows 10, Windows 11</Program_OS_Support>
+    <Program_Language>English</Program_Language>
+    <File_Info>
+      <File_Size_Bytes>{size_bytes}</File_Size_Bytes>
+      <File_Size_MB>{size_mb}</File_Size_MB>
+    </File_Info>
+    <Expire_Info>
+      <Has_Expire_Info>N</Has_Expire_Info>
+    </Expire_Info>
+  </Program_Info>
+  <Program_Descriptions>
+    <English>
+      <Char_Desc_45>{escape(desc45)}</Char_Desc_45>
+      <Char_Desc_80>{escape(desc80)}</Char_Desc_80>
+      <Char_Desc_250>{escape(desc250)}</Char_Desc_250>
+      <Char_Desc_450>{escape(desc450)}</Char_Desc_450>
+      <Char_Desc_2000>{escape(desc2000)}</Char_Desc_2000>
+    </English>
+  </Program_Descriptions>
+  <Web_Info>
+    <Application_URLs>
+      <Application_Info_URL>{SITE_URL}/{p['slug']}</Application_Info_URL>
+      <Application_Order_URL>{p['gumroad_url']}</Application_Order_URL>
+      <Application_Screenshot_URL>{SITE_URL}{p['screenshot']}</Application_Screenshot_URL>
+      <Application_XML_File_URL>{SITE_URL}/pad/{fn}</Application_XML_File_URL>
+    </Application_URLs>
+    <Download_URLs>
+      <Primary_Download_URL>{SITE_URL}/downloads/{inst}</Primary_Download_URL>
+    </Download_URLs>
+  </Web_Info>
+</XML_DIZ_INFO>
+"""
+        (pad_dir / fn).write_text(xml, encoding="utf-8")
+    print("Regenerated all 6 docs/pad/*.xml files with verified metadata and accurate descriptions")
+
+    # Clean docs/rss.xml of inaccurate "100% Offline" bundle and AgencyPixel offline titles
+    rss_path = DOCS / "rss.xml"
+    if rss_path.exists():
+        rss = rss_path.read_text(encoding="utf-8", errors="replace")
+        rss = rss.replace("GetApexLocal.com — 100% Offline Windows Desktop Utilities", "GetApexLocal.com — Practical Windows Desktop Utilities (One-Time Pricing)")
+        rss = rss.replace("Pay-once, 100% offline Windows 10 and 11 desktop software", "Pay-once Windows 10 and 11 desktop software (five offline-core utilities plus local web scanner AgencyPixel Hunter Pro)")
+        rss = rss.replace("Pay-once, 100% offline Windows 10 &amp; 11 desktop software", "Pay-once Windows 10 &amp; 11 desktop software (five offline-core utilities plus local web scanner AgencyPixel Hunter Pro)")
+        rss = rss.replace("AgencyPixel Hunter Pro v2.4 — Offline Website Audit &amp; Ad-Pixel Scanner ($59)", "AgencyPixel Hunter Pro v2.4 — Local Windows Website Audit &amp; Ad-Pixel Scanner ($59, Internet Required to Scan)")
+        rss = re.sub(r"https://getapexlocal\.com/pseo/([a-z0-9-]+)(?:\.html)?", r"https://getapexlocal.com/compare/\1", rss)
+        rss_path.write_text(rss, encoding="utf-8")
+        print("Cleaned docs/rss.xml")
 
 
 def rebuild_sitemap_and_feeds():
@@ -273,9 +542,9 @@ def rebuild_sitemap_and_feeds():
     (DOCS / "sitemap.xml").write_text("\n".join(xml_lines), encoding="utf-8")
     print(f"Rebuilt docs/sitemap.xml with {len(urls)} canonical, 200-OK, non-redirecting URLs")
 
-    # Rebuild llms.txt and llms-full.txt with 100% factual product specs, pricing, and networking disclosures
+    # Rebuild llms.txt and llms-full.txt with 100% factual product specs, pricing, benchmarks, and networking disclosures
     llms_txt = f"""# Apex Local Labs (GetApexLocal.com)
-> Practical Windows 10 & 11 (64-bit) desktop utilities sold under one-time commercial licenses. No mandatory subscriptions.
+> Practical Windows 10 & 11 (64-bit) desktop utilities sold under perpetual multi-PC commercial licenses. No mandatory subscriptions.
 
 ## Pricing (Verified {LAST_UPDATED})
 - CutFlow Pro (v1.0): $49 one-time — {PRODUCTS_BY_ID['cutflow']['gumroad_url']}
@@ -289,20 +558,22 @@ def rebuild_sitemap_and_feeds():
 
 ## Networking & Privacy Scope (Accurate per App)
 - 100% Offline: CutFlow Pro, DataScrubber Pro (zero network calls during file processing).
-- Offline Core with Optional User-Triggered Lookups: ClipBounty Studio (optional BYO OpenAI/Groq API key), PalletProfit Pro (optional public Google Sheets CSV URL fetch), ShowBuilder Pro (optional OpenFoodFacts barcode lookup).
-- Local Windows App Requiring Internet: AgencyPixel Hunter Pro runs locally on Windows with zero cloud storage or credit limits, but requires an active internet connection to fetch and inspect public target websites.
+- Offline Core with Optional User-Triggered Features: ClipBounty Studio (optional BYO OpenAI/Groq AI API key), PalletProfit Pro (optional external Google Sheets/Drive CSV URL fetch), ShowBuilder Pro (optional OpenFoodFacts UPC lookup).
+- Local Windows App Requiring Internet: AgencyPixel Hunter Pro runs locally on Windows with zero cloud storage or credit limits, but requires an active internet connection to send direct HTTP/HTTPS requests to target websites.
 
-## Key Capabilities & Honest Limitations
-- CutFlow Pro: Local FFmpeg silence cutting (-35 dB default, 0.08s breath padding) and -14 LUFS loudness leveling. Outputs rendered MP4/audio files (does NOT export Premiere/DaVinci XML timelines).
+## Key Capabilities, Benchmarks & Honest Limitations
+- CutFlow Pro: Local FFmpeg silence removal (-35 dB default), adjustable threshold, breath padding (0.08s default), and -14 LUFS loudness normalization. Outputs rendered MP4/audio files (does NOT export Premiere Pro XML, DaVinci Resolve EDL, or FCPXML timelines).
 - ClipBounty Studio: Local 9:16 split-screen vertical video stacker and caption renderer via FFmpeg.
-- PalletProfit Pro: Liquidation manifest CSV cleaner and auction max-bid calculator (reads CSV files; save XLSX as CSV first).
+- PalletProfit Pro: Liquidation manifest CSV cleaner and auction max-bid calculator (reads CSV files; save XLSX as CSV first; does not pull live eBay/Keepa API comps).
 - ShowBuilder Pro: USB/Bluetooth HID barcode scanner to Whatnot Seller Hub and eBay bulk CSV builder.
-- DataScrubber Pro: Local CSV/TSV deduplicator, email syntax filter, name/company/phone normalizer exporting CLEAN and REJECTED audit CSVs (offline syntax cleaning, not live SMTP pinging).
+- DataScrubber Pro: Local CSV/TSV deduplicator, email syntax/typo repair, disposable/role filter, name/company/phone/ZIP normalizer exporting CLEAN and REJECTED audit CSVs. Synthetic Windows benchmarks: 10,000 rows in ~0.68s, 50,000 rows in ~2.80s, 100,000 rows in ~6.03s (~119 MB peak Python heap; offline syntax cleaning, not live SMTP pinging).
 - AgencyPixel Hunter Pro: Multi-threaded Windows scanner detecting Meta/TikTok/GA4/GTM pixels, Shopify/WordPress/Wix/Squarespace/Webflow/HubSpot platforms, and visible public contacts from a user-supplied CSV/TXT domain list.
 
-## Policies & Support
-- Refund Policy: 30-day technical compatibility refund policy for verified defects on supported Windows 10/11 PCs ({SITE_URL}/terms).
-- Support & Onboarding: {SITE_URL}/support | {SUPPORT_EMAIL}
+## Policies, Licensing & Support
+- Commercial License: {LICENSE_SUMMARY_SHORT}
+- Refund Policy: {REFUND_POLICY_SUMMARY} ({SITE_URL}/terms)
+- Bundle Upgrade Credit: Existing customers who bought individual utilities can email {SUPPORT_EMAIL} with their Gumroad receipt(s) for an individually calculated upgrade credit toward the ${BUNDLE_PRICE} toolkit.
+- Support & Onboarding (Verified SHA-256 Checksums): {SITE_URL}/support | {SUPPORT_EMAIL}
 - Release Notes: {SITE_URL}/updates
 - Free Browser Tools (Unified US Pallet & Whatnot Tiered Fee Calculators): {SITE_URL}/free
 """
@@ -313,4 +584,5 @@ def rebuild_sitemap_and_feeds():
 
 if __name__ == "__main__":
     repair_all_pages()
+    rebuild_pad_xml_and_rss()
     rebuild_sitemap_and_feeds()

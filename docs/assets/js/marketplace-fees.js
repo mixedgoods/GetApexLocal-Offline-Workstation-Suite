@@ -2,10 +2,12 @@
  * GetApexLocal.com — Central Marketplace Fee Schedule & Pallet Financial Engine
  * Single source of truth for all calculators across homepage, /free, /tools/*, /embed/*, and product pages.
  *
- * Official Whatnot US Seller Fees reference:
+ * Official Whatnot US Seller Fees reference (updated Nov 25, 2026):
  *   https://help.whatnot.com/hc/en-us/articles/4847069165965-Whatnot-seller-fees
+ * Official Whatnot Reduced Commission on High-Value Orders policy:
+ *   https://help.whatnot.com/hc/en-us/articles/27912945518733-Reduced-Commission-on-High-Value-Orders
  * Country: United States (USD)
- * Schedule verified: November 2026 (Rolling 4-Week Tiered Commission Model)
+ * Schedule verified: November 27, 2026 (Rolling 4-Week Tiered Commission Model)
  */
 (function (root, factory) {
   if (typeof module === "object" && module.exports) {
@@ -19,16 +21,23 @@
   var FEE_METADATA = {
     country: "United States (US)",
     currency: "USD",
-    effectiveDate: "2026-11-01",
+    rateCardUpdated: "2026-11-25",
+    effectiveDate: "2026-09-21",
     lastVerified: "2026-11-27",
     whatnotSourceUrl: "https://help.whatnot.com/hc/en-us/articles/4847069165965-Whatnot-seller-fees",
-    notes: "Rates reflect US seller fee schedules. Always confirm your active rate card inside Seller Hub before listing or bidding."
+    whatnotHighValuePromoUrl: "https://help.whatnot.com/hc/en-us/articles/27912945518733-Reduced-Commission-on-High-Value-Orders",
+    highValuePromoNotice:
+      "Limited-time Whatnot promotion (subject to change or termination without prior notice): 0% base commission applies only to the portion of a qualifying individual order's item sale price above $1,500 USD. Standard tier commission applies to the first $1,500, and 2.9% + $0.30 payment processing still applies to the entire buyer payment.",
+    notes: "Rates reflect official US seller fee schedules. Always confirm your active rate card inside Seller Hub before listing or bidding."
   };
 
   /**
    * Official Whatnot US Rolling 4-Week Sales Volume Tiers & Category Commission Rates (%)
    * Commission applies ONLY to the item's final sale price (GMV), NOT buyer-paid shipping or sales tax.
    * Payment processing (2.9% + $0.30/order) is separate and applies to TOTAL buyer payment (item + buyer shipping + tax).
+   *
+   * IMPORTANT: Base commission vertical and high-value promotion eligibility are logically separate.
+   * Selecting Sports, Fashion, Collectibles, or Other does NOT automatically grant $1,500 high-value cap eligibility.
    */
   var WHATNOT_US_TIERS = [
     { id: "standard", label: "Standard ($0 – $14,999 / 4 wks)", minSales: 0, maxSales: 14999.99 },
@@ -43,39 +52,200 @@
   var WHATNOT_US_CATEGORIES = {
     standard: {
       id: "standard",
-      label: "General / Electronics / Home / Liquidation (Other)",
-      highValueCapEligible: false,
+      label: "Other (General / Electronics / Home / Liquidation)",
       rates: { standard: 8.0, tier1: 7.0, tier2: 6.5, tier3: 5.5, tier4: 4.0, tier5: 4.0, tier6: 4.0 }
     },
     sports: {
       id: "sports",
-      label: "Sports Cards & Memorabilia",
-      highValueCapEligible: true,
+      label: "Sports",
       rates: { standard: 8.0, tier1: 7.75, tier2: 7.5, tier3: 7.25, tier4: 7.0, tier5: 6.75, tier6: 6.5 }
     },
     tcg: {
       id: "tcg",
-      label: "Trading Card Games (TCG)",
-      highValueCapEligible: true,
+      label: "TCG (Trading Card Games)",
       rates: { standard: 8.0, tier1: 7.75, tier2: 7.5, tier3: 7.25, tier4: 7.0, tier5: 6.75, tier6: 6.5 }
     },
     fashion: {
       id: "fashion",
-      label: "Fashion, Sneakers, Bags & Jewelry",
-      highValueCapEligible: true,
+      label: "Fashion",
       rates: { standard: 8.0, tier1: 7.0, tier2: 6.5, tier3: 5.5, tier4: 5.0, tier5: 4.5, tier6: 4.5 }
     },
     collectibles: {
       id: "collectibles",
-      label: "Comics, Toys & Other Collectibles",
-      highValueCapEligible: true,
+      label: "Other Collectibles",
       rates: { standard: 8.0, tier1: 7.25, tier2: 6.5, tier3: 6.0, tier4: 5.0, tier5: 5.0, tier6: 5.0 }
     },
     coins: {
       id: "coins",
-      label: "Coins & Money",
-      highValueCapEligible: true,
+      label: "Coins (Coins & Money)",
       rates: { standard: 4.0, tier1: 3.9, tier2: 3.8, tier3: 3.7, tier4: 3.6, tier5: 3.55, tier6: 3.5 }
+    }
+  };
+
+  /**
+   * Official Whatnot High-Value Order Promotion Eligibility Catalog (Article 27912945518733).
+   * 0% base commission applies ONLY to the portion of an individual order above $1,500 USD
+   * when properly listed in one of the explicitly included categories/subcategories below.
+   * Sports breaks, Surprise Products, and other non-qualifying categories/formats are EXCLUDED.
+   *
+   * Note on baseCommissionCategory:
+   *   Where a subcategory maps directly to an official US commission vertical, suggestedBaseCategory
+   *   is noted for convenience. Where Whatnot's vertical mapping can vary or is not 1:1 (e.g.,
+   *   Entertainment Cards, Jewelry & Watches), suggestedBaseCategory is null and the user selects
+   *   their exact base commission category separately.
+   */
+  var WHATNOT_HIGH_VALUE_PROMO_CATEGORIES = {
+    none: {
+      id: "none",
+      label: "None / Standard Listing (Not Eligible for $1,500 Cap)",
+      group: "not_eligible",
+      eligible: false,
+      suggestedBaseCategory: null,
+      note: "Full category commission applies to the entire item sale price."
+    },
+    comics_anime: {
+      id: "comics_anime",
+      label: "Comics & Anime (Eligible)",
+      group: "eligible_category",
+      eligible: true,
+      suggestedBaseCategory: "collectibles",
+      note: "Qualifying individual orders pay standard commission on the first $1,500 and 0% above $1,500 (Surprise Products excluded)."
+    },
+    toys_hobbies: {
+      id: "toys_hobbies",
+      label: "Toys & Hobbies (Eligible)",
+      group: "eligible_category",
+      eligible: true,
+      suggestedBaseCategory: "collectibles",
+      note: "Qualifying individual orders pay standard commission on the first $1,500 and 0% above $1,500 (Surprise Products excluded)."
+    },
+    coins_money: {
+      id: "coins_money",
+      label: "Coins & Money (Eligible)",
+      group: "eligible_category",
+      eligible: true,
+      suggestedBaseCategory: "coins",
+      note: "Qualifying individual orders pay Coins commission on the first $1,500 and 0% above $1,500 (Surprise Products excluded)."
+    },
+    trading_card_games: {
+      id: "trading_card_games",
+      label: "Trading Card Games (Eligible)",
+      group: "eligible_category",
+      eligible: true,
+      suggestedBaseCategory: "tcg",
+      note: "Qualifying individual orders pay TCG commission on the first $1,500 and 0% above $1,500 (Surprise Products excluded)."
+    },
+    entertainment_cards: {
+      id: "entertainment_cards",
+      label: "Entertainment Cards (Eligible — select base commission vertical separately)",
+      group: "eligible_category",
+      eligible: true,
+      suggestedBaseCategory: null,
+      note: "Eligible for 0% commission above $1,500; confirm your base commission vertical above (e.g., Other Collectibles or TCG)."
+    },
+    football_singles: {
+      id: "football_singles",
+      label: "Sports Singles — Football Singles (Eligible)",
+      group: "eligible_sports_singles",
+      eligible: true,
+      suggestedBaseCategory: "sports",
+      note: "Eligible Sports Singles subcategory. Must be listed under Football Singles (breaks & Surprise Products excluded)."
+    },
+    basketball_singles: {
+      id: "basketball_singles",
+      label: "Sports Singles — Basketball Singles (Eligible)",
+      group: "eligible_sports_singles",
+      eligible: true,
+      suggestedBaseCategory: "sports",
+      note: "Eligible Sports Singles subcategory. Must be listed under Basketball Singles (breaks & Surprise Products excluded)."
+    },
+    baseball_singles: {
+      id: "baseball_singles",
+      label: "Sports Singles — Baseball Singles (Eligible)",
+      group: "eligible_sports_singles",
+      eligible: true,
+      suggestedBaseCategory: "sports",
+      note: "Eligible Sports Singles subcategory. Must be listed under Baseball Singles (breaks & Surprise Products excluded)."
+    },
+    soccer_singles: {
+      id: "soccer_singles",
+      label: "Sports Singles — Soccer Singles (Eligible)",
+      group: "eligible_sports_singles",
+      eligible: true,
+      suggestedBaseCategory: "sports",
+      note: "Eligible Sports Singles subcategory. Must be listed under Soccer Singles (breaks & Surprise Products excluded)."
+    },
+    hockey_singles: {
+      id: "hockey_singles",
+      label: "Sports Singles — Hockey Singles (Eligible)",
+      group: "eligible_sports_singles",
+      eligible: true,
+      suggestedBaseCategory: "sports",
+      note: "Eligible Sports Singles subcategory. Must be listed under Hockey Singles (breaks & Surprise Products excluded)."
+    },
+    ufc_singles: {
+      id: "ufc_singles",
+      label: "Sports Singles — UFC Singles (Eligible)",
+      group: "eligible_sports_singles",
+      eligible: true,
+      suggestedBaseCategory: "sports",
+      note: "Eligible Sports Singles subcategory. Must be listed under UFC Singles (breaks & Surprise Products excluded)."
+    },
+    wrestling_singles: {
+      id: "wrestling_singles",
+      label: "Sports Singles — Wrestling Singles (Eligible)",
+      group: "eligible_sports_singles",
+      eligible: true,
+      suggestedBaseCategory: "sports",
+      note: "Eligible Sports Singles subcategory. Must be listed under Wrestling Singles (breaks & Surprise Products excluded)."
+    },
+    bags_accessories: {
+      id: "bags_accessories",
+      label: "Bags & Accessories (Eligible — added June 4, 2026)",
+      group: "eligible_category",
+      eligible: true,
+      suggestedBaseCategory: "fashion",
+      note: "Extended to Bags & Accessories starting June 4, 2026. General apparel/sneakers outside Bags & Accessories are not eligible."
+    },
+    jewelry_watches: {
+      id: "jewelry_watches",
+      label: "Jewelry & Watches (Eligible — select base commission vertical separately)",
+      group: "eligible_category",
+      eligible: true,
+      suggestedBaseCategory: null,
+      note: "Extended to Jewelry & Watches starting June 4, 2026. Select your exact base commission vertical above."
+    },
+    sports_breaks: {
+      id: "sports_breaks",
+      label: "Excluded: Sports Breaks (Not Eligible)",
+      group: "excluded",
+      eligible: false,
+      suggestedBaseCategory: "sports",
+      note: "Sports breaks are explicitly excluded from the $1,500 high-value reduced commission promotion."
+    },
+    surprise_products: {
+      id: "surprise_products",
+      label: "Excluded: Surprise Products (Not Eligible)",
+      group: "excluded",
+      eligible: false,
+      suggestedBaseCategory: null,
+      note: "Surprise Products are explicitly excluded from the $1,500 high-value reduced commission promotion."
+    },
+    nonqualifying_sports: {
+      id: "nonqualifying_sports",
+      label: "Excluded: Other Sports Formats / Non-Singles (Not Eligible)",
+      group: "excluded",
+      eligible: false,
+      suggestedBaseCategory: "sports",
+      note: "In Sports Cards, only the 7 named Singles subcategories qualify. All other sports formats pay full commission."
+    },
+    nonqualifying_other: {
+      id: "nonqualifying_other",
+      label: "Excluded: Other Non-Qualifying Category / Apparel / Electronics (Not Eligible)",
+      group: "excluded",
+      eligible: false,
+      suggestedBaseCategory: null,
+      note: "Categories not listed in Whatnot's high-value promotion pay full standard commission on the entire item price."
     }
   };
 
@@ -141,7 +311,7 @@
   }
 
   function round2(n) {
-    return Math.round((n + Number.EPSILON) * 100) / 100;
+    return Math.round((n + (n >= 0 ? Number.EPSILON : -Number.EPSILON)) * 100) / 100;
   }
 
   function getWhatnotTierByVolume(fourWeekVolume) {
@@ -153,11 +323,56 @@
     return WHATNOT_US_TIERS[0];
   }
 
-  function getWhatnotCommissionRate(categoryId, tierIdOrVolume) {
-    var cat = WHATNOT_US_CATEGORIES[categoryId] || WHATNOT_US_CATEGORIES.standard;
-    var tierId = typeof tierIdOrVolume === "number"
-      ? getWhatnotTierByVolume(tierIdOrVolume).id
-      : (cat.rates[tierIdOrVolume] !== undefined ? tierIdOrVolume : "standard");
+  function getWhatnotHighValuePromoInfo(promoCategoryId, options) {
+    var key = promoCategoryId === undefined || promoCategoryId === null || promoCategoryId === ""
+      ? "none"
+      : String(promoCategoryId);
+    var entry = WHATNOT_HIGH_VALUE_PROMO_CATEGORIES[key];
+    if (!entry) {
+      return null;
+    }
+    var opts = options || {};
+    var eligible = !!entry.eligible;
+    var exclusionReason = entry.eligible ? null : entry.note;
+
+    if (opts.isSportsBreak) {
+      eligible = false;
+      exclusionReason = "Sports breaks are explicitly excluded from the $1,500 high-value reduced commission promotion.";
+    } else if (opts.isSurpriseProduct) {
+      eligible = false;
+      exclusionReason = "Surprise Products are explicitly excluded from the $1,500 high-value reduced commission promotion.";
+    }
+
+    return {
+      id: entry.id,
+      label: entry.label,
+      group: entry.group,
+      eligible: eligible,
+      suggestedBaseCategory: entry.suggestedBaseCategory,
+      note: entry.note,
+      exclusionReason: exclusionReason,
+      threshold: WHATNOT_US_PROCESSING.highValueThreshold
+    };
+  }
+
+  function getWhatnotCommissionRate(categoryId, tierIdOrVolume, promoCategoryId, promoOptions) {
+    if (!categoryId || !WHATNOT_US_CATEGORIES[categoryId]) {
+      return null;
+    }
+    var cat = WHATNOT_US_CATEGORIES[categoryId];
+    var tierId;
+    if (typeof tierIdOrVolume === "number") {
+      if (!Number.isFinite(tierIdOrVolume) || tierIdOrVolume < 0) return null;
+      tierId = getWhatnotTierByVolume(tierIdOrVolume).id;
+    } else {
+      var tKey = tierIdOrVolume || "standard";
+      if (cat.rates[tKey] === undefined) return null;
+      tierId = tKey;
+    }
+
+    var promoInfo = getWhatnotHighValuePromoInfo(promoCategoryId, promoOptions);
+    if (!promoInfo) return null;
+
     return {
       categoryId: cat.id,
       categoryLabel: cat.label,
@@ -165,44 +380,76 @@
       commissionRatePct: cat.rates[tierId],
       processingRatePct: WHATNOT_US_PROCESSING.percent,
       processingFixedPerOrder: WHATNOT_US_PROCESSING.fixedPerOrder,
-      highValueCapEligible: cat.highValueCapEligible,
+      highValuePromoId: promoInfo.id,
+      highValuePromoLabel: promoInfo.label,
+      highValueCapEligible: promoInfo.eligible,
+      highValuePromoNote: promoInfo.exclusionReason || promoInfo.note,
       highValueThreshold: WHATNOT_US_PROCESSING.highValueThreshold
     };
   }
 
   /**
    * Calculate single-order or multi-order Whatnot US seller fees accurately.
+   * Base commission vertical (`categoryId`) and high-value promotion eligibility
+   * (`highValuePromoCategory`) are validated and evaluated independently.
    */
   function calculateWhatnotOrderFees(params) {
+    var p = params || {};
     var errors = [];
-    var itemPrice = toNum(params.itemPrice, 0);
-    var quantity = toNum(params.quantity, 1);
-    var buyerShippingPerOrder = toNum(params.buyerShippingPerOrder, 0);
-    var sellerShippingCostPerOrder = toNum(params.sellerShippingCostPerOrder, 0);
-    var buyerTaxRatePct = toNum(params.buyerTaxRatePct, 0);
-    var cogsPerOrder = toNum(params.cogsPerOrder, 0);
+    var itemPrice = toNum(p.itemPrice, 0);
+    var quantity = toNum(p.quantity, 1);
+    var buyerShippingPerOrder = toNum(p.buyerShippingPerOrder, 0);
+    var sellerShippingCostPerOrder = toNum(p.sellerShippingCostPerOrder, 0);
+    var buyerTaxRatePct = toNum(p.buyerTaxRatePct, 0);
+    var cogsPerOrder = toNum(p.cogsPerOrder, 0);
 
     if (!Number.isFinite(itemPrice) || itemPrice < 0) errors.push("Item sale price must be 0 or greater.");
-    if (!Number.isFinite(quantity) || quantity < 1) errors.push("Order count must be at least 1.");
+    if (!Number.isFinite(quantity) || quantity < 1 || Math.floor(quantity) !== quantity) errors.push("Order count must be a whole number of at least 1.");
     if (!Number.isFinite(buyerShippingPerOrder) || buyerShippingPerOrder < 0) errors.push("Buyer-paid shipping must be 0 or greater.");
     if (!Number.isFinite(sellerShippingCostPerOrder) || sellerShippingCostPerOrder < 0) errors.push("Seller-paid shipping cost must be 0 or greater.");
     if (!Number.isFinite(buyerTaxRatePct) || buyerTaxRatePct < 0 || buyerTaxRatePct > 25) errors.push("Sales tax rate must be between 0% and 25%.");
     if (!Number.isFinite(cogsPerOrder) || cogsPerOrder < 0) errors.push("Item cost (COGS) must be 0 or greater.");
 
+    if (!p.categoryId || !WHATNOT_US_CATEGORIES[p.categoryId]) {
+      errors.push("Valid Whatnot US base commission category is required (standard, sports, tcg, fashion, collectibles, or coins).");
+    }
+
+    var tierInput = p.tierId !== undefined && p.tierId !== "" ? p.tierId : "standard";
+    if (typeof tierInput === "number") {
+      if (!Number.isFinite(tierInput) || tierInput < 0) {
+        errors.push("Rolling 4-week sales volume must be 0 or greater.");
+      }
+    } else if (!WHATNOT_US_CATEGORIES.standard.rates.hasOwnProperty(tierInput)) {
+      errors.push("Invalid Whatnot US 4-week sales tier.");
+    }
+
+    var promoId = p.highValuePromoCategory !== undefined && p.highValuePromoCategory !== ""
+      ? p.highValuePromoCategory
+      : "none";
+    if (!WHATNOT_HIGH_VALUE_PROMO_CATEGORIES[promoId]) {
+      errors.push("Invalid Whatnot high-value promotion category or format.");
+    }
+
     if (errors.length > 0) {
       return { valid: false, errors: errors };
     }
 
-    var rateInfo = getWhatnotCommissionRate(params.categoryId || "standard", params.tierId || "standard");
-    var commissionableItemPrice = itemPrice;
-    if (rateInfo.highValueCapEligible && itemPrice > rateInfo.highValueThreshold) {
-      commissionableItemPrice = rateInfo.highValueThreshold;
-    }
+    var rateInfo = getWhatnotCommissionRate(p.categoryId, tierInput, promoId, {
+      isSportsBreak: !!p.isSportsBreak,
+      isSurpriseProduct: !!p.isSurpriseProduct
+    });
 
+    var highValueCapApplied = !!(rateInfo.highValueCapEligible && itemPrice > rateInfo.highValueThreshold);
+    var commissionableItemPrice = highValueCapApplied ? rateInfo.highValueThreshold : itemPrice;
+    var zeroCommissionPortionPerOrder = highValueCapApplied ? (itemPrice - rateInfo.highValueThreshold) : 0;
+
+    // Commission applies ONLY to item sale price (up to $1,500 when promo-eligible); never shipping or tax
     var commissionPerOrder = commissionableItemPrice * (rateInfo.commissionRatePct / 100);
+    // Tax applies to item + buyer shipping (standard US marketplace facilitation assumption)
     var taxPerOrder = (itemPrice + buyerShippingPerOrder) * (buyerTaxRatePct / 100);
+    // Payment processing applies to TOTAL buyer payment (item + buyer shipping + tax) regardless of promo cap
     var totalBuyerPaymentPerOrder = itemPrice + buyerShippingPerOrder + taxPerOrder;
-    var processingPerOrder = itemPrice > 0 || buyerShippingPerOrder > 0
+    var processingPerOrder = (itemPrice > 0 || buyerShippingPerOrder > 0)
       ? (totalBuyerPaymentPerOrder * (rateInfo.processingRatePct / 100) + rateInfo.processingFixedPerOrder)
       : 0;
 
@@ -217,12 +464,17 @@
     var roiPct = totalCogs > 0 ? (profit / totalCogs) * 100 : null;
     var profitMarginPct = grossRevenue > 0 ? (profit / grossRevenue) * 100 : null;
     var effectiveFeeRatePct = grossRevenue > 0 ? (totalFees / grossRevenue) * 100 : 0;
+    var promoCommissionSavings = zeroCommissionPortionPerOrder * (rateInfo.commissionRatePct / 100) * quantity;
 
     return {
       valid: true,
       errors: [],
       metadata: FEE_METADATA,
       rateInfo: rateInfo,
+      commissionableItemPricePerOrder: round2(commissionableItemPrice),
+      zeroCommissionPortionPerOrder: round2(zeroCommissionPortionPerOrder),
+      promoCommissionSavings: round2(promoCommissionSavings),
+      totalBuyerPaymentPerOrder: round2(totalBuyerPaymentPerOrder),
       grossRevenue: round2(grossRevenue),
       commissionFee: round2(totalCommission),
       paymentProcessingFee: round2(totalProcessing),
@@ -234,7 +486,8 @@
       profit: round2(profit),
       roiPct: roiPct === null ? null : round2(roiPct),
       profitMarginPct: profitMarginPct === null ? null : round2(profitMarginPct),
-      highValueCapApplied: rateInfo.highValueCapEligible && itemPrice > rateInfo.highValueThreshold
+      highValueCapEligible: rateInfo.highValueCapEligible,
+      highValueCapApplied: highValueCapApplied
     };
   }
 
@@ -302,11 +555,15 @@
     // Resolve fee rates
     var commissionRatePct, processingRatePct, processingFixedPerOrder, commissionIncludesShippingAndTax = false, feeSummary = "";
     if (marketplace === "whatnot") {
-      var wn = getWhatnotCommissionRate(p.whatnotCategory || "standard", p.whatnotTier || "standard");
-      commissionRatePct = p.commissionRatePct !== undefined && p.commissionRatePct !== "" ? toNum(p.commissionRatePct, wn.commissionRatePct) : wn.commissionRatePct;
-      processingRatePct = p.processingRatePct !== undefined && p.processingRatePct !== "" ? toNum(p.processingRatePct, wn.processingRatePct) : wn.processingRatePct;
-      processingFixedPerOrder = p.processingFixedPerOrder !== undefined && p.processingFixedPerOrder !== "" ? toNum(p.processingFixedPerOrder, wn.processingFixedPerOrder) : wn.processingFixedPerOrder;
-      feeSummary = "Whatnot US (" + wn.categoryLabel + ", " + commissionRatePct + "% commission on item price + " + processingRatePct + "% + $" + processingFixedPerOrder.toFixed(2) + "/order processing)";
+      var wn = getWhatnotCommissionRate(p.whatnotCategory || "standard", p.whatnotTier || "standard", "none");
+      if (!wn) {
+        errors.push("Invalid Whatnot category or tier selection.");
+      } else {
+        commissionRatePct = p.commissionRatePct !== undefined && p.commissionRatePct !== "" ? toNum(p.commissionRatePct, wn.commissionRatePct) : wn.commissionRatePct;
+        processingRatePct = p.processingRatePct !== undefined && p.processingRatePct !== "" ? toNum(p.processingRatePct, wn.processingRatePct) : wn.processingRatePct;
+        processingFixedPerOrder = p.processingFixedPerOrder !== undefined && p.processingFixedPerOrder !== "" ? toNum(p.processingFixedPerOrder, wn.processingFixedPerOrder) : wn.processingFixedPerOrder;
+        feeSummary = "Whatnot US (" + wn.categoryLabel + ", " + commissionRatePct + "% commission on item price + " + processingRatePct + "% + $" + processingFixedPerOrder.toFixed(2) + "/order processing)";
+      }
     } else if (MARKETPLACE_PRESETS[marketplace] && marketplace !== "custom") {
       var preset = MARKETPLACE_PRESETS[marketplace];
       commissionRatePct = p.commissionRatePct !== undefined && p.commissionRatePct !== "" ? toNum(p.commissionRatePct, preset.commissionRatePct) : preset.commissionRatePct;
@@ -321,9 +578,11 @@
       feeSummary = "Custom (" + commissionRatePct + "% commission + " + processingRatePct + "% + $" + processingFixedPerOrder.toFixed(2) + "/order processing)";
     }
 
-    if (!Number.isFinite(commissionRatePct) || commissionRatePct < 0 || commissionRatePct > 100) errors.push("Marketplace commission % must be between 0% and 100%.");
-    if (!Number.isFinite(processingRatePct) || processingRatePct < 0 || processingRatePct > 100) errors.push("Payment processing % must be between 0% and 100%.");
-    if (!Number.isFinite(processingFixedPerOrder) || processingFixedPerOrder < 0) errors.push("Per-order fixed fee must be 0 or greater.");
+    if (errors.length === 0) {
+      if (!Number.isFinite(commissionRatePct) || commissionRatePct < 0 || commissionRatePct > 100) errors.push("Marketplace commission % must be between 0% and 100%.");
+      if (!Number.isFinite(processingRatePct) || processingRatePct < 0 || processingRatePct > 100) errors.push("Payment processing % must be between 0% and 100%.");
+      if (!Number.isFinite(processingFixedPerOrder) || processingFixedPerOrder < 0) errors.push("Per-order fixed fee must be 0 or greater.");
+    }
 
     if (errors.length > 0) {
       return { valid: false, errors: errors };
@@ -462,9 +721,11 @@
     FEE_METADATA: FEE_METADATA,
     WHATNOT_US_TIERS: WHATNOT_US_TIERS,
     WHATNOT_US_CATEGORIES: WHATNOT_US_CATEGORIES,
+    WHATNOT_HIGH_VALUE_PROMO_CATEGORIES: WHATNOT_HIGH_VALUE_PROMO_CATEGORIES,
     WHATNOT_US_PROCESSING: WHATNOT_US_PROCESSING,
     MARKETPLACE_PRESETS: MARKETPLACE_PRESETS,
     getWhatnotTierByVolume: getWhatnotTierByVolume,
+    getWhatnotHighValuePromoInfo: getWhatnotHighValuePromoInfo,
     getWhatnotCommissionRate: getWhatnotCommissionRate,
     calculateWhatnotOrderFees: calculateWhatnotOrderFees,
     calculatePalletMetrics: calculatePalletMetrics,

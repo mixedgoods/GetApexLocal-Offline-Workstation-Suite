@@ -1,17 +1,17 @@
 <?xml version="1.0" encoding="UTF-8" ?>
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
 <channel>
-  <title>GetApexLocal.com — 100% Offline Windows Desktop Utilities</title>
+  <title>GetApexLocal.com — Practical Windows Desktop Utilities (One-Time Pricing)</title>
   <link>https://getapexlocal.com/</link>
-  <description>Pay-once, 100% offline Windows 10 and 11 desktop software for video creators, Whop Content Rewards clippers, liquidation pallet resellers, and B2B agencies.</description>
+  <description>Pay-once Windows 10 and 11 desktop software (five offline-core utilities plus local web scanner AgencyPixel Hunter Pro) for video creators, Whop Content Rewards clippers, liquidation pallet resellers, and B2B agencies.</description>
   <language>en-us</language>
   <atom:link href="https://getapexlocal.com/rss.xml" rel="self" type="application/rss+xml" />
   <atom:link href="https://pubsubhubbub.appspot.com/" rel="hub" />
   <item>
-    <title>GetApexLocal.com — 100% Offline Windows Desktop Utilities (No Subscriptions)</title>
+    <title>GetApexLocal.com — Practical Windows Desktop Utilities (One-Time Pricing) (No Subscriptions)</title>
     <link>https://getapexlocal.com/</link>
     <guid>https://getapexlocal.com/</guid>
-    <description>Pay-once, 100% offline Windows 10 &amp; 11 desktop software for video creators, Whop clippers, liquidation pallet resellers, and B2B agencies. Zero monthly subscriptions.</description>
+    <description>Pay-once Windows 10 &amp; 11 desktop software (five offline-core utilities plus local web scanner AgencyPixel Hunter Pro) for video creators, Whop clippers, liquidation pallet resellers, and B2B agencies. Zero monthly subscriptions.</description>
   </item>
   <item>
     <title>Free Browser Calculators, Manifest Scrubbers &amp; Clipping ROI Tools</title>
@@ -56,7 +56,7 @@
     <description>Clean, deduplicate, and standardize 50,000+ CSV lead rows and US phone numbers offline on Windows without Excel crashing or freezing.</description>
   </item>
   <item>
-    <title>AgencyPixel Hunter Pro v2.4 — Offline Website Audit &amp; Ad-Pixel Scanner ($59)</title>
+    <title>AgencyPixel Hunter Pro v2.4 — Local Windows Website Audit &amp; Ad-Pixel Scanner ($59, Internet Required to Scan)</title>
     <link>https://getapexlocal.com/agencypixel-hunter</link>
     <guid>https://getapexlocal.com/agencypixel-hunter</guid>
     <description>Scan thousands of business URLs from any CSV on Windows to extract owner emails, phone numbers, and detect Meta, TikTok, and Google tags offline.</description>

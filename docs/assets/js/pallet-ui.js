@@ -9,7 +9,7 @@
 
   function el(id) { return document.getElementById(id); }
 
-  function populateWhatnotSelects(catSelect, tierSelect) {
+  function populateWhatnotSelects(catSelect, tierSelect, promoSelect) {
     var F = window.ApexFinance;
     if (!F) return;
     if (catSelect && catSelect.options.length === 0) {
@@ -27,6 +27,28 @@
         opt.value = t.id;
         opt.textContent = t.label;
         tierSelect.appendChild(opt);
+      });
+    }
+    if (promoSelect && promoSelect.options.length === 0 && F.WHATNOT_HIGH_VALUE_PROMO_CATEGORIES) {
+      var groups = [
+        { key: "not_eligible", label: "Standard (No High-Value Cap)" },
+        { key: "eligible_category", label: "Eligible Categories (0% Above $1,500)" },
+        { key: "eligible_sports_singles", label: "Eligible Sports Singles Subcategories Only" },
+        { key: "excluded", label: "Explicitly Excluded Formats (Not Eligible)" }
+      ];
+      groups.forEach(function (g) {
+        var og = document.createElement("optgroup");
+        og.label = g.label;
+        Object.keys(F.WHATNOT_HIGH_VALUE_PROMO_CATEGORIES).forEach(function (pk) {
+          var item = F.WHATNOT_HIGH_VALUE_PROMO_CATEGORIES[pk];
+          if (item.group === g.key) {
+            var opt = document.createElement("option");
+            opt.value = item.id;
+            opt.textContent = item.label;
+            og.appendChild(opt);
+          }
+        });
+        if (og.children.length > 0) promoSelect.appendChild(og);
       });
     }
   }
@@ -80,7 +102,7 @@
             '</select>' +
           '</div>' +
           '<div class="u-field" id="' + pfx + 'wn_cat_wrap" style="display:none;">' +
-            '<label for="' + pfx + 'wn_cat">Whatnot US Category</label>' +
+            '<label for="' + pfx + 'wn_cat">Whatnot US Base Commission Category</label>' +
             '<select id="' + pfx + 'wn_cat"></select>' +
           '</div>' +
           '<div class="u-field" id="' + pfx + 'wn_tier_wrap" style="display:none;">' +
@@ -163,14 +185,14 @@
         '<p class="muted" style="margin-top:14px;margin-bottom:0;font-size:0.82rem;">' +
           '<strong>Formula:</strong> <code>ROI = Profit / Total Invested Capital</code> &nbsp;|&nbsp; ' +
           '<code>Maximum Bid = (Net Proceeds / (1 + Target ROI) − Other Acquisition Costs) / (1 + Buyer\'s Premium)</code>. ' +
-          'US fee assumptions verified ' + F.FEE_METADATA.lastVerified + '. Whatnot source: <a href="' + F.FEE_METADATA.whatnotSourceUrl + '" target="_blank" rel="noopener">Whatnot Help Center</a>.' +
+          'US fee assumptions verified ' + F.FEE_METADATA.lastVerified + '. Whatnot source: <a href="' + F.FEE_METADATA.whatnotSourceUrl + '" target="_blank" rel="noopener">Whatnot Seller Fees</a>.' +
         '</p>' +
       '</div>';
 
     var chSel = el(pfx + "channel");
     var wnCat = el(pfx + "wn_cat");
     var wnTier = el(pfx + "wn_tier");
-    populateWhatnotSelects(wnCat, wnTier);
+    populateWhatnotSelects(wnCat, wnTier, null);
     if (opts.marketplace) chSel.value = opts.marketplace;
 
     function toggleChannelFields() {
@@ -269,6 +291,7 @@
 
   /**
    * Mounts the unified Whatnot US Tiered Fee & Marketplace Comparison Calculator.
+   * Keeps Base Commission Vertical and High-Value ($1,500) Promotion Eligibility logically separate.
    */
   function mountWhatnotFeeCalculator(containerId, options) {
     var root = el(containerId);
@@ -279,9 +302,9 @@
 
     root.innerHTML =
       '<div class="u-calc-shell" data-calc="whatnot-fees">' +
-        '<span class="u-eyebrow" style="margin-bottom:8px;">Official Whatnot US Tiered Schedule • Verified ' + F.FEE_METADATA.lastVerified + '</span>' +
+        '<span class="u-eyebrow" style="margin-bottom:8px;">Official Whatnot US Tiered Schedule • Rate Card Updated ' + F.FEE_METADATA.rateCardUpdated + ' • Verified ' + F.FEE_METADATA.lastVerified + '</span>' +
         '<h3 style="margin-bottom:6px;">' + (opts.title || 'Whatnot US Tiered Seller Fee &amp; Marketplace Comparison Calculator') + '</h3>' +
-        '<p class="muted" style="font-size:0.9rem;margin-bottom:18px;">Models Whatnot US category commissions, rolling 4-week sales volume tiers, the $1,500 high-value cap on eligible categories, and separate 2.9% + $0.30 payment processing applied to total buyer payment (item + buyer shipping + sales tax).</p>' +
+        '<p class="muted" style="font-size:0.9rem;margin-bottom:18px;">Models Whatnot US base commission verticals, rolling 4-week sales volume tiers, exact eligibility rules for the limited-time $1,500 high-value order promotion (excluding Sports breaks and Surprise Products), and separate 2.9% + $0.30 payment processing on total buyer payment.</p>' +
 
         '<div class="u-form-grid">' +
           '<div class="u-field">' +
@@ -293,12 +316,18 @@
             '<input id="' + pfx + 'qty" type="number" min="1" step="1" value="' + (opts.quantity ?? 20) + '">' +
           '</div>' +
           '<div class="u-field">' +
-            '<label for="' + pfx + 'cat">Whatnot US Category</label>' +
+            '<label for="' + pfx + 'cat">Base Commission Vertical (US Rate Card)</label>' +
             '<select id="' + pfx + 'cat"></select>' +
+            '<span class="u-field-hint">Sets your base commission % on the first $1,500 (or full item price if not promo-eligible)</span>' +
           '</div>' +
           '<div class="u-field">' +
             '<label for="' + pfx + 'tier">Rolling 4-Week Sales Volume Tier</label>' +
             '<select id="' + pfx + 'tier"></select>' +
+          '</div>' +
+          '<div class="u-field">' +
+            '<label for="' + pfx + 'promo">High-Value Order Promo Eligibility ($1,500+ Orders)</label>' +
+            '<select id="' + pfx + 'promo"></select>' +
+            '<span class="u-field-hint">Selected separately from base vertical. Sports breaks &amp; Surprise Products are excluded.</span>' +
           '</div>' +
           '<div class="u-field">' +
             '<label for="' + pfx + 'bship">Buyer-Paid Shipping per Order ($)</label>' +
@@ -319,6 +348,7 @@
           '</div>' +
         '</div>' +
 
+        '<div id="' + pfx + 'promo_status" class="muted" style="margin-top:12px;padding:10px 14px;border-radius:8px;background:rgba(56,189,248,0.08);border:1px solid rgba(56,189,248,0.22);font-size:0.84rem;"></div>' +
         '<div id="' + pfx + 'err" class="u-error-box" role="alert"></div>' +
 
         '<div class="u-kpi-row">' +
@@ -351,15 +381,17 @@
           '</table>' +
         '</div>' +
         '<p class="muted" style="margin-top:12px;margin-bottom:0;font-size:0.82rem;">' +
-          'Country: <strong>' + F.FEE_METADATA.country + '</strong> • Schedule verified: <strong>' + F.FEE_METADATA.lastVerified + '</strong> • ' +
-          'Source: <a href="' + F.FEE_METADATA.whatnotSourceUrl + '" target="_blank" rel="noopener">Whatnot Seller Fees Help Center</a>. ' +
-          'Eligible categories (Sports, TCG, Coins, Fashion, Collectibles) pay 0% commission on the portion of a single item price above $1,500.' +
+          '<strong>Limited-Time High-Value Promotion Notice:</strong> ' + F.FEE_METADATA.highValuePromoNotice + '<br>' +
+          'Country: <strong>' + F.FEE_METADATA.country + '</strong> • Rate Card Updated: <strong>' + F.FEE_METADATA.rateCardUpdated + '</strong> • Verified: <strong>' + F.FEE_METADATA.lastVerified + '</strong> • ' +
+          'Official Policies: <a href="' + F.FEE_METADATA.whatnotSourceUrl + '" target="_blank" rel="noopener">Whatnot Seller Fees</a> &nbsp;|&nbsp; ' +
+          '<a href="' + F.FEE_METADATA.whatnotHighValuePromoUrl + '" target="_blank" rel="noopener">Reduced Commission on High-Value Orders</a>.' +
         '</p>' +
       '</div>';
 
     var catSel = el(pfx + "cat");
     var tierSel = el(pfx + "tier");
-    populateWhatnotSelects(catSel, tierSel);
+    var promoSel = el(pfx + "promo");
+    populateWhatnotSelects(catSel, tierSel, promoSel);
 
     function compute(fromUser) {
       var p = {
@@ -367,6 +399,7 @@
         quantity: el(pfx + "qty").value,
         categoryId: catSel.value,
         tierId: tierSel.value,
+        highValuePromoCategory: promoSel ? promoSel.value : "none",
         buyerShippingPerOrder: el(pfx + "bship").value,
         buyerTaxRatePct: el(pfx + "tax").value,
         sellerShippingCostPerOrder: el(pfx + "sship").value,
@@ -374,6 +407,7 @@
       };
       var r = F.calculateWhatnotOrderFees(p);
       var errBox = el(pfx + "err");
+      var promoBox = el(pfx + "promo_status");
       if (!r.valid) {
         errBox.textContent = "Please fix input values: " + r.errors.join(" ");
         errBox.classList.add("visible");
@@ -381,8 +415,34 @@
       }
       errBox.classList.remove("visible");
 
+      if (promoBox) {
+        if (r.highValueCapApplied) {
+          promoBox.style.borderColor = "rgba(16,185,129,0.45)";
+          promoBox.style.background = "rgba(16,185,129,0.10)";
+          promoBox.innerHTML =
+            '<strong>High-Value Promo Applied (Limited-Time):</strong> ' +
+            r.rateInfo.commissionRatePct.toFixed(2) + '% commission applies to the first <strong>$1,500.00</strong>; ' +
+            '<strong>0% commission</strong> applies to the remaining <strong>' + F.formatCurrency(r.zeroCommissionPortionPerOrder) + '/order</strong> ' +
+            '(saving ' + F.formatCurrency(r.promoCommissionSavings) + ' in commission). ' +
+            '2.9% + $0.30 payment processing still applies to the full buyer payment (' + F.formatCurrency(r.totalBuyerPaymentPerOrder) + '/order).';
+        } else if (r.highValueCapEligible) {
+          promoBox.style.borderColor = "rgba(56,189,248,0.28)";
+          promoBox.style.background = "rgba(56,189,248,0.08)";
+          promoBox.innerHTML =
+            '<strong>Eligible Promo Category Selected:</strong> ' + r.rateInfo.highValuePromoLabel +
+            ' — If an individual order exceeds <strong>$1,500.00</strong>, the portion above $1,500 pays 0% commission (limited-time Whatnot promotion). ' +
+            r.rateInfo.highValuePromoNote;
+        } else {
+          promoBox.style.borderColor = "rgba(245,158,11,0.32)";
+          promoBox.style.background = "rgba(245,158,11,0.07)";
+          promoBox.innerHTML =
+            '<strong>Standard Commission (No $1,500 Cap):</strong> ' + r.rateInfo.highValuePromoNote +
+            ' Full ' + r.rateInfo.commissionRatePct.toFixed(2) + '% base commission applies to the entire item sale price.';
+        }
+      }
+
       el(pfx + "out_rate").textContent = r.rateInfo.commissionRatePct.toFixed(2) + "%" + (r.highValueCapApplied ? " ($1.5k cap)" : "");
-      el(pfx + "out_comm_amt").textContent = F.formatCurrency(r.commissionFee) + " commission on item price";
+      el(pfx + "out_comm_amt").textContent = F.formatCurrency(r.commissionFee) + " commission on item price" + (r.highValueCapApplied ? " (capped at $1,500/order)" : "");
       el(pfx + "out_proc").textContent = F.formatCurrency(r.paymentProcessingFee);
       el(pfx + "out_eff").textContent = "Effective total fee: " + r.effectiveFeeRatePct.toFixed(2) + "% of item sales";
       el(pfx + "out_net").textContent = F.formatCurrency(r.netProceeds);
@@ -407,9 +467,8 @@
       });
       var tb = el(pfx + "comp");
       tb.innerHTML = comp.map(function (row) {
-        // Use exact Whatnot order calc for the Whatnot row so $1,500 high-value cap is reflected
         if (row.channelId === "whatnot") {
-          return '<tr><td><strong>Whatnot US (' + r.rateInfo.categoryLabel + ')</strong></td>' +
+          return '<tr><td><strong>Whatnot US (' + r.rateInfo.categoryLabel + (r.highValueCapApplied ? ', $1.5k Cap' : '') + ')</strong></td>' +
             '<td class="num">' + F.formatCurrency(r.commissionFee) + '</td>' +
             '<td class="num">' + F.formatCurrency(r.paymentProcessingFee) + '</td>' +
             '<td class="num">' + F.formatCurrency(r.netProceeds) + '</td>' +
@@ -425,7 +484,11 @@
       }).join("");
 
       if (fromUser && window.ApexAnalytics) {
-        window.ApexAnalytics.trackToolUse("whatnot_fee_calculator", { category: p.categoryId, tier: p.tierId });
+        window.ApexAnalytics.trackToolUse("whatnot_fee_calculator", {
+          category: p.categoryId,
+          tier: p.tierId,
+          promo: p.highValuePromoCategory
+        });
       }
     }
 

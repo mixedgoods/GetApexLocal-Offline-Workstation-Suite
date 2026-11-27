@@ -236,10 +236,10 @@
             <tr><th>Hardware &amp; OS Requirements</th><td>Windows 10 or Windows 11 (64-bit), 8 GB RAM recommended (16 GB for 4K sources), local FFmpeg/FFprobe (bundled or on PATH), SSD storage for source and exported renders.</td></tr>
             <tr><th>Privacy &amp; Networking Behavior</th><td>100% offline during media processing. CutFlow Pro makes zero background network calls, collects no telemetry, and never uploads your videos or audio. External links in the help ribbon open your browser only if you explicitly click them.</td></tr>
             <tr><th>Windows Installer &amp; SHA-256</th><td><code>CutFlow-Pro-Setup-1.0.0-x64.exe</code> (1.17 MB)<br><code style="font-size:0.78rem;word-break:break-all;">SHA-256: 057575d4e6033f3e38c2309eb5770ea328b636c4d3f3e88e8d45e80f865a4228</code></td></tr>
-            <tr><th>License Terms</th><td>Perpetual commercial single-user / business license for Windows 10/11 PCs owned by you. No redistribution or reselling of installers.</td></tr>
-            <tr><th>Lifetime Update Policy</th><td>Includes free minor updates and bug fixes for your purchased major version via Gumroad download library. See <a href="/updates">Release Notes</a>.</td></tr>
+            <tr><th>Commercial License Terms</th><td>Perpetual commercial license covering the individual purchaser or purchasing business across multiple 64-bit Windows 10 and Windows 11 PCs owned or controlled by that same licensee. License rights are non-transferable and do not permit redistribution, reselling, sublicensing, or sharing installers with unrelated individuals, businesses, or third parties. See full <a href="/terms">Terms &amp; License</a>.</td></tr>
+            <tr><th>Update Policy</th><td>Includes free minor updates and bug fixes for your purchased major version via Gumroad download library. See <a href="/updates">Release Notes</a>.</td></tr>
             <tr><th>Price &amp; Bundle Option</th><td><strong>$49 one-time</strong> individually, or included in the <a href="/#toolkit">Complete 6-Product Toolkit ($179 — Save $105)</a>.</td></tr>
-            <tr><th>Refund Policy</th><td>Every license is covered by our 30-day technical compatibility refund policy. If a utility fails to install or run as documented on a supported 64-bit Windows 10 or Windows 11 PC, email support@getapexlocal.com with your Gumroad receipt and error details. If we cannot resolve the issue promptly, we issue a full 100% refund through Gumroad.</td></tr>
+            <tr><th>Refund Policy</th><td>Every license is covered by our 30-day technical compatibility refund policy. Within 30 calendar days of purchase, if a utility fails to install, launch, or run its documented features on a supported 64-bit Windows 10 or Windows 11 PC, email support@getapexlocal.com with your Gumroad receipt and error details so our support team has an opportunity to resolve the technical issue. If a covered compatibility defect cannot be resolved under the policy, we issue a full 100% refund through Gumroad.</td></tr>
             <tr><th>Support Pathway</th><td>Email <a data-contact-email href="mailto:support@getapexlocal.com">support@getapexlocal.com</a> or visit our <a href="/support">Support &amp; Installation Guide</a>.</td></tr>
           </tbody>
         </table>
@@ -254,11 +254,11 @@
           <h3>Installation &amp; Verification</h3>
           <ol style="padding-left:20px;margin:0 0 12px;color:var(--text-secondary);font-size:0.93rem;">
             <li style="margin-bottom:8px;">Complete your one-time checkout on Gumroad to receive an instant download link and email receipt.</li>
-            <li style="margin-bottom:8px;">Optionally verify the SHA-256 hash in PowerShell using <code>Get-FileHash</code> against the published checksum above.</li>
-            <li style="margin-bottom:8px;">Extract the downloaded package and run the Windows 64-bit setup or launcher included in the folder.</li>
+            <li style="margin-bottom:8px;">Extract the downloaded ZIP package first if packaged inside a ZIP, open PowerShell in that folder, and verify the SHA-256 hash: <code>Get-FileHash -Path ".\CutFlow-Pro-Setup-1.0.0-x64.exe" -Algorithm SHA256</code>. Do not run the installer if the hash does not match.</li>
+            <li style="margin-bottom:8px;">Run <code>CutFlow-Pro-Setup-1.0.0-x64.exe</code> on 64-bit Windows 10 or Windows 11.</li>
             <li>Need help? Follow our step-by-step <a href="/support">Installation &amp; Troubleshooting Hub</a> or email <a data-contact-email href="mailto:support@getapexlocal.com">support@getapexlocal.com</a>.</li>
           </ol>
-          <p class="muted" style="font-size:0.83rem;margin:0;">Note: As an independent studio without an EV certificate, Windows SmartScreen may show an "Unknown Publisher" notice. Never disable system security—verify the checksum or scan the binary independently before proceeding.</p>
+          <p class="muted" style="font-size:0.83rem;margin:0;">Note: As an independent studio without an EV certificate, Windows SmartScreen may show an "Unknown Publisher" notice. Never disable Windows Defender or security software—verify the full SHA-256 checksum or scan the binary independently before proceeding.</p>
         </div>
       </div>
     </div>

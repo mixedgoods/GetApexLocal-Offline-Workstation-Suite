@@ -1,17 +1,17 @@
 # -*- coding: utf-8 -*-
 """
-Complete Automated QA & Verification Suite for GetApexLocal.com Overhaul.
+Complete Automated QA & Verification Suite for GetApexLocal.com Final Release Hardening.
 Runs:
   1. JS syntax validation (node --check) on all docs/**/*.js
-  2. Financial & Whatnot fee unit tests (node scripts/test_finance.js)
-  3. Static HTML / SEO / Link / Asset / Pricing / Policy / Sitemap / Robots / JSON-LD crawl
-  4. Real Chromium Playwright multi-viewport QA (1440px, 768px, 390px):
+  2. Financial & Whatnot fee comprehensive unit tests (node scripts/test_finance.js)
+  3. Static HTML / SEO / Link / Asset / Pricing / Policy / Factual / Sitemap / Robots / JSON-LD / GA4 crawl
+  4. Real Chromium Playwright multi-viewport QA (1440x900, 768x1024, 390x844):
      - Console errors, page errors, failed requests, broken images
      - Horizontal overflow (0px tolerance)
-     - Mobile menu toggle, lightbox modal, contact form validation
+     - Mobile menu toggle, contact form validation
      - Live cross-page pallet calculator parity (/, /free, /tools/pallet-bid-calculator/, /embed/pallet-calc)
-     - Live Whatnot US tiered fee calculator verification
-     - Visual QA screenshots saved to artifact folder
+     - Live Whatnot US tiered fee + exact $1,500 high-value promo eligibility & exclusions verification
+     - All 10 required release visual QA screenshots saved to reports/final-release-screenshots/
 """
 import os, re, sys, json, subprocess, threading, http.server, socketserver
 import xml.etree.ElementTree as ET
@@ -22,7 +22,7 @@ from playwright.sync_api import sync_playwright
 
 REPO = Path(r"C:\Users\Shawn\Desktop\profiles\3rd\home\.gemini\antigravity\scratch\getapexlocal-overhaul")
 DOCS = REPO / "docs"
-SCREENSHOT_DIR = Path(r"C:\Users\Shawn\Desktop\profiles\3rd\home\.gemini\antigravity\brain\5040a384-78c6-4e0d-ac52-41f7045bf5c2\qa_screenshots")
+SCREENSHOT_DIR = REPO / "reports" / "final-release-screenshots"
 SCREENSHOT_DIR.mkdir(parents=True, exist_ok=True)
 
 failures = []
@@ -48,7 +48,7 @@ r_fin = subprocess.run(["node", str(REPO / "scripts" / "test_finance.js")], capt
 check("ApexFinance unit test suite", r_fin.returncode == 0, r_fin.stdout.strip().splitlines()[-1] if r_fin.stdout else r_fin.stderr)
 
 print("\n==========================================================")
-print("3. STATIC SITE-WIDE HTML / SEO / ASSET / POLICY AUDIT")
+print("3. STATIC SITE-WIDE HTML / SEO / ASSET / POLICY / FACTUAL AUDIT")
 print("==========================================================")
 class QAHTMLParser(HTMLParser):
     def __init__(self):
@@ -103,6 +103,11 @@ html_files = [f for f in sorted(DOCS.rglob("*.html")) if f.name != "googlec63f7e
 broken_links, broken_assets, missing_alt, dup_ids, h1_bad, canon_bad, og_bad, ld_bad, moj_bad = [], [], [], [], [], [], [], [], []
 bare_gumroad = []
 refund_14_hits = []
+whop_hits = []
+setup_exe_hits = []
+all6_offline_hits = []
+overgen_whatnot_hits = []
+unexpected_noindex = []
 titles_seen = defaultdict(list)
 descs_seen = defaultdict(list)
 moj_re = re.compile(r"(?:Ã©|Ã—|â€”|â€“|â€™|â€œ|â€¢|Â©|Â·)")
@@ -122,6 +127,9 @@ for hf in html_files:
     og_props = {m.get("property") for m in p.metas if m.get("property", "").startswith("og:")}
     if not {"og:title", "og:description", "og:image"}.issubset(og_props):
         og_bad.append((rel, sorted({"og:title", "og:description", "og:image"} - og_props)))
+    robots_val = next((m.get("content", "").lower() for m in p.metas if m.get("name", "").lower() == "robots"), "")
+    if "noindex" in robots_val and rel != "404.html":
+        unexpected_noindex.append((rel, robots_val))
     dups = {k: v for k, v in Counter(p.ids).items() if v > 1}
     if dups: dup_ids.append((rel, dups))
     for j in p.jsonld:
@@ -146,6 +154,10 @@ for hf in html_files:
             broken_links.append((rel, href))
     if moj_re.search(txt): moj_bad.append(rel)
     if re.search(r"14-[Dd]ay", txt): refund_14_hits.append(rel)
+    if re.search(r"whop\.com/apexlocallabs", txt, re.I): whop_hits.append(rel)
+    if re.search(r"\\Setup\.exe", txt, re.I): setup_exe_hits.append(rel)
+    if re.search(r"All 6 Offline|6-Tool Offline|6 Offline Windows", txt, re.I): all6_offline_hits.append(rel)
+    if re.search(r"Eligible categories \(Sports, TCG", txt, re.I): overgen_whatnot_hits.append(rel)
 
 dup_titles = {k: v for k, v in titles_seen.items() if len(v) > 1}
 dup_descs = {k: v for k, v in descs_seen.items() if len(v) > 1}
@@ -157,12 +169,23 @@ check("Zero duplicate HTML IDs", len(dup_ids) == 0, str(dup_ids[:5]))
 check("Exactly 1 H1 on every page", len(h1_bad) == 0, str(h1_bad[:5]))
 check("Valid extensionless canonical on every page", len(canon_bad) == 0, str(canon_bad[:5]))
 check("Complete og:title, og:description, og:image on every page", len(og_bad) == 0, str(og_bad[:5]))
+check("Zero unexpected noindex directives (only 404.html is noindex)", len(unexpected_noindex) == 0, str(unexpected_noindex[:5]))
 check("Valid JSON-LD structured data on every page", len(ld_bad) == 0, str(ld_bad[:5]))
 check("Zero duplicate page titles", len(dup_titles) == 0, str(list(dup_titles.items())[:3]))
 check("Zero duplicate meta descriptions", len(dup_descs) == 0, str(list(dup_descs.items())[:3]))
 check("Zero UTF-8 mojibake corruption", len(moj_bad) == 0, str(moj_bad[:5]))
 check("Zero bare storefront Gumroad links", len(bare_gumroad) == 0, str(bare_gumroad[:5]))
 check("Zero conflicting 14-day refund mentions (unified 30-day policy)", len(refund_14_hits) == 0, str(refund_14_hits[:5]))
+check("Zero legacy Whop storefront links", len(whop_hits) == 0, str(whop_hits[:5]))
+check("Zero generic Setup.exe checksum placeholder commands", len(setup_exe_hits) == 0, str(setup_exe_hits[:5]))
+check("Zero inaccurate All-6-Offline bundle claims", len(all6_offline_hits) == 0, str(all6_offline_hits[:5]))
+check("Zero overgeneralized Whatnot $1,500 eligibility footnotes", len(overgen_whatnot_hits) == 0, str(overgen_whatnot_hits[:5]))
+
+# Verify GA4 config in site-config.js preserves G-WQDDD9FCFY without falsely tracking completed purchases
+sc_txt = (DOCS / "site-config.js").read_text(encoding="utf-8")
+check("GA4 G-WQDDD9FCFY preserved with outbound click intent events (no false purchase event)",
+      'ga4MeasurementId: "G-WQDDD9FCFY"' in sc_txt and 'purchase_button_click' in sc_txt and 'bundle_button_click' in sc_txt and 'sendEvent("purchase"' not in sc_txt,
+      "verified")
 
 # Sitemap & robots check
 sm_root = ET.parse(DOCS / "sitemap.xml").getroot()
@@ -208,7 +231,7 @@ routes = [
     "/partners", "/about", "/contact", "/terms", "/privacy-policy",
     "/tools/pallet-bid-calculator/", "/tools/whatnot-fee-calculator/",
     "/embed/pallet-calc", "/compare/", "/compare/cutflow-pro-vs-timebolt",
-    "/compare/agencypixel-vs-builtwith"
+    "/compare/agencypixel-vs-builtwith", "/compare/davinci-resolve-silence-cut-xml-generator"
 ]
 viewports = [("desktop", 1440, 900), ("tablet", 768, 1024), ("mobile", 390, 844)]
 vp_issues = []
@@ -232,10 +255,29 @@ with sync_playwright() as pw:
             }""")
             if info["overflow"] > 1 or info["brokenImgs"] or errs or req_fails:
                 vp_issues.append((vp_name, route, info["overflow"], info["brokenImgs"], errs, req_fails))
-            # Capture visual QA screenshots of key pages
-            if route in ("/", "/cutflow-pro", "/free", "/support") and vp_name in ("desktop", "mobile"):
-                sname = (route.strip("/") or "homepage").replace("/", "_") + f"_{vp_name}.png"
-                pg.screenshot(path=str(SCREENSHOT_DIR / sname), full_page=False)
+
+            # Capture all 10 required release screenshots
+            if route == "/" and vp_name == "desktop":
+                pg.screenshot(path=str(SCREENSHOT_DIR / "01_homepage_desktop.png"), full_page=False)
+                pg.locator("#toolkit").scroll_into_view_if_needed()
+                pg.wait_for_timeout(150)
+                pg.screenshot(path=str(SCREENSHOT_DIR / "10_bundle_purchase_section_desktop.png"), full_page=False)
+            elif route == "/" and vp_name == "mobile":
+                pg.screenshot(path=str(SCREENSHOT_DIR / "02_homepage_mobile.png"), full_page=False)
+            elif route == "/" and vp_name == "tablet":
+                pg.screenshot(path=str(SCREENSHOT_DIR / "03_homepage_tablet.png"), full_page=False)
+            elif route == "/tools/pallet-bid-calculator/" and vp_name == "desktop":
+                pg.screenshot(path=str(SCREENSHOT_DIR / "04_pallet_calculator_desktop.png"), full_page=False)
+            elif route == "/tools/pallet-bid-calculator/" and vp_name == "mobile":
+                pg.screenshot(path=str(SCREENSHOT_DIR / "05_pallet_calculator_mobile.png"), full_page=False)
+            elif route == "/ebay-whatnot-fee-calculator" and vp_name == "desktop":
+                pg.screenshot(path=str(SCREENSHOT_DIR / "06_whatnot_calculator_desktop.png"), full_page=False)
+            elif route == "/ebay-whatnot-fee-calculator" and vp_name == "mobile":
+                pg.screenshot(path=str(SCREENSHOT_DIR / "07_whatnot_calculator_mobile.png"), full_page=False)
+            elif route == "/support" and vp_name == "desktop":
+                pg.screenshot(path=str(SCREENSHOT_DIR / "08_support_center_desktop.png"), full_page=False)
+            elif route == "/support" and vp_name == "mobile":
+                pg.screenshot(path=str(SCREENSHOT_DIR / "09_support_center_mobile.png"), full_page=False)
             pg.close()
         ctx.close()
 
@@ -249,7 +291,6 @@ with sync_playwright() as pw:
         pg = ctx.new_page()
         pg.goto(f"http://127.0.0.1:{port}{route}", wait_until="domcontentloaded")
         pg.wait_for_timeout(300)
-        # Set identical known fixture: MSRP=5000, Recov=35, Damage=0, Unsold=0, Channel=ebay, Orders=0, Freight=220, BP=0, Bid=500, TargetROI=100
         pg.fill(f"#{pfx}msrp", "5000")
         pg.fill(f"#{pfx}recov", "35")
         pg.fill(f"#{pfx}damage", "0")
@@ -267,12 +308,10 @@ with sync_playwright() as pw:
             "profit": pg.inner_text(f"#{pfx}out_profit").strip(),
             "roi": pg.inner_text(f"#{pfx}out_roi").strip()
         }
-        # Also test invalid negative input shows visible alert on homepage
         if route == "/":
             pg.fill(f"#{pfx}msrp", "-100")
             pg.wait_for_timeout(100)
-            err_vis = pg.is_visible(f"#{pfx}err")
-            check("Pallet calculator shows validation error on negative MSRP", err_vis)
+            check("Pallet calculator shows validation error on negative MSRP", pg.is_visible(f"#{pfx}err"))
         pg.close()
 
     unique_outputs = {json.dumps(v, sort_keys=True) for v in calc_outputs.values()}
@@ -281,23 +320,65 @@ with sync_playwright() as pw:
           len(unique_outputs) == 1 and calc_outputs["/"] == expected_fixture,
           f"outputs={calc_outputs['/']} | unique_variants={len(unique_outputs)}")
 
-    # Live Whatnot US Tiered Fee Calculator test in Chromium
+    # Live Whatnot US Tiered Fee + High-Value Promo Eligibility & Exclusion Tests in Chromium
     pg = ctx.new_page()
     pg.goto(f"http://127.0.0.1:{port}/ebay-whatnot-fee-calculator", wait_until="domcontentloaded")
     pg.wait_for_timeout(300)
+
+    # Fixture A: Coins $100 + $10 ship + 8% tax -> 4.00% comm ($4.00) + $3.75 proc
     pg.fill("#ew_price", "100")
     pg.fill("#ew_qty", "1")
     pg.select_option("#ew_cat", "coins")
     pg.select_option("#ew_tier", "standard")
+    pg.select_option("#ew_promo", "coins_money")
     pg.fill("#ew_bship", "10")
     pg.fill("#ew_tax", "8")
     pg.fill("#ew_sship", "0")
     pg.fill("#ew_cogs", "40")
-    pg.wait_for_timeout(150)
+    pg.wait_for_timeout(120)
     wn_rate = pg.inner_text("#ew_out_rate").strip()
     wn_proc = pg.inner_text("#ew_out_proc").strip()
-    check("Whatnot US Coins & Money Standard (4%) + 2.9%+$0.30 on total buyer payment",
+    check("Whatnot US Coins Standard (4%) + 2.9%+$0.30 on total buyer payment",
           wn_rate == "4.00%" and wn_proc == "$3.75", f"rate={wn_rate}, proc={wn_proc}")
+
+    # Fixture B: Eligible $2,500 Football Singles (Sports 8% Standard) -> $120.00 comm ($1.5k cap), $72.80 proc
+    pg.fill("#ew_price", "2500")
+    pg.fill("#ew_qty", "1")
+    pg.select_option("#ew_cat", "sports")
+    pg.select_option("#ew_tier", "standard")
+    pg.select_option("#ew_promo", "football_singles")
+    pg.fill("#ew_bship", "0")
+    pg.fill("#ew_tax", "0")
+    pg.fill("#ew_sship", "0")
+    pg.fill("#ew_cogs", "1800")
+    pg.wait_for_timeout(120)
+    elig_rate = pg.inner_text("#ew_out_rate").strip()
+    elig_comm = pg.inner_text("#ew_out_comm_amt").strip()
+    elig_proc = pg.inner_text("#ew_out_proc").strip()
+    check("Whatnot $2,500 Football Singles (Eligible): $120.00 comm (0% above $1,500) + full $72.80 proc",
+          "($1.5k cap)" in elig_rate and "$120.00" in elig_comm and elig_proc == "$72.80",
+          f"rate={elig_rate}, comm={elig_comm}, proc={elig_proc}")
+
+    # Fixture C: Excluded $2,500 Sports Breaks (Sports 8% Standard) -> $200.00 full comm, identical $72.80 proc
+    pg.select_option("#ew_promo", "sports_breaks")
+    pg.wait_for_timeout(120)
+    brk_rate = pg.inner_text("#ew_out_rate").strip()
+    brk_comm = pg.inner_text("#ew_out_comm_amt").strip()
+    brk_proc = pg.inner_text("#ew_out_proc").strip()
+    check("Whatnot $2,500 Sports Breaks (Excluded): $200.00 full comm + identical $72.80 proc",
+          "$1.5k cap" not in brk_rate and "$200.00" in brk_comm and brk_proc == "$72.80",
+          f"rate={brk_rate}, comm={brk_comm}, proc={brk_proc}")
+
+    # Fixture D: Excluded $2,500 Surprise Products (Coins 4% Standard) -> $100.00 full comm, identical $72.80 proc
+    pg.select_option("#ew_cat", "coins")
+    pg.select_option("#ew_promo", "surprise_products")
+    pg.wait_for_timeout(120)
+    surp_rate = pg.inner_text("#ew_out_rate").strip()
+    surp_comm = pg.inner_text("#ew_out_comm_amt").strip()
+    surp_proc = pg.inner_text("#ew_out_proc").strip()
+    check("Whatnot $2,500 Surprise Products in Coins (Excluded): $100.00 full comm + $72.80 proc",
+          "$1.5k cap" not in surp_rate and "$100.00" in surp_comm and surp_proc == "$72.80",
+          f"rate={surp_rate}, comm={surp_comm}, proc={surp_proc}")
     pg.close()
 
     # Interactive Mobile Menu + Contact Form validation test
@@ -324,6 +405,18 @@ with sync_playwright() as pw:
     browser.close()
 
 httpd.shutdown()
+
+# Verify all 10 screenshots exist and are non-empty PNGs
+expected_shots = [
+    "01_homepage_desktop.png", "02_homepage_mobile.png", "03_homepage_tablet.png",
+    "04_pallet_calculator_desktop.png", "05_pallet_calculator_mobile.png",
+    "06_whatnot_calculator_desktop.png", "07_whatnot_calculator_mobile.png",
+    "08_support_center_desktop.png", "09_support_center_mobile.png",
+    "10_bundle_purchase_section_desktop.png"
+]
+missing_shots = [s for s in expected_shots if not (SCREENSHOT_DIR / s).exists() or (SCREENSHOT_DIR / s).stat().st_size < 5000]
+check("All 10 required release PNG screenshots captured in reports/final-release-screenshots/",
+      len(missing_shots) == 0, str(missing_shots))
 
 print("\n==========================================================")
 if failures:

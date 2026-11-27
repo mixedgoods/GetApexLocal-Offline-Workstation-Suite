@@ -7,7 +7,7 @@ sys.path.insert(0, str(Path(__file__).parent))
 from site_data import (
     SITE_URL, BRAND_NAME, SUPPORT_EMAIL, BUNDLE_PRICE, INDIVIDUAL_TOTAL,
     BUNDLE_SAVINGS, BUNDLE_URL, REFUND_POLICY_TITLE, REFUND_POLICY_SUMMARY,
-    PRODUCTS, PRODUCTS_BY_ID, AUDIENCES, LAST_UPDATED,
+    LICENSE_SUMMARY_SHORT, PRODUCTS, PRODUCTS_BY_ID, AUDIENCES, LAST_UPDATED,
     render_head, render_header, render_footer
 )
 
@@ -294,7 +294,7 @@ def build_homepage():
         <h2>Buy Individually or Save ${BUNDLE_SAVINGS} with the Complete 6-Product Toolkit</h2>
         <p>Purchase only the single tool you need today ($39–$59), or get all six Windows desktop utilities together for a single ${BUNDLE_PRICE} payment instead of ${INDIVIDUAL_TOTAL} separately.</p>
       </div>
-      <div class="u-grid-2" style="align-items:start;">
+      <div class="u-grid-toolkit" style="align-items:start;">
         <div class="u-table-wrap" style="margin:0;">
           <table class="u-table" aria-label="Individual products vs Complete Toolkit pricing">
             <thead>
@@ -319,13 +319,13 @@ def build_homepage():
         <div class="u-card" style="border-color:rgba(245,158,11,0.5);">
           <span class="u-badge-offline" style="align-self:flex-start;margin-bottom:12px;">Complete 6-Product Suite</span>
           <h3>Complete Windows Toolkit — ${BUNDLE_PRICE} Once</h3>
-          <p style="font-size:0.94rem;">All six utilities delivered immediately in your Gumroad library, plus future minor updates and commercial license coverage across Windows PCs you own.</p>
+          <p style="font-size:0.94rem;">All six utilities delivered immediately in your Gumroad library, plus free minor updates for your purchased major version and commercial license coverage across multiple Windows 10/11 PCs owned or controlled by the purchaser or purchasing business.</p>
           <ul class="u-list">
             <li>Save ${BUNDLE_SAVINGS} compared to buying all 6 tools individually (${INDIVIDUAL_TOTAL} total)</li>
             <li>One-time payment via Gumroad — zero recurring monthly fees</li>
-            <li>All 6 Windows 10/11 (64-bit) installers with published SHA-256 checksums</li>
+            <li>All 6 Windows 10/11 (64-bit) installers with independently verified SHA-256 checksums</li>
             <li>{REFUND_POLICY_TITLE}</li>
-            <li>Already bought 1 tool? Email <a data-contact-email href="mailto:{SUPPORT_EMAIL}">{SUPPORT_EMAIL}</a> for bundle upgrade credit</li>
+            <li>Already bought 1 or more tools? Email <a data-contact-email href="mailto:{SUPPORT_EMAIL}">{SUPPORT_EMAIL}</a> with your Gumroad receipt(s) for an individually calculated bundle upgrade credit</li>
           </ul>
           <div class="u-btn-row" style="margin-top:10px;">
             <a class="u-btn u-btn-primary u-btn-block" data-product="bundle" href="{BUNDLE_URL}" target="_blank" rel="noopener">Get Complete 6-Tool Toolkit (${BUNDLE_PRICE}) &rarr;</a>
@@ -420,8 +420,8 @@ def build_homepage():
           <div class="u-faq-body">Five utilities execute their core workflows locally offline on Windows (CutFlow Pro and DataScrubber Pro have zero network calls; ClipBounty Studio, PalletProfit Pro, and ShowBuilder Pro include strictly optional network helpers). <strong>AgencyPixel Hunter Pro requires an active internet connection</strong> because it fetches and inspects live target websites directly from your Windows PC.</div>
         </details>
         <details class="u-faq-item">
-          <summary>What does lifetime ownership include for updates?</summary>
-          <div class="u-faq-body">Your one-time purchase includes perpetual commercial usage on Windows 10/11 PCs you own, plus free minor updates and bug fixes for your purchased major version (e.g., all v1.x releases for v1 apps, all v2.x releases for AgencyPixel Hunter Pro v2). Updates are delivered via your Gumroad download library and logged publicly on our <a href="/updates">Release Notes</a> page.</div>
+          <summary>What does my perpetual commercial license cover for multiple PCs and updates?</summary>
+          <div class="u-faq-body">{escape(LICENSE_SUMMARY_SHORT)} Ownership also includes free minor updates and bug fixes for your purchased major version (e.g., all v1.x releases for v1 apps, all v2.x releases for AgencyPixel Hunter Pro v2), delivered via your Gumroad download library and logged publicly on our <a href="/updates">Release Notes</a> page.</div>
         </details>
         <details class="u-faq-item">
           <summary>What is your refund policy?</summary>
@@ -433,7 +433,7 @@ def build_homepage():
         </details>
         <details class="u-faq-item">
           <summary>If I buy one product today, can I upgrade to the Complete 6-Product Toolkit later?</summary>
-          <div class="u-faq-body">Yes. Email <a data-contact-email href="mailto:{SUPPORT_EMAIL}">{SUPPORT_EMAIL}</a> with your Gumroad receipt and we will provide a personal upgrade discount code crediting what you already paid toward the Complete 6-Product Toolkit.</div>
+          <div class="u-faq-body">Yes. Email <a data-contact-email href="mailto:{SUPPORT_EMAIL}">{SUPPORT_EMAIL}</a> with your existing Gumroad receipt(s) for an individually calculated upgrade credit toward the Complete 6-Product Toolkit (${BUNDLE_PRICE}).</div>
         </details>
       </div>
     </div>
@@ -647,8 +647,8 @@ def build_product_page(p):
             <tr><th>Hardware &amp; OS Requirements</th><td>{escape(p['requirements'])}</td></tr>
             <tr><th>Privacy &amp; Networking Behavior</th><td>{escape(p['privacy_network'])}</td></tr>
             <tr><th>Windows Installer &amp; SHA-256</th><td><code>{escape(p['installer_file'])}</code> ({escape(p['installer_size'])})<br><code style="font-size:0.78rem;word-break:break-all;">SHA-256: {p['installer_sha256']}</code></td></tr>
-            <tr><th>License Terms</th><td>Perpetual commercial single-user / business license for Windows 10/11 PCs owned by you. No redistribution or reselling of installers.</td></tr>
-            <tr><th>Lifetime Update Policy</th><td>Includes free minor updates and bug fixes for your purchased major version via Gumroad download library. See <a href="/updates">Release Notes</a>.</td></tr>
+            <tr><th>Commercial License Terms</th><td>{escape(LICENSE_SUMMARY_SHORT)} See full <a href="/terms">Terms &amp; License</a>.</td></tr>
+            <tr><th>Update Policy</th><td>Includes free minor updates and bug fixes for your purchased major version via Gumroad download library. See <a href="/updates">Release Notes</a>.</td></tr>
             <tr><th>Price &amp; Bundle Option</th><td><strong>${p['price']} one-time</strong> individually, or included in the <a href="/#toolkit">Complete 6-Product Toolkit (${BUNDLE_PRICE} — Save ${BUNDLE_SAVINGS})</a>.</td></tr>
             <tr><th>Refund Policy</th><td>{escape(REFUND_POLICY_SUMMARY)}</td></tr>
             <tr><th>Support Pathway</th><td>Email <a data-contact-email href="mailto:{SUPPORT_EMAIL}">{SUPPORT_EMAIL}</a> or visit our <a href="/support">Support &amp; Installation Guide</a>.</td></tr>
@@ -665,11 +665,11 @@ def build_product_page(p):
           <h3>Installation &amp; Verification</h3>
           <ol style="padding-left:20px;margin:0 0 12px;color:var(--text-secondary);font-size:0.93rem;">
             <li style="margin-bottom:8px;">Complete your one-time checkout on Gumroad to receive an instant download link and email receipt.</li>
-            <li style="margin-bottom:8px;">Optionally verify the SHA-256 hash in PowerShell using <code>Get-FileHash</code> against the published checksum above.</li>
-            <li style="margin-bottom:8px;">Extract the downloaded package and run the Windows 64-bit setup or launcher included in the folder.</li>
+            <li style="margin-bottom:8px;">Extract the downloaded ZIP package first if packaged inside a ZIP, open PowerShell in that folder, and verify the SHA-256 hash: <code>Get-FileHash -Path ".\\{escape(p['installer_file'])}" -Algorithm SHA256</code>. Do not run the installer if the hash does not match.</li>
+            <li style="margin-bottom:8px;">Run <code>{escape(p['installer_file'])}</code> on 64-bit Windows 10 or Windows 11.</li>
             <li>Need help? Follow our step-by-step <a href="/support">Installation &amp; Troubleshooting Hub</a> or email <a data-contact-email href="mailto:{SUPPORT_EMAIL}">{SUPPORT_EMAIL}</a>.</li>
           </ol>
-          <p class="muted" style="font-size:0.83rem;margin:0;">Note: As an independent studio without an EV certificate, Windows SmartScreen may show an "Unknown Publisher" notice. Never disable system security—verify the checksum or scan the binary independently before proceeding.</p>
+          <p class="muted" style="font-size:0.83rem;margin:0;">Note: As an independent studio without an EV certificate, Windows SmartScreen may show an "Unknown Publisher" notice. Never disable Windows Defender or security software—verify the full SHA-256 checksum or scan the binary independently before proceeding.</p>
         </div>
       </div>
     </div>

@@ -306,6 +306,8 @@ p { color: var(--text-secondary); margin-top: 0; margin-bottom: 14px; }
   background: rgba(148, 163, 184, 0.14);
   color: var(--text-secondary);
   border: 1px solid var(--border-strong);
+  white-space: nowrap;
+  flex-shrink: 0;
 }
 .u-badge-offline {
   display: inline-block;
@@ -316,6 +318,8 @@ p { color: var(--text-secondary); margin-top: 0; margin-bottom: 14px; }
   background: rgba(16, 185, 129, 0.14);
   color: #6ee7b7;
   border: 1px solid rgba(16, 185, 129, 0.35);
+  white-space: nowrap;
+  flex-shrink: 0;
 }
 .u-badge-online {
   display: inline-block;
@@ -326,6 +330,8 @@ p { color: var(--text-secondary); margin-top: 0; margin-bottom: 14px; }
   background: rgba(245, 158, 11, 0.14);
   color: #fcd34d;
   border: 1px solid rgba(245, 158, 11, 0.35);
+  white-space: nowrap;
+  flex-shrink: 0;
 }
 
 /* --- Buttons --- */
@@ -376,10 +382,13 @@ p { color: var(--text-secondary); margin-top: 0; margin-bottom: 14px; }
 
 /* --- Grids & Cards --- */
 .u-grid-2 { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 24px; }
+.u-grid-toolkit { display: grid; grid-template-columns: minmax(0, 1.5fr) minmax(0, 1fr); gap: 24px; }
 .u-grid-3 { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 24px; }
 .u-grid-4 { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 20px; }
+.u-pre-wrap { white-space: pre-wrap; word-break: break-word; overflow-x: visible; }
 @media (max-width: 960px) {
   .u-grid-3, .u-grid-4 { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .u-grid-toolkit { grid-template-columns: minmax(0, 1fr); }
 }
 @media (max-width: 680px) {
   .u-grid-2, .u-grid-3, .u-grid-4 { grid-template-columns: minmax(0, 1fr); }

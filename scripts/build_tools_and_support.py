@@ -7,8 +7,8 @@ sys.path.insert(0, str(Path(__file__).parent))
 from site_data import (
     SITE_URL, BRAND_NAME, DOMAIN_NAME, SUPPORT_EMAIL, BUNDLE_PRICE,
     INDIVIDUAL_TOTAL, BUNDLE_SAVINGS, BUNDLE_URL, AFFILIATE_URL,
-    REFUND_POLICY_TITLE, REFUND_POLICY_SUMMARY, PRODUCTS, PRODUCTS_BY_ID,
-    LAST_UPDATED, render_head, render_header, render_footer
+    REFUND_POLICY_TITLE, REFUND_POLICY_SUMMARY, LICENSE_SUMMARY_SHORT,
+    PRODUCTS, PRODUCTS_BY_ID, LAST_UPDATED, render_head, render_header, render_footer
 )
 
 DOCS = Path(__file__).resolve().parent.parent / "docs"
@@ -23,9 +23,9 @@ WHATNOT_TIER_TABLE_HTML = """<div class="u-table-wrap">
         <th class="num">Sports</th>
         <th class="num">TCG</th>
         <th class="num">Fashion</th>
-        <th class="num">Collectibles</th>
-        <th class="num">Coins &amp; Money</th>
-        <th class="num">Other Categories</th>
+        <th class="num">Other Collectibles</th>
+        <th class="num">Coins</th>
+        <th class="num">Other</th>
       </tr>
     </thead>
     <tbody>
@@ -40,7 +40,8 @@ WHATNOT_TIER_TABLE_HTML = """<div class="u-table-wrap">
   </table>
 </div>
 <p class="muted" style="font-size:0.84rem;">
-  <strong>US Fee Rules (Verified Nov 2026):</strong> Commission applies only to the item's final sale price (excluding buyer-paid shipping and tax). Eligible categories (Sports, TCG, Fashion, Collectibles, Coins &amp; Money) pay 0% commission on the portion of a single item price above $1,500. Payment processing is charged separately at <strong>2.9% + $0.30 per order</strong> on the <strong>total buyer payment</strong> (item price + buyer shipping + sales tax). Source: <a href="https://help.whatnot.com/hc/en-us/articles/4847069165965-Whatnot-seller-fees" target="_blank" rel="noopener">Official Whatnot Seller Fees Help Center</a>.
+  <strong>Official Whatnot US Fee Rules (Rate Card Updated Nov 25, 2026; Verified Nov 27, 2026):</strong> Commission applies only to the item's final sale price (excluding buyer-paid shipping and tax). Payment processing is charged separately at <strong>2.9% + $0.30 per order</strong> on the <strong>total buyer payment</strong> (item price + buyer shipping + sales tax).<br>
+  <strong>Limited-Time High-Value Order Promotion ($1,500 Cap):</strong> Whatnot charges 0% base commission on the portion of a qualifying individual order's sale price above <strong>$1,500 USD</strong> (standard commission still applies to the first $1,500, and payment processing still applies to the full transaction value). Qualifying categories are strictly limited to: <strong>Comics &amp; Anime</strong>, <strong>Toys &amp; Hobbies</strong>, <strong>Coins &amp; Money</strong>, <strong>Trading Card Games</strong>, <strong>Entertainment Cards</strong>, <strong>Bags &amp; Accessories</strong>, <strong>Jewelry &amp; Watches</strong>, and the seven <strong>Sports Singles</strong> subcategories (<em>Football Singles, Basketball Singles, Baseball Singles, Soccer Singles, Hockey Singles, UFC Singles, Wrestling Singles</em>). <strong>Exclusions:</strong> Sports breaks, Surprise Products, and all other non-qualifying categories or show formats are excluded. This is a limited-time promotion subject to change or termination by Whatnot at any time. Official Sources: <a href="https://help.whatnot.com/hc/en-us/articles/4847069165965-Whatnot-seller-fees" target="_blank" rel="noopener">Whatnot Seller Fees</a> &nbsp;|&nbsp; <a href="https://help.whatnot.com/hc/en-us/articles/27912945518733-Reduced-Commission-on-High-Value-Orders" target="_blank" rel="noopener">Reduced Commission on High-Value Orders</a>.
 </p>"""
 
 
@@ -263,7 +264,7 @@ def build_dedicated_calculators():
     <div class="u-container">
       <nav class="u-breadcrumb" aria-label="Breadcrumb"><a href="/">Home</a> <span>/</span> <a href="/free">Free Tools</a> <span>/</span> <span aria-current="page">Whatnot &amp; eBay Fee Calculator</span></nav>
       <h1>Whatnot US Tiered Seller Fee &amp; Marketplace Comparison Calculator</h1>
-      <p class="lead">Model Whatnot's rolling 4-week US commission tiers, category exceptions (including Coins &amp; Money at 4% and the $1,500 high-value cap), and separate 2.9% + $0.30 payment processing on total buyer payment.</p>
+      <p class="lead">Model Whatnot's rolling 4-week US commission tiers, Coins &amp; Money 4% rates, exact eligibility rules for the limited-time $1,500 high-value order promotion (excluding Sports breaks and Surprise Products), and separate 2.9% + $0.30 payment processing on total buyer payment.</p>
       <div id="main-whatnot-calc" style="margin-top:24px;"></div>
       <div style="margin-top:36px;">
         <h2>Official Whatnot US Commission Rate Table (Rolling 4-Week Volume)</h2>
@@ -298,7 +299,7 @@ document.addEventListener('DOMContentLoaded', function() {{
     # 2. tools/whatnot-fee-calculator/index.html (canonical self-referencing /tools/whatnot-fee-calculator/)
     t_wn = render_head(
         title=f"Free Whatnot US Fee Calculator (2026 Rolling 4-Week Tiers) | {BRAND_NAME}",
-        description="Free Whatnot US seller fee calculator with rolling 4-week volume tiers, Coins & Money 4% rate, $1,500 high-value cap, and 2.9% + $0.30 payment processing on total buyer payment.",
+        description="Free Whatnot US seller fee calculator with rolling 4-week volume tiers, Coins 4% rate, exact limited-time $1,500 high-value order eligibility rules, and 2.9% + $0.30 payment processing on total buyer payment.",
         canonical_path="/tools/whatnot-fee-calculator/",
         extra_head=CALC_HEAD
     ) + render_header("free") + f"""
@@ -402,24 +403,63 @@ document.addEventListener('DOMContentLoaded', function() {
 
 
 def build_retention_and_core_pages():
-    # 1. /support (Post-purchase onboarding, installation, troubleshooting, bundle upgrade, feedback)
+    # 1. /support (Post-purchase onboarding, installation, SHA-256 verification, troubleshooting, bundle upgrade, feedback)
+    per_product_install_meta = {
+        "cutflow": {
+            "deps": "FFmpeg/FFprobe (bundled in package or install via winget install Gyan.FFmpeg; pure-Python WAV fallback included).",
+            "out_dir": "Saved alongside your source file with _CUTFLOW appended (or your chosen export folder).",
+            "limitation": "Outputs rendered .mp4 / audio files—does NOT export Premiere Pro (.xml) or DaVinci Resolve (.fcpxml/.edl) timelines."
+        },
+        "clipbounty": {
+            "deps": "FFmpeg (bundled or on Windows PATH via winget install Gyan.FFmpeg). Optional BYO OpenAI/Groq API key not required for core rendering.",
+            "out_dir": "Auto-numbered 1080x1920 .mp4 clips saved to your chosen local Windows export folder.",
+            "limitation": "Local FFmpeg split-screen renderer; does not include cloud social auto-posting or proprietary cloud AI virality scoring."
+        },
+        "palletprofit": {
+            "deps": "No external dependencies required for local CSV manifests. Optional internet needed only if pasting a public Google Sheets/Drive CSV URL.",
+            "out_dir": "Scrubbed CSVs saved to PalletProfit_Exports (*_SCRUBBED_*.csv).",
+            "limitation": "Reads .csv files (save .xlsx manifests as CSV UTF-8 first); does not fetch live eBay Terapeak or Keepa API comps."
+        },
+        "showbuilder": {
+            "deps": "No special drivers required—works with any standard USB/Bluetooth HID barcode scanner or keyboard/CSV import.",
+            "out_dir": "Formatted Whatnot Seller Hub and eBay bulk-upload .csv files saved to your chosen folder.",
+            "limitation": "Exports bulk-upload CSVs (does not auto-publish via private API); optional OpenFoodFacts lookup covers consumer packaged goods."
+        },
+        "datascrubber": {
+            "deps": "Zero external dependencies; runs 100% offline locally on Windows 10/11 (64-bit).",
+            "out_dir": "Non-overwriting *_CLEAN_<timestamp>.csv and *_REJECTED_<timestamp>.csv saved to DataScrubber_Exports (or your chosen folder).",
+            "limitation": "Performs offline deduplication, syntax/typo repair, and normalization—does NOT perform live SMTP mailbox pinging."
+        },
+        "agencypixel": {
+            "deps": "Active internet connection required so the local Windows app can send direct HTTP/HTTPS GET requests to target domains in your CSV/TXT list.",
+            "out_dir": "Enriched .csv audit report saved locally on your Windows PC.",
+            "limitation": "Not offline software; requires internet to fetch target URLs. Detects client-side HTML/script signatures (cannot read server-side-only CAPI tags)."
+        }
+    }
+
     walkthrough_cards = "".join(
         f"""<div class="u-card">
-  <div style="display:flex;justify-content:space-between;align-items:center;gap:8px;margin-bottom:8px;">
+  <div style="display:flex;justify-content:space-between;align-items:center;gap:8px;margin-bottom:8px;flex-wrap:wrap;">
     <h3 style="margin:0;">{escape(p['name'])} ({escape(p['version'])})</h3>
     <span class="{p['network_class']}">{escape(p['network_badge'])}</span>
   </div>
-  <p style="font-size:0.88rem;color:var(--text-muted);margin-bottom:10px;">Installer: <code>{escape(p['installer_file'])}</code> ({escape(p['installer_size'])})</p>
-  <ol style="padding-left:18px;margin:0 0 12px;font-size:0.9rem;color:var(--text-secondary);">
-    {"".join(f"<li style='margin-bottom:6px;'>{escape(step)}</li>" for step in p["how_it_works"])}
+  <p style="font-size:0.86rem;color:var(--text-muted);margin-bottom:8px;">
+    <strong>Installer:</strong> <code>{escape(p['installer_file'])}</code> ({escape(p['installer_size'])}) • <strong>OS:</strong> 64-bit Windows 10/11
+  </p>
+  <p style="font-size:0.85rem;margin-bottom:8px;"><strong>Dependencies:</strong> {escape(per_product_install_meta[p['id']]['deps'])}</p>
+  <p style="font-size:0.85rem;margin-bottom:10px;"><strong>Output Directory:</strong> {escape(per_product_install_meta[p['id']]['out_dir'])}</p>
+  <ol style="padding-left:18px;margin:0 0 10px;font-size:0.89rem;color:var(--text-secondary);">
+    {"".join(f"<li style='margin-bottom:5px;'>{escape(step)}</li>" for step in p["how_it_works"])}
   </ol>
-  <p style="font-size:0.82rem;color:var(--text-muted);margin:0;"><strong>SHA-256:</strong> <code style="word-break:break-all;">{p['installer_sha256']}</code></p>
+  <p style="font-size:0.83rem;color:var(--text-muted);margin-bottom:8px;"><strong>Known Limitation:</strong> {escape(per_product_install_meta[p['id']]['limitation'])}</p>
+  <p style="font-size:0.8rem;color:var(--text-muted);margin-bottom:6px;"><strong>Verify Command:</strong> <code>Get-FileHash -Path ".\\{escape(p['installer_file'])}" -Algorithm SHA256</code></p>
+  <p style="font-size:0.79rem;color:var(--text-muted);margin:0;"><strong>Official SHA-256 (Verified {LAST_UPDATED}):</strong><br><code style="word-break:break-all;">{p['installer_sha256']}</code></p>
 </div>""" for p in PRODUCTS
     )
 
     support_html = render_head(
         title=f"Support, Installation & First-Use Onboarding Guide | {BRAND_NAME}",
-        description="Post-purchase onboarding, Windows 10/11 installation steps, SHA-256 installer verification, troubleshooting, lifetime update instructions, and bundle upgrade credit for Apex Local Labs utilities.",
+        description="Post-purchase onboarding, Windows 10/11 installation steps, PowerShell SHA-256 checksum verification, troubleshooting, update access, and bundle upgrade credit for Apex Local Labs utilities.",
         canonical_path="/support"
     ) + render_header("support") + f"""
 <main id="main-content">
@@ -428,31 +468,38 @@ def build_retention_and_core_pages():
       <nav class="u-breadcrumb" aria-label="Breadcrumb"><a href="/">Home</a> <span>/</span> <span aria-current="page">Support &amp; Documentation</span></nav>
       <span class="u-eyebrow">Customer Onboarding &amp; Documentation</span>
       <h1>Support, Installation &amp; First-Use Guide</h1>
-      <p class="lead" style="max-width:760px;">Everything you need after purchasing an Apex Local Labs Windows utility—from verifying your download and running your first job to getting updates or upgrading to the Complete 6-Product Toolkit.</p>
+      <p class="lead" style="max-width:760px;">Everything you need after purchasing an Apex Local Labs 64-bit Windows 10/11 utility—from verifying your installer's SHA-256 hash and running your first job to accessing updates or upgrading to the Complete 6-Product Toolkit.</p>
     </div>
   </section>
 
-  <!-- POST-PURCHASE ONBOARDING -->
+  <!-- POST-PURCHASE ONBOARDING & SHA-256 VERIFICATION -->
   <section class="u-section u-section-alt">
     <div class="u-container">
-      <h2>1. Quick Post-Purchase Installation (Windows 10 &amp; 11)</h2>
-      <div class="u-grid-3" style="margin-top:18px;">
+      <h2>1. Windows 10 &amp; 11 Installation and SHA-256 Checksum Verification</h2>
+      <div class="u-grid-2" style="margin-top:18px;align-items:start;">
         <div class="u-card">
-          <h3>Step 1: Download from Gumroad</h3>
-          <p style="font-size:0.92rem;margin:0;">Open your Gumroad receipt email or sign in to your Gumroad Library to download your purchased package. Keep your receipt email for free future updates and support.</p>
+          <h3>Step-by-Step Verification &amp; Install Workflow</h3>
+          <ol style="padding-left:20px;margin:0;font-size:0.92rem;color:var(--text-secondary);">
+            <li style="margin-bottom:8px;"><strong>Download from Gumroad:</strong> Download the appropriate package from your Gumroad receipt email or Gumroad Library. Keep your receipt email for updates, support, and bundle upgrade credits.</li>
+            <li style="margin-bottom:8px;"><strong>Extract ZIP First:</strong> If the installer is packaged inside a <code>.zip</code> archive, right-click the ZIP and choose <em>Extract All</em> to a normal local folder (e.g., <code>C:\\ApexLocal\\</code>). Do not run installers directly from inside a zipped archive.</li>
+            <li style="margin-bottom:8px;"><strong>Open PowerShell in the Extracted Folder:</strong> Hold <strong>Shift + Right-Click</strong> inside the extracted folder and select <em>Open PowerShell window here</em> (or <em>Open in Terminal</em> on Windows 11).</li>
+            <li style="margin-bottom:8px;"><strong>Run the SHA-256 Hash Command:</strong> Run either the single-installer command or the bulk verification command shown on the right.</li>
+            <li style="margin-bottom:8px;"><strong>Compare the Entire Hash:</strong> Compare all 64 characters of the SHA-256 output against the official hash published for that exact installer filename below (hex letter casing does not matter).</li>
+            <li><strong>Do Not Run on Mismatch:</strong> Do <strong>not</strong> execute an installer if the calculated SHA-256 hash does not match the official value on this page. Re-download from Gumroad or email <a data-contact-email href="mailto:{SUPPORT_EMAIL}">{SUPPORT_EMAIL}</a>.</li>
+          </ol>
         </div>
         <div class="u-card">
-          <h3>Step 2: Verify File Integrity</h3>
-          <p style="font-size:0.92rem;margin:0;">Before running an installer, you can verify its SHA-256 hash in Windows PowerShell with <code>Get-FileHash .\\Setup.exe -Algorithm SHA256</code> and compare against the checksums published below.</p>
-        </div>
-        <div class="u-card">
-          <h3>Step 3: Extract &amp; Launch</h3>
-          <p style="font-size:0.92rem;margin:0;">Extract the downloaded <code>.zip</code> to a normal local folder (e.g., <code>C:\\ApexLocal\\</code>—avoid running directly from inside a zipped archive) and launch the application.</p>
+          <h3>Windows PowerShell SHA-256 Commands</h3>
+          <p style="font-size:0.9rem;margin-bottom:8px;"><strong>Verify a single installer (example using CutFlow Pro):</strong></p>
+          <pre class="u-pre-wrap" style="margin-bottom:14px;">Get-FileHash -Path ".\\CutFlow-Pro-Setup-1.0.0-x64.exe" -Algorithm SHA256</pre>
+          <p style="font-size:0.9rem;margin-bottom:8px;"><strong>Verify all downloaded <code>.exe</code> installers in the current folder at once:</strong></p>
+          <pre class="u-pre-wrap" style="margin-bottom:14px;">Get-FileHash -Path ".\\*.exe" -Algorithm SHA256 | Format-Table Path, Hash -AutoSize</pre>
+          <p class="muted" style="font-size:0.84rem;margin:0;">All six published SHA-256 checksums below were independently calculated directly from the released Windows x64 installer binaries on {LAST_UPDATED}. Supported OS: 64-bit Windows 10 or Windows 11.</p>
         </div>
       </div>
       <div class="u-card" style="margin-top:20px;border-color:rgba(56,189,248,0.35);">
-        <h3>Windows Publisher Verification Note</h3>
-        <p style="font-size:0.92rem;margin:0;">Apex Local Labs is an independent studio whose installers are not yet signed with an Extended Validation (EV) code-signing certificate. Because of this, Windows SmartScreen may show an "Unknown Publisher" dialog on first launch. We do <strong>not</strong> instruct customers to disable Windows Defender or antivirus software—instead, verify the exact SHA-256 hash below or upload the installer to VirusTotal for independent verification.</p>
+        <h3>Honest Windows SmartScreen &amp; Publisher Signing Notice</h3>
+        <p style="font-size:0.92rem;margin:0;">Apex Local Labs is an independent studio whose Windows installers are not yet signed with an Extended Validation (EV) code-signing certificate. Because of this, Windows Defender SmartScreen may display an "Unknown Publisher" notice on first launch. We <strong>never</strong> instruct customers to disable Windows Defender, SmartScreen, or antivirus software—instead, verify the full SHA-256 hash against the official checksums below or upload the installer to VirusTotal for independent inspection before proceeding.</p>
       </div>
     </div>
   </section>
@@ -460,7 +507,7 @@ def build_retention_and_core_pages():
   <!-- FIRST-USE WALKTHROUGHS FOR ALL 6 TOOLS -->
   <section id="walkthroughs" class="u-section">
     <div class="u-container">
-      <h2>2. First-Use Walkthroughs &amp; Checksums (All 6 Utilities)</h2>
+      <h2>2. First-Use Walkthroughs, Dependencies &amp; Verified Checksums (All 6 Utilities)</h2>
       <div class="u-grid-2" style="margin-top:18px;">
         {walkthrough_cards}
       </div>
@@ -470,25 +517,26 @@ def build_retention_and_core_pages():
   <!-- TROUBLESHOOTING & UPDATES -->
   <section id="troubleshooting" class="u-section u-section-alt">
     <div class="u-container">
-      <h2>3. Common Troubleshooting &amp; Lifetime Updates</h2>
+      <h2>3. Common Troubleshooting, License Scope &amp; Updates</h2>
       <div class="u-grid-2" style="margin-top:18px;">
         <div class="u-card">
           <h3>Troubleshooting Checklist</h3>
           <ul class="u-list u-list-warn" style="margin-bottom:0;">
-            <li><strong>App won't start from inside ZIP:</strong> Right-click the ZIP file &rarr; <em>Extract All</em> to a normal folder first.</li>
-            <li><strong>CutFlow / ClipBounty FFmpeg error:</strong> Ensure the bundled <code>ffmpeg.exe</code> remains in the same folder as the app (or FFmpeg is installed on your Windows PATH) and that your output folder path is writable.</li>
+            <li><strong>App won't start from inside ZIP:</strong> Right-click the ZIP file &rarr; <em>Extract All</em> to a normal local folder (such as <code>C:\\ApexLocal\\</code>) first.</li>
+            <li><strong>CutFlow / ClipBounty FFmpeg error:</strong> Ensure the bundled <code>ffmpeg.exe</code> remains in the app folder (or install FFmpeg on Windows PATH via <code>winget install Gyan.FFmpeg</code>) and confirm your output folder is writable.</li>
             <li><strong>Excel .xlsx manifest won't open in PalletProfit / DataScrubber:</strong> Open the file in Excel or Google Sheets and choose <em>Save As &rarr; CSV UTF-8 (.csv)</em> first.</li>
-            <li><strong>AgencyPixel Hunter timeouts:</strong> Confirm your Windows PC has an active internet connection and reduce concurrent threads if your local firewall rate-limits rapid HTTP requests.</li>
-            <li><strong>Still stuck?</strong> Email <a data-contact-email href="mailto:{SUPPORT_EMAIL}">{SUPPORT_EMAIL}</a> with your Gumroad receipt and a screenshot of the error.</li>
+            <li><strong>ShowBuilder barcode scanner not advancing rows:</strong> Confirm your USB/Bluetooth HID scanner is configured to send a trailing <em>Enter / Carriage Return</em> keystroke.</li>
+            <li><strong>AgencyPixel Hunter timeouts:</strong> Confirm your Windows PC has an active internet connection and reduce concurrent threads if your local firewall or ISP rate-limits rapid HTTP requests.</li>
+            <li><strong>Still stuck?</strong> Email <a data-contact-email href="mailto:{SUPPORT_EMAIL}">{SUPPORT_EMAIL}</a> with your Gumroad receipt, Windows version, and a screenshot of the error.</li>
           </ul>
         </div>
         <div class="u-card">
-          <h3>Lifetime Ownership, Updates &amp; Bundle Upgrades</h3>
+          <h3>Commercial Multi-PC License, Updates &amp; Bundle Upgrades</h3>
           <ul class="u-list" style="margin-bottom:14px;">
-            <li><strong>What Lifetime Ownership Includes:</strong> Perpetual commercial license on Windows 10/11 PCs you own, plus free minor updates and bug fixes for your major version (v1.x or v2.x).</li>
-            <li><strong>How You Get Updates:</strong> New releases are uploaded directly to your Gumroad product library and posted publicly on <a href="/updates">/updates</a>.</li>
-            <li><strong>Optional Update Notifications:</strong> Gumroad sends release update emails only if you keep product update emails enabled in your Gumroad receipt/library preferences. We never send unsolicited marketing blasts.</li>
-            <li><strong>Upgrade to the Complete 6-Tool Toolkit:</strong> Already bought 1 or 2 individual utilities? Email <a data-contact-email href="mailto:{SUPPORT_EMAIL}">{SUPPORT_EMAIL}</a> with your receipt(s) for a personal upgrade credit toward the Complete 6-Tool Toolkit (${BUNDLE_PRICE}).</li>
+            <li><strong>Multi-PC Commercial License Scope:</strong> {escape(LICENSE_SUMMARY_SHORT)}</li>
+            <li><strong>How You Access Updates:</strong> Free minor updates and bug fixes for your purchased major version (e.g., all v1.x or v2.x releases) are uploaded directly to your Gumroad Library and logged publicly on <a href="/updates">/updates</a>.</li>
+            <li><strong>Optional Update Emails:</strong> Gumroad sends release update notifications only if you keep product update emails enabled in your Gumroad receipt/library preferences.</li>
+            <li><strong>Upgrade to the Complete 6-Tool Toolkit:</strong> Already purchased one or more individual utilities? Email <a data-contact-email href="mailto:{SUPPORT_EMAIL}">{SUPPORT_EMAIL}</a> with your existing Gumroad receipt(s) for an individually calculated upgrade credit toward the Complete 6-Tool Toolkit (${BUNDLE_PRICE}).</li>
           </ul>
           <a class="u-btn u-btn-secondary u-btn-sm" href="/updates">View Public Release Notes &rarr;</a>
         </div>
@@ -496,19 +544,19 @@ def build_retention_and_core_pages():
     </div>
   </section>
 
-  <!-- GENUINE FEEDBACK & VERIFIED REVIEWS -->
+  <!-- SUPPORT WORKFLOW, REFUNDS & GENUINE FEEDBACK -->
   <section id="feedback" class="u-section">
     <div class="u-container-narrow">
       <div class="u-card">
-        <h2>4. Leave Genuine Feedback or a Verified Buyer Review</h2>
-        <p>We do not publish fake reviews or incentivized ratings. If you have purchased and used an Apex Local Labs utility:</p>
+        <h2>4. Support Workflow, Refunds &amp; Verified Buyer Reviews</h2>
+        <p>Support is handled directly by email at <a data-contact-email href="mailto:{SUPPORT_EMAIL}">{SUPPORT_EMAIL}</a>. Our <a href="/contact">Contact page</a> provides a client-side validated email composer that opens your local mail client (we do not operate an automated server-side ticketing portal).</p>
         <ul class="u-list">
-          <li><strong>Verified Gumroad Rating:</strong> Open your Gumroad receipt or library to leave a verified 1–5 star rating directly on the product page.</li>
-          <li><strong>Feature Requests &amp; Bug Reports:</strong> Email <a data-contact-email href="mailto:{SUPPORT_EMAIL}">{SUPPORT_EMAIL}</a> or use our <a href="/contact">Contact Form</a> with the utility name, version, and workflow details.</li>
+          <li><strong>Receipt Requirements:</strong> Include your Gumroad receipt number or purchase email, product name/version, and Windows 10/11 error details for technical support, bundle upgrade credits, or refund requests.</li>
           <li><strong>Refund Requests ({REFUND_POLICY_TITLE}):</strong> {escape(REFUND_POLICY_SUMMARY)}</li>
+          <li><strong>Verified Gumroad Ratings:</strong> We do not publish fabricated reviews or incentivized ratings. Verified buyers can rate their purchase directly from their Gumroad receipt or library.</li>
         </ul>
         <div class="u-btn-row">
-          <a class="u-btn u-btn-primary u-btn-sm" href="/contact">Contact Support</a>
+          <a class="u-btn u-btn-primary u-btn-sm" href="/contact">Compose Support Email</a>
           <a class="u-btn u-btn-secondary u-btn-sm" href="/terms">Read Full License &amp; Refund Policy</a>
         </div>
       </div>
@@ -538,9 +586,9 @@ def build_retention_and_core_pages():
         <ul class="u-list" style="margin-bottom:0;">
           <li>Unified all pallet calculators across Homepage, <code>/free</code>, <code>/tools/pallet-bid-calculator/</code>, and <code>/embed/pallet-calc</code> onto one shared calculation model (<code>marketplace-fees.js</code>).</li>
           <li>Corrected ROI and Maximum Bid formulas to include freight, buyer's premium, damage allowance, and unsold inventory in Total Invested Capital without double counting.</li>
-          <li>Replaced flat Whatnot fee estimates with Whatnot's US rolling 4-week commission tiers (Standard through Tier 6), category exceptions (Coins &amp; Money 4%, $1,500 high-value cap), and separate 2.9% + $0.30 payment processing on total buyer payment.</li>
-          <li>Published SHA-256 verification checksums for all six Windows x64 installers and added the <a href="/support">Support &amp; Onboarding Hub</a>.</li>
-          <li>Standardized refund messaging across the entire site to one clear 30-day technical compatibility refund policy.</li>
+          <li>Replaced flat Whatnot fee estimates with Whatnot's official US rolling 4-week commission tiers (Standard through Tier 6, updated Nov 25, 2026), exact eligibility controls for the limited-time $1,500 high-value order promotion (Comics &amp; Anime, Toys &amp; Hobbies, Coins &amp; Money, Trading Card Games, Entertainment Cards, Bags &amp; Accessories, Jewelry &amp; Watches, and the 7 Sports Singles subcategories—explicitly excluding Sports breaks and Surprise Products), and separate 2.9% + $0.30 payment processing on total buyer payment.</li>
+          <li>Published independently verified SHA-256 verification checksums and exact Windows PowerShell verification commands for all six Windows x64 installers in the <a href="/support">Support &amp; Onboarding Hub</a>.</li>
+          <li>Standardized refund and multi-PC commercial license terms across the entire site to one consistent 30-day technical compatibility refund policy and clear licensee-owned PC scope.</li>
         </ul>
       </div>
 
@@ -653,6 +701,7 @@ def build_retention_and_core_pages():
             </div>
             <div id="c_err" class="u-error-box" role="alert" style="margin-top:0;margin-bottom:12px;"></div>
             <button type="submit" class="u-btn u-btn-primary u-btn-block">Open Pre-Filled Email in Mail Client &rarr;</button>
+            <p class="muted" style="font-size:0.8rem;margin:10px 0 0;">This composer validates your message locally in your browser and opens your default mail app addressed to <a data-contact-email href="mailto:{SUPPORT_EMAIL}">{SUPPORT_EMAIL}</a> (if you use webmail, email us directly).</p>
           </form>
         </div>
       </div>
@@ -698,22 +747,23 @@ document.getElementById('supportForm').addEventListener('submit', function(e) {{
         <h1>Terms of Service, Commercial License &amp; Refund Policy</h1>
         <p class="muted" style="font-family:var(--font-mono);font-size:0.84rem;">Last Updated: {LAST_UPDATED} • Publisher: {BRAND_NAME} ({DOMAIN_NAME})</p>
 
-        <h2>1. Perpetual Commercial Software License</h2>
-        <p>Upon completing a one-time purchase of any Apex Local Labs Windows desktop utility (CutFlow Pro, ClipBounty Studio, PalletProfit Pro, ShowBuilder Pro, DataScrubber Pro, AgencyPixel Hunter Pro, or the Complete 6-Product Toolkit), you receive a perpetual, non-exclusive, royalty-free commercial license:</p>
+        <h2>1. Perpetual Multi-PC Commercial Software License</h2>
+        <p>Upon completing a one-time purchase of any Apex Local Labs Windows desktop utility (CutFlow Pro, ClipBounty Studio, PalletProfit Pro, ShowBuilder Pro, DataScrubber Pro, AgencyPixel Hunter Pro, or the Complete 6-Product Toolkit), you receive a perpetual, non-exclusive, royalty-free, non-transferable commercial license:</p>
         <ul class="u-list">
-          <li><strong>Permitted Use:</strong> Install and run the software on 64-bit Windows 10 and Windows 11 computers owned by you or your business to process videos, manifests, spreadsheets, and agency audits for personal or commercial client work.</li>
-          <li><strong>Restrictions:</strong> You may not redistribute, resell, sublicense, publicly mirror, or share raw installers or license packages with third parties.</li>
+          <li><strong>Permitted Licensee &amp; Multi-PC Use:</strong> The purchased license covers the individual purchaser or purchasing business ("Licensee") to install and run the software across multiple 64-bit Windows 10 and Windows 11 PCs owned or controlled by that same Licensee for personal or commercial client work.</li>
+          <li><strong>Explicit Restrictions (No Third-Party Sharing):</strong> Multi-PC coverage applies strictly to machines owned or controlled by the purchasing individual or business. You may not redistribute, resell, sublicense, publicly mirror, or share installers, downloads, or license access with unrelated individuals, unrelated businesses, or third parties.</li>
         </ul>
 
-        <h2>2. Lifetime Ownership &amp; Update Policy</h2>
+        <h2>2. Perpetual Ownership &amp; Update Policy</h2>
         <p>Your one-time purchase never expires and requires no recurring subscription. Ownership includes free minor updates and bug fixes for your purchased major version (for example, all v1.x updates for v1 utilities and all v2.x updates for AgencyPixel Hunter Pro v2), delivered through your Gumroad library and logged at <a href="/updates">/updates</a>.</p>
 
         <h2>3. {REFUND_POLICY_TITLE}</h2>
         <p>{escape(REFUND_POLICY_SUMMARY)}</p>
         <ul class="u-list">
-          <li><strong>Supported Environment:</strong> 64-bit Windows 10 or Windows 11 meeting the documented RAM/storage/internet requirements on the product page.</li>
-          <li><strong>Scope:</strong> Because digital downloads are delivered instantaneously, refunds cover verified installation, launch, or documented-feature compatibility defects that our support team cannot resolve within 30 calendar days of purchase.</li>
-          <li><strong>How to Request:</strong> Email <a data-contact-email href="mailto:{SUPPORT_EMAIL}">{SUPPORT_EMAIL}</a> within 30 days of purchase with your Gumroad receipt ID and error screenshot/details.</li>
+          <li><strong>Eligibility Window:</strong> 30 calendar days from the original Gumroad purchase date.</li>
+          <li><strong>Supported Environment:</strong> 64-bit Windows 10 or Windows 11 meeting the documented RAM, storage, FFmpeg, or internet requirements listed on the product page.</li>
+          <li><strong>Covered Scope:</strong> Verified product installation, launch, or documented-feature compatibility defects on a supported Windows 10/11 PC that our support team is unable to resolve after being given an opportunity to troubleshoot.</li>
+          <li><strong>How to Request:</strong> Email <a data-contact-email href="mailto:{SUPPORT_EMAIL}">{SUPPORT_EMAIL}</a> within 30 calendar days of purchase with your Gumroad receipt ID and error details/screenshots. When a covered defect cannot be resolved under this policy, we issue a full 100% refund through Gumroad.</li>
         </ul>
 
         <h2>4. Accurate Networking &amp; Calculator Disclaimers</h2>

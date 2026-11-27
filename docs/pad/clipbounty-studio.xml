@@ -4,31 +4,18 @@
     <PAD_VERSION>4.0</PAD_VERSION>
   </MASTER_PAD_VERSION_INFO>
   <Company_Info>
-    <Company_Name>Get Apex Local</Company_Name>
-    <Address_1>123 Innovation Way</Address_1>
-    <City_Town>Denver</City_Town>
-    <State_Province>CO</State_Province>
-    <Zip_Postal_Code>80202</Zip_Postal_Code>
-    <Country>United States</Country>
+    <Company_Name>Apex Local Labs</Company_Name>
     <Company_WebSite_URL>https://getapexlocal.com</Company_WebSite_URL>
-    <Contact_Info>
-      <Author_First_Name>Shawn</Author_First_Name>
-      <Author_Last_Name>Montgomery</Author_Last_Name>
-      <Author_Email>shawn@getapexlocal.com</Author_Email>
-      <Contact_First_Name>Shawn</Contact_First_Name>
-      <Contact_Last_Name>Montgomery</Contact_Last_Name>
-      <Contact_Email>shawn@getapexlocal.com</Contact_Email>
-    </Contact_Info>
     <Support_Info>
       <Support_Email>support@getapexlocal.com</Support_Email>
-      <Support_URL>https://getapexlocal.com</Support_URL>
+      <Support_URL>https://getapexlocal.com/support</Support_URL>
     </Support_Info>
   </Company_Info>
   <Program_Info>
     <Program_Name>ClipBounty Studio</Program_Name>
     <Program_Version>1.0.0</Program_Version>
     <Program_Release_Month>11</Program_Release_Month>
-    <Program_Release_Day>16</Program_Release_Day>
+    <Program_Release_Day>27</Program_Release_Day>
     <Program_Release_Year>2026</Program_Release_Year>
     <Program_Cost_Dollars>49.00</Program_Cost_Dollars>
     <Program_Type>Commercial</Program_Type>
@@ -37,8 +24,8 @@
     <Program_OS_Support>Win10 x64, Win11 x64, Windows 10, Windows 11</Program_OS_Support>
     <Program_Language>English</Program_Language>
     <File_Info>
-      <File_Size_Bytes>78000000</File_Size_Bytes>
-      <File_Size_MB>74.39</File_Size_MB>
+      <File_Size_Bytes>3209728</File_Size_Bytes>
+      <File_Size_MB>3.06</File_Size_MB>
     </File_Info>
     <Expire_Info>
       <Has_Expire_Info>N</Has_Expire_Info>
@@ -46,31 +33,38 @@
   </Program_Info>
   <Program_Descriptions>
     <English>
-      <Keywords>video repurposing, viral clips, vertical video, shorts generator, tiktok clips, srt captions, offline clipper</Keywords>
-      <Char_Desc_45>Offline AI video repurposing & viral clipper.</Char_Desc_45>
-      <Char_Desc_80>Fast offline AI video repurposing & viral 9:16 short generator for Windows.</Char_Desc_80>
-      <Char_Desc_250>ClipBounty Studio is a 100% offline Windows desktop software that splits long recordings and podcasts into vertical 9:16 viral short clips with auto-generated animated SRT subtitles without cloud queues.</Char_Desc_250>
-      <Char_Desc_450>ClipBounty Studio is a 100% offline Windows desktop software that automatically splits long horizontal recordings into vertical 9:16 Shorts, Reels, and TikToks. Features local GPU acceleration, animated word-by-word subtitle rendering, smart face-tracking re-framing, and custom viral hook templates. Zero monthly cloud subscriptions, zero upload latency.</Char_Desc_450>
-      <Char_Desc_2000>ClipBounty Studio is a 100% offline Windows desktop workstation software built for creators, podcasters, streamers, and agency social media managers who repurpose long-form video content into viral short-form clips.
+      <Char_Desc_45>Local 9:16 vertical split-screen video stacke</Char_Desc_45>
+      <Char_Desc_80>Local 9:16 vertical split-screen video stacker and short-form clip renderer for</Char_Desc_80>
+      <Char_Desc_250>Stack primary video on top and gameplay/B-roll on bottom into 1080x1920 vertical Shorts with burned captions locally on Windows—no monthly cloud credit caps.</Char_Desc_250>
+      <Char_Desc_450>Stack primary video on top and gameplay/B-roll on bottom into 1080x1920 vertical Shorts with burned captions locally on Windows—no monthly cloud credit caps. Network mode: Offline Core • Optional BYO AI API. Core video slicing, split-screen compositing, and FFmpeg rendering run 100% locally offline. Network connections occur ONLY if you explicitly use the optional URL downloader or enter your own OpenAI/Groq API key.</Char_Desc_450>
+      <Char_Desc_2000>ClipBounty Studio (v1.0) by Apex Local Labs
 
-Key Features:
-- 100% Offline Local Processing: Operates entirely on your local PC GPU (Nvidia/AMD/Intel). Your source video footage is never uploaded to third-party cloud servers.
-- Automatic 9:16 Re-Framing: Converts horizontal 16:9 widescreen video into optimized vertical clips tailored for TikTok, YouTube Shorts, and Instagram Reels.
-- Animated Word-by-Word Subtitles: Fast local speech recognition generates accurate SRT files and burns vibrant, animated dynamic captions directly into the video.
-- Smart Highlight Slicing: Detects high-energy speaking segments, hook moments, and key topic transitions automatically.
-- No Recurring Subscriptions: Commercial lifetime license. Stop paying $30-$50 every month for cloud queue services.</Char_Desc_2000>
+Stack primary video on top and gameplay/B-roll on bottom into 1080x1920 vertical Shorts with burned captions locally on Windows—no monthly cloud credit caps.
+
+Verified Capabilities:
+- Combines a primary horizontal/vertical clip (top pane) with secondary gameplay or B-roll footage (bottom pane) into 1080x1920 (9:16) vertical MP4 outputs.
+- Supports styled burned-in caption overlays via FFmpeg drawtext and ASS/subtitle rendering.
+- Renders locally via FFmpeg (libx264 CPU with optional AMD AMF hardware encoding support) with zero watermarks or monthly minute caps.
+- Includes optional bring-your-own-API-key hooks (OpenAI / Groq) if you choose to generate AI hook text or transcripts—completely optional and disabled unless you enter your own key.
+
+Networking &amp;amp; Privacy: Core video slicing, split-screen compositing, and FFmpeg rendering run 100% locally offline. Network connections occur ONLY if you explicitly use the optional URL downloader or enter your own OpenAI/Groq API key.
+Known Limitations:
+- Does not include cloud social auto-posting, cloud team workspaces, or proprietary AI &#x27;virality scoring&#x27; like OpusClip Pro.
+- Optional AI text/caption helpers require you to supply your own OpenAI or Groq API key and internet access; core split-screen rendering requires neither.
+
+License: Perpetual commercial license covering the individual purchaser or purchasing business across multiple 64-bit Windows 10 and Windows 11 PCs owned or controlled by that same licensee. License rights are non-transferable and do not permit redistribution, reselling, sublicensing, or sharing installers with unrelated individuals, businesses, or third parties.
+Price: $49.00 one-time commercial license (Windows 10/11 64-bit).</Char_Desc_2000>
     </English>
   </Program_Descriptions>
   <Web_Info>
     <Application_URLs>
       <Application_Info_URL>https://getapexlocal.com/clipbounty-studio</Application_Info_URL>
-      <Application_Order_URL>https://getapexlocal.com/clipbounty-studio</Application_Order_URL>
-      <Application_Screenshot_URL>https://getapexlocal.com/assets/images/clipbounty-studio-mockup.png</Application_Screenshot_URL>
-      <Application_Icon_URL>https://getapexlocal.com/assets/images/clipbounty-studio-icon.png</Application_Icon_URL>
+      <Application_Order_URL>https://apexlocallabs.gumroad.com/l/clipbounty-studio</Application_Order_URL>
+      <Application_Screenshot_URL>https://getapexlocal.com/assets/media/clipbounty-ui.webp</Application_Screenshot_URL>
       <Application_XML_File_URL>https://getapexlocal.com/pad/clipbounty-studio.xml</Application_XML_File_URL>
     </Application_URLs>
     <Download_URLs>
-      <Primary_Download_URL>https://getapexlocal.com/downloads/ClipBounty-Studio-Setup-1.0.0-x64.exe</Primary_Download_URL>
+      <Primary_Download_URL>https://getapexlocal.com/downloads/ClipBounty-Pro-Setup-1.0.0-x64.exe</Primary_Download_URL>
     </Download_URLs>
   </Web_Info>
 </XML_DIZ_INFO>

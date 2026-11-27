@@ -4,7 +4,7 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Support, Installation &amp; First-Use Onboarding Guide | Apex Local Labs</title>
-  <meta name="description" content="Post-purchase onboarding, Windows 10/11 installation steps, SHA-256 installer verification, troubleshooting, lifetime update instructions, and bundle upgrade credit for Apex Local Labs utilities.">
+  <meta name="description" content="Post-purchase onboarding, Windows 10/11 installation steps, PowerShell SHA-256 checksum verification, troubleshooting, update access, and bundle upgrade credit for Apex Local Labs utilities.">
   <meta name="author" content="Apex Local Labs">
   <meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1">
   <meta name="theme-color" content="#080d17">
@@ -15,14 +15,14 @@
   <link rel="alternate" type="application/rss+xml" title="Apex Local Labs RSS Feed" href="https://getapexlocal.com/rss.xml">
   <link rel="alternate" type="text/plain" href="/llms.txt" title="AI &amp; LLM Context">
   <meta property="og:title" content="Support, Installation &amp; First-Use Onboarding Guide | Apex Local Labs">
-  <meta property="og:description" content="Post-purchase onboarding, Windows 10/11 installation steps, SHA-256 installer verification, troubleshooting, lifetime update instructions, and bundle upgrade credit for Apex Local Labs utilities.">
+  <meta property="og:description" content="Post-purchase onboarding, Windows 10/11 installation steps, PowerShell SHA-256 checksum verification, troubleshooting, update access, and bundle upgrade credit for Apex Local Labs utilities.">
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://getapexlocal.com/support">
   <meta property="og:image" content="https://getapexlocal.com/og-banner.svg">
   <meta property="og:site_name" content="Apex Local Labs">
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="Support, Installation &amp; First-Use Onboarding Guide | Apex Local Labs">
-  <meta name="twitter:description" content="Post-purchase onboarding, Windows 10/11 installation steps, SHA-256 installer verification, troubleshooting, lifetime update instructions, and bundle upgrade credit for Apex Local Labs utilities.">
+  <meta name="twitter:description" content="Post-purchase onboarding, Windows 10/11 installation steps, PowerShell SHA-256 checksum verification, troubleshooting, update access, and bundle upgrade credit for Apex Local Labs utilities.">
   <meta name="twitter:image" content="https://getapexlocal.com/og-banner.svg">
   <link rel="stylesheet" href="/assets/unified.css">
   <script defer src="/site-config.js"></script>
@@ -54,31 +54,38 @@
       <nav class="u-breadcrumb" aria-label="Breadcrumb"><a href="/">Home</a> <span>/</span> <span aria-current="page">Support &amp; Documentation</span></nav>
       <span class="u-eyebrow">Customer Onboarding &amp; Documentation</span>
       <h1>Support, Installation &amp; First-Use Guide</h1>
-      <p class="lead" style="max-width:760px;">Everything you need after purchasing an Apex Local Labs Windows utility—from verifying your download and running your first job to getting updates or upgrading to the Complete 6-Product Toolkit.</p>
+      <p class="lead" style="max-width:760px;">Everything you need after purchasing an Apex Local Labs 64-bit Windows 10/11 utility—from verifying your installer's SHA-256 hash and running your first job to accessing updates or upgrading to the Complete 6-Product Toolkit.</p>
     </div>
   </section>
 
-  <!-- POST-PURCHASE ONBOARDING -->
+  <!-- POST-PURCHASE ONBOARDING & SHA-256 VERIFICATION -->
   <section class="u-section u-section-alt">
     <div class="u-container">
-      <h2>1. Quick Post-Purchase Installation (Windows 10 &amp; 11)</h2>
-      <div class="u-grid-3" style="margin-top:18px;">
+      <h2>1. Windows 10 &amp; 11 Installation and SHA-256 Checksum Verification</h2>
+      <div class="u-grid-2" style="margin-top:18px;align-items:start;">
         <div class="u-card">
-          <h3>Step 1: Download from Gumroad</h3>
-          <p style="font-size:0.92rem;margin:0;">Open your Gumroad receipt email or sign in to your Gumroad Library to download your purchased package. Keep your receipt email for free future updates and support.</p>
+          <h3>Step-by-Step Verification &amp; Install Workflow</h3>
+          <ol style="padding-left:20px;margin:0;font-size:0.92rem;color:var(--text-secondary);">
+            <li style="margin-bottom:8px;"><strong>Download from Gumroad:</strong> Download the appropriate package from your Gumroad receipt email or Gumroad Library. Keep your receipt email for updates, support, and bundle upgrade credits.</li>
+            <li style="margin-bottom:8px;"><strong>Extract ZIP First:</strong> If the installer is packaged inside a <code>.zip</code> archive, right-click the ZIP and choose <em>Extract All</em> to a normal local folder (e.g., <code>C:\ApexLocal\</code>). Do not run installers directly from inside a zipped archive.</li>
+            <li style="margin-bottom:8px;"><strong>Open PowerShell in the Extracted Folder:</strong> Hold <strong>Shift + Right-Click</strong> inside the extracted folder and select <em>Open PowerShell window here</em> (or <em>Open in Terminal</em> on Windows 11).</li>
+            <li style="margin-bottom:8px;"><strong>Run the SHA-256 Hash Command:</strong> Run either the single-installer command or the bulk verification command shown on the right.</li>
+            <li style="margin-bottom:8px;"><strong>Compare the Entire Hash:</strong> Compare all 64 characters of the SHA-256 output against the official hash published for that exact installer filename below (hex letter casing does not matter).</li>
+            <li><strong>Do Not Run on Mismatch:</strong> Do <strong>not</strong> execute an installer if the calculated SHA-256 hash does not match the official value on this page. Re-download from Gumroad or email <a data-contact-email href="mailto:support@getapexlocal.com">support@getapexlocal.com</a>.</li>
+          </ol>
         </div>
         <div class="u-card">
-          <h3>Step 2: Verify File Integrity</h3>
-          <p style="font-size:0.92rem;margin:0;">Before running an installer, you can verify its SHA-256 hash in Windows PowerShell with <code>Get-FileHash .\Setup.exe -Algorithm SHA256</code> and compare against the checksums published below.</p>
-        </div>
-        <div class="u-card">
-          <h3>Step 3: Extract &amp; Launch</h3>
-          <p style="font-size:0.92rem;margin:0;">Extract the downloaded <code>.zip</code> to a normal local folder (e.g., <code>C:\ApexLocal\</code>—avoid running directly from inside a zipped archive) and launch the application.</p>
+          <h3>Windows PowerShell SHA-256 Commands</h3>
+          <p style="font-size:0.9rem;margin-bottom:8px;"><strong>Verify a single installer (example using CutFlow Pro):</strong></p>
+          <pre class="u-pre-wrap" style="margin-bottom:14px;">Get-FileHash -Path ".\CutFlow-Pro-Setup-1.0.0-x64.exe" -Algorithm SHA256</pre>
+          <p style="font-size:0.9rem;margin-bottom:8px;"><strong>Verify all downloaded <code>.exe</code> installers in the current folder at once:</strong></p>
+          <pre class="u-pre-wrap" style="margin-bottom:14px;">Get-FileHash -Path ".\*.exe" -Algorithm SHA256 | Format-Table Path, Hash -AutoSize</pre>
+          <p class="muted" style="font-size:0.84rem;margin:0;">All six published SHA-256 checksums below were independently calculated directly from the released Windows x64 installer binaries on 2026-11-27. Supported OS: 64-bit Windows 10 or Windows 11.</p>
         </div>
       </div>
       <div class="u-card" style="margin-top:20px;border-color:rgba(56,189,248,0.35);">
-        <h3>Windows Publisher Verification Note</h3>
-        <p style="font-size:0.92rem;margin:0;">Apex Local Labs is an independent studio whose installers are not yet signed with an Extended Validation (EV) code-signing certificate. Because of this, Windows SmartScreen may show an "Unknown Publisher" dialog on first launch. We do <strong>not</strong> instruct customers to disable Windows Defender or antivirus software—instead, verify the exact SHA-256 hash below or upload the installer to VirusTotal for independent verification.</p>
+        <h3>Honest Windows SmartScreen &amp; Publisher Signing Notice</h3>
+        <p style="font-size:0.92rem;margin:0;">Apex Local Labs is an independent studio whose Windows installers are not yet signed with an Extended Validation (EV) code-signing certificate. Because of this, Windows Defender SmartScreen may display an "Unknown Publisher" notice on first launch. We <strong>never</strong> instruct customers to disable Windows Defender, SmartScreen, or antivirus software—instead, verify the full SHA-256 hash against the official checksums below or upload the installer to VirusTotal for independent inspection before proceeding.</p>
       </div>
     </div>
   </section>
@@ -86,68 +93,104 @@
   <!-- FIRST-USE WALKTHROUGHS FOR ALL 6 TOOLS -->
   <section id="walkthroughs" class="u-section">
     <div class="u-container">
-      <h2>2. First-Use Walkthroughs &amp; Checksums (All 6 Utilities)</h2>
+      <h2>2. First-Use Walkthroughs, Dependencies &amp; Verified Checksums (All 6 Utilities)</h2>
       <div class="u-grid-2" style="margin-top:18px;">
         <div class="u-card">
-  <div style="display:flex;justify-content:space-between;align-items:center;gap:8px;margin-bottom:8px;">
+  <div style="display:flex;justify-content:space-between;align-items:center;gap:8px;margin-bottom:8px;flex-wrap:wrap;">
     <h3 style="margin:0;">CutFlow Pro (v1.0)</h3>
     <span class="u-badge-offline">100% Offline</span>
   </div>
-  <p style="font-size:0.88rem;color:var(--text-muted);margin-bottom:10px;">Installer: <code>CutFlow-Pro-Setup-1.0.0-x64.exe</code> (1.17 MB)</p>
-  <ol style="padding-left:18px;margin:0 0 12px;font-size:0.9rem;color:var(--text-secondary);">
-    <li style='margin-bottom:6px;'>Choose a single video/audio file or a folder of recordings in CutFlow Pro.</li><li style='margin-bottom:6px;'>Adjust the silence threshold (dB), minimum pause length, and breath padding (seconds).</li><li style='margin-bottom:6px;'>Toggle -14 LUFS loudness normalization and metadata stripping if desired.</li><li style='margin-bottom:6px;'>Click Process to render tightened, ready-to-publish or ready-to-edit MP4/audio files directly to your local export folder.</li>
+  <p style="font-size:0.86rem;color:var(--text-muted);margin-bottom:8px;">
+    <strong>Installer:</strong> <code>CutFlow-Pro-Setup-1.0.0-x64.exe</code> (1.17 MB) • <strong>OS:</strong> 64-bit Windows 10/11
+  </p>
+  <p style="font-size:0.85rem;margin-bottom:8px;"><strong>Dependencies:</strong> FFmpeg/FFprobe (bundled in package or install via winget install Gyan.FFmpeg; pure-Python WAV fallback included).</p>
+  <p style="font-size:0.85rem;margin-bottom:10px;"><strong>Output Directory:</strong> Saved alongside your source file with _CUTFLOW appended (or your chosen export folder).</p>
+  <ol style="padding-left:18px;margin:0 0 10px;font-size:0.89rem;color:var(--text-secondary);">
+    <li style='margin-bottom:5px;'>Choose a single video/audio file or a folder of recordings in CutFlow Pro.</li><li style='margin-bottom:5px;'>Adjust the silence threshold (dB), minimum pause length, and breath padding (seconds).</li><li style='margin-bottom:5px;'>Toggle -14 LUFS loudness normalization and metadata stripping if desired.</li><li style='margin-bottom:5px;'>Click Process to render tightened, ready-to-publish or ready-to-edit MP4/audio files directly to your local export folder.</li>
   </ol>
-  <p style="font-size:0.82rem;color:var(--text-muted);margin:0;"><strong>SHA-256:</strong> <code style="word-break:break-all;">057575d4e6033f3e38c2309eb5770ea328b636c4d3f3e88e8d45e80f865a4228</code></p>
+  <p style="font-size:0.83rem;color:var(--text-muted);margin-bottom:8px;"><strong>Known Limitation:</strong> Outputs rendered .mp4 / audio files—does NOT export Premiere Pro (.xml) or DaVinci Resolve (.fcpxml/.edl) timelines.</p>
+  <p style="font-size:0.8rem;color:var(--text-muted);margin-bottom:6px;"><strong>Verify Command:</strong> <code>Get-FileHash -Path ".\CutFlow-Pro-Setup-1.0.0-x64.exe" -Algorithm SHA256</code></p>
+  <p style="font-size:0.79rem;color:var(--text-muted);margin:0;"><strong>Official SHA-256 (Verified 2026-11-27):</strong><br><code style="word-break:break-all;">057575d4e6033f3e38c2309eb5770ea328b636c4d3f3e88e8d45e80f865a4228</code></p>
 </div><div class="u-card">
-  <div style="display:flex;justify-content:space-between;align-items:center;gap:8px;margin-bottom:8px;">
+  <div style="display:flex;justify-content:space-between;align-items:center;gap:8px;margin-bottom:8px;flex-wrap:wrap;">
     <h3 style="margin:0;">ClipBounty Studio (v1.0)</h3>
     <span class="u-badge-offline">Offline Core • Optional BYO AI API</span>
   </div>
-  <p style="font-size:0.88rem;color:var(--text-muted);margin-bottom:10px;">Installer: <code>ClipBounty-Pro-Setup-1.0.0-x64.exe</code> (3.06 MB)</p>
-  <ol style="padding-left:18px;margin:0 0 12px;font-size:0.9rem;color:var(--text-secondary);">
-    <li style='margin-bottom:6px;'>Select your main source video and optional bottom-half B-roll/gameplay footage.</li><li style='margin-bottom:6px;'>Configure clip timing, split-screen layout, caption styling, and local export folder.</li><li style='margin-bottom:6px;'>Click Render to process 9:16 vertical MP4 clips directly on your Windows PC.</li>
+  <p style="font-size:0.86rem;color:var(--text-muted);margin-bottom:8px;">
+    <strong>Installer:</strong> <code>ClipBounty-Pro-Setup-1.0.0-x64.exe</code> (3.06 MB) • <strong>OS:</strong> 64-bit Windows 10/11
+  </p>
+  <p style="font-size:0.85rem;margin-bottom:8px;"><strong>Dependencies:</strong> FFmpeg (bundled or on Windows PATH via winget install Gyan.FFmpeg). Optional BYO OpenAI/Groq API key not required for core rendering.</p>
+  <p style="font-size:0.85rem;margin-bottom:10px;"><strong>Output Directory:</strong> Auto-numbered 1080x1920 .mp4 clips saved to your chosen local Windows export folder.</p>
+  <ol style="padding-left:18px;margin:0 0 10px;font-size:0.89rem;color:var(--text-secondary);">
+    <li style='margin-bottom:5px;'>Select your main source video and optional bottom-half B-roll/gameplay footage.</li><li style='margin-bottom:5px;'>Configure clip timing, split-screen layout, caption styling, and local export folder.</li><li style='margin-bottom:5px;'>Click Render to process 9:16 vertical MP4 clips directly on your Windows PC.</li>
   </ol>
-  <p style="font-size:0.82rem;color:var(--text-muted);margin:0;"><strong>SHA-256:</strong> <code style="word-break:break-all;">042ea67c050a5b2491e0d5500c00b3131b2a8a856af7ae01f34232852a65ae8c</code></p>
+  <p style="font-size:0.83rem;color:var(--text-muted);margin-bottom:8px;"><strong>Known Limitation:</strong> Local FFmpeg split-screen renderer; does not include cloud social auto-posting or proprietary cloud AI virality scoring.</p>
+  <p style="font-size:0.8rem;color:var(--text-muted);margin-bottom:6px;"><strong>Verify Command:</strong> <code>Get-FileHash -Path ".\ClipBounty-Pro-Setup-1.0.0-x64.exe" -Algorithm SHA256</code></p>
+  <p style="font-size:0.79rem;color:var(--text-muted);margin:0;"><strong>Official SHA-256 (Verified 2026-11-27):</strong><br><code style="word-break:break-all;">042ea67c050a5b2491e0d5500c00b3131b2a8a856af7ae01f34232852a65ae8c</code></p>
 </div><div class="u-card">
-  <div style="display:flex;justify-content:space-between;align-items:center;gap:8px;margin-bottom:8px;">
+  <div style="display:flex;justify-content:space-between;align-items:center;gap:8px;margin-bottom:8px;flex-wrap:wrap;">
     <h3 style="margin:0;">PalletProfit Pro (v1.1.1)</h3>
     <span class="u-badge-offline">Offline Core • Optional Sheet URL</span>
   </div>
-  <p style="font-size:0.88rem;color:var(--text-muted);margin-bottom:10px;">Installer: <code>PalletProfit-Pro-Setup-1.1.1-x64.exe</code> (1.25 MB)</p>
-  <ol style="padding-left:18px;margin:0 0 12px;font-size:0.9rem;color:var(--text-secondary);">
-    <li style='margin-bottom:6px;'>Open a local liquidation manifest .csv (or paste a public Google Sheets/Drive CSV link).</li><li style='margin-bottom:6px;'>Review auto-detected columns, condition classification, and recovery/fee/freight assumptions.</li><li style='margin-bottom:6px;'>Inspect your estimated net proceeds and maximum bid ceiling before placing your auction bid.</li><li style='margin-bottom:6px;'>Export the scrubbed CSV to your local PalletProfit_Exports folder.</li>
+  <p style="font-size:0.86rem;color:var(--text-muted);margin-bottom:8px;">
+    <strong>Installer:</strong> <code>PalletProfit-Pro-Setup-1.1.1-x64.exe</code> (1.25 MB) • <strong>OS:</strong> 64-bit Windows 10/11
+  </p>
+  <p style="font-size:0.85rem;margin-bottom:8px;"><strong>Dependencies:</strong> No external dependencies required for local CSV manifests. Optional internet needed only if pasting a public Google Sheets/Drive CSV URL.</p>
+  <p style="font-size:0.85rem;margin-bottom:10px;"><strong>Output Directory:</strong> Scrubbed CSVs saved to PalletProfit_Exports (*_SCRUBBED_*.csv).</p>
+  <ol style="padding-left:18px;margin:0 0 10px;font-size:0.89rem;color:var(--text-secondary);">
+    <li style='margin-bottom:5px;'>Open a local liquidation manifest .csv (or paste a public Google Sheets/Drive CSV link).</li><li style='margin-bottom:5px;'>Review auto-detected columns, condition classification, and recovery/fee/freight assumptions.</li><li style='margin-bottom:5px;'>Inspect your estimated net proceeds and maximum bid ceiling before placing your auction bid.</li><li style='margin-bottom:5px;'>Export the scrubbed CSV to your local PalletProfit_Exports folder.</li>
   </ol>
-  <p style="font-size:0.82rem;color:var(--text-muted);margin:0;"><strong>SHA-256:</strong> <code style="word-break:break-all;">632af8a31461b7d116fb4b6b649bb9ce08badd53f3171bf1d9c3d24efd80e501</code></p>
+  <p style="font-size:0.83rem;color:var(--text-muted);margin-bottom:8px;"><strong>Known Limitation:</strong> Reads .csv files (save .xlsx manifests as CSV UTF-8 first); does not fetch live eBay Terapeak or Keepa API comps.</p>
+  <p style="font-size:0.8rem;color:var(--text-muted);margin-bottom:6px;"><strong>Verify Command:</strong> <code>Get-FileHash -Path ".\PalletProfit-Pro-Setup-1.1.1-x64.exe" -Algorithm SHA256</code></p>
+  <p style="font-size:0.79rem;color:var(--text-muted);margin:0;"><strong>Official SHA-256 (Verified 2026-11-27):</strong><br><code style="word-break:break-all;">632af8a31461b7d116fb4b6b649bb9ce08badd53f3171bf1d9c3d24efd80e501</code></p>
 </div><div class="u-card">
-  <div style="display:flex;justify-content:space-between;align-items:center;gap:8px;margin-bottom:8px;">
+  <div style="display:flex;justify-content:space-between;align-items:center;gap:8px;margin-bottom:8px;flex-wrap:wrap;">
     <h3 style="margin:0;">ShowBuilder Pro (v1.0)</h3>
     <span class="u-badge-offline">Offline Core • Optional UPC Lookup</span>
   </div>
-  <p style="font-size:0.88rem;color:var(--text-muted);margin-bottom:10px;">Installer: <code>ShowBuilder-Pro-Setup-1.0.0-x64.exe</code> (1.08 MB)</p>
-  <ol style="padding-left:18px;margin:0 0 12px;font-size:0.9rem;color:var(--text-secondary);">
-    <li style='margin-bottom:6px;'>Plug in any standard USB/Bluetooth barcode scanner (works like a keyboard) or import a local CSV manifest.</li><li style='margin-bottom:6px;'>Scan items, verify titles, quantities, categories, shipping profiles, and starting bids.</li><li style='margin-bottom:6px;'>Click Export Whatnot CSV or Export eBay CSV.</li><li style='margin-bottom:6px;'>Upload the generated .csv directly inside Whatnot Seller Hub (desktop web) or eBay Seller Hub.</li>
+  <p style="font-size:0.86rem;color:var(--text-muted);margin-bottom:8px;">
+    <strong>Installer:</strong> <code>ShowBuilder-Pro-Setup-1.0.0-x64.exe</code> (1.08 MB) • <strong>OS:</strong> 64-bit Windows 10/11
+  </p>
+  <p style="font-size:0.85rem;margin-bottom:8px;"><strong>Dependencies:</strong> No special drivers required—works with any standard USB/Bluetooth HID barcode scanner or keyboard/CSV import.</p>
+  <p style="font-size:0.85rem;margin-bottom:10px;"><strong>Output Directory:</strong> Formatted Whatnot Seller Hub and eBay bulk-upload .csv files saved to your chosen folder.</p>
+  <ol style="padding-left:18px;margin:0 0 10px;font-size:0.89rem;color:var(--text-secondary);">
+    <li style='margin-bottom:5px;'>Plug in any standard USB/Bluetooth barcode scanner (works like a keyboard) or import a local CSV manifest.</li><li style='margin-bottom:5px;'>Scan items, verify titles, quantities, categories, shipping profiles, and starting bids.</li><li style='margin-bottom:5px;'>Click Export Whatnot CSV or Export eBay CSV.</li><li style='margin-bottom:5px;'>Upload the generated .csv directly inside Whatnot Seller Hub (desktop web) or eBay Seller Hub.</li>
   </ol>
-  <p style="font-size:0.82rem;color:var(--text-muted);margin:0;"><strong>SHA-256:</strong> <code style="word-break:break-all;">810e9e63b5de18740989d4e37fac855ec2c211051953e22b10e8abbbb8db458c</code></p>
+  <p style="font-size:0.83rem;color:var(--text-muted);margin-bottom:8px;"><strong>Known Limitation:</strong> Exports bulk-upload CSVs (does not auto-publish via private API); optional OpenFoodFacts lookup covers consumer packaged goods.</p>
+  <p style="font-size:0.8rem;color:var(--text-muted);margin-bottom:6px;"><strong>Verify Command:</strong> <code>Get-FileHash -Path ".\ShowBuilder-Pro-Setup-1.0.0-x64.exe" -Algorithm SHA256</code></p>
+  <p style="font-size:0.79rem;color:var(--text-muted);margin:0;"><strong>Official SHA-256 (Verified 2026-11-27):</strong><br><code style="word-break:break-all;">810e9e63b5de18740989d4e37fac855ec2c211051953e22b10e8abbbb8db458c</code></p>
 </div><div class="u-card">
-  <div style="display:flex;justify-content:space-between;align-items:center;gap:8px;margin-bottom:8px;">
+  <div style="display:flex;justify-content:space-between;align-items:center;gap:8px;margin-bottom:8px;flex-wrap:wrap;">
     <h3 style="margin:0;">DataScrubber Pro (v1.0)</h3>
     <span class="u-badge-offline">100% Offline</span>
   </div>
-  <p style="font-size:0.88rem;color:var(--text-muted);margin-bottom:10px;">Installer: <code>DataScrubber-Pro-Setup-1.0.0-x64.exe</code> (1.25 MB)</p>
-  <ol style="padding-left:18px;margin:0 0 12px;font-size:0.9rem;color:var(--text-secondary);">
-    <li style='margin-bottom:6px;'>Select any local .csv, .tsv, or delimited .txt file.</li><li style='margin-bottom:6px;'>Choose your cleaning rules (deduplication, email syntax filter, name/company normalization, phone formatting).</li><li style='margin-bottom:6px;'>Run the local scrub—DataScrubber Pro processes tens of thousands of rows in seconds with zero row caps.</li><li style='margin-bottom:6px;'>Open your CLEAN CSV for CRM import and review the REJECTED CSV audit log.</li>
+  <p style="font-size:0.86rem;color:var(--text-muted);margin-bottom:8px;">
+    <strong>Installer:</strong> <code>DataScrubber-Pro-Setup-1.0.0-x64.exe</code> (1.25 MB) • <strong>OS:</strong> 64-bit Windows 10/11
+  </p>
+  <p style="font-size:0.85rem;margin-bottom:8px;"><strong>Dependencies:</strong> Zero external dependencies; runs 100% offline locally on Windows 10/11 (64-bit).</p>
+  <p style="font-size:0.85rem;margin-bottom:10px;"><strong>Output Directory:</strong> Non-overwriting *_CLEAN_&lt;timestamp&gt;.csv and *_REJECTED_&lt;timestamp&gt;.csv saved to DataScrubber_Exports (or your chosen folder).</p>
+  <ol style="padding-left:18px;margin:0 0 10px;font-size:0.89rem;color:var(--text-secondary);">
+    <li style='margin-bottom:5px;'>Select any local .csv, .tsv, or delimited .txt file.</li><li style='margin-bottom:5px;'>Choose your cleaning rules (deduplication, email syntax &amp; typo repair, burner/role filter, name/company normalization, phone formatting).</li><li style='margin-bottom:5px;'>Run the local scrub—in synthetic Windows benchmarks, DataScrubber Pro processed 10,000 rows in ~0.7s, 50,000 rows in ~2.8s, and 100,000 rows in ~6.0s (~119 MB peak Python heap; actual speed depends on hardware and columns).</li><li style='margin-bottom:5px;'>Open your CLEAN CSV for CRM import and review the REJECTED CSV audit log.</li>
   </ol>
-  <p style="font-size:0.82rem;color:var(--text-muted);margin:0;"><strong>SHA-256:</strong> <code style="word-break:break-all;">458053a109503a5f0ecd148eeaa785c910928967b24023eb7e5fa733fea8328a</code></p>
+  <p style="font-size:0.83rem;color:var(--text-muted);margin-bottom:8px;"><strong>Known Limitation:</strong> Performs offline deduplication, syntax/typo repair, and normalization—does NOT perform live SMTP mailbox pinging.</p>
+  <p style="font-size:0.8rem;color:var(--text-muted);margin-bottom:6px;"><strong>Verify Command:</strong> <code>Get-FileHash -Path ".\DataScrubber-Pro-Setup-1.0.0-x64.exe" -Algorithm SHA256</code></p>
+  <p style="font-size:0.79rem;color:var(--text-muted);margin:0;"><strong>Official SHA-256 (Verified 2026-11-27):</strong><br><code style="word-break:break-all;">458053a109503a5f0ecd148eeaa785c910928967b24023eb7e5fa733fea8328a</code></p>
 </div><div class="u-card">
-  <div style="display:flex;justify-content:space-between;align-items:center;gap:8px;margin-bottom:8px;">
+  <div style="display:flex;justify-content:space-between;align-items:center;gap:8px;margin-bottom:8px;flex-wrap:wrap;">
     <h3 style="margin:0;">AgencyPixel Hunter Pro (v2.4.0)</h3>
     <span class="u-badge-online">Local PC App • Internet Required to Scan</span>
   </div>
-  <p style="font-size:0.88rem;color:var(--text-muted);margin-bottom:10px;">Installer: <code>AgencyPixel-Hunter-Pro-Setup-2.4.0.exe</code> (1.81 MB)</p>
-  <ol style="padding-left:18px;margin:0 0 12px;font-size:0.9rem;color:var(--text-secondary);">
-    <li style='margin-bottom:6px;'>Prepare a .csv or .txt file containing the business websites you want to audit.</li><li style='margin-bottom:6px;'>Load the file into AgencyPixel Hunter Pro on a Windows PC with an active internet connection.</li><li style='margin-bottom:6px;'>Start the multi-threaded scan and watch live progress in the desktop console.</li><li style='margin-bottom:6px;'>Export the enriched .csv with detected pixels, CMS flags, and public contact links.</li>
+  <p style="font-size:0.86rem;color:var(--text-muted);margin-bottom:8px;">
+    <strong>Installer:</strong> <code>AgencyPixel-Hunter-Pro-Setup-2.4.0.exe</code> (1.81 MB) • <strong>OS:</strong> 64-bit Windows 10/11
+  </p>
+  <p style="font-size:0.85rem;margin-bottom:8px;"><strong>Dependencies:</strong> Active internet connection required so the local Windows app can send direct HTTP/HTTPS GET requests to target domains in your CSV/TXT list.</p>
+  <p style="font-size:0.85rem;margin-bottom:10px;"><strong>Output Directory:</strong> Enriched .csv audit report saved locally on your Windows PC.</p>
+  <ol style="padding-left:18px;margin:0 0 10px;font-size:0.89rem;color:var(--text-secondary);">
+    <li style='margin-bottom:5px;'>Prepare a .csv or .txt file containing the business websites you want to audit.</li><li style='margin-bottom:5px;'>Load the file into AgencyPixel Hunter Pro on a Windows PC with an active internet connection.</li><li style='margin-bottom:5px;'>Start the multi-threaded scan and watch live progress in the desktop console.</li><li style='margin-bottom:5px;'>Export the enriched .csv with detected pixels, CMS flags, and public contact links.</li>
   </ol>
-  <p style="font-size:0.82rem;color:var(--text-muted);margin:0;"><strong>SHA-256:</strong> <code style="word-break:break-all;">9f461399f52650d24318c06b1a0d1d9e969e0a7308cce1fe65f176fa48111a01</code></p>
+  <p style="font-size:0.83rem;color:var(--text-muted);margin-bottom:8px;"><strong>Known Limitation:</strong> Not offline software; requires internet to fetch target URLs. Detects client-side HTML/script signatures (cannot read server-side-only CAPI tags).</p>
+  <p style="font-size:0.8rem;color:var(--text-muted);margin-bottom:6px;"><strong>Verify Command:</strong> <code>Get-FileHash -Path ".\AgencyPixel-Hunter-Pro-Setup-2.4.0.exe" -Algorithm SHA256</code></p>
+  <p style="font-size:0.79rem;color:var(--text-muted);margin:0;"><strong>Official SHA-256 (Verified 2026-11-27):</strong><br><code style="word-break:break-all;">9f461399f52650d24318c06b1a0d1d9e969e0a7308cce1fe65f176fa48111a01</code></p>
 </div>
       </div>
     </div>
@@ -156,25 +199,26 @@
   <!-- TROUBLESHOOTING & UPDATES -->
   <section id="troubleshooting" class="u-section u-section-alt">
     <div class="u-container">
-      <h2>3. Common Troubleshooting &amp; Lifetime Updates</h2>
+      <h2>3. Common Troubleshooting, License Scope &amp; Updates</h2>
       <div class="u-grid-2" style="margin-top:18px;">
         <div class="u-card">
           <h3>Troubleshooting Checklist</h3>
           <ul class="u-list u-list-warn" style="margin-bottom:0;">
-            <li><strong>App won't start from inside ZIP:</strong> Right-click the ZIP file &rarr; <em>Extract All</em> to a normal folder first.</li>
-            <li><strong>CutFlow / ClipBounty FFmpeg error:</strong> Ensure the bundled <code>ffmpeg.exe</code> remains in the same folder as the app (or FFmpeg is installed on your Windows PATH) and that your output folder path is writable.</li>
+            <li><strong>App won't start from inside ZIP:</strong> Right-click the ZIP file &rarr; <em>Extract All</em> to a normal local folder (such as <code>C:\ApexLocal\</code>) first.</li>
+            <li><strong>CutFlow / ClipBounty FFmpeg error:</strong> Ensure the bundled <code>ffmpeg.exe</code> remains in the app folder (or install FFmpeg on Windows PATH via <code>winget install Gyan.FFmpeg</code>) and confirm your output folder is writable.</li>
             <li><strong>Excel .xlsx manifest won't open in PalletProfit / DataScrubber:</strong> Open the file in Excel or Google Sheets and choose <em>Save As &rarr; CSV UTF-8 (.csv)</em> first.</li>
-            <li><strong>AgencyPixel Hunter timeouts:</strong> Confirm your Windows PC has an active internet connection and reduce concurrent threads if your local firewall rate-limits rapid HTTP requests.</li>
-            <li><strong>Still stuck?</strong> Email <a data-contact-email href="mailto:support@getapexlocal.com">support@getapexlocal.com</a> with your Gumroad receipt and a screenshot of the error.</li>
+            <li><strong>ShowBuilder barcode scanner not advancing rows:</strong> Confirm your USB/Bluetooth HID scanner is configured to send a trailing <em>Enter / Carriage Return</em> keystroke.</li>
+            <li><strong>AgencyPixel Hunter timeouts:</strong> Confirm your Windows PC has an active internet connection and reduce concurrent threads if your local firewall or ISP rate-limits rapid HTTP requests.</li>
+            <li><strong>Still stuck?</strong> Email <a data-contact-email href="mailto:support@getapexlocal.com">support@getapexlocal.com</a> with your Gumroad receipt, Windows version, and a screenshot of the error.</li>
           </ul>
         </div>
         <div class="u-card">
-          <h3>Lifetime Ownership, Updates &amp; Bundle Upgrades</h3>
+          <h3>Commercial Multi-PC License, Updates &amp; Bundle Upgrades</h3>
           <ul class="u-list" style="margin-bottom:14px;">
-            <li><strong>What Lifetime Ownership Includes:</strong> Perpetual commercial license on Windows 10/11 PCs you own, plus free minor updates and bug fixes for your major version (v1.x or v2.x).</li>
-            <li><strong>How You Get Updates:</strong> New releases are uploaded directly to your Gumroad product library and posted publicly on <a href="/updates">/updates</a>.</li>
-            <li><strong>Optional Update Notifications:</strong> Gumroad sends release update emails only if you keep product update emails enabled in your Gumroad receipt/library preferences. We never send unsolicited marketing blasts.</li>
-            <li><strong>Upgrade to the Complete 6-Tool Toolkit:</strong> Already bought 1 or 2 individual utilities? Email <a data-contact-email href="mailto:support@getapexlocal.com">support@getapexlocal.com</a> with your receipt(s) for a personal upgrade credit toward the Complete 6-Tool Toolkit ($179).</li>
+            <li><strong>Multi-PC Commercial License Scope:</strong> Perpetual commercial license covering the individual purchaser or purchasing business across multiple 64-bit Windows 10 and Windows 11 PCs owned or controlled by that same licensee. License rights are non-transferable and do not permit redistribution, reselling, sublicensing, or sharing installers with unrelated individuals, businesses, or third parties.</li>
+            <li><strong>How You Access Updates:</strong> Free minor updates and bug fixes for your purchased major version (e.g., all v1.x or v2.x releases) are uploaded directly to your Gumroad Library and logged publicly on <a href="/updates">/updates</a>.</li>
+            <li><strong>Optional Update Emails:</strong> Gumroad sends release update notifications only if you keep product update emails enabled in your Gumroad receipt/library preferences.</li>
+            <li><strong>Upgrade to the Complete 6-Tool Toolkit:</strong> Already purchased one or more individual utilities? Email <a data-contact-email href="mailto:support@getapexlocal.com">support@getapexlocal.com</a> with your existing Gumroad receipt(s) for an individually calculated upgrade credit toward the Complete 6-Tool Toolkit ($179).</li>
           </ul>
           <a class="u-btn u-btn-secondary u-btn-sm" href="/updates">View Public Release Notes &rarr;</a>
         </div>
@@ -182,19 +226,19 @@
     </div>
   </section>
 
-  <!-- GENUINE FEEDBACK & VERIFIED REVIEWS -->
+  <!-- SUPPORT WORKFLOW, REFUNDS & GENUINE FEEDBACK -->
   <section id="feedback" class="u-section">
     <div class="u-container-narrow">
       <div class="u-card">
-        <h2>4. Leave Genuine Feedback or a Verified Buyer Review</h2>
-        <p>We do not publish fake reviews or incentivized ratings. If you have purchased and used an Apex Local Labs utility:</p>
+        <h2>4. Support Workflow, Refunds &amp; Verified Buyer Reviews</h2>
+        <p>Support is handled directly by email at <a data-contact-email href="mailto:support@getapexlocal.com">support@getapexlocal.com</a>. Our <a href="/contact">Contact page</a> provides a client-side validated email composer that opens your local mail client (we do not operate an automated server-side ticketing portal).</p>
         <ul class="u-list">
-          <li><strong>Verified Gumroad Rating:</strong> Open your Gumroad receipt or library to leave a verified 1–5 star rating directly on the product page.</li>
-          <li><strong>Feature Requests &amp; Bug Reports:</strong> Email <a data-contact-email href="mailto:support@getapexlocal.com">support@getapexlocal.com</a> or use our <a href="/contact">Contact Form</a> with the utility name, version, and workflow details.</li>
-          <li><strong>Refund Requests (30-Day Technical Compatibility Refund Policy):</strong> Every license is covered by our 30-day technical compatibility refund policy. If a utility fails to install or run as documented on a supported 64-bit Windows 10 or Windows 11 PC, email support@getapexlocal.com with your Gumroad receipt and error details. If we cannot resolve the issue promptly, we issue a full 100% refund through Gumroad.</li>
+          <li><strong>Receipt Requirements:</strong> Include your Gumroad receipt number or purchase email, product name/version, and Windows 10/11 error details for technical support, bundle upgrade credits, or refund requests.</li>
+          <li><strong>Refund Requests (30-Day Technical Compatibility Refund Policy):</strong> Every license is covered by our 30-day technical compatibility refund policy. Within 30 calendar days of purchase, if a utility fails to install, launch, or run its documented features on a supported 64-bit Windows 10 or Windows 11 PC, email support@getapexlocal.com with your Gumroad receipt and error details so our support team has an opportunity to resolve the technical issue. If a covered compatibility defect cannot be resolved under the policy, we issue a full 100% refund through Gumroad.</li>
+          <li><strong>Verified Gumroad Ratings:</strong> We do not publish fabricated reviews or incentivized ratings. Verified buyers can rate their purchase directly from their Gumroad receipt or library.</li>
         </ul>
         <div class="u-btn-row">
-          <a class="u-btn u-btn-primary u-btn-sm" href="/contact">Contact Support</a>
+          <a class="u-btn u-btn-primary u-btn-sm" href="/contact">Compose Support Email</a>
           <a class="u-btn u-btn-secondary u-btn-sm" href="/terms">Read Full License &amp; Refund Policy</a>
         </div>
       </div>
