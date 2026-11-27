@@ -191,9 +191,20 @@ check("GA4 G-WQDDD9FCFY preserved with outbound click intent events (no false pu
 
 # Verify commercial pricing parity ($39/$49/$59, $284 total, $179 bundle, $105 savings) and homepage Data & Agency networking badge
 idx_txt = (DOCS / "index.html").read_text(encoding="utf-8")
+idx_plain = re.sub(r"\s+", " ", re.sub(r"<[^>]+>", " ", idx_txt).replace("&amp;", "&"))
 check("Homepage Data & Agency Work group badge explicitly distinguishes DataScrubber Offline vs AgencyPixel Online Scanning",
       "DataScrubber Offline • AgencyPixel Online Scanning" in idx_txt,
       "checked docs/index.html")
+check("Zero contradictory 'Data & Agency Work 100% Offline' phrasing on homepage (HTML or flattened text)",
+      not re.search(r"Data\s*&\s*Agency\s*Work\s+100%\s*Offline", idx_plain, re.I),
+      "checked flattened DOM text of docs/index.html")
+cmp_idx_txt = (DOCS / "compare" / "index.html").read_text(encoding="utf-8")
+ap_offline_cards = [
+    m.group(0) for m in re.finditer(r"<article[\s\S]*?</article>", cmp_idx_txt)
+    if "AgencyPixel Hunter Pro" in m.group(0) and "100% Offline Windows" in m.group(0)
+]
+check("Zero AgencyPixel cards labeled 100% Offline on /compare/ index",
+      len(ap_offline_cards) == 0, f"found {len(ap_offline_cards)}")
 price_checks = [
     ("site-config.js bundle price=179", "price: 179" in sc_txt),
     ("site-config.js individualTotal=284", "individualTotal: 284" in sc_txt),

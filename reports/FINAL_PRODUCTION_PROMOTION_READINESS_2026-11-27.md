@@ -1,0 +1,276 @@
+# GETAPEXLOCAL.COM — FINAL PRODUCTION PROMOTION READINESS & RELEASE CERTIFICATION REPORT
+
+**Certification Date:** November 27, 2026  
+**Recovery Checkpoint Resumed From:** `e5c1b2434ed48f7ae685dcb87ae2943e65ad47eb` (`e5c1b24`)  
+**Repository:** `C:\Users\Shawn\Desktop\profiles\3rd\home\.gemini\antigravity\scratch\getapexlocal-overhaul`  
+**Branch:** `overhaul/2026-11-27-complete-repair`  
+**Final Verified Preview URL:** `https://fb552571.getapexlocal.pages.dev` (Alias: `https://overhaul-preview.getapexlocal.pages.dev`)  
+**Final Preview Cloudflare Deployment ID:** `fb552571-673f-4eda-8c52-7ef1549cdc79` (`overhaul-preview`)  
+**Live Production Status:** `https://getapexlocal.com` — **100% UNTOUCHED** (`5285d90b-f778-4710-b3b7-2859d04adba7`, branch `main`)
+
+---
+
+## 1. Executive Release Verdict
+
+### **VERDICT: `CONDITIONALLY READY — GUMROAD LISTING CORRECTIONS REQUIRE AUTHENTICATED OWNER ACTION`**
+
+**Technical & Website Release Readiness (`docs/` on Preview `fb552571`):** **PASS (Ready for Owner Review & Promotion)**  
+Every website defect discovered at checkpoint `e5c1b24`—including the live homepage `Data & Agency Work 100% Offline` contradiction, 11 `AgencyPixel Hunter Pro` cards labeled `100% Offline Windows` on `/compare/`, `all 6 of our offline Windows utilities` on `/compare-silence-removers`, remaining ClipBounty `hardware acceleration` / `GPU-accelerated` comparison claims, and remaining DataScrubber `"in 2 seconds"` / unqualified `E.164` comparison strings—has been corrected at the source-of-truth build templates, rebuilt via `scripts/sync_pricing.py`, verified by `16/16` financial unit test groups, `96`-page static QA (`0` failures), `69` multi-viewport Playwright runs (`0` overflow, `0` JS errors, `0` broken images), `9/9` freshly inspected screenshots, and live Cloudflare preview verification (`29/29` HTTP 200 + live Playwright browser/calculator verification on `https://fb552571.getapexlocal.pages.dev`).
+
+**Commercial Release Blocker (External Account Dependency — Not Falsely Cleared):**  
+All **seven** live public Gumroad product checkout pages (`https://apexlocallabs.gumroad.com/l/*`) still display their legacy, inaccurate marketing descriptions (blanket "100% offline" claims covering AgencyPixel Hunter Pro, false CutFlow DaVinci EDL/FCPXML and Premiere XML claims, unsupported DataScrubber "500,000+ rows in seconds" / "millions in milliseconds" / global E.164 / "spam traps" claims, unsupported PalletProfit MSRP/eBay valuation claims, unsupported AgencyPixel LinkedIn Insight Tag / active ad spend / "thousands per hour" claims, raw literal `###`/`---` Markdown characters, and missing refund/support wording). Because the Gumroad seller dashboard (`https://app.gumroad.com/products`) redirected to `https://gumroad.com/login?next=%2Fproducts` (**`NOT_AUTHENTICATED`**), live Gumroad descriptions were **not** modified. Complete, source-verified replacement copy for all seven listings is prepared and audited in `reports/gumroad-final-copy/00-COMPLETE-BUNDLE.md` through `06-AGENCYPIXEL-HUNTER-PRO.md`. **Production promotion should proceed only after the owner signs in to Gumroad and publishes the seven corrected descriptions (or in immediate lockstep with that update).**
+
+---
+
+## 2. Repository, Checkpoints & Preservation
+
+| Asset / Control | Verified Value | Verification Status |
+| :--- | :--- | :--- |
+| **Isolated Overhaul Repository** | `C:\Users\Shawn\Desktop\profiles\3rd\home\.gemini\antigravity\scratch\getapexlocal-overhaul` | Verified & Active |
+| **Isolated Git Branch** | `overhaul/2026-11-27-complete-repair` | Verified (Never merged into `main`) |
+| **Production Baseline Commit** | `269bd5b` (`chore(baseline): snapshot exact live production working tree (CF deployment 5285d90b)`) | Preserved |
+| **Starting Checkpoint (Resumed)** | `e5c1b2434ed48f7ae685dcb87ae2943e65ad47eb` (`e5c1b24`, Nov 27, 2026 10:17:17 -0600) | Confirmed HEAD at recovery start; clean tree |
+| **Final Recovery Commit** | Committed directly atop `e5c1b24` on `overhaul/2026-11-27-complete-repair` (`Complete final release verification and customer-facing corrections`) | Preserves full history; no amend, no force-push |
+| **Pre-Hardening Backup & Patch** | `C:\Users\Shawn\Desktop\profiles\3rd\home\.gemini\antigravity\brain\5c50bd1e-9b94-4af5-9230-1eb92761a6cf\scratch\backup-2026-11-27-pre-hardening` | Preserved |
+| **Fresh Pre-Recovery Backup & Binary Patch** | `C:\Users\Shawn\Desktop\profiles\3rd\home\.gemini\antigravity\brain\04bad22d-87fe-4466-be1d-b7198909bb7a\scratch\backup-pre-recovery-2026-11-27` (`overhaul_269bd5b_to_e5c1b24.patch`, `30,908,550` bytes + exact pre-edit copies of `site_data.py`, `build_home_and_products.py`, `repair_remaining_pages.py`, `run_full_qa.py`, `docs/index.html`, `docs/compare-silence-removers.html`) | Created & Verified |
+| **Original Authoritative Git Repo** | `C:\Users\Shawn\.gemini\antigravity\scratch\GetApexLocal-Syndication-Suite` | **100% UNTOUCHED** (`LastWrite: 11/22/2026 19:32:39`) |
+| **Original Website Backup** | `C:\Users\Shawn\Desktop\websitesales\apex_local_website_backup` | **100% UNTOUCHED** (`LastWrite: 11/20/2026 06:50:36`) |
+| **Immutable Pre-Overhaul Snapshot** | `C:\Users\Shawn\Desktop\profiles\3rd\home\.gemini\antigravity\scratch\getapexlocal-backup-20261127-prod-5285d90b` | **100% UNTOUCHED** (`LastWrite: 11/22/2026 19:32:39`) |
+| **Preserved Prior Screenshots** | `reports/final-release-screenshots/` (10 PNGs) and `reports/final-commercial-release-screenshots/` (21 PNGs) | **100% Preserved Untouched** |
+
+### Files Modified or Added During Final Recovery (Post-`e5c1b24`)
+- **Build & QA Sources (4 files):**
+  - `scripts/site_data.py` — Added product-specific `workflow_label` (`Silence & Audio Utility`, `Short-Form Video Clipper`, `Manifest Bid Analyzer`, `Barcode-to-CSV Prep`, `CSV Lead Hygiene`, `Agency Pixel Scanner`) to eliminate card/table group-name concatenation with `100% Offline`.
+  - `scripts/build_home_and_products.py` — Switched product card left badge and `#toolkit` pricing table category column to `workflow_label`; refined hero card networking footnote to `"Five utilities run core workflows offline; AgencyPixel Hunter requires internet to scan target URLs."`.
+  - `scripts/repair_remaining_pages.py` — Added deterministic fixes for `docs/compare-silence-removers.html` (`all 6 of our offline Windows utilities` → `all 6 Windows desktop utilities`), all 60 cards and header copy in `docs/compare/index.html` (accurate per-product networking badges + removal of GPU/2-second claims), 12 ClipBounty compare pages (removed leftover `hardware acceleration` / `GPU-accelerated` wording), and DataScrubber compare/guide pages (`US +1 E.164` qualification & verified `~2.8s / ~6.0s` benchmark wording).
+  - `scripts/run_full_qa.py` — Added automated QA assertions verifying `0` occurrences of `Data & Agency Work 100% Offline` (including flattened DOM text) and `0` `AgencyPixel Hunter Pro` cards labeled `100% Offline Windows` on `/compare/`.
+- **Rebuilt Output HTML Pages (21 files in `docs/`):**
+  - `docs/index.html`, `docs/compare/index.html`, `docs/compare-silence-removers.html`, `docs/clean-large-csv-guide.html`, and 17 files in `docs/compare/*.html`.
+- **New Evidence & Report Artifacts:**
+  - `reports/final-recovery-screenshots-2026-11-27/` (9 freshly rendered & visually inspected PNGs)
+  - `reports/FINAL_PRODUCTION_PROMOTION_READINESS_2026-11-27.md` (this final certification report)
+
+---
+
+## 3. Website & Commercial Claims Verification
+
+### A. Confirmed Homepage Contradiction & Whole-Site Networking Audit Fixes
+- **Root Cause Found & Resolved:** At checkpoint `e5c1b24` (`https://108c5f10.getapexlocal.pages.dev/`), the `Data & Agency Work` section header displayed `DataScrubber Offline • AgencyPixel Online Scanning`, while the immediately following `DataScrubber Pro` product card and `#toolkit` pricing row repeated `Data & Agency Work` right next to `100% Offline`, producing the contradictory label `Data & Agency Work 100% Offline` visually and in DOM text extraction.
+- **Template-Level Fix Applied:** Updated `scripts/site_data.py` and `scripts/build_home_and_products.py` so the section header retains the single authoritative group badge **`DataScrubber Offline • AgencyPixel Online Scanning`**, while cards and pricing rows display each tool's specific workflow label (`CSV Lead Hygiene` + `100% Offline` for DataScrubber Pro; `Agency Pixel Scanner` + `Local PC App • Internet Required to Scan` for AgencyPixel Hunter Pro).
+- **Additional Site-Wide Defects Caught & Resolved During Recovery:**
+  1. `docs/compare/index.html`: Fixed hero copy and **37 mislabeled product cards** (including **11 AgencyPixel Hunter Pro cards** previously labeled `100% Offline Windows`, now `Local PC • Internet Required`, plus accurate `Offline Core • Optional API / URL / UPC` labels for ClipBounty, PalletProfit, and ShowBuilder).
+  2. `docs/compare-silence-removers.html`: Fixed line 505 `"all 6 of our offline Windows utilities"` → `"all 6 Windows desktop utilities"`.
+  3. 12 ClipBounty compare pages + `/compare/`: Eliminated all `32` remaining `"hardware acceleration"` / `"GPU-accelerated"` promises (shipped build renders on CPU via FFmpeg `libx264`).
+  4. DataScrubber compare pages & `clean-large-csv-guide.html`: Eliminated remaining `"in 2 seconds"` promises and qualified `E.164` references as **10-digit US/North American `+1` E.164 (`+1XXXXXXXXXX`)**.
+- **Post-Rebuild Whole-Site Audit Counts (across all HTML files in `docs/`):**
+  - `Data & Agency Work 100% Offline` (HTML or flattened text): **0 hits**
+  - `all 6 ... offline`: **0 hits**
+  - `AgencyPixel` labeled `100% Offline`: **0 hits**
+  - `hardware-accelerated` / `GPU-accelerated`: **0 hits**
+  - `50k rows in 2 seconds`: **0 hits**
+  - `14-day` refund conflicts: **0 hits**
+  - `whop.com` storefront links: **0 hits**
+  - `Setup.exe` placeholder commands: **0 hits**
+
+### B. Verified Six-Product Capabilities, Networking Distinction & Source Evidence
+Full line-by-line source audit is preserved in `reports/PRODUCT_CLAIM_EVIDENCE_MATRIX.md`. Summary of verified customer-facing distinctions enforced consistently across `docs/` and all 7 prepared Gumroad files:
+
+| Product | Price | Authoritative Networking Behavior | Verified Core Capabilities (Source-Backed) | Unsupported Claims Removed / Honest Limitations Disclosed |
+| :--- | :---: | :--- | :--- | :--- |
+| **CutFlow Pro** (`v1.0`) | **$49** | **100% Offline** (zero network calls during processing; optional WinGet FFmpeg install link only if clicked) | Local decibel-threshold silence detection (`-35 dB` default), natural breath padding (`0.08s`), `-14 LUFS` FFmpeg `loudnorm`, metadata stripping (`-map_metadata -1`), single-track waveform preview, pure-Python `.wav` fallback. (`CutFlow_Pro.pyw`) | Removed Premiere XML, DaVinci EDL/FCPXML, "Offline AI", "10x real-time", "multi-track waveform", and "bundled hardware-accelerated engine". Requires local FFmpeg (`winget install Gyan.FFmpeg`) for video/compressed audio; CPU `libx264`. |
+| **ClipBounty Studio** (`v1.0`) | **$49** | **Offline Core • Optional BYO AI API** (plus optional user-triggered URL downloader) | Local `1080×1920` (9:16) split-screen or full-frame `.mp4` rendering via FFmpeg (`libx264`/AAC), 6 burned-in hook caption overlay presets (`drawtext`/`.ass`), `-14 LUFS`, metadata strip, 10 offline hook presets; optional BYO OpenAI/Groq API sends only a short text prompt (never video/audio). (`ClipBounty_Studio.py`) | Removed blanket "100% Offline", "Offline AI", "GPU-accelerated rendering", and "webcam/face cam auto-framing". Discloses optional BYO AI API & URL downloader clearly; requires local FFmpeg; no speech-to-word auto-transcription or virality score. |
+| **PalletProfit Pro** (`v1.1.1`) | **$39** | **Offline Core • Optional Sheet URL** (internet used only when pasting a public Google Sheets/Drive/CSV URL) | Local CSV manifest column auto-detection, HTML/text scrubbing, salvage/damaged filtering, condition weighting (`New` 1.00 / `Refurb` 0.80 / `Open Box` 0.70 / `Return` 0.55), duplicate SKU merge, net proceeds/fees/freight/ROI/max-bid modeling, non-overwriting `*_SCRUBBED_*.csv` export. (`PalletProfitPro.pyw`) | Removed external MSRP matching, live eBay/Keepa comp enrichment, "10,000+ rows in milliseconds", blanket "100% Offline", and "free lifetime updates". Uses manifest-supplied MSRP; primary input `.csv` (export `.xlsx` to UTF-8 CSV if needed). |
+| **ShowBuilder Pro** (`v1.0`) | **$49** | **Offline Core • Optional UPC Lookup** (optional 2s `world.openfoodfacts.org` lookup on unrecognized 8+ digit numeric scans; degrades offline) | USB/Bluetooth HID barcode scanning, manual entry, CSV import, local `custom_upc_memory.json` + 30 built-in sample UPCs, formatted Whatnot Seller Hub & eBay Seller Hub bulk-upload `.csv` exports. (`ShowBuilder_Pro.py`) | Removed "full live inventory management", "real-time auction management", per-item COGS tracking, blanket "100% Offline", and "free future feature updates". Pre-show CSV builder only; no live marketplace API auto-publishing. |
+| **DataScrubber Pro** (`v1.0`) | **$39** | **100% Offline** (zero HTTP/socket imports in processing engine) | 6 active local modules: smart deduplication, email syntax + 54-domain typo repair, 36 disposable/42 role prefix filter, US 10-digit phone normalization (`+1XXXXXXXXXX`, `(XXX) XXX-XXXX`, `XXX-XXX-XXXX`, digits) + `Phone_Ext` split, smart proper-casing & company suffix standardization, domain/US state/4-digit ZIP cleanup; split `CLEAN` + `REJECTED` audit CSVs. Verified Windows benchmarks: `10k` rows (`0.684s`, `12.46 MB` heap), `50k` (`2.803s`, `60.20 MB`), `100k` (`6.030s`, `119.01 MB`), 0 row-accounting errors. (`DataScrubberPro.pyw`) | Removed "500,000+ rows in seconds", "millions in milliseconds", "zero memory bottlenecks", universal international E.164 normalization, "spam trap" detection, "strips legal suffixes", and live SMTP verification claims. |
+| **AgencyPixel Hunter Pro** (`v2.4.0`) | **$59** | **Local PC App • Internet Required to Scan** (direct HTTP/HTTPS GET requests from user's PC to target websites; CSVs stay local) | Multi-threaded local scanner for user-supplied `.csv`/`.txt` domain lists; detects public HTML signatures for Meta/Facebook Pixel, TikTok Pixel, Google Analytics 4 (GA4), and Google Tag Manager (GTM); identifies Shopify, WordPress, Wix, Squarespace, Webflow, HubSpot; extracts public emails, US phones, and social links; exports enriched `.csv`. (`AgencyPixel_Hunter_Pro.py`) | Removed all "Offline" / "100% Local & Offline" claims, LinkedIn Insight Tag, Google Ads conversion tag overclaims, "scanning thousands per hour", "active ad spend indicators", and direct cold-email API integrations. |
+
+---
+
+## 4. Gumroad Commercial Audit & Prepared Replacement Package
+
+**Live Browser Audit Executed:** November 27, 2026 (verified against host browser facts: `visited_origins: https://gumroad.com, https://apexlocallabs.gumroad.com`, `blocked_origins: none`).  
+**Seller Dashboard Authentication Status:** **`NOT_AUTHENTICATED`** — `https://app.gumroad.com/products` redirected to `https://gumroad.com/login?next=%2Fproducts`. Zero credentials requested; zero login bypass attempted; zero live products modified.
+
+| # | Product Name & Gumroad Title | Public URL | Live Price | Prepared Replacement Copy File | Live Published Description Status | Public Verification Status | Affiliate Settings Status | Hosted Product Files Status | Exact Remaining Owner Action |
+| :-: | :--- | :--- | :---: | :--- | :--- | :--- | :--- | :--- | :--- |
+| 0 | **Complete 6-Tool Bundle**<br>`The Ultimate Creator, Reseller & Agency 6-Tool Pro Bundle` | `https://apexlocallabs.gumroad.com/l/apex-pro-bundle` | **$179**<br>($284 value, Save $105) | `reports/gumroad-final-copy/00-COMPLETE-BUNDLE.md` | **NOT UPDATED** (Old inaccurate copy still live) | **HTTP 200 Audited Live** — still claims all 6 offline, CutFlow EDL/FCPXML/Premiere, PalletProfit MSRP/eBay comps, DataScrubber millions/ms & E.164; missing refund/support; raw `---`/`###` | Public signup `/affiliates` HTTP 200; internal 50% product rate unverified (needs auth) | Public badge: `8 files · ZIP · 47.5 MB`; internal ZIP contents unverified (needs auth) | Sign in, paste Summary & Description from `00-COMPLETE-BUNDLE.md`, verify 50% affiliate & ZIPs |
+| 1 | **CutFlow Pro**<br>`CutFlow Pro (Desktop Edition)` | `https://apexlocallabs.gumroad.com/l/cutflow-pro` | **$49** | `reports/gumroad-final-copy/01-CUTFLOW-PRO.md` | **NOT UPDATED** (Old inaccurate copy still live) | **HTTP 200 Audited Live** — still claims 10x real-time, multi-track waveform, DaVinci FCPXML/EDL & Premiere XML, bundled hardware-accel engine; missing refund/support | Internal 50% rate unverified (needs auth) | Public badge: `1 file · ZIP · 4.3 MB`; internal ZIP unverified (needs auth) | Sign in, paste Summary & Description from `01-CUTFLOW-PRO.md`, verify 50% affiliate & ZIP |
+| 2 | **ClipBounty Studio**<br>`ClipBounty Studio (Desktop Edition)` | `https://apexlocallabs.gumroad.com/l/clipbounty-studio` | **$49** | `reports/gumroad-final-copy/02-CLIPBOUNTY-STUDIO.md` | **NOT UPDATED** (Old inaccurate copy still live) | **HTTP 200 Audited Live** — still claims 100% Offline, webcam/face cam auto-framing, GPU-accelerated rendering; omits optional BYO AI API & URL downloader; missing refund/support | Internal 50% rate unverified (needs auth) | Public badge: `1 file · ZIP · 10.0 MB`; internal ZIP unverified (needs auth) | Sign in, paste Summary & Description from `02-CLIPBOUNTY-STUDIO.md`, verify 50% affiliate & ZIP |
+| 3 | **PalletProfit Pro**<br>`PalletProfit Pro (Desktop Edition)` | `https://apexlocallabs.gumroad.com/l/palletprofit-pro` | **$39** | `reports/gumroad-final-copy/03-PALLETPROFIT-PRO.md` | **NOT UPDATED** (Old inaccurate copy still live) | **HTTP 200 Audited Live** — still claims milliseconds parsing, matches MSRP valuations, free lifetime updates; omits optional Sheet URL; raw `#`/`###`/`**`/`---`; missing refund/support | Internal 50% rate unverified (needs auth) | Public badge: `1 file · ZIP · 4.7 MB`; internal ZIP unverified (needs auth) | Sign in, paste Summary & Description from `03-PALLETPROFIT-PRO.md`, verify 50% affiliate & ZIP |
+| 4 | **ShowBuilder Pro**<br>`ShowBuilder Pro (Desktop Edition)` | `https://apexlocallabs.gumroad.com/l/showbuilder-pro` | **$49** | `reports/gumroad-final-copy/04-SHOWBUILDER-PRO.md` | **NOT UPDATED** (Old inaccurate copy still live) | **HTTP 200 Audited Live** — still claims live auction run-sheet/inventory control, 100% Offline, free future feature updates; omits optional UPC lookup; raw markdown; missing refund/support | Internal 50% rate unverified (needs auth) | Public badge: `1 file · ZIP · 4.9 MB`; internal ZIP unverified (needs auth) | Sign in, paste Summary & Description from `04-SHOWBUILDER-PRO.md`, verify 50% affiliate & ZIP |
+| 5 | **DataScrubber Pro**<br>`DataScrubber Pro (Desktop Edition)` | `https://apexlocallabs.gumroad.com/l/datascrubber-pro` | **$39** | `reports/gumroad-final-copy/05-DATASCRUBBER-PRO.md` | **NOT UPDATED** (Old inaccurate copy still live) | **HTTP 200 Audited Live** — still claims 500,000+ rows in seconds, international E.164, spam traps, free future updates; raw markdown; missing refund/support | Internal 50% rate unverified (needs auth) | Public badge: `1 file · ZIP · 5.2 MB`; internal ZIP unverified (needs auth) | Sign in, paste Summary & Description from `05-DATASCRUBBER-PRO.md`, verify 50% affiliate & ZIP |
+| 6 | **AgencyPixel Hunter Pro**<br>`AgencyPixel Hunter Pro (Desktop Edition)` | `https://apexlocallabs.gumroad.com/l/agencypixel-hunter-pro` | **$59** | `reports/gumroad-final-copy/06-AGENCYPIXEL-HUNTER-PRO.md` | **NOT UPDATED** (Old inaccurate copy still live) | **HTTP 200 Audited Live** — still claims Offline B2B Lead Gen, 100% Local & Offline, thousands/hour, LinkedIn Insight Tag, active ad spend indicators, lifetime offline license; missing refund/support | Internal 50% rate unverified (needs auth) | Public badge: `1 file · ZIP · 8.7 MB`; internal ZIP unverified (needs auth) | Sign in, paste Summary & Description from `06-AGENCYPIXEL-HUNTER-PRO.md`, verify 50% affiliate & ZIP |
+
+**Critical Distinction:** Prepared replacement descriptions in `reports/gumroad-final-copy/` (and `reports/GUMROAD_BUNDLE_DESCRIPTION_FINAL.md`) are **100% complete, source-verified, and ready for copy-paste**, and original pre-edit live Gumroad descriptions are backed up verbatim in `reports/gumroad-original-descriptions-2026-11-27.md`. **None** of the seven public Gumroad pages have been updated yet due to missing owner authentication. Zero slugs, prices, files, licenses, or affiliate rates were altered.
+
+---
+
+## 5. Pricing Integrity & Parity
+
+- **Individual Product Prices (Unchanged & Verified on Both Website & Live Gumroad):**
+  - CutFlow Pro: **$49**
+  - ClipBounty Studio: **$49**
+  - PalletProfit Pro: **$39**
+  - ShowBuilder Pro: **$49**
+  - DataScrubber Pro: **$39**
+  - AgencyPixel Hunter Pro: **$59**
+- **Combined Individual Total:** `$49 + $49 + $39 + $49 + $39 + $59 = $284`
+- **Complete 6-Tool Bundle Price:** **$179**
+- **Verified Bundle Savings:** `$284 - $179 = $105`
+- **Parity Verification:** Confirmed 100% identical across `docs/site-config.js`, `docs/index.html`, all 6 product pages (body + JSON-LD `Offer`), `docs/partners.html` (`50%` commission math `$19.50`–`$89.50`), `docs/compare/*`, `docs/pad/*.xml`, `docs/llms.txt`, all 7 prepared Gumroad copy files, and all 7 live Gumroad public product URLs.
+- **No Price Experiments:** Confirmed zero price modifications, zero fake countdowns, and zero hidden recurring charges.
+
+---
+
+## 6. Customer Experience & Verification Scope Honesty
+
+| Journey Component | Verification Method | Result | Scope / Honesty Boundary |
+| :--- | :--- | :---: | :--- |
+| **Website Purchase Buttons & Redirects** | Automated QA across 96 pages + live preview `/bundle` (`302`) & Gumroad slug parity | **PASS** | All 7 CTAs resolve directly to exact existing Gumroad slugs; zero bare storefront links; zero Whop links. |
+| **Gumroad Checkout Inspection** | Live read-only inspection of all 7 public product pages + prior read-only drawer checks (`apex-pro-bundle`, `cutflow-pro`, `agencypixel-hunter-pro`) | **PASS (Prices & URLs) / BLOCKED (Copy)** | **No simulated purchase or payment submission was performed.** Actual end-to-end payment processing and receipt email delivery were not executed with a live card. |
+| **Customer Delivery Configuration** | Public Gumroad ZIP badges verified (`8 files · 47.5 MB` bundle; `1 file · ZIP` per app) | **PARTIAL** | Exact internal filenames inside Gumroad-hosted ZIPs require authenticated inspection in the Gumroad Content tab. |
+| **Installer Integrity & SHA-256 Verification** | Independent PowerShell `Get-FileHash -Algorithm SHA256` against all 6 released `.exe` installers in `docs/downloads/` (`INSTALLER_AND_CHECKSUM_VERIFICATION.md`) | **6/6 EXACT MATCH** | Verified hashes published on `/support` and `/` with single-file and bulk `Get-FileHash` PowerShell commands, do-not-run-on-mismatch warning, and honest SmartScreen guidance (never advising disabling Defender). |
+| **Installation & Dependencies** | Documentation & source verification (`/support`, product pages) | **PASS** | Explicitly discloses 64-bit Windows 10/11 only, local FFmpeg dependency (`winget install Gyan.FFmpeg`) for CutFlow & ClipBounty, pure-Python `.wav` fallback for CutFlow, and output folder paths. |
+| **Support & Contact Flow** | Live Playwright validation on `/contact` + site-wide `support@getapexlocal.com` check | **PASS** | `/contact` honestly discloses it is a client-side validated `mailto:` email composer (not a server-side ticketing queue) and rejects invalid emails / short messages. |
+| **30-Day Technical Compatibility Refund Policy** | Site-wide static QA across all 96 pages + `/terms` + prepared Gumroad copy | **PASS (Website & Copy)** | Zero `14-day` conflicts anywhere in `docs/`. Not yet published on live Gumroad descriptions (pending owner paste). |
+| **Perpetual Multi-PC Commercial License** | Unified across `/terms`, `/support`, `/`, product pages, compare pages, PAD XMLs, prepared Gumroad copy | **PASS (Website & Copy)** | Covers the purchasing individual or purchasing business across multiple 64-bit Windows 10/11 PCs owned/controlled by that same licensee; non-transferable; no redistribution/sublicensing; free minor updates for purchased major version (`v1.x`/`v2.x`). |
+| **Existing-Buyer Upgrade Credit** | Verified across `/`, `/support`, `/terms`, and all 7 prepared Gumroad copy files | **PASS** | Accurately describes the manual receipt-based email workflow (`support@getapexlocal.com`) for an individually calculated bundle upgrade credit—never promises an automated checkout credit. |
+
+### Verified Installer SHA-256 Reference Table (6 / 6 Exact Match)
+| Utility | Version | Installer Filename | Bytes | Verified SHA-256 |
+| :--- | :--- | :--- | ---: | :--- |
+| CutFlow Pro | v1.0 | `CutFlow-Pro-Setup-1.0.0-x64.exe` | 1,222,656 | `057575d4e6033f3e38c2309eb5770ea328b636c4d3f3e88e8d45e80f865a4228` |
+| ClipBounty Studio | v1.0 | `ClipBounty-Pro-Setup-1.0.0-x64.exe` | 3,209,728 | `042ea67c050a5b2491e0d5500c00b3131b2a8a856af7ae01f34232852a65ae8c` |
+| PalletProfit Pro | v1.1.1 | `PalletProfit-Pro-Setup-1.1.1-x64.exe` | 1,313,280 | `632af8a31461b7d116fb4b6b649bb9ce08badd53f3171bf1d9c3d24efd80e501` |
+| ShowBuilder Pro | v1.0 | `ShowBuilder-Pro-Setup-1.0.0-x64.exe` | 1,134,080 | `810e9e63b5de18740989d4e37fac855ec2c211051953e22b10e8abbbb8db458c` |
+| DataScrubber Pro | v1.0 | `DataScrubber-Pro-Setup-1.0.0-x64.exe` | 1,311,744 | `458053a109503a5f0ecd148eeaa785c910928967b24023eb7e5fa733fea8328a` |
+| AgencyPixel Hunter Pro | v2.4.0 | `AgencyPixel-Hunter-Pro-Setup-2.4.0.exe` | 1,902,592 | `9f461399f52650d24318c06b1a0d1d9e969e0a7308cce1fe65f176fa48111a01` |
+
+---
+
+## 7. Financial Engine Verification (Preserved & Re-Tested)
+
+The hardened financial engine (`docs/assets/js/marketplace-fees.js`, `docs/assets/js/pallet-ui.js`) was **preserved untouched** and re-verified locally and live:
+
+- **Official Authoritative Whatnot Sources Cited & Modeled:**
+  1. `https://help.whatnot.com/hc/en-us/articles/4847069165965-Whatnot-seller-fees` (API verified Nov 27, 2026; edited `2026-11-25`)
+  2. `https://help.whatnot.com/hc/en-us/articles/27912945518733-Reduced-Commission-on-High-Value-Orders` (API verified Nov 27, 2026; updated `2026-11-21`)
+- **Automated Regression Suite (`node scripts/test_finance.js`):** **16 / 16 PASS**
+  - All **7** US four-week rolling sales tiers × **6** commission verticals = **42 rate cells** exact match.
+  - Commission applied to item sale price only; separate payment processing (**2.9% + $0.30**) applied to total buyer payment (item + buyer shipping + tax).
+  - Exact `$1,500` high-value promotion eligibility: all **14** eligible categories/subcategories (including all **7** qualifying Sports Singles subcategories: Football, Basketball, Baseball, Soccer, Hockey, UFC, Wrestling Singles).
+  - Explicit exclusions enforced: **Sports breaks**, **Surprise Products**, non-Singles Sports, and non-qualifying categories never receive the `$1,500` cap.
+  - Exact boundary checks (`$1,499.99`, `$1,500.00`, `$1,500.01`, `$2,000.00`, `$2,500.00`) proving standard tier commission applies to the first `$1,500`, `0%` commission applies only above `$1,500` on qualifying orders, and `2.9% + $0.30` processing ALWAYS applies to the full transaction.
+- **Live Browser Calculator Parity Verified on Preview (`https://fb552571.getapexlocal.pages.dev`):**
+  - **Pallet Max-Bid Calculator** (`$5,000` MSRP, `35%` recovery, `0%` damage/unsold, eBay, `$220` freight, `$500` bid, `100%` target ROI): Max Bid **`$539.06`**, Net Proceeds **`$1,518.13`**, Profit **`+$798.13`**, ROI **`110.9%`** — exact 4-route parity across `/`, `/free`, `/tools/pallet-bid-calculator/`, and `/embed/pallet-calc`.
+  - **Whatnot Coins `$100` + `$10` ship + `8%` tax:** `4.00%` (`$4.00` commission) + `$3.75` processing — **PASS**
+  - **Whatnot `$2,500` Football Singles (Eligible, Sports Std 8%):** `8.00% ($1.5k cap)` = **`$120.00`** commission + **`$72.80`** processing — **PASS**
+  - **Whatnot `$2,500` Sports Breaks (Excluded, Sports Std 8%):** `8.00%` = **`$200.00`** full commission + **`$72.80`** processing — **PASS**
+  - **Whatnot `$2,500` Surprise Products (Excluded, Coins Std 4%):** `4.00%` = **`$100.00`** full commission + **`$72.80`** processing — **PASS**
+  - **Whatnot `$2,500` Coins & Money (Eligible, Coins Std 4%):** `4.00% ($1.5k cap)` = **`$60.00`** commission + **`$72.80`** processing — **PASS**
+
+---
+
+## 8. SEO, Indexing & Authority Preservation
+
+- **HTML Page Inventory:** `96` static HTML pages crawled and validated by `scripts/run_full_qa.py` (`97` total `.html` files in `docs/`, including `docs/404.html` which carries `noindex, follow`; all 95 other pages remain indexable; zero established `/compare/` URLs deleted or renamed).
+- **Canonicals & Metadata:** `100%` extensionless `https://getapexlocal.com/...` canonicals (zero `.html` or `pages.dev` canonicals), zero duplicate titles, zero duplicate meta descriptions, exactly `1` `<h1>` per page, complete Open Graph & Twitter tags, valid JSON-LD (`Organization`, `WebSite`, `ItemList`, `SoftwareApplication`, `Product`, `FAQPage`) with exact verified pricing.
+- **Sitemap & Robots:** `docs/sitemap.xml` contains **92** canonical, extensionless, 200-OK, non-redirecting URLs; `docs/robots.txt` preserves AI crawlers (`GPTBot`, `ClaudeBot`, `PerplexityBot`, `OAI-SearchBot`, etc.) and points to `https://getapexlocal.com/sitemap.xml`.
+- **Edge Redirects (`docs/_worker.js`):** Verified live on `https://fb552571.getapexlocal.pages.dev`:
+  - `/pseo/agencypixel-vs-builtwith.html` → `301` → `/compare/agencypixel-vs-builtwith`
+  - `/free-tools` → `301` → `/free`
+  - `/bundle` → `302` → `https://apexlocallabs.gumroad.com/l/apex-pro-bundle`
+  - `/non-existent-recovery-check-404` → `404` with `noindex, follow`
+- **Indexing Honesty Note:** Technical crawlability and HTTP 200 status are verified; actual Google/Bing index coverage requires post-promotion verification in Google Search Console and Bing Webmaster Tools.
+
+---
+
+## 9. Browser Regression & Visual Screenshot Verification
+
+- **Automated Multi-Viewport Chromium Matrix (`scripts/run_full_qa.py`):**
+  - **23 routes × 3 viewports** (`1440×900` desktop, `768×1024` tablet, `390×844` mobile) = **69 full Playwright runs**
+  - **Horizontal Overflow:** `0` across all 69 runs
+  - **Console / Uncaught Page Errors:** `0` across all 69 runs
+  - **Broken Images / Failed Local Requests:** `0` across all 69 runs
+  - **Interactive Checks:** Mobile menu open + Escape close, `/contact` form validation, negative MSRP validation error, cross-page pallet parity, Whatnot promo fixtures — **ALL PASS**
+- **Freshly Captured & Visually Inspected Recovery Screenshots (`reports/final-recovery-screenshots-2026-11-27/`):**
+  1. `01_homepage_desktop.png` (1440×900) — Visually inspected: crisp hero, updated networking note, zero overflow.
+  2. `02_homepage_tablet.png` (768×1024) — Visually inspected: clean responsive grid, crisp badges.
+  3. `03_homepage_mobile.png` (390×844) — Visually inspected: clean stacked mobile layout, zero clipping.
+  4. `04_data_agency_section_desktop.png` (1440×900) — Visually inspected: confirms `DataScrubber Pro` displays `CSV Lead Hygiene` + `100% Offline` and `AgencyPixel Hunter Pro` displays `Agency Pixel Scanner` + `Local PC App • Internet Required to Scan`; zero `Data & Agency Work 100% Offline` label anywhere.
+  5. `05_toolkit_pricing_desktop.png` (1440×900) — Visually inspected: all 5 pricing columns (`Windows Utility`, `Category`, `Connectivity`, `Individual`, `All-6 Toolkit`) unclipped, exact `$284` / `$179 (Save $105)` parity, accurate per-tool workflow & connectivity labels.
+  6. `06_toolkit_pricing_mobile.png` (390×844) — Visually inspected: clean mobile pricing table & toolkit card.
+  7. `07_whatnot_calculator_desktop.png` (1440×900) — Visually inspected: official Whatnot US rate card notice, separate base vertical vs. `$1,500+` high-value promo selector clearly visible.
+  8. `08_whatnot_calculator_mobile.png` (390×844) — Visually inspected: clean mobile calculator header & disclosure.
+  9. `09_compare_index_desktop.png` (1440×900) — Visually inspected: updated `/compare/` intro disclosing five offline-core apps + local web scanner AgencyPixel Hunter Pro, verified benchmark excerpts (`~2.8s` / `~6.0s`), and `$179` / `$284` banner.
+- **Preserved Earlier Screenshot Baselines:** `reports/final-release-screenshots/` (10 PNGs) and `reports/final-commercial-release-screenshots/` (21 PNGs) remain preserved untouched.
+
+---
+
+## 10. Live Preview Deployment Evidence
+
+| Deployment | Cloudflare Deployment ID | Branch | Environment | URL | Verification Status |
+| :--- | :--- | :--- | :--- | :--- | :--- |
+| **Final Recovery Preview (NEW)** | `fb552571-673f-4eda-8c52-7ef1549cdc79` | `overhaul-preview` | Preview | `https://fb552571.getapexlocal.pages.dev` (Alias: `https://overhaul-preview.getapexlocal.pages.dev`) | **LIVE & INDEPENDENTLY VERIFIED** |
+| **Checkpoint `e5c1b24` Preview** | `108c5f10-55eb-467d-a7c3-b5356490f022` | `overhaul-preview` | Preview | `https://108c5f10.getapexlocal.pages.dev` | **Preserved (HTTP 200)** |
+| **Hardening `2243117` Preview** | `27915284-0e9e-4bc0-95dd-445e4440a4f5` | `overhaul-preview` | Preview | `https://27915284.getapexlocal.pages.dev` | **Preserved** |
+| **Initial Overhaul `d29b9fc` Preview** | `5e23803d-8cbd-455b-b4fc-2ac68bd1b7f0` | `overhaul-preview` | Preview | `https://5e23803d.getapexlocal.pages.dev` | **Preserved (HTTP 200)** |
+| **Active Live Production (Rollback)** | `5285d90b-f778-4710-b3b7-2859d04adba7` | `main` | Production | `https://getapexlocal.com` | **100% UNTOUCHED** |
+
+### Independent Live Verification Executed on `https://fb552571.getapexlocal.pages.dev`
+- **HTTP 200 Checks:** **29 / 29 PASS** (`/`, all 6 product pages, `/free`, `/ebay-whatnot-fee-calculator`, `/tools/pallet-bid-calculator/`, `/tools/whatnot-fee-calculator/`, `/embed/pallet-calc`, `/support`, `/terms`, `/updates`, `/contact`, `/about`, `/privacy-policy`, `/partners`, `/compare/`, `/compare-silence-removers`, `/sitemap.xml`, `/robots.txt`, `/llms.txt`, `/site-config.js`, `/assets/js/marketplace-fees.js`, `/assets/js/pallet-ui.js`, `/assets/media/cutflow-ui.webp`, `/assets/media/datascrubber-ui-demo.mp4`).
+- **Live Homepage Networking Check:** `DataScrubber Offline • AgencyPixel Online Scanning` = **PRESENT**; `Data & Agency Work 100% Offline` = **ABSENT** (verified in both raw HTTP HTML and live Playwright rendered DOM `innerText`).
+- **Live `/compare/` Badge Check:** `0` AgencyPixel cards labeled `100% Offline Windows`.
+- **Live Redirects & 404:** `301` `/pseo/agencypixel-vs-builtwith.html` → `/compare/agencypixel-vs-builtwith`, `301` `/free-tools` → `/free`, `302` `/bundle` → `https://apexlocallabs.gumroad.com/l/apex-pro-bundle`, `404` with `noindex, follow` — **ALL PASS**.
+- **Live Playwright Browser & Calculator Checks:** Homepage + 10 additional live routes (`6` products, `/support`, `/updates`, `/terms`, `/compare/`) verified with **0 horizontal overflow**, **0 broken images**, **0 console/page errors**, exact Pallet parity (`$539.06` / `$1,518.13` / `+$798.13` / `110.9%`), and all 5 Whatnot calculator fixtures passing live.
+
+---
+
+## 11. Production Protection, Future Promotion & Instant Rollback
+
+### Independent Proof Production Was Not Modified
+1. **Cloudflare Pages Deployment List (`wrangler pages deployment list --project-name=getapexlocal --json`):** Confirms the active `Production` (`main`) deployment remains **`5285d90b-f778-4710-b3b7-2859d04adba7`** (deployed 4 days ago), with all recent deployments isolated exclusively to `overhaul-preview`.
+2. **Live HTTP Probe of `https://getapexlocal.com`:**
+   - `https://getapexlocal.com/` returns HTTP `200` serving the legacy production site (`has_overhaul_badge=False`).
+   - `https://getapexlocal.com/support` returns HTTP `404` (route exists only on the preview overhaul, confirming production is untouched).
+3. **Zero prior Cloudflare deployments deleted.**
+
+### Exact Future Owner Production Promotion Command (Run ONLY After Gumroad Descriptions Are Published & Owner Approves)
+```powershell
+Set-Location "C:\Users\Shawn\Desktop\profiles\3rd\home\.gemini\antigravity\scratch\getapexlocal-overhaul"
+npx.cmd --yes wrangler pages deploy docs --project-name=getapexlocal --branch=main
+```
+
+### Instant Production Rollback Procedure (Zero Data Loss)
+If any issue is ever observed after future production promotion:
+1. Open Cloudflare Dashboard → **Workers & Pages** → **`getapexlocal`** → **Deployments**.
+2. Locate Production deployment **`5285d90b-f778-4710-b3b7-2859d04adba7`** (`https://5285d90b.getapexlocal.pages.dev`).
+3. Click **`...` → Rollback to this deployment** to restore the exact pre-overhaul production site within seconds.
+4. Full local immutable fallback copy also remains preserved at `C:\Users\Shawn\Desktop\profiles\3rd\home\.gemini\antigravity\scratch\getapexlocal-backup-20261127-prod-5285d90b` and Git commit `269bd5b`.
+
+---
+
+## 12. Remaining Risks & Owner-Controlled Actions
+
+No unresolved technical website blockers remain. The following external, owner-authenticated actions remain clearly separated:
+
+1. **BLOCKING FOR FULL COMMERCIAL CERTIFICATION — Authenticate Into Gumroad & Publish All 7 Corrected Descriptions:**
+   - **Blocker:** `https://app.gumroad.com/products` redirected to `https://gumroad.com/login?next=%2Fproducts` (`NOT_AUTHENTICATED`).
+   - **Action:** Sign in to Gumroad and replace ONLY the **Summary** and **Description** fields (preserving exact slugs, IDs, prices, files, licenses, sales history, and affiliate rates) for all 7 existing products using the complete ready-to-paste files:
+     1. `https://apexlocallabs.gumroad.com/l/apex-pro-bundle` (`$179`) ← `reports/gumroad-final-copy/00-COMPLETE-BUNDLE.md`
+     2. `https://apexlocallabs.gumroad.com/l/cutflow-pro` (`$49`) ← `reports/gumroad-final-copy/01-CUTFLOW-PRO.md`
+     3. `https://apexlocallabs.gumroad.com/l/clipbounty-studio` (`$49`) ← `reports/gumroad-final-copy/02-CLIPBOUNTY-STUDIO.md`
+     4. `https://apexlocallabs.gumroad.com/l/palletprofit-pro` (`$39`) ← `reports/gumroad-final-copy/03-PALLETPROFIT-PRO.md`
+     5. `https://apexlocallabs.gumroad.com/l/showbuilder-pro` (`$49`) ← `reports/gumroad-final-copy/04-SHOWBUILDER-PRO.md`
+     6. `https://apexlocallabs.gumroad.com/l/datascrubber-pro` (`$39`) ← `reports/gumroad-final-copy/05-DATASCRUBBER-PRO.md`
+     7. `https://apexlocallabs.gumroad.com/l/agencypixel-hunter-pro` (`$59`) ← `reports/gumroad-final-copy/06-AGENCYPIXEL-HUNTER-PRO.md`
+   - Paste using Gumroad's rich-text headings/bullets so raw `###`/`---`/`**` characters do not render literally, then reopen each public URL to verify live visibility.
+2. **Owner Gumroad Dashboard Audit While Logged In (Uninspectable Without Auth):**
+   - **Affiliate Percentages:** Confirm all 7 products have the advertised **50%** affiliate commission enabled (matching `docs/partners.html`), without accidentally altering intended rates.
+   - **Product Content ZIPs:** Confirm each product's hosted Gumroad ZIP contains the exact verified installer `.exe` matching the SHA-256 hashes in Section 6 above.
+3. **Optional Conversion Analytics Configuration:**
+   - Website GA4 (`G-WQDDD9FCFY`) accurately tracks outbound intent (`purchase_button_click`, `bundle_button_click`) without faking `purchase` events. If completed-purchase conversion attribution is desired, paste `G-WQDDD9FCFY` into **Gumroad → Settings → Third-party analytics**.
+4. **Owner Production Promotion & Search Engine Submission:**
+   - Review `https://fb552571.getapexlocal.pages.dev`, complete the Gumroad description updates above, run the promotion command in Section 11, and submit `https://getapexlocal.com/sitemap.xml` in Google Search Console / Bing Webmaster Tools.
+5. **Non-Blocking Future Desktop Binary Improvements:**
+   - Consider obtaining an EV / Trusted Signing certificate for future desktop builds to eliminate Windows SmartScreen "Unknown Publisher" warnings, and update any legacy Whop links inside desktop app help ribbons during the next binary release cycle.

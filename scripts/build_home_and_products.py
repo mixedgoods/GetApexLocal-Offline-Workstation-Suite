@@ -17,7 +17,7 @@ def render_product_card(p):
     feats = "".join(f"<li>{escape(f)}</li>" for f in p["what_it_does"][:4])
     return f"""<article class="u-card">
   <div style="display:flex;justify-content:space-between;align-items:center;gap:8px;margin-bottom:12px;flex-wrap:wrap;">
-    <span class="u-badge-subtle">{escape(p['audience_label'])}</span>
+    <span class="u-badge-subtle">{escape(p['workflow_label'])}</span>
     <span class="{p['network_class']}">{escape(p['network_badge'])}</span>
   </div>
   <div class="u-card-media" role="button" tabindex="0"
@@ -157,7 +157,7 @@ def build_homepage():
 
     pricing_rows = "".join(
         f'<tr><td><a href="/{p["slug"]}" style="color:#fff;font-weight:700;">{escape(p["name"])}</a></td>'
-        f'<td>{escape(p["audience_label"])}</td>'
+        f'<td>{escape(p["workflow_label"])}</td>'
         f'<td>{escape(p["network_badge"])}</td>'
         f'<td class="num">${p["price"]}</td>'
         f'<td class="num">Included</td></tr>'
@@ -206,7 +206,7 @@ def build_homepage():
               <span class="u-zoom-hint">Click to inspect UI</span>
             </div>
             <div style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:8px;padding:0 4px;">
-              <span class="muted" style="font-size:0.84rem;">Five utilities run offline; AgencyPixel Hunter connects only to scan your target URLs.</span>
+              <span class="muted" style="font-size:0.84rem;">Five utilities run core workflows offline; AgencyPixel Hunter requires internet to scan target URLs.</span>
               <a href="#demos" style="font-size:0.86rem;font-weight:700;">Watch all 6 demos &darr;</a>
             </div>
           </div>

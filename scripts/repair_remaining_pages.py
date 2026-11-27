@@ -279,6 +279,34 @@ def clean_common_html(txt, canonical_url, prod=None):
             "including modern Intel/AMD laptops with integrated GPUs and Apple Silicon (M1/M2/M3/M4) Macs.",
             "including standard multi-core 64-bit Windows 10 and Windows 11 desktops and laptops (Windows 10/11 64-bit only; no macOS or Linux build)."
         )
+        txt = txt.replace(
+            "with hardware acceleration, offering a focused local Windows alternative",
+            "locally via FFmpeg CPU encoding (libx264), offering a focused local Windows alternative"
+        )
+        txt = txt.replace(
+            "No Cloud Queueing, No Watermarks, Hardware-Accelerated Local Video Rendering",
+            "No Cloud Queueing, No Watermarks, Local FFmpeg Video Rendering"
+        )
+        txt = txt.replace(
+            "Infinite Export Minutes, Zero Cloud Queue Bottlenecks, GPU-Accelerated Rendering",
+            "Infinite Export Minutes, Zero Cloud Queue Bottlenecks, Local FFmpeg Rendering"
+        )
+        txt = txt.replace(
+            "instant split-screen templates, hardware acceleration, and no watermark fees.",
+            "instant split-screen templates, local FFmpeg rendering, and no watermark fees."
+        )
+        txt = txt.replace(
+            "Stack facecam and gameplay with hardware acceleration on Windows.",
+            "Stack facecam and gameplay locally via FFmpeg on Windows."
+        )
+        txt = txt.replace(
+            "Zero watermarks, hardware-accelerated local rendering for $49.",
+            "Zero watermarks, local FFmpeg rendering on Windows for $49."
+        )
+        txt = txt.replace(
+            "Fast GPU-accelerated Windows tool.",
+            "Local FFmpeg Windows desktop tool."
+        )
     if prod and prod["id"] == "cutflow":
         txt = txt.replace("Unlimited (Hardware Accelerated)", "Unlimited Local Renders (FFmpeg CPU libx264)")
         txt = txt.replace(
@@ -314,6 +342,30 @@ def clean_common_html(txt, canonical_url, prod=None):
         txt = txt.replace("Clean 50,000+ CSV Lead Rows in 2 Seconds Flat", "Clean 50,000 Rows in ~2.8s &amp; 100,000 Rows in ~6.0s Offline")
         txt = txt.replace("in 2 seconds locally", "locally in seconds (~2.8s for 50k rows, ~6.0s for 100k rows)")
         txt = txt.replace("in under 2 seconds", "in ~2.8 seconds (100k rows in ~6.0s)")
+        txt = txt.replace(
+            "normalize phones to E.164 in 2 seconds.",
+            "standardize 10-digit US phones to +1 E.164 locally (~2.8s for 50k rows, ~6.0s for 100k rows)."
+        )
+        txt = txt.replace(
+            "standardize E.164 phone numbers,",
+            "standardize 10-digit US +1 E.164 phone numbers,"
+        )
+        txt = txt.replace(
+            "deduping and E.164 phone formatting.",
+            "deduping and US +1 E.164 phone formatting."
+        )
+        txt = txt.replace(
+            "Instant Client-Side E.164 Phone Normalization & Email Deduplication",
+            "Local Offline US +1 Phone Normalization & Email Deduplication"
+        )
+        txt = txt.replace(
+            "Instant Client-Side E.164 Phone Normalization &amp; Email Deduplication",
+            "Local Offline US +1 Phone Normalization &amp; Email Deduplication"
+        )
+        txt = txt.replace(
+            "Convert dirty, unformatted phone columns into clean E.164 (+1XXXXXXXXXX) format.",
+            "Convert dirty, unformatted 10-digit US phone columns into clean US +1 E.164 (+1XXXXXXXXXX) format."
+        )
     if prod and prod["id"] == "palletprofit":
         txt = txt.replace("10,000-Row CSV Manifests in 2 Seconds", "Large Liquidation CSV Manifests Locally")
         txt = txt.replace("10,000-row B-Stock & Amazon liquidation manifests in 2 seconds", "multi-thousand-row B-Stock & Amazon liquidation CSV manifests locally")
@@ -330,6 +382,7 @@ def clean_common_html(txt, canonical_url, prod=None):
     txt = txt.replace("Get All 6 Offline Windows Utilities in the $179 Toolkit (Save $105)", f"Get All 6 Windows Desktop Utilities in the ${BUNDLE_PRICE} Toolkit (Save ${BUNDLE_SAVINGS})")
     txt = txt.replace("Bundle All 6 Offline Windows Utilities for $179 (Save $105)", f"Bundle All 6 Windows Desktop Utilities for ${BUNDLE_PRICE} (Save ${BUNDLE_SAVINGS})")
     txt = txt.replace("Get all 6 offline desktop utilities", "Get all 6 Windows desktop utilities")
+    txt = txt.replace("all 6 of our offline Windows utilities", "all 6 Windows desktop utilities")
     txt = txt.replace("(100% offline Windows lifetime licenses)", "(perpetual commercial Windows licenses; 5 offline-core apps + local web scanner AgencyPixel Hunter)")
     txt = txt.replace("100% offline Windows desktop utilities engineered for high performance, ironclad privacy, and zero monthly SaaS bills.", "Practical Windows desktop utilities engineered for local control, transparent networking (5 offline-core apps + local web scanner AgencyPixel Hunter), and zero monthly SaaS bills.")
     txt = txt.replace("GetApexLocal.com 100% offline Windows desktop utilities", "GetApexLocal.com practical Windows desktop utilities")
@@ -407,6 +460,67 @@ def repair_all_pages():
             canonical = f"{SITE_URL}/compare/{slug}"
             prod = infer_product_for_slug(slug)
         new_txt = clean_common_html(txt, canonical, prod)
+        if f.name == "index.html":
+            new_txt = new_txt.replace(
+                "Discover how GetApexLocal.com's 100% offline Windows utilities compare against recurring tools like Opus Clip, TimeBolt, Clay, BuiltWith,",
+                "Discover how GetApexLocal.com's Windows desktop utilities (five offline-core apps plus local web scanner AgencyPixel Hunter Pro) compare against recurring tools like Opus Clip, TimeBolt, Clay, BuiltWith,"
+            )
+            new_txt = new_txt.replace(
+                "Browse 60 in-depth software comparisons and cloud SaaS alternatives for offline Windows tools.",
+                "Browse 60 in-depth software comparisons and cloud SaaS alternatives for practical Windows desktop tools."
+            )
+            new_txt = new_txt.replace(
+                "instant split-screen templates, hardware acceleration, and no watermark f...",
+                "instant split-screen templates, local FFmpeg rendering, and no watermark f..."
+            )
+            new_txt = new_txt.replace(
+                "Stack facecam and gameplay with hardware acceleration on Windows.",
+                "Stack facecam and gameplay locally via FFmpeg on Windows."
+            )
+            new_txt = new_txt.replace(
+                "Zero watermarks, hardware-accelerated local rendering fo...",
+                "Zero watermarks, local FFmpeg rendering on Windows fo..."
+            )
+            new_txt = new_txt.replace(
+                "Fast GPU-accelerated Windows tool.",
+                "Local FFmpeg Windows desktop tool."
+            )
+            new_txt = new_txt.replace(
+                "Clean 50,000+ rows in 2 seconds on your Windows PC.",
+                "Clean 50,000 rows in ~2.8s (100k in ~6.0s) on your Windows PC."
+            )
+            new_txt = new_txt.replace(
+                "normalize phones to E.164 in 2 seconds.",
+                "standardize US +1 E.164 phones locally (~2.8s for 50k rows)."
+            )
+            new_txt = new_txt.replace(
+                "DataScrubber Pro cleans 50,000+ lead rows locally in 2 seconds for ...",
+                "DataScrubber Pro cleans 50,000 rows in ~2.8s (100k in ~6.0s) offline for ..."
+            )
+            new_txt = new_txt.replace(
+                "Clean 50,000+ lead rows in 2 seconds on your Windows PC.",
+                "Clean 50,000 rows in ~2.8s (100k in ~6.0s) on your Windows PC."
+            )
+            new_txt = new_txt.replace(
+                "Clean dirty CSVs with 50,000+ rows locally in 2 seconds to optimize deliverability and reduce vali...",
+                "Clean dirty CSVs (50k rows in ~2.8s, 100k in ~6.0s) locally to pre-filter duplicates and reduce vali..."
+            )
+            new_txt = new_txt.replace(
+                "deduping and E.164 phone...",
+                "deduping and US +1 phone..."
+            )
+            def _fix_compare_card(match):
+                card = match.group(0)
+                if "AgencyPixel Hunter Pro" in card:
+                    return card.replace("100% Offline Windows", "Local PC • Internet Required")
+                if "ClipBounty Studio" in card:
+                    return card.replace("100% Offline Windows", "Offline Core • Optional API")
+                if "PalletProfit Pro" in card:
+                    return card.replace("100% Offline Windows", "Offline Core • Optional URL")
+                if "ShowBuilder Pro" in card:
+                    return card.replace("100% Offline Windows", "Offline Core • Optional UPC")
+                return card
+            new_txt = re.sub(r"<article[\s\S]*?</article>", _fix_compare_card, new_txt)
         # On XML-titled CutFlow comparison pages, ensure clear factual clarification banner after </h1>
         if f.stem in ("davinci-resolve-silence-cut-xml-generator", "premiere-pro-jump-cut-xml-export") and "Factual Scope Note:" not in new_txt:
             note = (
