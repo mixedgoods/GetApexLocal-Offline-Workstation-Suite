@@ -40,3 +40,14 @@ Six rows were visually confirmed in the captured screenshot; the Bundle row (bel
 
 - No affiliate toggle, commission percentage, destination URL, or Gumroad Affiliate Program opt-out was modified. "Save changes" was not clicked on the Affiliates pages.
 - No commissions are promised beyond what the dashboard verifies.
+
+---
+
+## 5. Post-Cleanup Re-Verification Addendum (Nov 27, 2026 — 14:47 CST)
+
+Re-inspected `https://gumroad.com/affiliates` and `https://gumroad.com/affiliates/onboarding` after completing the Complete Bundle (`nvaeer`) duplicate ZIP removal and Gumroad GA4 (`G-WQDDD9FCFY`) configuration:
+- **All 7 / 7 products confirmed ENABLED (`true`) at `50%` commission** (`$89.50` / `$24.50` / `$24.50` / `$19.50` / `$24.50` / `$19.50` / `$29.50` gross).
+- **Gumroad Affiliate Program (Discover 10%):** `Opt out of the Gumroad Affiliate Program` remains **OFF** (opted **IN**).
+- **Existing affiliates / pending requests:** `0` (`No affiliates found` / `No requests yet`).
+- **Website `/partners` parity:** Confirmed intact on preview `https://64321397.getapexlocal.pages.dev/partners` (HTTP 200).
+- **Fresh Evidence Screenshots:** `reports/final-commercial-release-screenshots/gumroad_affiliates_50pct_top.png`, `reports/final-commercial-release-screenshots/gumroad_affiliates_50pct_bottom.png`.

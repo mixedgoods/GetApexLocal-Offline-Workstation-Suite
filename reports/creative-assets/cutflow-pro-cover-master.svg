@@ -1,0 +1,244 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" width="1280" height="720">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#070d19"/>
+      <stop offset="50%" stop-color="#0d172a"/>
+      <stop offset="100%" stop-color="#091322"/>
+    </linearGradient>
+    <radialGradient id="glowEmerald" cx="76%" cy="38%" r="48%">
+      <stop offset="0%" stop-color="#10b981" stop-opacity="0.18"/>
+      <stop offset="60%" stop-color="#0ea5e9" stop-opacity="0.06"/>
+      <stop offset="100%" stop-color="#070d19" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glowCyan" cx="18%" cy="22%" r="40%">
+      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0.12"/>
+      <stop offset="100%" stop-color="#070d19" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="accentLine" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#10b981"/>
+      <stop offset="55%" stop-color="#38bdf8"/>
+      <stop offset="100%" stop-color="#38bdf8" stop-opacity="0.15"/>
+    </linearGradient>
+    <linearGradient id="cardBg" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#132038" stop-opacity="0.92"/>
+      <stop offset="100%" stop-color="#0e182b" stop-opacity="0.96"/>
+    </linearGradient>
+    <linearGradient id="waveKeep" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#34d399"/>
+      <stop offset="100%" stop-color="#0ea5e9"/>
+    </linearGradient>
+    <linearGradient id="cutRegion" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#f43f5e" stop-opacity="0.16"/>
+      <stop offset="100%" stop-color="#f43f5e" stop-opacity="0.06"/>
+    </linearGradient>
+    <pattern id="subtleGrid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#1e293b" stroke-width="1" stroke-opacity="0.38"/>
+    </pattern>
+    <pattern id="cutHatch" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+      <line x1="0" y1="0" x2="0" y2="8" stroke="#fb7185" stroke-width="1.2" stroke-opacity="0.28"/>
+    </pattern>
+    <filter id="softShadow" x="-10%" y="-10%" width="120%" height="125%">
+      <feDropShadow dx="0" dy="12" stdDeviation="16" flood-color="#020617" flood-opacity="0.55"/>
+    </filter>
+  </defs>
+
+  <!-- Background -->
+  <rect width="1280" height="720" fill="url(#bgGrad)"/>
+  <rect width="1280" height="720" fill="url(#subtleGrid)"/>
+  <rect width="1280" height="720" fill="url(#glowEmerald)"/>
+  <rect width="1280" height="720" fill="url(#glowCyan)"/>
+
+  <!-- Main Outer Frame -->
+  <rect x="36" y="32" width="1208" height="656" rx="20" fill="#0b1324" fill-opacity="0.72" stroke="#1e3a5f" stroke-opacity="0.65" stroke-width="1.5" filter="url(#softShadow)"/>
+
+  <!-- Top Accent Corner Highlights -->
+  <path d="M 36 52 Q 36 32 56 32 L 150 32" fill="none" stroke="#10b981" stroke-width="2.5" stroke-linecap="round"/>
+  <path d="M 1130 32 L 1224 32 Q 1244 32 1244 52" fill="none" stroke="#38bdf8" stroke-width="2.5" stroke-linecap="round"/>
+
+  <!-- Top Bar: Brand Pill & License/Price Pill -->
+  <g transform="translate(76, 68)">
+    <rect x="0" y="0" width="332" height="36" rx="18" fill="#0f2338" stroke="#10b981" stroke-opacity="0.45" stroke-width="1.2"/>
+    <circle cx="20" cy="18" r="5" fill="#10b981"/>
+    <text x="36" y="23" font-family="'Segoe UI', Inter, Arial, sans-serif" font-size="13" font-weight="700" letter-spacing="1.4" fill="#a7f3d0">APEX LOCAL LABS  •  DESKTOP v1.0</text>
+  </g>
+
+  <g transform="translate(888, 64)">
+    <rect x="0" y="0" width="316" height="44" rx="12" fill="#0f1f36" stroke="#334155" stroke-width="1.2"/>
+    <text x="20" y="27" font-family="'Segoe UI', Inter, Arial, sans-serif" font-size="13" font-weight="700" letter-spacing="1.1" fill="#34d399">100% OFFLINE</text>
+    <line x1="138" y1="11" x2="138" y2="33" stroke="#334155" stroke-width="1.2"/>
+    <text x="154" y="27" font-family="'Segoe UI', Inter, Arial, sans-serif" font-size="13" font-weight="600" fill="#cbd5e1">ONE-TIME</text>
+    <text x="242" y="30" font-family="'Segoe UI', Inter, Arial, sans-serif" font-size="24" font-weight="800" fill="#ffffff">$49</text>
+  </g>
+
+  <!-- Left Column: Title & Positioning -->
+  <g transform="translate(76, 140)">
+    <!-- App Icon Mark -->
+    <rect x="0" y="2" width="52" height="52" rx="14" fill="#0f2937" stroke="#10b981" stroke-opacity="0.65" stroke-width="1.5"/>
+    <path d="M 14 28 L 19 28 L 23 16 L 28 40 L 33 21 L 36 28 L 40 28" fill="none" stroke="#34d399" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+
+    <text x="68" y="45" font-family="'Segoe UI', Inter, Arial, sans-serif" font-size="54" font-weight="800" letter-spacing="-0.8" fill="#ffffff">CutFlow Pro</text>
+    <rect x="0" y="68" width="440" height="4" rx="2" fill="url(#accentLine)"/>
+
+    <text x="0" y="106" font-family="'Segoe UI', Inter, Arial, sans-serif" font-size="24" font-weight="600" fill="#cbd5e1">Local Silence Removal &amp; Audio Cleanup</text>
+    <text x="0" y="136" font-family="'Segoe UI', Inter, Arial, sans-serif" font-size="15.5" font-weight="400" fill="#94a3b8">Focused 64-bit Windows desktop utility for trimming dead air and leveling speech.</text>
+  </g>
+
+  <!-- Right Column: Single-Track Audio Waveform & Silence Trimming Graphic -->
+  <g transform="translate(652, 140)">
+    <rect x="0" y="0" width="552" height="278" rx="16" fill="url(#cardBg)" stroke="#1e3a5f" stroke-width="1.5"/>
+
+    <!-- Card Header -->
+    <text x="24" y="32" font-family="'Segoe UI', Inter, Arial, sans-serif" font-size="12" font-weight="700" letter-spacing="1.2" fill="#38bdf8">SINGLE-TRACK SILENCE DETECTION</text>
+    <rect x="424" y="14" width="104" height="24" rx="12" fill="#064e3b" fill-opacity="0.65" stroke="#10b981" stroke-opacity="0.5"/>
+    <text x="476" y="30" text-anchor="middle" font-family="'Segoe UI', Inter, Arial, sans-serif" font-size="11" font-weight="700" fill="#6ee7b7">LOCAL FFMPEG</text>
+
+    <!-- Waveform Plot Area -->
+    <rect x="24" y="48" width="504" height="148" rx="10" fill="#070e1c" stroke="#1e293b" stroke-width="1.2"/>
+
+    <!-- Silent Pause Cut Zones (Hatched) -->
+    <rect x="164" y="49" width="84" height="146" fill="url(#cutRegion)"/>
+    <rect x="164" y="49" width="84" height="146" fill="url(#cutHatch)"/>
+    <line x1="164" y1="49" x2="164" y2="195" stroke="#fb7185" stroke-width="1.5" stroke-dasharray="4 3"/>
+    <line x1="248" y1="49" x2="248" y2="195" stroke="#fb7185" stroke-width="1.5" stroke-dasharray="4 3"/>
+    <rect x="176" y="58" width="60" height="20" rx="5" fill="#4c0519" stroke="#f43f5e" stroke-opacity="0.6"/>
+    <text x="206" y="72" text-anchor="middle" font-family="'Segoe UI', Inter, Arial, sans-serif" font-size="10" font-weight="700" fill="#fda4af">TRIMMED</text>
+
+    <rect x="372" y="49" width="66" height="146" fill="url(#cutRegion)"/>
+    <rect x="372" y="49" width="66" height="146" fill="url(#cutHatch)"/>
+    <line x1="372" y1="49" x2="372" y2="195" stroke="#fb7185" stroke-width="1.5" stroke-dasharray="4 3"/>
+    <line x1="438" y1="49" x2="438" y2="195" stroke="#fb7185" stroke-width="1.5" stroke-dasharray="4 3"/>
+    <rect x="378" y="58" width="54" height="20" rx="5" fill="#4c0519" stroke="#f43f5e" stroke-opacity="0.6"/>
+    <text x="405" y="72" text-anchor="middle" font-family="'Segoe UI', Inter, Arial, sans-serif" font-size="10" font-weight="700" fill="#fda4af">TRIMMED</text>
+
+    <!-- Breath Padding Indicators -->
+    <rect x="152" y="49" width="12" height="146" fill="#38bdf8" fill-opacity="0.16"/>
+    <rect x="248" y="49" width="12" height="146" fill="#38bdf8" fill-opacity="0.16"/>
+    <rect x="360" y="49" width="12" height="146" fill="#38bdf8" fill-opacity="0.16"/>
+    <rect x="438" y="49" width="12" height="146" fill="#38bdf8" fill-opacity="0.16"/>
+
+    <!-- Center Baseline & Threshold Line -->
+    <line x1="24" y1="126" x2="528" y2="126" stroke="#1e293b" stroke-width="1"/>
+    <line x1="24" y1="106" x2="528" y2="106" stroke="#f59e0b" stroke-width="1.2" stroke-dasharray="6 4" stroke-opacity="0.78"/>
+    <rect x="32" y="56" width="114" height="20" rx="5" fill="#1c1917" fill-opacity="0.92" stroke="#f59e0b" stroke-opacity="0.65"/>
+    <text x="89" y="70" text-anchor="middle" font-family="'Segoe UI', Inter, Arial, sans-serif" font-size="10" font-weight="700" fill="#fbbf24">-35 dB THRESHOLD</text>
+
+    <!-- Speech Segment 1 Bars (Kept) -->
+    <g fill="url(#waveKeep)">
+      <rect x="40" y="108" width="5" height="28" rx="2.5"/>
+      <rect x="49" y="92" width="5" height="60" rx="2.5"/>
+      <rect x="58" y="78" width="5" height="88" rx="2.5"/>
+      <rect x="67" y="88" width="5" height="68" rx="2.5"/>
+      <rect x="76" y="70" width="5" height="104" rx="2.5"/>
+      <rect x="85" y="84" width="5" height="76" rx="2.5"/>
+      <rect x="94" y="96" width="5" height="52" rx="2.5"/>
+      <rect x="103" y="74" width="5" height="96" rx="2.5"/>
+      <rect x="112" y="82" width="5" height="80" rx="2.5"/>
+      <rect x="121" y="90" width="5" height="64" rx="2.5"/>
+      <rect x="130" y="80" width="5" height="84" rx="2.5"/>
+      <rect x="139" y="96" width="5" height="52" rx="2.5"/>
+      <rect x="148" y="109" width="5" height="26" rx="2.5"/>
+    </g>
+
+    <!-- Silence 1 Low Noise Floor Bars -->
+    <g fill="#475569" fill-opacity="0.7">
+      <rect x="170" y="119" width="4" height="6" rx="2"/>
+      <rect x="179" y="120" width="4" height="4" rx="2"/>
+      <rect x="188" y="118" width="4" height="8" rx="2"/>
+      <rect x="197" y="120" width="4" height="4" rx="2"/>
+      <rect x="206" y="119" width="4" height="6" rx="2"/>
+      <rect x="215" y="120" width="4" height="4" rx="2"/>
+      <rect x="224" y="119" width="4" height="6" rx="2"/>
+      <rect x="233" y="120" width="4" height="4" rx="2"/>
+    </g>
+
+    <!-- Speech Segment 2 Bars (Kept) -->
+    <g fill="url(#waveKeep)">
+      <rect x="256" y="108" width="5" height="28" rx="2.5"/>
+      <rect x="265" y="84" width="5" height="76" rx="2.5"/>
+      <rect x="274" y="72" width="5" height="100" rx="2.5"/>
+      <rect x="283" y="82" width="5" height="80" rx="2.5"/>
+      <rect x="292" y="94" width="5" height="56" rx="2.5"/>
+      <rect x="301" y="68" width="5" height="108" rx="2.5"/>
+      <rect x="310" y="80" width="5" height="84" rx="2.5"/>
+      <rect x="319" y="88" width="5" height="68" rx="2.5"/>
+      <rect x="328" y="76" width="5" height="92" rx="2.5"/>
+      <rect x="337" y="90" width="5" height="64" rx="2.5"/>
+      <rect x="346" y="98" width="5" height="48" rx="2.5"/>
+      <rect x="355" y="110" width="5" height="24" rx="2.5"/>
+    </g>
+
+    <!-- Silence 2 Low Noise Floor Bars -->
+    <g fill="#475569" fill-opacity="0.7">
+      <rect x="378" y="119" width="4" height="6" rx="2"/>
+      <rect x="387" y="120" width="4" height="4" rx="2"/>
+      <rect x="396" y="118" width="4" height="8" rx="2"/>
+      <rect x="405" y="120" width="4" height="4" rx="2"/>
+      <rect x="414" y="119" width="4" height="6" rx="2"/>
+      <rect x="423" y="120" width="4" height="4" rx="2"/>
+    </g>
+
+    <!-- Speech Segment 3 Bars (Kept) -->
+    <g fill="url(#waveKeep)">
+      <rect x="446" y="108" width="5" height="28" rx="2.5"/>
+      <rect x="455" y="86" width="5" height="72" rx="2.5"/>
+      <rect x="464" y="74" width="5" height="96" rx="2.5"/>
+      <rect x="473" y="84" width="5" height="76" rx="2.5"/>
+      <rect x="482" y="78" width="5" height="88" rx="2.5"/>
+      <rect x="491" y="92" width="5" height="60" rx="2.5"/>
+      <rect x="500" y="102" width="5" height="40" rx="2.5"/>
+      <rect x="509" y="112" width="5" height="20" rx="2.5"/>
+    </g>
+
+    <!-- Waveform Parameter Readout Strip -->
+    <g transform="translate(24, 212)">
+      <rect x="0" y="0" width="118" height="46" rx="9" fill="#0b1526" stroke="#1e293b"/>
+      <text x="12" y="18" font-family="'Segoe UI', Inter, Arial, sans-serif" font-size="10" font-weight="600" fill="#64748b">THRESHOLD</text>
+      <text x="12" y="36" font-family="'Segoe UI', Inter, Arial, sans-serif" font-size="14" font-weight="700" fill="#f8fafc">-35 dB</text>
+
+      <rect x="128" y="0" width="118" height="46" rx="9" fill="#0b1526" stroke="#1e293b"/>
+      <text x="140" y="18" font-family="'Segoe UI', Inter, Arial, sans-serif" font-size="10" font-weight="600" fill="#64748b">BREATH PAD</text>
+      <text x="140" y="36" font-family="'Segoe UI', Inter, Arial, sans-serif" font-size="14" font-weight="700" fill="#38bdf8">0.08 sec</text>
+
+      <rect x="256" y="0" width="118" height="46" rx="9" fill="#0b1526" stroke="#1e293b"/>
+      <text x="268" y="18" font-family="'Segoe UI', Inter, Arial, sans-serif" font-size="10" font-weight="600" fill="#64748b">LOUDNESS</text>
+      <text x="268" y="36" font-family="'Segoe UI', Inter, Arial, sans-serif" font-size="14" font-weight="700" fill="#34d399">-14 LUFS</text>
+
+      <rect x="384" y="0" width="120" height="46" rx="9" fill="#0b1526" stroke="#1e293b"/>
+      <text x="396" y="18" font-family="'Segoe UI', Inter, Arial, sans-serif" font-size="10" font-weight="600" fill="#64748b">OUTPUT</text>
+      <text x="396" y="36" font-family="'Segoe UI', Inter, Arial, sans-serif" font-size="14" font-weight="700" fill="#f8fafc">MP4 / WAV</text>
+    </g>
+  </g>
+
+  <!-- Feature Cards Grid (4 Verified Capabilities) -->
+  <!-- Row 1 Left -->
+  <g transform="translate(76, 308)">
+    <rect x="0" y="0" width="540" height="110" rx="14" fill="url(#cardBg)" stroke="#1e3a5f" stroke-width="1.2"/>
+    <rect x="0" y="18" width="4" height="74" rx="2" fill="#10b981"/>
+    <text x="24" y="36" font-family="'Segoe UI', Inter, Arial, sans-serif" font-size="18" font-weight="700" fill="#ffffff">Adjustable Silence Detection &amp; Breath Padding</text>
+    <text x="24" y="64" font-family="'Segoe UI', Inter, Arial, sans-serif" font-size="14" fill="#cbd5e1">Tune decibel threshold (-35 dB default), minimum pause duration,</text>
+    <text x="24" y="86" font-family="'Segoe UI', Inter, Arial, sans-serif" font-size="14" fill="#cbd5e1">and 0.08s natural breath padding for clean, natural jump cuts.</text>
+  </g>
+
+  <!-- Row 2 Left -->
+  <g transform="translate(76, 438)">
+    <rect x="0" y="0" width="540" height="110" rx="14" fill="url(#cardBg)" stroke="#1e3a5f" stroke-width="1.2"/>
+    <rect x="0" y="18" width="4" height="74" rx="2" fill="#38bdf8"/>
+    <text x="24" y="36" font-family="'Segoe UI', Inter, Arial, sans-serif" font-size="18" font-weight="700" fill="#ffffff">-14 LUFS Audio Normalization &amp; Metadata Strip</text>
+    <text x="24" y="64" font-family="'Segoe UI', Inter, Arial, sans-serif" font-size="14" fill="#cbd5e1">Broadcast-standard loudness leveling for YouTube, podcasts, and</text>
+    <text x="24" y="86" font-family="'Segoe UI', Inter, Arial, sans-serif" font-size="14" fill="#cbd5e1">short-form video, with optional EXIF/container metadata stripping.</text>
+  </g>
+
+  <!-- Row 2 Right -->
+  <g transform="translate(652, 438)">
+    <rect x="0" y="0" width="552" height="110" rx="14" fill="url(#cardBg)" stroke="#1e3a5f" stroke-width="1.2"/>
+    <rect x="0" y="18" width="4" height="74" rx="2" fill="#10b981"/>
+    <text x="24" y="36" font-family="'Segoe UI', Inter, Arial, sans-serif" font-size="18" font-weight="700" fill="#ffffff">Local FFmpeg Rendering &amp; Offline WAV Fallback</text>
+    <text x="24" y="64" font-family="'Segoe UI', Inter, Arial, sans-serif" font-size="14" fill="#cbd5e1">Renders finished MP4 video and cleaned WAV audio directly on</text>
+    <text x="24" y="86" font-family="'Segoe UI', Inter, Arial, sans-serif" font-size="14" fill="#cbd5e1">your Windows PC via local FFmpeg — zero cloud uploads or fees.</text>
+  </g>
+
+  <!-- Bottom Footer Strip -->
+  <line x1="76" y1="588" x2="1204" y2="588" stroke="#1e293b" stroke-width="1.2"/>
+  <text x="76" y="632" font-family="'Segoe UI', Inter, Arial, sans-serif" font-size="13.5" font-weight="700" letter-spacing="1.4" fill="#64748b">WINDOWS 10 &amp; 11 (64-BIT)   •   PERPETUAL COMMERCIAL LICENSE   •   NO SUBSCRIPTIONS</text>
+  <text x="1204" y="632" text-anchor="end" font-family="'Segoe UI', Inter, Arial, sans-serif" font-size="14" font-weight="700" letter-spacing="0.8" fill="#38bdf8">GETAPEXLOCAL.COM</text>
+</svg>

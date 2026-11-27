@@ -4,8 +4,8 @@
 **Recovery Checkpoint Resumed From:** `e5c1b2434ed48f7ae685dcb87ae2943e65ad47eb` (`e5c1b24`)  
 **Repository:** `C:\Users\Shawn\Desktop\profiles\3rd\home\.gemini\antigravity\scratch\getapexlocal-overhaul`  
 **Branch:** `overhaul/2026-11-27-complete-repair`  
-**Final Verified Preview URL:** `https://fb552571.getapexlocal.pages.dev` (Alias: `https://overhaul-preview.getapexlocal.pages.dev`)  
-**Final Preview Cloudflare Deployment ID:** `fb552571-673f-4eda-8c52-7ef1549cdc79` (`overhaul-preview`)  
+**Final Verified Preview URL:** `https://64321397.getapexlocal.pages.dev` (Alias: `https://overhaul-preview.getapexlocal.pages.dev`)  
+**Final Preview Cloudflare Deployment ID:** `64321397-f8f8-4840-8f39-f632877066e0` (`overhaul-preview`)  
 **Live Production Status:** `https://getapexlocal.com` — **100% UNTOUCHED** (`5285d90b-f778-4710-b3b7-2859d04adba7`, branch `main`)
 
 ---
@@ -345,3 +345,34 @@ No unresolved technical website blockers remain. The following external, owner-a
 2. **Optional Gumroad GA4 ID:** Enter `G-WQDDD9FCFY` in Gumroad Settings → Third-party analytics if completed-purchase GA4 tracking is desired.
 3. **Optional Bundle Folder 2 Cleanup:** Remove the 2 byte-identical duplicate ZIPs (`PalletProfit`, `ShowBuilder`) in Folder 2 of `nvaeer/edit/content` so Bundle buyers see 6 files instead of 8.
 4. **Optional CutFlow Cover Gallery Replacement:** `docs/assets/media/cutflow-cover.webp` still contains legacy graphic claims (`"3 seconds flat"`, `"CPU/GPU"`, `"Direct NLE Export"`), so it was not uploaded; generate a clean replacement graphic or fresh cursor-free UI capture before updating the Gumroad gallery cover.
+
+---
+
+## 15. Final Master Completion & Release Certification Addendum (Nov 27, 2026 — 15:15 CST)
+
+### A. Execution Checkpoint, Isolation & Production Preservation
+- **Resumed Commit:** `1bf921c6d6770a5a464ab79180f6b5bf4d6835f7` on `overhaul/2026-11-27-complete-repair`.
+- **Absolute Isolation:** Executed via a single dedicated Gumroad browser worker (`206f6cc3-840e-4fbf-99b7-a55377aa07ef`); zero parallel browser workers; zero interaction with the owner's two other active Antigravity jobs, their repositories, browser profiles, cookies, or global settings.
+- **Preview & Website Verification:** Latest preview `https://64321397.getapexlocal.pages.dev` (`64321397-f8f8-4840-8f39-f632877066e0`, branch `overhaul-preview`) independently verified: 11/11 key routes HTTP 200, `DataScrubber Offline • AgencyPixel Online Scanning` present, `Data & Agency Work 100% Offline` absent, `/assets/media/cutflow-cover.webp` served with exact SHA-256 `829B796EC55A7805073E05A1A2B54E20989CB13387B494337014FF06209683B8` (`94,448` B), `node scripts/test_finance.js` **16 / 16 PASS**, 0 console errors and 0 horizontal overflow on freshly captured preview screenshots. No website source rebuild required.
+- **Production Preservation:** `https://getapexlocal.com` remains **100% UNTOUCHED** at protected production rollback `5285d90b-f778-4710-b3b7-2859d04adba7` (verified `/` serves legacy site `has_overhaul_badge=False`, `/support` HTTP 404).
+
+### B. Completed Final Commercial Cleanup Items
+1. **Complete Bundle (`nvaeer`) Duplicate ZIP Cleanup — COMPLETED (`reports/bundle-cleanup/FINAL_BUNDLE_CONTENTS_VERIFICATION.md`):**
+   - Backed up and hash-verified both Folder 2 duplicates (`PalletProfit-Pro-Desktop-1.1.1-FIXED.zip` `4,950,895` B SHA-256 `D4A0300156C5F1011E1C176FCAB5D54980952212FC7E375A455E42E49D8C8840`; `ShowBuilder-Pro-Desktop-Download.zip` `5,179,401` B SHA-256 `981C66EB218DC65DE8DCCA6234E276DAEB0FDF9CD9F7861595C0D0C33CA9535E`), confirming bit-for-bit match to Folder 1.
+   - Safely removed ONLY the two Folder 2 duplicates (zero customer-entitlement warnings; Folder 1 untouched; empty Folder 2 removed automatically).
+   - Reload-verified **1 folder (`Untitled`) with all 6 unique ZIPs** and publicly verified `https://apexlocallabs.gumroad.com/l/apex-pro-bundle` badge updated from `8 files · 47.5 MB` → **`Includes: 6 files · ZIP · 37.8 MB`**.
+2. **Gumroad GA4 Purchase Tracking Configured — COMPLETED (`reports/GA4_GUMROAD_PURCHASE_TRACKING_FINAL.md`):**
+   - Entered `G-WQDDD9FCFY` into `https://gumroad.com/settings/third_party_analytics` (`Google Analytics Property ID`), saved, and reload-verified persistence (all other pixels/snippets untouched).
+   - Verified live on `apexlocallabs.gumroad.com/l/apex-pro-bundle`, `cutflow-pro`, and `gumroad.com/checkout`: `googletagmanager.com/gtag/js?id=G-WQDDD9FCFY` loads (HTTP 200) and fires `en=page_view` (HTTP 204). Observed honestly that Gumroad's native tag did not emit `view_item` or `add_to_cart`; `purchase` requires a real completed sale (not simulated); test cart item was removed cleanly.
+3. **All Seven Public Gumroad Galleries & Checkouts Audited — COMPLETED (`reports/ALL_SEVEN_GUMROAD_GALLERY_AUDIT.md`):**
+   - All 7 public listings verified HTTP 200, 0 broken images, exact pricing (`$179` / `$49` / `$49` / `$39` / `$49` / `$39` / `$59`), one-time payment, Perpetual Multi-PC commercial license, 30-day compatibility refund, and `support@getapexlocal.com`.
+   - Visually inspected screenshots for all 7 galleries and documented legacy screenshot discrepancies vs. corrected descriptions.
+4. **Final Affiliate Audit Re-Verified — COMPLETED (`reports/AFFILIATE_CONFIGURATION_FINAL_VERIFICATION.md`):**
+   - Re-confirmed all 7 products ON at **50%** (`$89.50` / `$24.50` / `$24.50` / `$19.50` / `$24.50` / `$19.50` / `$29.50` gross) and Discover 10% opted IN; zero changes made.
+5. **CutFlow Creative Assets Re-Verified — COMPLETED (`reports/CUTFLOW_GALLERY_CORRECTION_FINAL.md`):**
+   - Original backup (`53,152` B, `6A2D5380...`), Cover PNG (`1280×720`, `272,484` B, `F74E419E...`), Thumbnail PNG (`600×600`, `94,643` B, `E823F48B...`), and live preview WebP (`1280×720`, `94,448` B, `829B796E...`) all verified and visually inspected.
+
+### C. Exact Remaining Owner-Only Actions (2 Non-Technical Browser Auth / Upload Gates)
+1. **Upload CutFlow Cover & Thumbnail in Gumroad (`txxkel` — ~2 minutes):** Automated upload was blocked by `webview_browser` returning `browser_sandbox/uploads/ is not provisioned for this request` (and per safety gate, the old cover was NOT removed first). Open `https://gumroad.com/products/txxkel/edit`, upload `reports/creative-assets/cutflow-pro-cover-final.png` as Cover and `reports/creative-assets/cutflow-pro-thumbnail-final.png` as Thumbnail, save, reload, then delete the single legacy cover (`Export Timeline XML / EDL`) and save.
+2. **Optional — Configure GA4 Cross-Domain Domains (~2 minutes):** Automated edit was blocked when GA4's embedded `tagmanager.google.com` settings iframe redirected to `https://accounts.google.com` (protected auth origin). Open GA4 Admin → Data Streams → **GetApexLocal** (`16323207084` / `G-WQDDD9FCFY`) → **Configure tag settings** → **Configure your domains** → add `getapexlocal.com`, `apexlocallabs.gumroad.com`, and `gumroad.com` and save.
+3. **Owner-Approved Production Promotion:** When ready to promote preview `64321397` to `https://getapexlocal.com`, run `npx.cmd --yes wrangler pages deploy docs --project-name=getapexlocal --branch=main` (instant rollback `5285d90b-f778-4710-b3b7-2859d04adba7` preserved).

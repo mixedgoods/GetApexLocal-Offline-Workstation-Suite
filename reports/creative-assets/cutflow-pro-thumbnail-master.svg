@@ -1,0 +1,78 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 600" width="600" height="600">
+  <defs>
+    <linearGradient id="tBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#070d19"/>
+      <stop offset="55%" stop-color="#0f1b31"/>
+      <stop offset="100%" stop-color="#081322"/>
+    </linearGradient>
+    <radialGradient id="tGlow" cx="50%" cy="38%" r="52%">
+      <stop offset="0%" stop-color="#10b981" stop-opacity="0.24"/>
+      <stop offset="60%" stop-color="#38bdf8" stop-opacity="0.08"/>
+      <stop offset="100%" stop-color="#070d19" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="tWave" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#34d399"/>
+      <stop offset="100%" stop-color="#38bdf8"/>
+    </linearGradient>
+    <linearGradient id="tBar" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#10b981"/>
+      <stop offset="100%" stop-color="#38bdf8"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="600" height="600" fill="url(#tBg)"/>
+  <rect width="600" height="600" fill="url(#tGlow)"/>
+  <rect x="24" y="24" width="552" height="552" rx="32" fill="#0b1324" fill-opacity="0.78" stroke="#1e3a5f" stroke-width="2"/>
+
+  <!-- Top Brand Badge -->
+  <rect x="160" y="54" width="280" height="36" rx="18" fill="#0f2338" stroke="#10b981" stroke-opacity="0.5"/>
+  <circle cx="182" cy="72" r="5" fill="#10b981"/>
+  <text x="310" y="77" text-anchor="middle" font-family="'Segoe UI', Inter, Arial, sans-serif" font-size="13" font-weight="700" letter-spacing="1.6" fill="#a7f3d0">APEX LOCAL LABS</text>
+
+  <!-- Central Waveform Graphic -->
+  <rect x="78" y="122" width="444" height="162" rx="22" fill="#070e1c" stroke="#1e3a5f" stroke-width="1.5"/>
+  <!-- Trimmed Silence Gap -->
+  <rect x="262" y="123" width="76" height="160" fill="#f43f5e" fill-opacity="0.12"/>
+  <line x1="262" y1="123" x2="262" y2="283" stroke="#fb7185" stroke-width="2" stroke-dasharray="5 4"/>
+  <line x1="338" y1="123" x2="338" y2="283" stroke="#fb7185" stroke-width="2" stroke-dasharray="5 4"/>
+  <line x1="78" y1="203" x2="522" y2="203" stroke="#1e293b" stroke-width="1.5"/>
+
+  <!-- Left Speech Bars -->
+  <g fill="url(#tWave)">
+    <rect x="108" y="183" width="10" height="40" rx="5"/>
+    <rect x="128" y="160" width="10" height="86" rx="5"/>
+    <rect x="148" y="142" width="10" height="122" rx="5"/>
+    <rect x="168" y="156" width="10" height="94" rx="5"/>
+    <rect x="188" y="138" width="10" height="130" rx="5"/>
+    <rect x="208" y="158" width="10" height="90" rx="5"/>
+    <rect x="228" y="176" width="10" height="54" rx="5"/>
+  </g>
+  <!-- Silence Floor -->
+  <g fill="#475569" fill-opacity="0.75">
+    <rect x="276" y="199" width="8" height="8" rx="4"/>
+    <rect x="296" y="200" width="8" height="6" rx="3"/>
+    <rect x="316" y="199" width="8" height="8" rx="4"/>
+  </g>
+  <!-- Right Speech Bars -->
+  <g fill="url(#tWave)">
+    <rect x="362" y="176" width="10" height="54" rx="5"/>
+    <rect x="382" y="152" width="10" height="102" rx="5"/>
+    <rect x="402" y="140" width="10" height="126" rx="5"/>
+    <rect x="422" y="158" width="10" height="90" rx="5"/>
+    <rect x="442" y="148" width="10" height="110" rx="5"/>
+    <rect x="462" y="170" width="10" height="66" rx="5"/>
+    <rect x="482" y="186" width="10" height="34" rx="5"/>
+  </g>
+
+  <!-- Product Title -->
+  <text x="300" y="356" text-anchor="middle" font-family="'Segoe UI', Inter, Arial, sans-serif" font-size="60" font-weight="800" letter-spacing="-1" fill="#ffffff">CutFlow Pro</text>
+  <rect x="140" y="376" width="320" height="5" rx="2.5" fill="url(#tBar)"/>
+
+  <!-- Concise Positioning -->
+  <text x="300" y="424" text-anchor="middle" font-family="'Segoe UI', Inter, Arial, sans-serif" font-size="25" font-weight="600" fill="#cbd5e1">Local Silence Removal</text>
+  <text x="300" y="458" text-anchor="middle" font-family="'Segoe UI', Inter, Arial, sans-serif" font-size="25" font-weight="600" fill="#94a3b8">&amp; -14 LUFS Audio Cleanup</text>
+
+  <!-- Bottom Pill -->
+  <rect x="92" y="498" width="416" height="46" rx="23" fill="#0f1f36" stroke="#334155" stroke-width="1.5"/>
+  <text x="300" y="527" text-anchor="middle" font-family="'Segoe UI', Inter, Arial, sans-serif" font-size="16" font-weight="700" letter-spacing="1.2" fill="#34d399">100% OFFLINE  •  WINDOWS  •  $49</text>
+</svg>

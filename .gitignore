@@ -15,3 +15,6 @@ build/
 *.log
 .DS_Store
 Thumbs.db
+
+# Local binary backup archives (never commit downloaded ZIPs)
+reports/bundle-cleanup/backup/*.zip

@@ -1,0 +1,25 @@
+# GetApexLocal — Final Commercial Cleanup & Release Certification Execution Log
+
+**Execution Date:** November 27, 2026 (~14:27–15:15 CST)  
+**Repository:** `C:\Users\Shawn\Desktop\profiles\3rd\home\.gemini\antigravity\scratch\getapexlocal-overhaul`  
+**Branch:** `overhaul/2026-11-27-complete-repair`  
+**Starting Commit:** `1bf921c6d6770a5a464ab79180f6b5bf4d6835f7`  
+**Isolation Compliance:** Single dedicated Gumroad browser worker (`206f6cc3-840e-4fbf-99b7-a55377aa07ef`); sequential operations only; zero parallel browser workers; zero impact on the owner's two other active Antigravity jobs, their repositories, browser profiles, cookies, global settings, or system processes.
+
+---
+
+## 1. Status Summary (Completed vs. Blocked vs. Preserved)
+
+| Workstream | Status | Verified Result / Exact Reason |
+| :--- | :---: | :--- |
+| **Repo & Asset Integrity Check** | **COMPLETED** | Confirmed branch `overhaul/2026-11-27-complete-repair` at `1bf921c6d6770a5a464ab79180f6b5bf4d6835f7`. Verified original backup (`53,152` B, `6A2D5380...`), new Cover PNG (`1280×720`, `272,484` B, `F74E419E...`), new Thumbnail PNG (`600×600`, `94,643` B, `E823F48B...`), and new Website WebP (`1280×720`, `94,448` B, `829B796E...`). Created pre-cleanup backup patch & report backups in scratch. |
+| **CutFlow Gumroad Cover & Thumbnail Upload (`txxkel`)** | **BLOCKED (Sandbox)** | Authenticated on `https://gumroad.com/products/txxkel/edit` and located both file inputs without opening a native OS dialog. Upload blocked by `webview_browser` returning `SCRIPT_ERROR: locator.setInputFiles: browser_sandbox/uploads/ is not provisioned for this request` (and `page.evaluate` / `Buffer` / `OffscreenCanvas` unavailable). Per safety gate, old cover was **NOT removed**; `txxkel` untouched at `$49`. |
+| **All-Seven Gumroad Gallery Audit** | **COMPLETED** | Inspected all 7 live public Gumroad product galleries + captured & visually inspected screenshots for all 7 (`reports/ALL_SEVEN_GUMROAD_GALLERY_AUDIT.md`). Documented exact visual discrepancies vs. corrected descriptions (no unauthorized deletions). |
+| **Complete Bundle (`nvaeer`) Duplicate ZIP Removal** | **COMPLETED** | Downloaded & hash-verified both Folder 2 duplicates (`PalletProfit-Pro-Desktop-1.1.1-FIXED.zip` `4,950,895` B `D4A03001...`; `ShowBuilder-Pro-Desktop-Download.zip` `5,179,401` B `981C66EB...`), backed up locally (excluded from Git), removed ONLY the 2 Folder 2 duplicates (no customer-entitlement warning), saved & reload-verified **6 unique ZIPs in 1 folder**, and confirmed public badge updated to `Includes: 6 files · ZIP · 37.8 MB`. |
+| **Gumroad GA4 Configuration (`G-WQDDD9FCFY`)** | **COMPLETED** | Entered `G-WQDDD9FCFY` in `https://gumroad.com/settings/third_party_analytics` (`Google Analytics Property ID`), saved, reload-verified persistence, and confirmed all other pixels/snippets unchanged. |
+| **Live GA4 Event Testing on Gumroad** | **COMPLETED (Honest Scope)** | Verified `googletagmanager.com/gtag/js?id=G-WQDDD9FCFY` loads (HTTP 200) and fires `en=page_view` (HTTP 204) on `apex-pro-bundle`, `cutflow-pro`, and `gumroad.com/checkout`. `view_item` and `add_to_cart` did NOT fire via Gumroad's native tag. No purchase submitted; cart cleared. |
+| **GA4 Cross-Domain Measurement** | **BLOCKED (Google Auth)** | Confirmed signed-in access to Web Stream **GetApexLocal** (`16323207084` / `G-WQDDD9FCFY`), but clicking **Configure tag settings** loaded `tagmanager.google.com` → `https://accounts.google.com` iframe (protected auth origin blocked for agent). Live click from `getapexlocal.com` → `apexlocallabs.gumroad.com/l/apex-pro-bundle` loaded cleanly with no redirect loop (`_gl=` absent until configured). |
+| **Final Affiliate Audit (7 / 7 at 50%)** | **COMPLETED** | Re-verified all 7 products ON at `50%` commission (`$89.50` / `$24.50` / `$24.50` / `$19.50` / `$24.50` / `$19.50` / `$29.50` gross) and Discover 10% opted IN; zero settings modified. |
+| **Final 7-Product Checkout & Pricing Verification** | **COMPLETED** | All 7 public URLs HTTP 200, 0 broken images, exact pricing (`$179`, `$49`, `$49`, `$39`, `$49`, `$39`, `$59`), one-time payment, 30-day compatibility refund, Perpetual Multi-PC commercial license, `support@getapexlocal.com`. |
+| **Website Financial & Preview Regression** | **COMPLETED** | `node scripts/test_finance.js`: **16 / 16 PASS**. Live preview `https://64321397.getapexlocal.pages.dev` (`64321397-f8f8-4840-8f39-f632877066e0`): 11/11 key routes HTTP 200, `DataScrubber Offline • AgencyPixel Online Scanning` present, `Data & Agency Work 100% Offline` absent, `/assets/media/cutflow-cover.webp` served with exact SHA-256 `829B796E...`, 0 console errors, 0 horizontal overflow on newly captured preview screenshots. No website source changes required; no new deployment needed. |
+| **Production Protection** | **VERIFIED UNTOUCHED** | `https://getapexlocal.com` remains untouched at protected production rollback `5285d90b-f778-4710-b3b7-2859d04adba7` (`/` legacy `has_overhaul_badge=False`, `/support` HTTP 404). Never ran production deploy command. |
