@@ -29,30 +29,31 @@ All local replacement assets and pre-correction backups were independently verif
 
 ---
 
-## 2. Gumroad Upload Attempt & Exact Blocker Status
+## 2. Gumroad Upload Execution & Final Status (Updated Nov 27, 2026 — 16:06 CST)
 
 | Action | Status | Exact Details |
 | :--- | :---: | :--- |
-| **Authenticated Editor Access** | **PASS** | Opened `https://gumroad.com/products/txxkel/edit` signed in as Apex Local Labs. Confirmed `$49` price, intact description, 1 existing outdated cover (`https://public-files.gumroad.com/ir2eueddlvjpbm1me2kup6d5y0fc`), and empty Thumbnail slot. |
-| **File Input Discovery** | **PASS** | Located both Cover `<input type="file" multiple accept=".jpeg,.jpg,.png,.gif,.mov,.m4v,.mpeg,.mpg,.mp4,.wmv,image/avif">` and Thumbnail `<input type="file" accept=".jpeg,.jpg,.png,.gif,.webp,image/avif">` without triggering any native Windows file-picker hang. |
-| **Programmatic Cover Upload (`cutflow-pro-cover-final.png`)** | **BLOCKED (Sandbox Limitation)** | Staged both PNGs in caller `<Artifact Directory Path>/browser_sandbox/uploads/`. Calling `locator.setInputFiles('cutflow-pro-cover-final.png')` returned `SCRIPT_ERROR: locator.setInputFiles: browser_sandbox/uploads/ is not provisioned for this request`. In-page SVG rasterization was also unavailable because `webview_browser` blocks `page.evaluate` and its worker lacks `Blob`, `Buffer`, `OffscreenCanvas`, and `createImageBitmap`. |
-| **Programmatic Thumbnail Upload (`cutflow-pro-thumbnail-final.png`)** | **BLOCKED (Same Sandbox Limitation)** | Same `browser_sandbox/uploads/ is not provisioned for this request` error. |
-| **Old Misleading Cover Removal** | **INTENTIONALLY SKIPPED (Safety Gate)** | Per safety requirement (Section 4.D), the outdated cover (`https://public-files.gumroad.com/ir2eueddlvjpbm1me2kup6d5y0fc` / public `pl3e8cp721nkmmascq2jqb9nqg7t`) was **NOT removed** because the replacement cover could not be uploaded first. `txxkel` remains untouched and functional at `$49`. |
-| **Public Listing Check (`https://apexlocallabs.gumroad.com/l/cutflow-pro`)** | **VERIFIED** | HTTP 200, `$49`, description intact, 0 broken images. Public cover still displays the legacy Workstation screenshot (`Export Timeline XML / EDL`, `Fast Local FFmpeg Stream Copy / GPU Encode`) until the owner uploads the two ready PNGs below. |
+| **Gumroad MCP Connector (`gumroad.com/antigravity/v1/mcp`)** | **BLOCKED (Not Connected)** | Endpoint returned HTTP `401 Unauthorized` (requires interactive OAuth setup in Antigravity MCP UI). Global `~/.gemini/config/mcp_config.json` was intentionally NOT modified to protect the two other active Antigravity jobs. |
+| **Cloudflare Preview Static PNG Hosting** | **COMPLETE & VERIFIED** | Staged exact verified PNGs to `docs/assets/media/cutflow-cover-final.png` and `docs/assets/media/cutflow-thumbnail-final.png`, deployed to `overhaul-preview` (`36f8e439-29a3-4bfd-93f7-d5abefe17d50`). Verified over HTTP: both return `200 OK`, `image/png`, exact byte sizes, dimensions, and SHA-256 hashes. |
+| **Authenticated Editor Access (`txxkel`)** | **VERIFIED** | Opened `https://gumroad.com/products/txxkel/edit` signed in as Apex Local Labs (`apexlocallabs`). Confirmed `$49` price, intact description, 1 legacy cover (`https://public-files.gumroad.com/ir2eueddlvjpbm1me2kup6d5y0fc`), and empty Thumbnail slot. |
+| **Main Cover Upload (`cutflow-cover-final.png`)** | **COMPLETE & VERIFIED** | `locator.setInputFiles` returned `browser_sandbox/uploads/ is not provisioned`. Used Gumroad's native Cover dialog → **External link** with `https://36f8e439.getapexlocal.pages.dev/assets/media/cutflow-cover-final.png` (`POST /links/txxkel/asset_previews` → HTTP 200). Gumroad fetched and stored its own copy (`https://public-files.gumroad.com/jjlkb3d55htr28jjt8ouv93wuv58`), dragged to position #1, clicked **Save changes** (HTTP 200), and reload-verified persistence. |
+| **Old Misleading Cover Removal** | **COMPLETE & VERIFIED** | Only AFTER verifying the new cover was stored on Gumroad, primary, and publicly visible, removed ONLY the legacy cover (`https://public-files.gumroad.com/ir2eueddlvjpbm1me2kup6d5y0fc` showing `Export Timeline XML / EDL` / `GPU Encode`), clicked **Save changes** (HTTP 200), and reload-verified only the new cover remains. Local backup preserved in `reports/asset-backups/cutflow-pre-correction/`. |
+| **Public Listing Verification (`https://apexlocallabs.gumroad.com/l/cutflow-pro`)** | **VERIFIED** | HTTP 200, `$49` one-time, `Includes: 1 file · ZIP · 4.3 MB`, 0 broken images, 0 carousel tabs, new primary cover live (`https://public-files.gumroad.com/wxjmcqxifmmtfylwnhs4i8tbhbj7`), visually inspected clean. |
+| **Separate Thumbnail Upload (`cutflow-thumbnail-final.png`)** | **BLOCKED (Optional / Local Picker Only)** | Gumroad's separate Thumbnail section renders only `<input type="file">` with **no** External link / URL option, and `locator.setInputFiles('cutflow-thumbnail-final.png')` failed with `browser_sandbox/uploads/ is not provisioned`. Thumbnail slot remains empty; verified `600×600` PNG preserved ready for owner upload. |
 
 ---
 
-## 3. Exact 2-Minute Owner Action to Finish Gumroad Upload
+## 3. Exact 30-Second Owner Action for Optional Thumbnail Upload
 
-Both verified, inspected PNGs are ready in the repository:
+The main Gumroad cover is already **COMPLETE & LIVE**. To optionally add the separate `600×600` Thumbnail (used in customer library & Discover cards):
 1. Open `https://gumroad.com/products/txxkel/edit`.
-2. Under **Cover**, upload `reports/creative-assets/cutflow-pro-cover-final.png` (`1280 × 720`, `272,484` B).
-3. Under **Thumbnail**, upload `reports/creative-assets/cutflow-pro-thumbnail-final.png` (`600 × 600`, `94,643` B).
-4. Click **Save changes**, reload to confirm both persist, then remove the single old cover (`Export Timeline XML / EDL`) and click **Save changes** again.
+2. Under **Thumbnail**, upload `reports/creative-assets/cutflow-pro-thumbnail-final.png` (`600 × 600`, `94,643` B).
+3. Click **Save changes** and reload to confirm persistence.
 
 ---
 
 ## 4. Evidence Screenshots
-- Public CutFlow Gumroad listing (current state): `reports/final-commercial-release-screenshots/gumroad_public_01_cutflow_gallery.png`
-- Website Preview CutFlow desktop: `reports/final-commercial-release-screenshots/preview_cutflow_desktop_1440x900.png`
-- Website Preview CutFlow mobile: `reports/final-commercial-release-screenshots/preview_cutflow_mobile_390x844.png`
+- **NEW — Public CutFlow Gumroad listing (updated cover live, legacy cover removed):** `reports/final-commercial-release-screenshots/gumroad_public_01_cutflow_gallery_updated_2026-11-27.png`
+- Prior baseline (before update, preserved untouched): `reports/final-commercial-release-screenshots/gumroad_public_01_cutflow_gallery.png`
+- Website Preview (`36f8e439`) CutFlow desktop: `reports/final-commercial-release-screenshots/preview_36f8e439_cutflow_desktop_1440x900.png`
+- Website Preview (`36f8e439`) CutFlow mobile: `reports/final-commercial-release-screenshots/preview_36f8e439_cutflow_mobile_390x844.png`

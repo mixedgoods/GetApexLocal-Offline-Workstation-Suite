@@ -24,17 +24,13 @@ However, the **visual cover images** across the listings are legacy UI/web-proto
 - **Visual Discrepancies Found:** Inherits the same legacy UI screenshot discrepancies identified on the 6 individual product pages below (most materially CutFlow's `Export Timeline XML / EDL` + `GPU Encode`, DataScrubber's `Excel` + `E.164`, and ClipBounty's `Activate Windows` watermark).
 - **Recommended Action:** Replace Slide 3 with `reports/creative-assets/cutflow-pro-cover-final.png` and refresh remaining slides during the next owner visual pass.
 
-### 2. CutFlow Pro (`txxkel` — `$49`)
+### 2. CutFlow Pro (`txxkel` — `$49`) — **UPDATED & VERIFIED (Nov 27, 2026 — 15:40 CST)**
 - **Public URL:** `https://apexlocallabs.gumroad.com/l/cutflow-pro`
 - **Public File Badge:** `Includes: 1 file · ZIP · 4.3 MB`
-- **Gallery Slides:** **1 slide** (`https://public-files.gumroad.com/pl3e8cp721nkmmascq2jqb9nqg7t`)
-- **Thumbnail:** Empty (checkout cart displays default Gumroad pink folder icon)
-- **Screenshot:** `reports/final-commercial-release-screenshots/gumroad_public_01_cutflow_gallery.png`
-- **Visual Discrepancies Found (MATERIAL):**
-  - Displays `"Export Timeline XML / EDL (Premiere Pro, DaVinci Resolve, CapCut, Final Cut)"` (contradicts description — shipped app renders finished MP4/WAV locally and does NOT export `.xml`/`.edl`/`.fcpxml`).
-  - Displays `"Fast Local FFmpeg Stream Copy / GPU Encode"` (shipped app renders via CPU `libx264`).
-  - Displays `"Add to Desktop"` web-prototype button.
-- **Status:** Replacement cover (`reports/creative-assets/cutflow-pro-cover-final.png`) and thumbnail (`reports/creative-assets/cutflow-pro-thumbnail-final.png`) are **built, verified, and inspected**. Live upload blocked by `webview_browser` `uploads/` sandbox limitation; ready for 2-minute owner upload.
+- **Gallery Slides:** **1 slide** — **NEW PRIMARY COVER LIVE** (`https://public-files.gumroad.com/wxjmcqxifmmtfylwnhs4i8tbhbj7`, uploaded via Gumroad External link from `https://36f8e439.getapexlocal.pages.dev/assets/media/cutflow-cover-final.png`). Legacy misleading cover (`Export Timeline XML / EDL` / `GPU Encode`) **REMOVED** after verification.
+- **Thumbnail:** Empty — **BLOCKED (Optional)** because Gumroad's Thumbnail uploader has no External link option and `browser_sandbox/uploads/` is not provisioned. Verified `600×600` PNG (`reports/creative-assets/cutflow-pro-thumbnail-final.png`) is ready for 30-second owner upload.
+- **Updated Screenshot:** `reports/final-commercial-release-screenshots/gumroad_public_01_cutflow_gallery_updated_2026-11-27.png` *(prior pre-update screenshot preserved at `gumroad_public_01_cutflow_gallery.png`)*
+- **Visual Discrepancies Remaining:** **NONE** on primary cover (zero NLE XML/EDL, zero GPU encode, zero 3-second claims; 100% aligned with `$49` description).
 
 ### 3. ClipBounty Studio (`mvotk` — `$49`)
 - **Public URL:** `https://apexlocallabs.gumroad.com/l/clipbounty-studio`

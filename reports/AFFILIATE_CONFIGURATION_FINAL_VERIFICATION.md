@@ -51,3 +51,9 @@ Re-inspected `https://gumroad.com/affiliates` and `https://gumroad.com/affiliate
 - **Existing affiliates / pending requests:** `0` (`No affiliates found` / `No requests yet`).
 - **Website `/partners` parity:** Confirmed intact on preview `https://64321397.getapexlocal.pages.dev/partners` (HTTP 200).
 - **Fresh Evidence Screenshots:** `reports/final-commercial-release-screenshots/gumroad_affiliates_50pct_top.png`, `reports/final-commercial-release-screenshots/gumroad_affiliates_50pct_bottom.png`.
+
+---
+
+## 6. Final Closeout Read-Only Recheck (Nov 27, 2026 — 15:47 CST)
+- Re-inspected `https://gumroad.com/affiliates` and `https://gumroad.com/affiliates/onboarding` read-only after completing the CutFlow Pro cover replacement.
+- Confirmed **7 / 7 products enabled at 50%**, **Discover 10% opted IN**, and **0 settings modified**.

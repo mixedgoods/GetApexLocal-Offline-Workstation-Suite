@@ -4,8 +4,8 @@
 **Recovery Checkpoint Resumed From:** `e5c1b2434ed48f7ae685dcb87ae2943e65ad47eb` (`e5c1b24`)  
 **Repository:** `C:\Users\Shawn\Desktop\profiles\3rd\home\.gemini\antigravity\scratch\getapexlocal-overhaul`  
 **Branch:** `overhaul/2026-11-27-complete-repair`  
-**Final Verified Preview URL:** `https://64321397.getapexlocal.pages.dev` (Alias: `https://overhaul-preview.getapexlocal.pages.dev`)  
-**Final Preview Cloudflare Deployment ID:** `64321397-f8f8-4840-8f39-f632877066e0` (`overhaul-preview`)  
+**Final Verified Preview URL:** `https://36f8e439.getapexlocal.pages.dev` (Alias: `https://overhaul-preview.getapexlocal.pages.dev`)  
+**Final Preview Cloudflare Deployment ID:** `36f8e439-29a3-4bfd-93f7-d5abefe17d50` (`overhaul-preview`)  
 **Live Production Status:** `https://getapexlocal.com` — **100% UNTOUCHED** (`5285d90b-f778-4710-b3b7-2859d04adba7`, branch `main`)
 
 ---
@@ -376,3 +376,37 @@ No unresolved technical website blockers remain. The following external, owner-a
 1. **Upload CutFlow Cover & Thumbnail in Gumroad (`txxkel` — ~2 minutes):** Automated upload was blocked by `webview_browser` returning `browser_sandbox/uploads/ is not provisioned for this request` (and per safety gate, the old cover was NOT removed first). Open `https://gumroad.com/products/txxkel/edit`, upload `reports/creative-assets/cutflow-pro-cover-final.png` as Cover and `reports/creative-assets/cutflow-pro-thumbnail-final.png` as Thumbnail, save, reload, then delete the single legacy cover (`Export Timeline XML / EDL`) and save.
 2. **Optional — Configure GA4 Cross-Domain Domains (~2 minutes):** Automated edit was blocked when GA4's embedded `tagmanager.google.com` settings iframe redirected to `https://accounts.google.com` (protected auth origin). Open GA4 Admin → Data Streams → **GetApexLocal** (`16323207084` / `G-WQDDD9FCFY`) → **Configure tag settings** → **Configure your domains** → add `getapexlocal.com`, `apexlocallabs.gumroad.com`, and `gumroad.com` and save.
 3. **Owner-Approved Production Promotion:** When ready to promote preview `64321397` to `https://getapexlocal.com`, run `npx.cmd --yes wrangler pages deploy docs --project-name=getapexlocal --branch=main` (instant rollback `5285d90b-f778-4710-b3b7-2859d04adba7` preserved).
+
+---
+
+## 16. Final Closeout Master Execution Addendum (Nov 27, 2026 — 16:08 CST)
+
+### A. Checkpoint, Isolation & Production Preservation
+- **Resumed Commit:** `ab64287081d68a8da56676eddd6dfbf625fd0ce4` on `overhaul/2026-11-27-complete-repair`.
+- **Two Other Active Antigravity Jobs:** **100% UNTOUCHED** — single dedicated GetApexLocal browser worker, sequential execution, zero process kills, zero global `~/.gemini/config/mcp_config.json` modifications, zero shared cookie/profile modifications.
+- **New Preview Deployment:** Staged verified `cutflow-cover-final.png` (`272,484` B, SHA-256 `F74E419EC3409B0350696C957DE5057771ADB40F1B419B544AD5719096A85AB4`) and `cutflow-thumbnail-final.png` (`94,643` B, SHA-256 `E823F48B5BB39AEB3A02DF160C503BE5BA052108F30807A5170F30BF2D68945F`) to `docs/assets/media/` and deployed to `--branch=overhaul-preview`: **`https://36f8e439.getapexlocal.pages.dev`** (Deployment ID **`36f8e439-29a3-4bfd-93f7-d5abefe17d50`**). Verified HTTP 200, `image/png`, exact bytes, dimensions, and SHA-256 hashes over HTTP. Prior preview `64321397-f8f8-4840-8f39-f632877066e0` preserved.
+- **Production Preservation:** Live production `https://getapexlocal.com` remains **100% UNTOUCHED** at rollback deployment **`5285d90b-f778-4710-b3b7-2859d04adba7`** (`main`).
+
+### B. Newly Completed Closeout Milestones
+1. **CutFlow Pro (`txxkel`) Main Gumroad Cover Replaced & Legacy Cover Removed — `COMPLETE` & `VERIFIED` (`reports/CUTFLOW_GALLERY_CORRECTION_FINAL.md`):**
+   - Gumroad MCP (`https://gumroad.com/antigravity/v1/mcp`) returned `401 Unauthorized` (requires interactive OAuth setup; global MCP config intentionally untouched).
+   - Used Gumroad's native Cover **External link** uploader with `https://36f8e439.getapexlocal.pages.dev/assets/media/cutflow-cover-final.png` (`POST /links/txxkel/asset_previews` HTTP 200). Gumroad fetched and stored its own hosted copy (`https://public-files.gumroad.com/jjlkb3d55htr28jjt8ouv93wuv58` / public `wxjmcqxifmmtfylwnhs4i8tbhbj7`), reordered to position #1, saved, reload-verified, and publicly verified.
+   - **After verification**, safely removed ONLY the legacy misleading cover (`ir2eueddlvjpbm1me2kup6d5y0fc` showing `Export Timeline XML / EDL` / `GPU Encode`), saved, reload-verified, and visually verified public `https://apexlocallabs.gumroad.com/l/cutflow-pro` (`$49`, 0 broken images, 0 carousel tabs; screenshot `reports/final-commercial-release-screenshots/gumroad_public_01_cutflow_gallery_updated_2026-11-27.png`).
+2. **All Seven Listings, Complete Bundle (`nvaeer`), and Affiliates Re-Verified Read-Only — `VERIFIED`:**
+   - Complete Bundle (`nvaeer`): 1 folder (`Untitled`), 6 unique ZIPs, 0 duplicates, `$179`, `Includes: 6 files · ZIP · 37.8 MB`.
+   - All 7/7 public listings: HTTP 200, exact preserved prices (`$179` / `$49` / `$49` / `$39` / `$49` / `$39` / `$59`), 0 broken images, intact descriptions.
+   - All 7/7 affiliate settings: enabled at `50%`, Discover `10%` opted in.
+3. **Dual-Context GA4 Event Diagnostics — `VERIFIED` (Root Cause Documented in `reports/GA4_GUMROAD_PURCHASE_TRACKING_FINAL.md`):**
+   - Tested in both authenticated browser and clean isolated headless Chromium context. `gtag/js?id=G-WQDDD9FCFY` loads (`HTTP 200`) and delivers `en=page_view` (`HTTP 204`) with 0 adblock/consent issues on product pages and checkout.
+   - **Confirmed root cause:** Gumroad's built-in GA4 property ID integration does NOT emit `view_item` or `add_to_cart` (even for Gumroad's own `G-6LJN6D94N6`). Purchase event remains `NOT TESTED` (no fake sale generated); test cart item was removed cleanly.
+4. **Full Website QA & Live Preview (`36f8e439`) Visual Inspection — `VERIFIED`:**
+   - `node scripts/test_finance.js`: **16 / 16 PASS**.
+   - `python scripts/run_full_qa.py`: **ALL CHECKS PASS (0 failures)** across 6 JS syntax checks, 16 financial groups, 96 HTML pages, and 69 Playwright desktop/tablet/mobile viewport runs.
+   - Live preview `https://36f8e439.getapexlocal.pages.dev`: 8/8 checked routes HTTP 200, 0 console/page errors, 0 broken images, 0 horizontal overflow, homepage badge `DataScrubber Offline • AgencyPixel Online Scanning` verified; 4 fresh screenshots visually inspected.
+
+### C. Exact Remaining Optional Owner Actions (0 Blocking Commercial or Website Defects)
+1. **`OPTIONAL` / `BLOCKED` — CutFlow Pro Separate `600×600` Thumbnail (~30 seconds):** Gumroad's Thumbnail uploader has no External link option and `browser_sandbox/uploads/` is not provisioned. Upload `reports/creative-assets/cutflow-pro-thumbnail-final.png` on `https://gumroad.com/products/txxkel/edit` and save.
+2. **`OPTIONAL` / `BLOCKED` — GA4 Cross-Domain Measurement (~2 minutes):** Open GA4 Admin → Data Streams → **GetApexLocal** (`16323207084` / `G-WQDDD9FCFY`) → **Configure tag settings** → **Configure your domains** in a normal desktop browser and add `getapexlocal.com`, `apexlocallabs.gumroad.com`, and `gumroad.com`, then save.
+3. **`OWNER-CONTROLLED` — Production Promotion:** When ready to promote preview `36f8e439` to `https://getapexlocal.com`, run:
+   `npx.cmd --yes wrangler pages deploy docs --project-name=getapexlocal --branch=main`
+   (Instant rollback deployment `5285d90b-f778-4710-b3b7-2859d04adba7` remains preserved.)
