@@ -67,3 +67,105 @@
   2. Individual dashboard re-verification of all 7 affiliate percentages and enabled flags.
   3. Authenticated download, extraction, and SHA-256 hash verification of all hosted Gumroad ZIP packages (6 individual + 1 bundle).
   4. Direct authenticated inspection of Gumroad Settings -> Third-party analytics (Google Analytics Property ID field).
+
+
+---
+
+## 6. Resume Attempt — 2026-11-27T12:17-06:00 (from checkpoint `cf0ce7132c76adacf3fcbce1f116b7b4fcbd991c`)
+
+- **Repository re-verified:** branch `overhaul/2026-11-27-complete-repair`, HEAD `cf0ce7132c76adacf3fcbce1f116b7b4fcbd991c`, clean working tree, all 7 prepared copy files + `COPY-VERIFICATION-MATRIX.md` present, prior backups/screenshots present.
+- **Single dedicated browser worker** (`c2a4c84d-d8ad-4ebd-baaf-678c97aafd02`, read-only phase) launched. No other Antigravity jobs, browser servers, profiles or cookies touched.
+- **12:18:30-06:00 — Dashboard auth check:** `https://app.gumroad.com/products` → redirected to `https://gumroad.com/login?next=%2Fproducts` ("Log in to Gumroad" page with Apple/Google/X/Stripe/email/passkey options). Host-observed origin: `https://gumroad.com` only.
+- **Result:** **`NOT_AUTHENTICATED`** in the browser pane available to this task. All authenticated actions (5 listing updates, affiliate re-verification, hosted ZIP download/hash, GA4 field inspection) remain **BLOCKED**. No credentials requested, no login attempted, nothing modified. Login tab left open and idle for the owner.
+- **Resume point:** Product 1 of 5 — ClipBounty Studio (read-only audit + original backup first).
+
+
+---
+
+## 7. Authenticated Resume & Sequential Listing Updates — 2026-11-27 (12:30 CT onward)
+
+- **Account Confirmed:** `Apex Local Labs` (`apexlocallabs.gumroad.com`, 7 published products). Prior wrong account (`montyshawn`) was logged out cleanly at owner's request.
+- **Pre-Update Dashboard Backup Saved:** `reports/gumroad-original-descriptions/2026-11-27_dashboard_preupdate_five_products.md` + raw JSON in `reports/gumroad-original-descriptions/2026-11-27_dashboard_raw_capture/`.
+- **Affiliates & GA4 Audited (Read-Only):** 7/7 products enabled at 50% (0 affiliates); Settings -> Third-party analytics enabled, Google Analytics Property ID empty (placeholder `G-ABCD232DSE`), no snippets/pixels. Reports updated.
+
+### Product 1 of 5 — ClipBounty Studio (Desktop Edition)
+- **ID / Slug:** `mvotk` / `clipbounty-studio`
+- **Price:** `$49` (preserved)
+- **Old Content Backup:** `reports/gumroad-original-descriptions/2026-11-27_dashboard_preupdate_five_products.md`
+- **New Content Source:** `reports/gumroad-final-copy/02-CLIPBOUNTY-STUDIO.md`
+- **Summary Saved:** Yes
+- **Description Saved:** Yes (rich-text HTML matching CutFlow Pro, `PUT /links/mvotk` HTTP 200, toast `"Changes saved!"`)
+- **Reload Verification:** PASS (Summary + 7,078-char Description persisted, 11 headings, zero raw markdown, price `$49`, Published)
+- **Public Verification:** PASS (`https://apexlocallabs.gumroad.com/l/clipbounty-studio`, HTTP 200, `$49`, 1 file ZIP 10.0 MB, new summary + full description live)
+- **Screenshot:** `reports/gumroad-final-public-verification/02_clipbounty-studio_public.png`
+- **Status:** **COMPLETE & VERIFIED**
+
+
+### Product 2 of 5 — PalletProfit Pro (Desktop Edition)
+- **ID / Slug:** `qmmcoba` / `palletprofit-pro`
+- **Price:** `$39` (preserved)
+- **Old Content Backup:** `reports/gumroad-original-descriptions/2026-11-27_dashboard_preupdate_five_products.md`
+- **New Content Source:** `reports/gumroad-final-copy/03-PALLETPROFIT-PRO.md`
+- **Summary Saved:** Yes
+- **Description Saved:** Yes (rich-text HTML matching CutFlow Pro / ClipBounty, `PUT /links/qmmcoba` HTTP 200, toast `"Changes saved!"`)
+- **Reload Verification:** PASS (Summary + 6,961-char Description persisted, 11 headings, zero raw markdown, price `$39`, Published)
+- **Public Verification:** PASS (`https://apexlocallabs.gumroad.com/l/palletprofit-pro`, HTTP 200, `$39`, 1 file ZIP 4.7 MB, new summary + full description live)
+- **Screenshot:** `reports/gumroad-final-public-verification/03_palletprofit-pro_public.png`
+- **Status:** **COMPLETE & VERIFIED**
+
+
+### Product 3 of 5 — ShowBuilder Pro (Desktop Edition)
+- **ID / Slug:** `qlony` / `showbuilder-pro`
+- **Price:** `$49` (preserved)
+- **Old Content Backup:** `reports/gumroad-original-descriptions/2026-11-27_dashboard_preupdate_five_products.md`
+- **New Content Source:** `reports/gumroad-final-copy/04-SHOWBUILDER-PRO.md`
+- **Summary Saved:** Yes
+- **Description Saved:** Yes (rich-text HTML matching CutFlow Pro, `PUT /links/qlony` HTTP 200, toast `"Changes saved!"`)
+- **Reload Verification:** PASS (Summary + 7,037-char Description persisted, 11 headings, zero raw markdown/backticks, price `$49`, Published)
+- **Public Verification:** PASS (`https://apexlocallabs.gumroad.com/l/showbuilder-pro`, HTTP 200, `$49`, 1 file ZIP 4.9 MB, new summary + full description live)
+- **Screenshot:** `reports/gumroad-final-public-verification/04_showbuilder-pro_public.png`
+- **Status:** **COMPLETE & VERIFIED**
+
+
+### Product 4 of 5 — DataScrubber Pro (Desktop Edition)
+- **ID / Slug:** `usbok` / `datascrubber-pro`
+- **Price:** `$39` (preserved)
+- **Old Content Backup:** `reports/gumroad-original-descriptions/2026-11-27_dashboard_preupdate_five_products.md`
+- **New Content Source:** `reports/gumroad-final-copy/05-DATASCRUBBER-PRO.md`
+- **Summary Saved:** Yes
+- **Description Saved:** Yes (rich-text HTML matching CutFlow Pro, `PUT /links/usbok` HTTP 200, toast `"Changes saved!"`)
+- **Reload Verification:** PASS (Summary + 7,975-char Description persisted, 13 headings, `<filename>_CLEAN_<timestamp>.csv` & `_REJECTED_` visibly rendered, exact 10k/50k/100k benchmarks present, zero raw markdown, price `$39`, Published)
+- **Public Verification:** PASS (`https://apexlocallabs.gumroad.com/l/datascrubber-pro`, HTTP 200, `$39`, 1 file ZIP 5.2 MB, new summary + full description live)
+- **Screenshot:** `reports/gumroad-final-public-verification/05_datascrubber-pro_public.png`
+- **Status:** **COMPLETE & VERIFIED**
+
+
+### Product 5 of 5 — AgencyPixel Hunter Pro (Desktop Edition)
+- **ID / Slug:** `lukbvy` / `agencypixel-hunter-pro`
+- **Price:** `$59` (preserved)
+- **Old Content Backup:** `reports/gumroad-original-descriptions/2026-11-27_dashboard_preupdate_five_products.md`
+- **New Content Source:** `reports/gumroad-final-copy/06-AGENCYPIXEL-HUNTER-PRO.md`
+- **Summary Saved:** Yes
+- **Description Saved:** Yes (rich-text HTML matching CutFlow Pro, `PUT /links/lukbvy` HTTP 200, toast `"Changes saved!"`)
+- **Reload Verification:** PASS (Summary + 7,340-char Description persisted, 12 headings, explicit "NOT offline software: an active internet connection is strictly required" disclosure, zero raw markdown, price `$59`, Published)
+- **Public Verification:** PASS (`https://apexlocallabs.gumroad.com/l/agencypixel-hunter-pro`, HTTP 200, `$59`, 1 file ZIP 8.7 MB, new summary + full description live)
+- **Screenshot:** `reports/gumroad-final-public-verification/06_agencypixel-hunter-pro_public.png`
+- **Status:** **COMPLETE & VERIFIED**
+
+
+---
+
+## 8. Final Verification & Release Closure — 2026-11-27 (13:01–13:07 CT)
+
+- **Hosted Download Integrity (`reports/GUMROAD_HOSTED_DOWNLOAD_INTEGRITY_FINAL.md`):**
+  - Downloaded all **14** hosted Gumroad ZIPs directly from authenticated `/edit/content` tabs (6 individual + 8 Complete Bundle across 2 folders).
+  - Extracted/inspected read-only without executing any binary or script.
+  - **6 / 6** individual hosted setup executables match the official SHA-256 reference hashes bit-for-bit.
+  - **6 / 6** Complete Bundle Folder-1 ZIPs match the 6 individual product ZIPs bit-for-bit (`SHA-256` identical); **2 / 2** Folder-2 duplicate ZIPs (`PalletProfit`, `ShowBuilder`) are byte-identical duplicates (preserved untouched; optional cleanup noted).
+- **Public Verification & Checkout Inspection (`reports/GUMROAD_FINAL_VERIFICATION_2026-11-27.md`):**
+  - Re-verified `apex-pro-bundle` (`$179`) and `cutflow-pro` (`$49`) live and captured fresh full-page screenshots (`00_apex-pro-bundle_public.png`, `01_cutflow-pro_public.png`).
+  - Inspected all **7 / 7** checkout drawers/pages read-only (no payment info entered, no orders created, cart cleared): exact titles, exact prices, seller `Apex Local Labs`, one-time payment (no recurring language), no auto-discounts, no outdated refund/license wording.
+- **Website & Financial QA Preserved:**
+  - `node scripts/test_finance.js`: **16 / 16 PASS**.
+  - `docs/index.html` homepage distinction preserved: `DataScrubber Offline • AgencyPixel Online Scanning`.
+  - Zero website files modified; production (`5285d90b-f778-4710-b3b7-2859d04adba7`) untouched; preview (`fb552571.getapexlocal.pages.dev`) preserved; other two Antigravity jobs untouched.

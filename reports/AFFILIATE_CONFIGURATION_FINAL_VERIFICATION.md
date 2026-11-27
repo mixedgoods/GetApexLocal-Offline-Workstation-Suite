@@ -1,39 +1,42 @@
 # Affiliate Configuration Final Verification Report
 
-**Verification Date:** November 27, 2026 (12:12 CST)  
-**Website Surface Verified:** `docs/partners.html` (`https://getapexlocal.com/partners`) and `docs/site-config.js`  
-**Gumroad Dashboard Authentication Status:** **`NOT_AUTHENTICATED`** (`https://app.gumroad.com/products` redirected to `https://gumroad.com/login?next=%2Fproducts`).
+**Verification Date:** November 27, 2026 (authenticated dashboard inspection ~12:35 CST)  
+**Account:** Apex Local Labs — subdomain `apexlocallabs` (`apexlocallabs.gumroad.com`) — confirmed signed in (a different, empty account `montyshawn` was logged out first at the owner's request; no settings were changed on either account).  
+**Dashboard pages inspected (read-only):** `https://gumroad.com/affiliates` (Affiliates tab) and **Affiliate Signup Form** tab (per-product Enable toggle, Commission %, Destination URL).  
+**Evidence:** `reports/gumroad-final-public-verification/dashboard/affiliates_main.png`, `reports/gumroad-final-public-verification/dashboard/affiliates_signup_form_per_product.png`  
+**Website surface:** `docs/partners.html` (`https://getapexlocal.com/partners`), `docs/site-config.js`
 
 ---
 
-## 1. Website Affiliate Page Verification (`docs/partners.html`)
+## 1. Account-Level Affiliate Settings (Dashboard)
 
-Confirmed directly in repository source (`docs/partners.html`):
-- **Canonical URL:** `https://getapexlocal.com/partners`
-- **Program Copy:** Advertises **50% revenue share** tracked and paid via Gumroad Affiliates, explicitly noting Gumroad deducts standard payment processing fees according to Gumroad's affiliate payout terms before net disbursement.
-- **Honest Promotion Guidelines:** Requires affiliates to disclose Windows 10/11 64-bit requirements and that AgencyPixel Hunter Pro requires internet to scan target websites; prohibits income/viral/reply guarantees, self-referrals, cookie stuffing, and brand keyword bidding.
-- **Onboarding Link:** `https://apexlocallabs.gumroad.com/affiliates` (`data-product="affiliate"`).
-- **Commission Math on Website:** Matches 50% gross payout across all 7 products (see table below).
+| Setting | Observed |
+| :--- | :--- |
+| Affiliate signup link | `https://apexlocallabs.gumroad.com/affiliates` |
+| Existing affiliates / pending requests | **0** ("No affiliates found" / "No requests yet") |
+| Gumroad Affiliate Program (Discover, 10% Gumroad-network commission) | Opted **IN** ("Opt out of the Gumroad Affiliate Program" checkbox unchecked) — separate from the 50% direct affiliate program below |
+| Product-level "Share" tabs | No separate affiliate toggle; Discover eligibility notice only (needs ≥1 sale + Risk Review) |
 
----
+## 2. Per-Product Affiliate Settings (Affiliate Signup Form — Dashboard)
 
-## 2. Per-Product Affiliate Settings Verification Table
+| Product | Price | Dashboard Enabled | Dashboard Commission | Expected | Calculated Payout (gross, before Gumroad fees) | Website `/partners` | Result |
+| :--- | ---: | :---: | :---: | :---: | ---: | ---: | :---: |
+| Complete 6-Tool Bundle | $179 | ON | 50% | 50% | $89.50 | $89.50 | **PASS** |
+| CutFlow Pro | $49 | ON | 50% | 50% | $24.50 | $24.50 | **PASS** |
+| ClipBounty Studio | $49 | ON | 50% | 50% | $24.50 | $24.50 | **PASS** |
+| PalletProfit Pro | $39 | ON | 50% | 50% | $19.50 | $19.50 | **PASS** |
+| ShowBuilder Pro | $49 | ON | 50% | 50% | $24.50 | $24.50 | **PASS** |
+| DataScrubber Pro | $39 | ON | 50% | 50% | $19.50 | $19.50 | **PASS** |
+| AgencyPixel Hunter Pro | $59 | ON | 50% | 50% | $29.50 | $29.50 | **PASS** |
 
-*Note: Individual Gumroad dashboard affiliate toggles, percentages, and opt-out flags could NOT be re-inspected in this execution because the Gumroad seller dashboard returned `NOT_AUTHENTICATED`. Prior read-only audit findings cited in the assignment brief are listed for reference only and marked `UNVERIFIED IN THIS SESSION` until authenticated inspection completes.*
+Destination URL (optional) is empty for all 7 (affiliate links land on the Gumroad product page).  
+Six rows were visually confirmed in the captured screenshot; the Bundle row (below the screenshot fold) was read from the same page's DOM by the browser worker.
 
-| Product | Public URL | Verified Live Price | Expected 50% Gross Payout | Website (`/partners`) Payout | Gumroad Dashboard Affiliate Status (This Session) | Discrepancy / Action Needed |
-| :--- | :--- | :---: | :---: | :---: | :--- | :--- |
-| **Complete 6-Tool Bundle** | `https://apexlocallabs.gumroad.com/l/apex-pro-bundle` | `$179` | `$89.50` | `$89.50` | **UNVERIFIED (`NOT_AUTHENTICATED`)** *(Prior audit reported enabled @ 50%)* | Inspect per-product setting once signed in; preserve configured rate |
-| **CutFlow Pro** | `https://apexlocallabs.gumroad.com/l/cutflow-pro` | `$49` | `$24.50` | `$24.50` | **UNVERIFIED (`NOT_AUTHENTICATED`)** *(Prior audit reported enabled @ 50%)* | Inspect per-product setting once signed in; preserve configured rate |
-| **ClipBounty Studio** | `https://apexlocallabs.gumroad.com/l/clipbounty-studio` | `$49` | `$24.50` | `$24.50` | **UNVERIFIED (`NOT_AUTHENTICATED`)** *(Prior audit reported enabled @ 50%)* | Inspect per-product setting once signed in; preserve configured rate |
-| **PalletProfit Pro** | `https://apexlocallabs.gumroad.com/l/palletprofit-pro` | `$39` | `$19.50` | `$19.50` | **UNVERIFIED (`NOT_AUTHENTICATED`)** *(Prior audit reported enabled @ 50%)* | Inspect per-product setting once signed in; preserve configured rate |
-| **ShowBuilder Pro** | `https://apexlocallabs.gumroad.com/l/showbuilder-pro` | `$49` | `$24.50` | `$24.50` | **UNVERIFIED (`NOT_AUTHENTICATED`)** *(Prior audit reported enabled @ 50%)* | Inspect per-product setting once signed in; preserve configured rate |
-| **DataScrubber Pro** | `https://apexlocallabs.gumroad.com/l/datascrubber-pro` | `$39` | `$19.50` | `$19.50` | **UNVERIFIED (`NOT_AUTHENTICATED`)** *(Prior audit reported enabled @ 50%)* | Inspect per-product setting once signed in; preserve configured rate |
-| **AgencyPixel Hunter Pro** | `https://apexlocallabs.gumroad.com/l/agencypixel-hunter-pro` | `$59` | `$29.50` | `$29.50` | **UNVERIFIED (`NOT_AUTHENTICATED`)** *(Prior audit reported enabled @ 50%)* | Inspect per-product setting once signed in; preserve configured rate |
+## 3. Discrepancies
 
----
+**None.** Dashboard configuration (7/7 enabled at 50%) matches the website's `/partners` 50% revenue-share copy and payout math. Payouts are gross; Gumroad deducts its fees per its affiliate terms (already disclosed on `/partners`).
 
-## 3. Compliance & Safety Summary
+## 4. Compliance
 
-- No affiliate percentage, eligibility toggle, or `Opt out of the Gumroad Affiliate Program` setting was clicked or modified.
-- **Required Owner / Post-Login Step:** Authenticate into Gumroad and verify each of the 7 products' individual affiliate settings (and `https://app.gumroad.com/affiliates`) without modifying rates.
+- No affiliate toggle, commission percentage, destination URL, or Gumroad Affiliate Program opt-out was modified. "Save changes" was not clicked on the Affiliates pages.
+- No commissions are promised beyond what the dashboard verifies.
