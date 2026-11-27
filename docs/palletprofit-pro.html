@@ -1,65 +1,32 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <!-- Google tag (gtag.js) -->
-    <script async src="https://www.googletagmanager.com/gtag/js?id=G-WQDDD9FCFY"></script>
-    <script>
-      window.dataLayer = window.dataLayer || [];
-      function gtag(){dataLayer.push(arguments);}
-      gtag('js', new Date());
-
-      gtag('config', 'G-WQDDD9FCFY', {
-        send_page_view: true
-      });
-
-      // Track outbound Gumroad checkout clicks as conversions
-      document.addEventListener('DOMContentLoaded', function() {
-        document.querySelectorAll('a[href*="gumroad.com"]').forEach(function(link) {
-          link.addEventListener('click', function() {
-            var label = (this.textContent || this.innerText || '').trim().replace(/\s+/g, ' ');
-            var href = this.href;
-            var price = 49;
-            if (href.includes('palletprofit') || href.includes('datascrubber')) price = 39;
-            else if (href.includes('agencypixel')) price = 59;
-            else if (label.includes('179') || label.includes('Toolkit') || label.includes('Bundle')) price = 179;
-
-            gtag('event', 'begin_checkout', {
-              event_category: 'ecommerce',
-              event_label: label,
-              value: price,
-              currency: 'USD',
-              checkout_url: href
-            });
-          });
-        });
-      });
-    </script>
-
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Liquidation Pallet Max Bid Calculator | PalletProfit Pro</title>
-    <meta name="description" content="PalletProfit Pro ($39). Parse B-Stock, Amazon & liquidation manifests offline on Windows. Deduct freight, fees & salvage to calculate your exact safe max bid.">
-    <meta name="keywords" content="liquidation pallet manifest calculator, b-stock csv manifest analyzer, amazon return pallet profit calculator, wholesale pallet max bid formula, whatnot reseller profit tool, liquidation.com manifest scrubber">
-    <meta name="author" content="Apex Local Labs">
-    <meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1">
-    <meta name="theme-color" content="#0b0f19">
-    <link rel="canonical" href="https://getapexlocal.com/palletprofit-pro">
-    <link rel="alternate" type="text/plain" href="/llms.txt" title="AI & LLM Structured Context">
-
-    <!-- OpenGraph -->
-    <meta property="og:title" content="Liquidation Pallet Max Bid Calculator | PalletProfit Pro">
-    <meta property="og:description" content="PalletProfit Pro ($39). Parse B-Stock, Amazon & liquidation manifests offline on Windows. Deduct freight, fees & salvage to calculate your exact safe max bid.">
-    <meta property="og:type" content="product">
-    <meta property="og:url" content="https://getapexlocal.com/palletprofit-pro.html">
-    <meta property="og:site_name" content="Apex Local Labs">
-
-    <!-- Twitter Card -->
-    <meta name="twitter:card" content="summary_large_image">
-    <meta name="twitter:title" content="PalletProfit Pro — Liquidation Manifest Scrubber & Max-Bid Calculator ($39)">
-    <meta name="twitter:description" content="Analyze 10,000-row B-Stock & Amazon return manifests in 2 seconds offline. Strip salvage rows, deduct eBay/Whatnot fees & freight, and never overbid again.">
-
-    <!-- Structured Data -->
-    <script type="application/ld+json">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>PalletProfit Pro (v1.1.1) — $39 One-Time Windows License | Apex Local Labs</title>
+  <meta name="description" content="PalletProfit Pro ($39 one-time for Windows 10/11). Auto-detect columns, scrub broken rows, classify item conditions, and model net proceeds, freight, fees, and maximum bid on B-Stock, BULQ, and Amazon return manifests.">
+  <meta name="author" content="Apex Local Labs">
+  <meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1">
+  <meta name="theme-color" content="#080d17">
+  <meta name="google-site-verification" content="XPL5lagliUJ9nubgveZVSSllqgfhy2aOAaixmYM0_dQ">
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg">
+  <link rel="manifest" href="/manifest.webmanifest">
+  <link rel="canonical" href="https://getapexlocal.com/palletprofit-pro">
+  <link rel="alternate" type="application/rss+xml" title="Apex Local Labs RSS Feed" href="https://getapexlocal.com/rss.xml">
+  <link rel="alternate" type="text/plain" href="/llms.txt" title="AI &amp; LLM Context">
+  <meta property="og:title" content="PalletProfit Pro (v1.1.1) — $39 One-Time Windows License | Apex Local Labs">
+  <meta property="og:description" content="PalletProfit Pro ($39 one-time for Windows 10/11). Auto-detect columns, scrub broken rows, classify item conditions, and model net proceeds, freight, fees, and maximum bid on B-Stock, BULQ, and Amazon return manifests.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://getapexlocal.com/palletprofit-pro">
+  <meta property="og:image" content="https://getapexlocal.com/og-banner.svg">
+  <meta property="og:site_name" content="Apex Local Labs">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="PalletProfit Pro (v1.1.1) — $39 One-Time Windows License | Apex Local Labs">
+  <meta name="twitter:description" content="PalletProfit Pro ($39 one-time for Windows 10/11). Auto-detect columns, scrub broken rows, classify item conditions, and model net proceeds, freight, fees, and maximum bid on B-Stock, BULQ, and Amazon return manifests.">
+  <meta name="twitter:image" content="https://getapexlocal.com/og-banner.svg">
+  <link rel="stylesheet" href="/assets/unified.css">
+  <script defer src="/site-config.js"></script>
+  <script type="application/ld+json">
 {
   "@context": "https://schema.org",
   "@graph": [
@@ -81,25 +48,21 @@
       ]
     },
     {
-      "@type": "WebPage",
-      "url": "https://getapexlocal.com/palletprofit-pro",
-      "name": "PalletProfit Pro \u2014 Wholesale Liquidation Manifest Analyzer",
-      "speakable": {
-        "@type": "SpeakableSpecification",
-        "cssSelector": [
-          "#ai-summary",
-          "#faq"
-        ]
-      }
-    },
-    {
       "@type": "SoftwareApplication",
-      "name": "PalletProfit Pro \u2014 Liquidation Manifest Scrubber & Max-Bid Calculator",
-      "screenshot": "https://getapexlocal.com/assets/media/palletprofit-ui.webp",
-      "operatingSystem": "Windows 10, Windows 11",
+      "name": "PalletProfit Pro (v1.1.1)",
+      "operatingSystem": "Windows 10, Windows 11 (64-bit)",
       "applicationCategory": "BusinessApplication",
-      "description": "100% offline Windows utility that cleans messy wholesale liquidation CSV manifests from B-Stock, Liquidation.com, and Amazon return lots, strips zero-value salvage rows, deducts marketplace selling fees and LTL freight, and calculates your exact maximum safe auction bid.",
-      "url": "https://apexlocallabs.gumroad.com/l/palletprofit-pro",
+      "softwareVersion": "v1.1.1",
+      "description": "Auto-detect columns, scrub broken rows, classify item conditions, and model net proceeds, freight, fees, and maximum bid on B-Stock, BULQ, and Amazon return manifests.",
+      "screenshot": "https://getapexlocal.com/assets/media/palletprofit-ui.webp",
+      "url": "https://getapexlocal.com/palletprofit-pro",
+      "featureList": [
+        "Auto-detects common manifest columns (title, quantity, MSRP/unit retail, condition, SKU/UPC) across diverse liquidator CSV formats.",
+        "Cleans messy formatting, strips broken characters, and classifies item conditions so salvage/damaged units do not inflate projected revenue.",
+        "Calculates expected net proceeds, marketplace fees, freight impact, and target-ROI maximum bid ceilings.",
+        "Exports clean, scrubbed CSV spreadsheets ready for records or downstream inventory prep in ShowBuilder Pro.",
+        "Optionally fetches a public Google Sheets or Google Drive CSV link if you paste a manifest URL instead of opening a local CSV."
+      ],
       "offers": {
         "@type": "Offer",
         "price": "39.00",
@@ -113,839 +76,306 @@
       "mainEntity": [
         {
           "@type": "Question",
-          "name": "What is the formula for calculating a safe liquidation pallet bid?",
+          "name": "How is PalletProfit Pro different from BStalker or PalletIQ?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "The wholesale liquidation max-bid formula for a 100% ROI is: Maximum Safe Bid = ((Total Manifest MSRP \u00d7 Expected Recovery Rate %) \u00d7 (1 - Marketplace Fee %) - LTL Freight Cost) \u00f7 2. PalletProfit Pro ($39) automates this across 10,000+ row CSV manifests while stripping out $0 salvage rows."
+            "text": "BStalker ($9.99\u2013$49/mo) aggregates live auction feeds across marketplaces, and cloud AI manifest tools charge recurring fees per search. PalletProfit Pro ($39 one-time) is a local Windows CSV manifest cleaner and bid modeler with unlimited manifest runs."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Does it account for Whatnot's updated tiered fees?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes\u2014our companion free calculators on GetApexLocal.com and our reseller workflow model Whatnot's US category commissions (8% standard, 4% Coins & Money, plus rolling 4-week volume tiers) and separate 2.9% + $0.30 payment processing."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can I open Excel .xlsx files directly?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "PalletProfit Pro reads standard .csv files. If your liquidator provides an .xlsx file, save it as CSV (UTF-8) in Excel or Google Sheets before opening."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Will my supplier manifests ever be uploaded to a cloud server?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No. All local CSV processing happens exclusively inside your Windows PC."
           }
         }
       ]
-    },
-    {
-      "@type": "VideoObject",
-      "name": "PalletProfit Pro Live Walkthrough \u2014 B-Stock Manifest Scrubber & Max Safe Bid Calculator",
-      "description": "Watch PalletProfit Pro clean a 3,500-row B-Stock manifest, remove salvage rows, deduct marketplace fees, and calculate the maximum safe auction bid in 2 seconds.",
-      "thumbnailUrl": [
-        "https://img.youtube.com/vi/Swpi55O3pfM/maxresdefault.jpg"
-      ],
-      "uploadDate": "2026-11-08T08:00:00-06:00",
-      "contentUrl": "https://www.youtube.com/watch?v=Swpi55O3pfM",
-      "embedUrl": "https://www.youtube.com/embed/Swpi55O3pfM"
     }
   ]
 }
 </script>
-
-    <style>
-        :root { --bg: #0b0f19; --card: #111827; --border: #1f2937; --text: #f9fafb; --muted: #9ca3af; --blue: #38bdf8; --green: #10b981; --gold: #facc15; }
-        * { box-sizing: border-box; margin: 0; padding: 0; font-family: 'Segoe UI', system-ui, -apple-system, sans-serif; }
-        body { background: var(--bg); color: var(--text); line-height: 1.6; }
-        .container { max-width: 1080px; margin: 0 auto; padding: 0 20px; }
-        header { border-bottom: 1px solid var(--border); padding: 16px 0; background: rgba(17,24,39,0.92); position: sticky; top: 0; z-index: 50; backdrop-filter: blur(8px); }
-        .nav { display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 14px; }
-        .logo { font-size: 1.2rem; font-weight: 800; color: var(--blue); text-decoration: none; }
-        .nav-links { display: flex; align-items: center; gap: 18px; flex-wrap: wrap; }
-        .nav-link { color: var(--muted); text-decoration: none; font-size: 0.9rem; font-weight: 600; }
-        .nav-link:hover { color: var(--text); }
-        .nav-btn { background: var(--green); color: #052e16 !important; padding: 9px 16px; border-radius: 6px; font-weight: 800; text-decoration: none; font-size: 0.9rem; }
-        .hero { padding: 60px 0 40px; text-align: center; }
-        .badge { display: inline-block; background: #1e293b; color: var(--blue); border: 1px solid #334155; padding: 6px 14px; border-radius: 99px; font-size: 0.85rem; font-weight: 600; margin-bottom: 16px; }
-        h1 { font-size: 2.6rem; line-height: 1.15; margin-bottom: 16px; font-weight: 800; }
-        .hero p { color: var(--muted); font-size: 1.15rem; max-width: 760px; margin: 0 auto 28px; }
-        .cta-primary { display: inline-block; background: var(--gold); color: #0f172a !important; padding: 15px 30px; border-radius: 8px; font-weight: 800; font-size: 1.05rem; text-decoration: none; margin: 6px; }
-        .cta-secondary { display: inline-block; background: #1e293b; color: var(--text); border: 1px solid #334155; padding: 15px 26px; border-radius: 8px; font-weight: 700; font-size: 1rem; text-decoration: none; margin: 6px; }
-        .grid-2 { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 24px; margin: 40px 0; }
-        .card { background: var(--card); border: 1px solid var(--border); border-radius: 12px; padding: 28px; }
-        .card h2 { color: var(--blue); margin-bottom: 12px; font-size: 1.4rem; }
-        .features { list-style: none; }
-        .features li { margin-bottom: 10px; font-size: 0.95rem; }
-        .features li::before { content: "✓ "; color: var(--green); font-weight: 900; margin-right: 6px; }
-        .calc-box { background: #111827; border: 1px solid #374151; border-radius: 14px; padding: 32px; margin: 45px 0; }
-        .calc-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 18px; margin-top: 18px; }
-        label { display: block; font-size: 0.88rem; color: var(--muted); margin-bottom: 6px; font-weight: 600; }
-        input { width: 100%; padding: 11px; background: #030712; border: 1px solid #374151; color: white; border-radius: 6px; font-size: 1rem; }
-        .calc-out { background: #022c22; border: 1px solid var(--green); padding: 22px; border-radius: 10px; margin-top: 20px; text-align: center; }
-        .faq-item { background: var(--card); border: 1px solid var(--border); border-radius: 8px; padding: 20px; margin-bottom: 14px; }
-        .faq-item h3 { color: var(--blue); margin-bottom: 6px; font-size: 1.05rem; }
-        footer { border-top: 1px solid var(--border); padding: 35px 0; text-align: center; color: var(--muted); font-size: 0.9rem; margin-top: 60px; }
-        footer a { color: var(--muted); }        /* === Mobile-Friendly Compact Header & Slim Sticky Bar Upgrade === */
-        .mobile-menu-btn {
-            display: none;
-            background: #1e293b;
-            color: var(--text);
-            border: 1px solid #334155;
-            padding: 7px 12px;
-            border-radius: 6px;
-            font-size: 0.85rem;
-            font-weight: 700;
-            cursor: pointer;
-            align-items: center;
-            gap: 6px;
-        }
-        .sticky-close-btn {
-            background: transparent;
-            color: #a7f3d0;
-            border: 1px solid rgba(167,243,208,0.35);
-            border-radius: 6px;
-            padding: 4px 8px;
-            font-size: 0.8rem;
-            font-weight: 800;
-            cursor: pointer;
-            line-height: 1;
-            flex-shrink: 0;
-        }
-        @media (max-width: 860px) {
-            body { padding-bottom: 52px !important; }
-            .container { padding: 0 14px !important; }
-            header { padding: 9px 0 !important; }
-            .nav { flex-wrap: nowrap !important; gap: 8px !important; position: relative; }
-            .logo { font-size: 1.05rem !important; white-space: nowrap; }
-            .mobile-menu-btn { display: inline-flex !important; }
-            .nav-links {
-                display: none !important;
-                position: absolute;
-                top: calc(100% + 9px);
-                left: -14px;
-                right: -14px;
-                background: rgba(15, 23, 42, 0.98);
-                border-bottom: 2px solid var(--blue);
-                padding: 14px 18px;
-                flex-direction: column !important;
-                align-items: stretch !important;
-                gap: 10px !important;
-                box-shadow: 0 14px 30px rgba(0,0,0,0.65);
-                max-height: 75vh;
-                overflow-y: auto;
-                z-index: 100;
-            }
-            .nav-links.open { display: flex !important; }
-            .nav-link { padding: 6px 4px; font-size: 0.95rem !important; border-bottom: 1px solid rgba(51,65,85,0.45); }
-            .nav-btn { text-align: center; padding: 10px 14px !important; margin-top: 4px; }
-
-            /* Ultra-slim single-row bottom bar on mobile */
-            .sticky-bar {
-                padding: 6px 10px !important;
-                flex-wrap: nowrap !important;
-                gap: 8px !important;
-            }
-            .sticky-inner {
-                flex-wrap: nowrap !important;
-                gap: 8px !important;
-                width: 100%;
-            }
-            .sticky-text, .sticky-bar > div:first-child {
-                font-size: 0.76rem !important;
-                line-height: 1.2 !important;
-                white-space: nowrap !important;
-                overflow: hidden !important;
-                text-overflow: ellipsis !important;
-                flex: 1 1 auto !important;
-                min-width: 0 !important;
-            }
-            .sticky-btn, .sticky-bar a {
-                padding: 6px 11px !important;
-                font-size: 0.76rem !important;
-                white-space: nowrap !important;
-                flex-shrink: 0 !important;
-            }
-
-            /* Spacious mobile reading layout */
-            .hero { padding: 26px 0 20px !important; }
-            h1 { font-size: 1.72rem !important; line-height: 1.22 !important; margin-bottom: 12px !important; }
-            .hero p, .sub { font-size: 0.98rem !important; margin-bottom: 18px !important; }
-            .card, .bundle-box, .demo-section, .scrubber-section, .calc-section, .ai-summary-section {
-                padding: 18px !important;
-            }
-            .cta-primary, .cta-secondary, .btn-main, .btn-sec {
-                padding: 12px 18px !important;
-                font-size: 0.95rem !important;
-                width: 100%;
-                text-align: center;
-                margin: 4px 0 !important;
-            }
-            .grid, .grid-3, .scrubber-grid, .calc-grid {
-                grid-template-columns: 1fr !important;
-                gap: 16px !important;
-            }
-        }
-    
-
-/* ==========================================================================
-   ENHANCED DESKTOP UI WINDOW FRAME & FULL-SCREEN LIGHTBOX MODAL
-   ========================================================================== */
-.ui-zoom-container {
-    position: relative;
-    cursor: zoom-in;
-    overflow: hidden;
-    display: block;
-    border-radius: 8px;
-    background: #020617;
-}
-.ui-zoom-container img {
-    display: block;
-    width: 100%;
-    transition: transform 0.3s ease, filter 0.3s ease;
-}
-.ui-zoom-container:hover img {
-    transform: scale(1.02);
-    filter: brightness(1.05);
-}
-.ui-zoom-badge {
-    position: absolute;
-    bottom: 12px;
-    right: 12px;
-    background: rgba(15, 23, 42, 0.88);
-    backdrop-filter: blur(8px);
-    -webkit-backdrop-filter: blur(8px);
-    color: #38bdf8;
-    border: 1px solid rgba(56, 189, 248, 0.4);
-    box-shadow: 0 4px 14px rgba(0, 0, 0, 0.5);
-    padding: 6px 12px;
-    border-radius: 9999px;
-    font-size: 0.78rem;
-    font-weight: 700;
-    letter-spacing: 0.02em;
-    pointer-events: none;
-    display: inline-flex;
-    align-items: center;
-    gap: 6px;
-    opacity: 0.9;
-    transition: opacity 0.2s ease, transform 0.2s ease;
-    z-index: 5;
-}
-.ui-zoom-container:hover .ui-zoom-badge {
-    opacity: 1;
-    transform: translateY(-2px);
-    color: #fff;
-    border-color: #38bdf8;
-    box-shadow: 0 0 16px rgba(56, 189, 248, 0.5);
-}
-
-/* Card 16:10 Container & Metric Corner Badge */
-.card-ui-wrapper {
-    position: relative;
-    width: 100%;
-    aspect-ratio: 16 / 10;
-    border-radius: 8px;
-    overflow: hidden;
-    border: 1px solid rgba(255, 255, 255, 0.12);
-    background: #020617;
-    margin-bottom: 14px;
-    box-shadow: inset 0 0 0 1px rgba(255, 255, 255, 0.05);
-}
-.card-ui-wrapper img {
-    width: 100%;
-    height: 100%;
-    object-fit: cover;
-    object-position: top center;
-}
-.card-metric-badge {
-    position: absolute;
-    top: 10px;
-    left: 10px;
-    background: rgba(2, 6, 23, 0.88);
-    backdrop-filter: blur(8px);
-    -webkit-backdrop-filter: blur(8px);
-    color: #34d399;
-    border: 1px solid rgba(52, 211, 153, 0.35);
-    padding: 4px 10px;
-    border-radius: 9999px;
-    font-size: 0.72rem;
-    font-weight: 800;
-    text-transform: uppercase;
-    letter-spacing: 0.04em;
-    z-index: 4;
-    pointer-events: none;
-    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.6);
-}
-
-/* Windows 11 Desktop Window Frame */
-.win11-window {
-    background: rgba(15, 23, 42, 0.85);
-    backdrop-filter: blur(16px);
-    -webkit-backdrop-filter: blur(16px);
-    border: 1px solid rgba(56, 189, 248, 0.25);
-    border-radius: 12px;
-    box-shadow: 0 24px 60px -12px rgba(0, 0, 0, 0.75), 0 0 35px rgba(56, 189, 248, 0.12);
-    overflow: hidden;
-    position: relative;
-}
-.win11-titlebar {
-    display: flex;
-    align-items: center;
-    justify-content: space-between;
-    padding: 10px 14px;
-    background: rgba(30, 41, 59, 0.75);
-    border-bottom: 1px solid rgba(255, 255, 255, 0.08);
-    font-size: 0.82rem;
-    color: #94a3b8;
-    user-select: none;
-}
-.win11-left {
-    display: flex;
-    align-items: center;
-    gap: 8px;
-    font-weight: 700;
-    color: #e2e8f0;
-    overflow: hidden;
-    text-overflow: ellipsis;
-    white-space: nowrap;
-}
-.win11-badge {
-    background: rgba(56, 189, 248, 0.15);
-    color: #38bdf8;
-    border: 1px solid rgba(56, 189, 248, 0.3);
-    font-size: 0.68rem;
-    padding: 2px 7px;
-    border-radius: 4px;
-    font-weight: 800;
-    text-transform: uppercase;
-}
-.win11-controls {
-    display: flex;
-    align-items: center;
-    gap: 12px;
-    color: #64748b;
-    margin-left: 8px;
-    flex-shrink: 0;
-}
-.win11-controls svg {
-    display: block;
-}
-
-/* Lightbox Modal */
-.ui-lightbox-modal {
-    position: fixed;
-    top: 0;
-    left: 0;
-    width: 100vw;
-    height: 100vh;
-    background: rgba(2, 6, 23, 0.94);
-    backdrop-filter: blur(12px);
-    -webkit-backdrop-filter: blur(12px);
-    z-index: 999999;
-    display: none;
-    align-items: center;
-    justify-content: center;
-    padding: 20px;
-    box-sizing: border-box;
-    opacity: 0;
-    transition: opacity 0.25s ease;
-}
-.ui-lightbox-modal.active {
-    display: flex;
-    opacity: 1;
-}
-.ui-lightbox-card {
-    background: #0f172a;
-    border: 1px solid rgba(56, 189, 248, 0.3);
-    border-radius: 14px;
-    box-shadow: 0 30px 80px rgba(0, 0, 0, 0.9), 0 0 40px rgba(56, 189, 248, 0.15);
-    max-width: 94vw;
-    max-height: 94vh;
-    display: flex;
-    flex-direction: column;
-    overflow: hidden;
-    animation: lbZoomIn 0.25s cubic-bezier(0.16, 1, 0.3, 1);
-}
-@keyframes lbZoomIn {
-    from { transform: scale(0.96); opacity: 0.6; }
-    to { transform: scale(1); opacity: 1; }
-}
-.ui-lightbox-header {
-    display: flex;
-    align-items: center;
-    justify-content: space-between;
-    padding: 12px 18px;
-    background: rgba(30, 41, 59, 0.9);
-    border-bottom: 1px solid rgba(255, 255, 255, 0.08);
-    gap: 12px;
-}
-.ui-lightbox-header h4 {
-    margin: 0;
-    font-size: 1rem;
-    color: #f8fafc;
-    display: flex;
-    align-items: center;
-    gap: 8px;
-    flex-wrap: wrap;
-}
-.ui-lightbox-header .lb-badge {
-    background: rgba(56, 189, 248, 0.15);
-    color: #38bdf8;
-    border: 1px solid rgba(56, 189, 248, 0.3);
-    font-size: 0.72rem;
-    padding: 2px 8px;
-    border-radius: 4px;
-    font-weight: 700;
-}
-.ui-lightbox-close {
-    background: rgba(255, 255, 255, 0.08);
-    border: 1px solid rgba(255, 255, 255, 0.15);
-    color: #cbd5e1;
-    width: 34px;
-    height: 34px;
-    border-radius: 8px;
-    font-size: 1.1rem;
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    cursor: pointer;
-    transition: all 0.15s ease;
-    flex-shrink: 0;
-}
-.ui-lightbox-close:hover {
-    background: #ef4444;
-    border-color: #ef4444;
-    color: #fff;
-}
-.ui-lightbox-body {
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    background: #020617;
-    overflow: auto;
-    padding: 10px;
-}
-.ui-lightbox-body img {
-    max-width: 92vw;
-    max-height: 72vh;
-    object-fit: contain;
-    border-radius: 6px;
-    display: block;
-}
-.ui-lightbox-footer {
-    display: flex;
-    align-items: center;
-    justify-content: space-between;
-    padding: 12px 18px;
-    background: #0b1120;
-    border-top: 1px solid rgba(255, 255, 255, 0.08);
-    flex-wrap: wrap;
-    gap: 12px;
-}
-.ui-lightbox-caption {
-    font-size: 0.88rem;
-    color: #94a3b8;
-    line-height: 1.4;
-    flex: 1 1 300px;
-}
-.ui-lightbox-btn {
-    background: #2563eb;
-    color: #ffffff !important;
-    text-decoration: none;
-    font-weight: 800;
-    font-size: 0.92rem;
-    padding: 10px 20px;
-    border-radius: 8px;
-    display: inline-flex;
-    align-items: center;
-    gap: 6px;
-    transition: all 0.2s ease;
-    box-shadow: 0 4px 14px rgba(37, 99, 235, 0.4);
-    flex-shrink: 0;
-}
-.ui-lightbox-btn:hover {
-    background: #1d4ed8;
-    transform: translateY(-1px);
-    box-shadow: 0 6px 18px rgba(37, 99, 235, 0.5);
-}
-@media (max-width: 768px) {
-    .ui-lightbox-body img {
-        max-height: 60vh;
-    }
-    .ui-lightbox-footer {
-        flex-direction: column;
-        align-items: stretch;
-        text-align: center;
-    }
-    .ui-lightbox-btn {
-        width: 100%;
-        justify-content: center;
-    }
-}
-
-</style>
-    <meta property="og:image" content="https://getapexlocal.com/assets/media/palletprofit-ui.webp?v=20261115">
-    <meta name="twitter:image" content="https://getapexlocal.com/assets/media/palletprofit-ui.webp?v=20261115">
-</head>
-<body>
-<header>
-    <div class="container nav">
-        <a class='logo' href='/'>⚡ APEX LOCAL LABS</a>
-                <button type="button" class="mobile-menu-btn" onclick="toggleMobileNav(this)" aria-label="Toggle Menu" aria-expanded="false">&#9776; Menu</button>
-        <nav class="nav-links" aria-label="Page Navigation">
-            <a class='nav-link' href='/'>All 6 Tools</a>
-            <a class='nav-link' href='/free-tools.html'>Free Calculators</a>
-            <a class='nav-link' href='/cutflow-pro'>CutFlow</a>
-            <a class='nav-link' href='/clipbounty-studio'>ClipBounty</a>
-            <a class='nav-link' href='/palletprofit-pro'>PalletProfit</a>
-            <a class='nav-link' href='/showbuilder-pro'>ShowBuilder</a>
-            <a class='nav-link' href='/datascrubber-pro'>DataScrubber</a>
-            <a class='nav-link' href='/agencypixel-hunter'>AgencyPixel</a>
-            <a class='nav-link' href='/partners' style='color:var(--gold);'>50% Affiliate</a>
-            <a href="https://apexlocallabs.gumroad.com/l/apex-pro-bundle" target="_blank" rel="noopener" class="nav-btn">Get 6-Tool Toolkit ($179) &rarr;</a>
-        </nav>
-    </div>
+  
+</head><body>
+<a class="skip-link" href="#main-content">Skip to main content</a>
+<header class="u-header">
+  <div class="u-header-inner">
+    <a class="u-logo" href="/">
+      <span class="u-logo-mark" aria-hidden="true">A</span>
+      <span>Apex Local Labs</span>
+    </a>
+    <button type="button" class="u-mobile-menu-btn" aria-expanded="false" aria-controls="primary-nav" onclick="toggleMobileNav(this)">Menu ☰</button>
+    <nav id="primary-nav" class="u-nav-links" aria-label="Main Navigation">
+      <a href="/#products" aria-current="page">Products</a>
+      <a href="/free">Free Tools</a>
+      <a href="/compare/">Comparisons</a>
+      <a href="/support">Support &amp; Docs</a>
+      <a href="/updates">Updates</a>
+      <a href="/partners">Affiliates</a>
+      <a class="u-nav-cta" data-product="bundle" href="https://apexlocallabs.gumroad.com/l/apex-pro-bundle" target="_blank" rel="noopener">All-6 Toolkit ($179)</a>
+    </nav>
+  </div>
 </header>
-
-<main class="container">
-    <section class="hero">
-        <span class="badge">PalletProfit Pro v1.1.1 (Desktop Edition) • For eBay, Whatnot, Bin Store &amp; Liquidation Buyers</span>
-        <h1>Scrub Raw Liquidation Manifests &amp; Calculate Your Exact Safe Bid in 2 Seconds.</h1>
-        <p id="ai-summary"><strong>PalletProfit Pro ($39 one-time payment)</strong> is an offline Windows 10 and 11 desktop utility that cleans corrupted B-Stock, Liquidation.com, and Amazon return pallet CSV manifests, strips $0 salvage rows, deducts eBay (13.25%), Whatnot, or Poshmark selling fees plus LTL freight, and outputs your exact Maximum Safe Auction Bid.</p>
-        <div style="text-align:center;margin:18px 0 24px;">
-            <a href="/compare/b-stock-manifest-analyzer" style="display:inline-flex;align-items:center;gap:6px;background:rgba(56,189,248,0.1);color:#38bdf8;border:1px solid rgba(56,189,248,0.3);padding:8px 16px;border-radius:20px;font-size:0.86rem;font-weight:700;text-decoration:none;">
-                <span>⚖️</span>
-                <span>Compare PalletProfit Pro vs Excel Manifest Calculators &rarr;</span>
-            </a>
-        </div>
-        
+<main id="main-content">
+  <section class="u-section" style="padding-top:36px;padding-bottom:44px;">
+    <div class="u-container">
+      <nav class="u-breadcrumb" aria-label="Breadcrumb">
+        <a href="/">Home</a> <span aria-hidden="true">/</span>
+        <a href="/#audience-reselling">Reselling &amp; Liquidation</a> <span aria-hidden="true">/</span>
+        <span aria-current="page">PalletProfit Pro</span>
+      </nav>
+      <div class="u-grid-2" style="align-items:center;gap:32px;">
         <div>
-            <a href="https://apexlocallabs.gumroad.com/l/palletprofit-pro" target="_blank" rel="noopener" class="cta-primary">Buy PalletProfit Pro ($39 Lifetime) →</a>
-            <a href="https://apexlocallabs.gumroad.com/l/apex-pro-bundle" target="_blank" rel="noopener" class="cta-secondary">Save $105: Get All 6 Tools ($179 Toolkit)</a>
+          <div style="display:flex;gap:8px;flex-wrap:wrap;margin-bottom:12px;">
+            <span class="u-badge-subtle">Reselling &amp; Liquidation • v1.1.1</span>
+            <span class="u-badge-offline">Offline Core • Optional Sheet URL</span>
+          </div>
+          <h1>PalletProfit Pro</h1>
+          <p class="lead">Liquidation manifest CSV cleaner and maximum safe bid analyzer for Windows resellers.</p>
+          <p>Auto-detect columns, scrub broken rows, classify item conditions, and model net proceeds, freight, fees, and maximum bid on B-Stock, BULQ, and Amazon return manifests.</p>
+          <div class="u-btn-row" style="margin-top:20px;">
+            <a class="u-btn u-btn-primary" data-product="palletprofit" href="https://apexlocallabs.gumroad.com/l/palletprofit-pro" target="_blank" rel="noopener">Buy PalletProfit Pro — $39 Once &rarr;</a>
+            <a class="u-btn u-btn-secondary" data-product="bundle" href="https://apexlocallabs.gumroad.com/l/apex-pro-bundle" target="_blank" rel="noopener">Or Get All 6 Tools ($179)</a>
+          </div>
+          <p class="muted" style="font-size:0.85rem;margin-top:14px;margin-bottom:0;">
+            Windows 10/11 (64-bit) • Instant Gumroad delivery • 30-Day Technical Compatibility Refund Policy
+          </p>
         </div>
-    </section>
+        <div class="u-card" style="padding:14px;">
+          <div class="u-card-media" style="margin-bottom:10px;" role="button" tabindex="0"
+               onclick="openUiLightbox('/assets/media/palletprofit-ui.webp', 'PalletProfit Pro', 'v1.1.1', 'Liquidation manifest CSV cleaner and maximum safe bid analyzer for Windows resellers.', 'https://apexlocallabs.gumroad.com/l/palletprofit-pro', 'Buy PalletProfit Pro ($39)')"
+               onkeydown="if(event.key==='Enter'||event.key===' '){event.preventDefault();this.click();}">
+            <img src="/assets/media/palletprofit-ui.webp" alt="PalletProfit Pro Windows desktop interface analyzing liquidation pallet CSV manifests and safe auction bids" width="960" height="640" fetchpriority="high" decoding="async">
+            <span class="u-zoom-hint">Click to inspect full UI</span>
+          </div>
+          <p class="muted" style="font-size:0.83rem;margin:0;padding:0 4px;">Actual Windows desktop screenshot of PalletProfit Pro v1.1.1.</p>
+        </div>
+      </div>
+    </div>
+  </section>
 
-    <div class="grid-2">
-        <div class="card">
-            <h2>Built for High-Volume Pallet Flippers</h2>
-            <ul class="features">
-                <li><strong>Instant Manifest Cleaning:</strong> Strips corrupted UTF-8 symbols, blank lines, and $0 salvage filler rows automatically.</li>
-                <li><strong>Built-In Marketplace Fee Presets:</strong> Deducts exact eBay (13.25%), Whatnot, Poshmark, Mercari, or custom platform fees.</li>
-                <li><strong>Freight &amp; Buyer's Premium Ready:</strong> Accounts for LTL freight shipping and auction house buyer premiums before calculating ROI.</li>
-                <li><strong>Clean CSV Export:</strong> Generates a standardized inventory spreadsheet ready for eBay bulk upload or Whatnot show prep.</li>
-                <li><strong>100% Private &amp; Offline:</strong> Your profitable supplier manifests never touch a third-party cloud database.</li>
-            </ul>
+  <!-- WHO IT IS FOR + PROBLEM SOLVED -->
+  <section class="u-section u-section-alt">
+    <div class="u-container">
+      <div class="u-grid-2">
+        <div class="u-card">
+          <h2>Who PalletProfit Pro Is For</h2>
+          <ul class="u-list"><li>Liquidation pallet buyers bidding on B-Stock, Liquidation.com, BULQ, Direct Liquidation, and local bin-store auctions.</li><li>eBay, Whatnot, and Flea Market resellers tired of rebuilding broken Excel formulas for every auction lot.</li><li>Resellers who want supplier manifests and margin math kept private on their own PC.</li></ul>
         </div>
-        <div class="card">
-            <h2>Avoid the 3 Biggest Liquidation Traps</h2>
-            <ul class="features">
-                <li><strong>Trap #1: Inflated Retail MSRP:</strong> Liquidators list original retail MSRP. PalletProfit Pro applies realistic category recovery rates (25%–45%).</li>
-                <li><strong>Trap #2: Hidden Salvage Rows:</strong> Hundreds of broken/unsellable units padded into 5,000-row spreadsheets are automatically flagged and discounted.</li>
-                <li><strong>Trap #3: Forgotten Freight &amp; Fees:</strong> A pallet that looks profitable at $800 often loses money once $240 LTL freight and 13.25% eBay fees hit.</li>
-            </ul>
+        <div class="u-card">
+          <h2>The Problem It Solves</h2>
+          <p>Raw liquidation manifests arrive with inconsistent column headers, currency symbols, zero-value salvage lines, and inflated retail MSRPs. Overlooking freight, buyer&#x27;s premium, damage loss, or marketplace fees leads to costly overbidding.</p>
+          <h3 style="margin-top:18px;">Worked Example: $5,000 MSRP Return Pallet (eBay US Standard)</h3>
+          <p style="margin-bottom:0;font-size:0.93rem;">At 35% resale recovery ($1,750 gross potential), 10% damage loss (-$175), 5% unsold inventory (-$78.75), eBay 13.25% commission (-$198.25) + 35 orders × $0.40 (-$14.00), Net Proceeds equal $1,284.00. With $220 freight and a 10% auction buyer&#x27;s premium, the estimated maximum bid for a 100% ROI target is $383.64 (investing $383.64 bid + $38.36 buyer&#x27;s premium + $220 freight = $642.00 total capital for $642.00 profit).</p>
         </div>
+      </div>
     </div>
+  </section>
 
-    <section class="calc-box" aria-labelledby="pallet-calc-heading">
-        <span class="badge">FREE ONLINE ESTIMATOR</span>
-        <h2 id="pallet-calc-heading">Interactive Wholesale Pallet Max-Bid Calculator</h2>
-        <div class="calc-grid">
-            <div>
-                <label for="msrp">Total Manifest Retail MSRP ($)</label>
-                <input type="number" id="msrp" value="6500" min="0" oninput="calcPallet()">
-            </div>
-            <div>
-                <label for="recov">Expected Resale % of MSRP</label>
-                <input type="number" id="recov" value="35" min="1" max="100" oninput="calcPallet()">
-            </div>
-            <div>
-                <label for="fee">Marketplace Fee % (eBay 13.25%)</label>
-                <input type="number" id="fee" value="13.25" step="0.25" oninput="calcPallet()">
-            </div>
-            <div>
-                <label for="freight">Estimated LTL Freight ($)</label>
-                <input type="number" id="freight" value="240" min="0" oninput="calcPallet()">
-            </div>
+  <!-- WHAT IT ACTUALLY DOES + HOW IT WORKS -->
+  <section class="u-section">
+    <div class="u-container">
+      <div class="u-grid-2">
+        <div class="u-card">
+          <h2>What PalletProfit Pro Actually Does</h2>
+          <ul class="u-list"><li>Auto-detects common manifest columns (title, quantity, MSRP/unit retail, condition, SKU/UPC) across diverse liquidator CSV formats.</li><li>Cleans messy formatting, strips broken characters, and classifies item conditions so salvage/damaged units do not inflate projected revenue.</li><li>Calculates expected net proceeds, marketplace fees, freight impact, and target-ROI maximum bid ceilings.</li><li>Exports clean, scrubbed CSV spreadsheets ready for records or downstream inventory prep in ShowBuilder Pro.</li><li>Optionally fetches a public Google Sheets or Google Drive CSV link if you paste a manifest URL instead of opening a local CSV.</li></ul>
         </div>
-        <div class="calc-out" aria-live="polite">
-            <h3 id="bidOut" style="color:#6ee7b7;font-size:1.35rem;">Maximum Safe Bid (100% ROI): $866.78</h3>
-            <p id="netOut" style="color:#d1fae5;margin:8px 0 16px;">Expected Gross Sales: $2,275.00 | Net After Fees &amp; Freight: $1,733.56</p>
-            <a href="https://apexlocallabs.gumroad.com/l/palletprofit-pro" target="_blank" rel="noopener" class="cta-primary" style="padding:11px 22px;font-size:0.95rem;">Analyze Full Raw CSV Manifests with PalletProfit Pro ($39) →</a>
+        <div class="u-card">
+          <h2>How It Works (Step-by-Step)</h2>
+          <ol style="padding-left:20px;margin:0;"><li style='margin-bottom:10px;color:var(--text-secondary);'>Open a local liquidation manifest .csv (or paste a public Google Sheets/Drive CSV link).</li><li style='margin-bottom:10px;color:var(--text-secondary);'>Review auto-detected columns, condition classification, and recovery/fee/freight assumptions.</li><li style='margin-bottom:10px;color:var(--text-secondary);'>Inspect your estimated net proceeds and maximum bid ceiling before placing your auction bid.</li><li style='margin-bottom:10px;color:var(--text-secondary);'>Export the scrubbed CSV to your local PalletProfit_Exports folder.</li></ol>
         </div>
-    </section>
+      </div>
+    </div>
+  </section>
 
-    <!-- Privacy-Cleaned Live Software UI Video & Screenshot Showcase -->
-    <section class="card" style="border-color:var(--blue);margin-bottom:28px;">
-        <h2 style="font-size:1.35rem;color:var(--blue);margin-bottom:12px;">&#127916; PalletProfit Pro v1.1.1 (Desktop Edition) - Live Manifest Scrubbing &amp; Max-Bid Audit</h2>
-        <div style="display:flex;flex-wrap:wrap;gap:22px;align-items:flex-start;">
-            <div style="flex:1 1 520px;">
-                <div style="font-size:0.78rem;text-transform:uppercase;color:var(--muted);font-weight:800;margin-bottom:6px;">Live Desktop Application Capture (Windows 10/11)</div>
-                <div style="position:relative;width:100%;aspect-ratio:16/9;border-radius:10px;overflow:hidden;border:1px solid #374151;background:#000;margin-bottom:12px;">
-                    <div class="yt-facade" data-video-id="Swpi55O3pfM" style="position:relative;width:100%;height:100%;min-height:220px;background:#050811;cursor:pointer;display:flex;align-items:center;justify-content:center;overflow:hidden;border-radius:8px;">
-    <img src="https://i.ytimg.com/vi/Swpi55O3pfM/hqdefault.jpg" alt="PalletProfit Pro Walkthrough" loading="lazy" style="position:absolute;top:0;left:0;width:100%;height:100%;object-fit:cover;opacity:0.85;transition:opacity 0.2s, transform 0.3s;" />
-    <div class="yt-play-btn" style="position:relative;z-index:2;width:68px;height:48px;background:rgba(239,68,68,0.92);border-radius:12px;display:flex;align-items:center;justify-content:center;box-shadow:0 4px 20px rgba(0,0,0,0.6);transition:transform 0.2s, background 0.2s;">
-        <svg width="22" height="22" viewBox="0 0 24 24" fill="#ffffff" style="margin-left:3px;"><path d="M8 5v14l11-7z"/></svg>
+  <!-- REAL VIDEO DEMONSTRATION -->
+  <section id="demo" class="u-section u-section-alt">
+    <div class="u-container-narrow">
+      <div class="u-section-head">
+        <span class="u-eyebrow">Software Walkthrough</span>
+        <h2>PalletProfit Pro Demonstration Video</h2>
+        <p>Short screen capture showing the real desktop interface and workflow on Windows.</p>
+      </div>
+      <div class="u-video-shell">
+        <video controls preload="metadata" playsinline poster="/assets/media/palletprofit-ui.webp" data-product="palletprofit">
+          <source src="/assets/media/palletprofit-ui-demo.mp4" type="video/mp4">
+          Your browser does not support HTML5 video playback.
+        </video>
+      </div>
     </div>
-    <div style="position:absolute;bottom:0;left:0;right:0;background:linear-gradient(180deg, transparent 0%, rgba(0,0,0,0.85) 100%);padding:12px 14px;color:#f8fafc;font-size:0.85rem;font-weight:600;z-index:2;display:flex;align-items:center;justify-content:space-between;">
-        <span style="overflow:hidden;text-overflow:ellipsis;white-space:nowrap;">PalletProfit Pro Walkthrough</span>
-        <span style="font-size:0.75rem;background:rgba(255,255,255,0.15);padding:2px 6px;border-radius:4px;margin-left:8px;flex-shrink:0;">Click to Play</span>
-    </div>
-</div>
-                </div>
-                <div class="ui-zoom-container" onclick="openUiLightbox('/assets/media/palletprofit-ui.webp?v=20261115', 'PalletProfit Pro v1.1.1', 'v1.1.1 Desktop Edition', 'High-speed liquidation manifest auditor calculating maximum safe bids with automated freight and marketplace fees.', 'https://apexlocallabs.gumroad.com/l/palletprofit-pro', 'Buy PalletProfit Pro ($39) &rarr;')" style="border:1px solid #1f2937;margin-bottom:12px;">
-                    <img src="/assets/media/palletprofit-ui.webp?v=20261115" alt="PalletProfit Pro offline Windows 11 desktop UI auditing wholesale liquidation manifests and calculating max bids" loading="lazy" decoding="async" width="960" height="674">
-                    <span class="ui-zoom-badge">🔍 Click to Inspect Full UI</span>
-                </div>
-            </div>
-            <div style="flex:0 1 260px;margin:0 auto;">
-                <div style="font-size:0.78rem;text-transform:uppercase;color:var(--gold);font-weight:800;margin-bottom:6px;">Full Suite Walkthrough</div>
-                <div style="position:relative;width:100%;max-width:260px;aspect-ratio:16/9;border-radius:10px;overflow:hidden;border:1px solid #374151;background:#000;margin-bottom:10px;">
-                    <div class="yt-facade" data-video-id="jDBiZeON0Ys" style="position:relative;width:100%;height:100%;min-height:220px;background:#050811;cursor:pointer;display:flex;align-items:center;justify-content:center;overflow:hidden;border-radius:8px;">
-    <img src="https://i.ytimg.com/vi/jDBiZeON0Ys/hqdefault.jpg" alt="Apex Local Labs Suite Walkthrough" loading="lazy" style="position:absolute;top:0;left:0;width:100%;height:100%;object-fit:cover;opacity:0.85;transition:opacity 0.2s, transform 0.3s;" />
-    <div class="yt-play-btn" style="position:relative;z-index:2;width:68px;height:48px;background:rgba(239,68,68,0.92);border-radius:12px;display:flex;align-items:center;justify-content:center;box-shadow:0 4px 20px rgba(0,0,0,0.6);transition:transform 0.2s, background 0.2s;">
-        <svg width="22" height="22" viewBox="0 0 24 24" fill="#ffffff" style="margin-left:3px;"><path d="M8 5v14l11-7z"/></svg>
-    </div>
-    <div style="position:absolute;bottom:0;left:0;right:0;background:linear-gradient(180deg, transparent 0%, rgba(0,0,0,0.85) 100%);padding:12px 14px;color:#f8fafc;font-size:0.85rem;font-weight:600;z-index:2;display:flex;align-items:center;justify-content:space-between;">
-        <span style="overflow:hidden;text-overflow:ellipsis;white-space:nowrap;">Apex Local Labs Suite Walkthrough</span>
-        <span style="font-size:0.75rem;background:rgba(255,255,255,0.15);padding:2px 6px;border-radius:4px;margin-left:8px;flex-shrink:0;">Click to Play</span>
-    </div>
-</div>
-                </div>
-                <a href="https://www.youtube.com/watch?v=jDBiZeON0Ys" target="_blank" rel="noopener" class="learn-link" style="font-size:0.85rem;color:var(--blue);font-weight:700;">&#9654; Watch 1:45 Suite Demo &rarr;</a>
-            </div>
-        </div>
-        <div style="margin-top:18px;">
-            <div style="font-size:0.8rem;text-transform:uppercase;color:var(--green);font-weight:800;margin-bottom:8px;">Side-by-Side Exported Spreadsheet Output (.CSV)</div>
-            <div class="ui-zoom-container" onclick="openUiLightbox('/assets/media/palletprofit-csv.webp', 'PalletProfit Pro CSV Export Audit', 'Spreadsheet Audit View', 'Side-by-side cleaned manifest export with MSRP, target bid, eBay fees, and net profit margin.', 'https://apexlocallabs.gumroad.com/l/palletprofit-pro', 'Buy PalletProfit Pro ($39) &rarr;')" style="border:1px solid #374151;margin-bottom:12px;">
-                    <img src="/assets/media/palletprofit-csv.webp" alt="PalletProfit Pro exported clean wholesale manifest CSV comparison preview" loading="lazy" decoding="async" width="960" height="674">
-                    <span class="ui-zoom-badge">🔍 Click to Inspect Full Spreadsheet</span>
-                </div>
-        </div>
-    </section>
-    
-    <!-- Zero-Risk Offline Software Guarantee Strip -->
-    <section class="trust-guarantee-strip" style="background: linear-gradient(180deg, #0d1527 0%, #080d1a 100%); border: 1px solid #1e293b; border-top: 3px solid #10b981; border-radius: 12px; padding: 28px 24px; margin: 40px auto; max-width: 1120px;">
-        <div style="text-align: center; margin-bottom: 22px;">
-            <span class="badge" style="background: rgba(16, 185, 129, 0.15); color: #34d399; border: 1px solid rgba(16, 185, 129, 0.3); font-weight: 800; font-size: 0.82rem; letter-spacing: 0.05em;">INDIE BUYER PROTECTION</span>
-            <h3 style="font-size: 1.55rem; color: #f8fafc; margin-top: 8px; font-weight: 800; letter-spacing: -0.02em;">Zero-Risk Offline Software Guarantee</h3>
-            <p style="color: #94a3b8; font-size: 0.94rem; max-width: 680px; margin: 6px auto 0;">Every tool is engineered as a standalone Windows binary that lives permanently on your SSD with zero cloud tethering or surprise billing.</p>
-        </div>
-        <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 18px;">
-            <div style="background: rgba(15, 23, 42, 0.7); border: 1px solid #1e293b; border-radius: 10px; padding: 18px;">
-                <div style="font-size: 1.25rem; margin-bottom: 8px;">🛡️</div>
-                <h4 style="color: #38bdf8; font-size: 1.02rem; font-weight: 700; margin-bottom: 6px;">14-Day "Runs on Your PC" Refund Guarantee</h4>
-                <p style="color: #cbd5e1; font-size: 0.88rem; line-height: 1.5; margin: 0;">If any utility does not install or run smoothly on your Windows 10 or 11 system, email our founder within 14 days for a 100% prompt refund. Zero hassle.</p>
-            </div>
-            <div style="background: rgba(15, 23, 42, 0.7); border: 1px solid #1e293b; border-radius: 10px; padding: 18px;">
-                <div style="font-size: 1.25rem; margin-bottom: 8px;">🔒</div>
-                <h4 style="color: #34d399; font-size: 1.02rem; font-weight: 700; margin-bottom: 6px;">100% Local Execution & Zero Telemetry</h4>
-                <p style="color: #cbd5e1; font-size: 0.88rem; line-height: 1.5; margin: 0;">Your unedited raw video footage, wholesale auction manifests, and proprietary lead lists never leave your computer. No cloud queues, no scraping, no privacy leaks.</p>
-            </div>
-            <div style="background: rgba(15, 23, 42, 0.7); border: 1px solid #1e293b; border-radius: 10px; padding: 18px;">
-                <div style="font-size: 1.25rem; margin-bottom: 8px;">💻</div>
-                <h4 style="color: #fbbf24; font-size: 1.02rem; font-weight: 700; margin-bottom: 6px;">Clean Standalone Windows Build</h4>
-                <p style="color: #cbd5e1; font-size: 0.88rem; line-height: 1.5; margin: 0;">Pre-compiled binaries with all dependencies packaged locally.</p>
-                <details style="margin-top: 8px; font-size: 0.82rem; color: #94a3b8; cursor: pointer;">
-                    <summary style="color: #38bdf8; font-weight: 600;">What about Windows SmartScreen?</summary>
-                    <div style="padding-top: 6px; line-height: 1.45; color: #94a3b8;">
-                        As an independent developer avoiding $500+/yr corporate certificate authority markups, Windows SmartScreen may show an initial "Unknown Publisher" prompt on first run. Simply click <em>"More info"</em> &rarr; <em>"Run anyway"</em>. 100% clean, virus-scanned, and sandbox-isolated.
-                    </div>
-                </details>
-            </div>
-            <div style="background: rgba(15, 23, 42, 0.7); border: 1px solid #1e293b; border-radius: 10px; padding: 18px;">
-                <div style="font-size: 1.25rem; margin-bottom: 8px;">⚡</div>
-                <h4 style="color: #a78bfa; font-size: 1.02rem; font-weight: 700; margin-bottom: 6px;">Lifetime Multi-PC License + Free v1.x Updates</h4>
-                <p style="color: #cbd5e1; font-size: 0.88rem; line-height: 1.5; margin: 0;">Pay once, own forever. Install on your desktop workstation and laptop under one commercial license. Includes all future v1.x feature releases. <em>(Last Updated: Nov 2026)</em></p>
-            </div>
-        </div>
-    </section>
+  </section>
 
-    <section id="faq">
-        <h2 style="margin-bottom:16px;">Frequently Asked Questions About Liquidation Manifests</h2>
-        <div class="faq-item">
-            <h3>What is the formula for calculating a safe liquidation pallet bid?</h3>
-            <p>The wholesale liquidation max-bid formula for a 100% ROI is: <code>Maximum Safe Bid = ((Total Manifest MSRP × Expected Recovery Rate %) × (1 - Marketplace Fee %) - LTL Freight Cost) ÷ 2</code>. PalletProfit Pro ($39) automates this across 10,000+ row CSV manifests while stripping out $0 salvage rows.</p>
-        </div>
-    </section>
+  <!-- TECHNICAL SPECS, FORMATS, REQUIREMENTS & KNOWN LIMITATIONS -->
+  <section class="u-section">
+    <div class="u-container">
+      <div class="u-section-head">
+        <span class="u-eyebrow">Technical Specifications</span>
+        <h2>Formats, System Requirements, Privacy &amp; Honest Limitations</h2>
+      </div>
+      <div class="u-table-wrap" style="margin-bottom:24px;">
+        <table class="u-table" aria-label="PalletProfit Pro technical specifications">
+          <tbody>
+            <tr><th style="width:240px;">Supported Input Formats</th><td>Local .csv manifest files (plus optional public Google Sheets / Google Drive CSV URLs).</td></tr>
+            <tr><th>Supported Output Formats</th><td>Scrubbed &amp; analyzed .csv manifest exports (*_SCRUBBED_*.csv) plus on-screen financial summary.</td></tr>
+            <tr><th>Hardware &amp; OS Requirements</th><td>Windows 10 or Windows 11 (64-bit), 4 GB+ RAM, local CSV manifest files.</td></tr>
+            <tr><th>Privacy &amp; Networking Behavior</th><td>Local CSV manifest parsing and calculations run 100% offline with zero telemetry. Internet access is used ONLY if you explicitly paste a Google Sheets or Google Drive URL to download a manifest.</td></tr>
+            <tr><th>Windows Installer &amp; SHA-256</th><td><code>PalletProfit-Pro-Setup-1.1.1-x64.exe</code> (1.25 MB)<br><code style="font-size:0.78rem;word-break:break-all;">SHA-256: 632af8a31461b7d116fb4b6b649bb9ce08badd53f3171bf1d9c3d24efd80e501</code></td></tr>
+            <tr><th>License Terms</th><td>Perpetual commercial single-user / business license for Windows 10/11 PCs owned by you. No redistribution or reselling of installers.</td></tr>
+            <tr><th>Lifetime Update Policy</th><td>Includes free minor updates and bug fixes for your purchased major version via Gumroad download library. See <a href="/updates">Release Notes</a>.</td></tr>
+            <tr><th>Price &amp; Bundle Option</th><td><strong>$39 one-time</strong> individually, or included in the <a href="/#toolkit">Complete 6-Product Toolkit ($179 — Save $105)</a>.</td></tr>
+            <tr><th>Refund Policy</th><td>Every license is covered by our 30-day technical compatibility refund policy. If a utility fails to install or run as documented on a supported 64-bit Windows 10 or Windows 11 PC, email support@getapexlocal.com with your Gumroad receipt and error details. If we cannot resolve the issue promptly, we issue a full 100% refund through Gumroad.</td></tr>
+            <tr><th>Support Pathway</th><td>Email <a data-contact-email href="mailto:support@getapexlocal.com">support@getapexlocal.com</a> or visit our <a href="/support">Support &amp; Installation Guide</a>.</td></tr>
+          </tbody>
+        </table>
+      </div>
 
-<!-- Technical Specifications & Manifest Parser -->
-    <div class="grid-2" style="margin: 32px 0;">
-        <div class="card">
-            <h2 style="color:var(--blue);margin-bottom:14px;">Technical Specifications &amp; Compatibility</h2>
-            <ul class="features">
-                <li><strong>Operating System:</strong> Windows 10 and Windows 11 (64-bit desktop application).</li>
-                <li><strong>Supported File Formats:</strong> CSV, XLSX, XLS, TSV wholesale liquidation manifests.</li>
-                <li><strong>Supported Marketplaces:</strong> B-Stock Solutions, Liquidation.com, BULQ, Direct Liquidation, Amazon Returns.</li>
-                <li><strong>Processing Capacity:</strong> Instantly parses manifests containing 10,000+ line items with local memory caching.</li>
-                <li><strong>Export Outputs:</strong> Cleaned manifest CSVs, eBay/Whatnot draft spreadsheets, and printable PDF audit sheets.</li>
-            </ul>
+      <div class="u-grid-2">
+        <div class="u-card" style="border-color:rgba(245,158,11,0.35);">
+          <h3>Known Limitations (Read Before Buying)</h3>
+          <ul class="u-list u-list-warn" style="margin-bottom:0;"><li>Works on CSV manifests (if a liquidator provides only .xlsx or PDF, export/save as .csv first).</li><li>Does not connect to live Amazon Keepa/eBay Terapeak sold-comp APIs—projected revenue depends on the recovery and loss assumptions you enter.</li><li>Auction calculators provide estimates based on your assumptions; always verify actual freight quotes, buyer&#x27;s premiums, and condition grades.</li><li>Windows 10/11 64-bit only.</li></ul>
         </div>
-        <div class="card">
-            <h2 style="color:var(--green);margin-bottom:14px;">Step-by-Step Pallet Bidding Workflow</h2>
-            <ul class="features">
-                <li><strong>Step 1: Import Raw Manifest:</strong> Load the wholesale auction manifest CSV directly into PalletProfit Pro.</li>
-                <li><strong>Step 2: Auto-Map Manifest Columns:</strong> Map MSRP, Quantity, Description, Condition, and Category automatically.</li>
-                <li><strong>Step 3: Apply Condition Discount Rates:</strong> Adjust realistic recovery percentages for Customer Returns, Open Box, and Salvage.</li>
-                <li><strong>Step 4: Deduct Landed Costs:</strong> Factor in LTL freight shipping ($150–$400), buyer's premiums (10–15%), and seller fees to calculate your exact Maximum Safe Bid.</li>
-            </ul>
+        <div class="u-card">
+          <h3>Installation &amp; Verification</h3>
+          <ol style="padding-left:20px;margin:0 0 12px;color:var(--text-secondary);font-size:0.93rem;">
+            <li style="margin-bottom:8px;">Complete your one-time checkout on Gumroad to receive an instant download link and email receipt.</li>
+            <li style="margin-bottom:8px;">Optionally verify the SHA-256 hash in PowerShell using <code>Get-FileHash</code> against the published checksum above.</li>
+            <li style="margin-bottom:8px;">Extract the downloaded package and run the Windows 64-bit setup or launcher included in the folder.</li>
+            <li>Need help? Follow our step-by-step <a href="/support">Installation &amp; Troubleshooting Hub</a> or email <a data-contact-email href="mailto:support@getapexlocal.com">support@getapexlocal.com</a>.</li>
+          </ol>
+          <p class="muted" style="font-size:0.83rem;margin:0;">Note: As an independent studio without an EV certificate, Windows SmartScreen may show an "Unknown Publisher" notice. Never disable system security—verify the checksum or scan the binary independently before proceeding.</p>
         </div>
+      </div>
     </div>
+  </section>
 
-    <!-- Advantages & Honest Limitations -->
-    <div class="grid-2" style="margin: 32px 0;">
-        <div class="card">
-            <h2 style="color:var(--green);margin-bottom:14px;">Genuine Advantages</h2>
-            <ul class="features">
-                <li><strong>Prevents Overbidding:</strong> Replaces seller-inflated MSRP with realistic secondary market recovery modeling.</li>
-                <li><strong>100% Offline Privacy:</strong> Manifest pricing strategies and supplier spreadsheets remain strictly on your local PC.</li>
-                <li><strong>One-Time Lifetime License ($39):</strong> No recurring SaaS subscriptions or per-manifest scanning fees.</li>
-                <li><strong>Multi-Platform Fee Calculator:</strong> Compares net profit margins across eBay, Whatnot, Poshmark, and Mercari.</li>
-            </ul>
+  <!-- PURCHASE BOX -->
+  <section class="u-section u-section-alt">
+    <div class="u-container-narrow">
+      <div class="u-card" style="border-color:rgba(56,189,248,0.4);text-align:center;padding:32px;">
+        <span class="u-eyebrow">One-Time Commercial License</span>
+        <h2>Get PalletProfit Pro for $39</h2>
+        <p style="max-width:620px;margin:0 auto 20px;">Pay once via Gumroad. Instant Windows download, zero recurring fees, and backed by our 30-Day Technical Compatibility Refund Policy.</p>
+        <div class="u-btn-row" style="justify-content:center;">
+          <a class="u-btn u-btn-primary" data-product="palletprofit" href="https://apexlocallabs.gumroad.com/l/palletprofit-pro" target="_blank" rel="noopener">Buy PalletProfit Pro ($39) &rarr;</a>
+          <a class="u-btn u-btn-secondary" data-product="bundle" href="https://apexlocallabs.gumroad.com/l/apex-pro-bundle" target="_blank" rel="noopener">Get All 6 Tools ($179 — Save $105)</a>
         </div>
-        <div class="card">
-            <h2 style="color:var(--gold);margin-bottom:14px;">Product Limitations &amp; Scope</h2>
-            <ul class="features">
-                <li><strong>Windows Only:</strong> Native Windows desktop application; no mobile or cloud browser version.</li>
-                <li><strong>Requires Accurate User Inputs:</strong> Maximum bid accuracy depends on your freight costs and realistic condition grading.</li>
-                <li><strong>Does Not Inspect Physical Inventory:</strong> Models statistical recovery based on manifest data; cannot inspect unmanifested mystery boxes.</li>
-            </ul>
-        </div>
+      </div>
     </div>
+  </section>
 
-    <!-- Related Free Tools & Reseller Guides -->
-    <div class="card" style="margin: 32px 0;background:#0d1527;border:1px solid #1e3a8a;">
-        <h2 style="color:var(--blue);margin-bottom:12px;">Related Free Tools &amp; Reseller Guides</h2>
-        <p style="color:var(--muted);margin-bottom:16px;">Sharpen your liquidation analysis with our free resources:</p>
-        <div style="display:flex;flex-wrap:wrap;gap:12px;">
-            <a href="/b-stock-manifest-guide" style="background:#1e293b;color:var(--blue);padding:8px 14px;border-radius:6px;text-decoration:none;font-weight:600;font-size:0.9rem;border:1px solid #334155;">B-Stock Manifest Guide &rarr;</a>
-            <a href="/ebay-whatnot-fee-calculator" style="background:#1e293b;color:var(--blue);padding:8px 14px;border-radius:6px;text-decoration:none;font-weight:600;font-size:0.9rem;border:1px solid #334155;">Free eBay vs Whatnot Fee Calculator &rarr;</a>
-            <a href="/showbuilder-pro" style="background:#1e293b;color:var(--blue);padding:8px 14px;border-radius:6px;text-decoration:none;font-weight:600;font-size:0.9rem;border:1px solid #334155;">ShowBuilder Pro (Whatnot CSV Lister) &rarr;</a>
-            <a href="/free" style="background:#1e293b;color:var(--blue);padding:8px 14px;border-radius:6px;text-decoration:none;font-weight:600;font-size:0.9rem;border:1px solid #334155;">All Free Browser Calculators &rarr;</a>
-        </div>
+  <!-- FAQ -->
+  <section id="faq" class="u-section">
+    <div class="u-container-narrow">
+      <div class="u-section-head">
+        <span class="u-eyebrow">Product FAQ</span>
+        <h2>Frequently Asked Questions About PalletProfit Pro</h2>
+      </div>
+      <div class="u-faq-list"><details class="u-faq-item"><summary>How is PalletProfit Pro different from BStalker or PalletIQ?</summary><div class="u-faq-body">BStalker ($9.99–$49/mo) aggregates live auction feeds across marketplaces, and cloud AI manifest tools charge recurring fees per search. PalletProfit Pro ($39 one-time) is a local Windows CSV manifest cleaner and bid modeler with unlimited manifest runs.</div></details><details class="u-faq-item"><summary>Does it account for Whatnot&#x27;s updated tiered fees?</summary><div class="u-faq-body">Yes—our companion free calculators on GetApexLocal.com and our reseller workflow model Whatnot&#x27;s US category commissions (8% standard, 4% Coins &amp; Money, plus rolling 4-week volume tiers) and separate 2.9% + $0.30 payment processing.</div></details><details class="u-faq-item"><summary>Can I open Excel .xlsx files directly?</summary><div class="u-faq-body">PalletProfit Pro reads standard .csv files. If your liquidator provides an .xlsx file, save it as CSV (UTF-8) in Excel or Google Sheets before opening.</div></details><details class="u-faq-item"><summary>Will my supplier manifests ever be uploaded to a cloud server?</summary><div class="u-faq-body">No. All local CSV processing happens exclusively inside your Windows PC.</div></details></div>
     </div>
+  </section>
+
+  <!-- COMPLEMENTARY TOOLS -->
+  <section class="u-section u-section-alt">
+    <div class="u-container">
+      <div class="u-section-head">
+        <h2>Pair PalletProfit Pro With Other Apex Local Labs Utilities</h2>
+      </div>
+      <div class="u-grid-3"><div class="u-card">
+  <span class="u-badge-offline" style="align-self:flex-start;margin-bottom:8px;">Offline Core • Optional UPC Lookup</span>
+  <h3><a href="/showbuilder-pro" style="color:#fff;">ShowBuilder Pro ($49)</a></h3>
+  <p style="font-size:0.9rem;">USB barcode scanner to Whatnot and eBay bulk CSV inventory builder for Windows.</p>
+  <a href="/showbuilder-pro" style="font-weight:700;font-size:0.88rem;margin-top:auto;">View ShowBuilder Pro &rarr;</a>
+</div><div class="u-card">
+  <span class="u-badge-offline" style="align-self:flex-start;margin-bottom:8px;">100% Offline</span>
+  <h3><a href="/cutflow-pro" style="color:#fff;">CutFlow Pro ($49)</a></h3>
+  <p style="font-size:0.9rem;">Automatic local silence removal and -14 LUFS broadcast audio leveling for Windows.</p>
+  <a href="/cutflow-pro" style="font-weight:700;font-size:0.88rem;margin-top:auto;">View CutFlow Pro &rarr;</a>
+</div><div class="u-card">
+  <span class="u-badge-offline" style="align-self:flex-start;margin-bottom:8px;">Offline Core • Optional BYO AI API</span>
+  <h3><a href="/clipbounty-studio" style="color:#fff;">ClipBounty Studio ($49)</a></h3>
+  <p style="font-size:0.9rem;">Local 9:16 vertical split-screen video stacker and short-form clip renderer for Windows.</p>
+  <a href="/clipbounty-studio" style="font-weight:700;font-size:0.88rem;margin-top:auto;">View ClipBounty Studio &rarr;</a>
+</div></div>
+    </div>
+  </section>
 </main>
-
-
-
-    <footer>
-    <div class="container">
-        <p>&copy; 2026 Apex Local Labs. | <a href='/'>Home</a> &bull; <a href='/free-tools.html'>Free Browser Calculators</a> &bull; <a href='/cutflow-pro'>CutFlow Pro ($49)</a> &bull; <a href='/clipbounty-studio'>ClipBounty Studio ($49)</a> &bull; <a href='/palletprofit-pro'>PalletProfit Pro ($39)</a> &bull; <a href='/showbuilder-pro'>ShowBuilder Pro ($49)</a> &bull; <a href='/datascrubber-pro'>DataScrubber Pro ($39)</a> &bull; <a href='/agencypixel-hunter'>AgencyPixel Hunter ($59)</a> &bull; <a href="/llms.txt">AI Index (llms.txt)</a></p>
+<footer class="u-footer">
+  <div class="u-container">
+    <div class="u-footer-grid">
+      <div>
+        <a class="u-logo" href="/" style="margin-bottom:12px;">
+          <span class="u-logo-mark" aria-hidden="true">A</span>
+          <span>Apex Local Labs</span>
+        </a>
+        <p style="font-size:0.88rem;color:var(--text-muted);margin-bottom:12px;">
+          Practical Windows 10/11 desktop software for video creators, resellers, and data/agency operators. One-time commercial licenses. No mandatory subscriptions.
+        </p>
+        <p style="font-size:0.84rem;color:var(--text-muted);margin:0;">
+          Support: <a data-contact-email href="mailto:support@getapexlocal.com">support@getapexlocal.com</a>
+        </p>
+      </div>
+      <div class="u-footer-col">
+        <h3>Video &amp; Reselling</h3>
+        <ul>
+          <li><a href="/cutflow-pro">CutFlow Pro ($49)</a></li>
+          <li><a href="/clipbounty-studio">ClipBounty Studio ($49)</a></li>
+          <li><a href="/palletprofit-pro">PalletProfit Pro ($39)</a></li>
+          <li><a href="/showbuilder-pro">ShowBuilder Pro ($49)</a></li>
+        </ul>
+      </div>
+      <div class="u-footer-col">
+        <h3>Data &amp; Agency</h3>
+        <ul>
+          <li><a href="/datascrubber-pro">DataScrubber Pro ($39)</a></li>
+          <li><a href="/agencypixel-hunter">AgencyPixel Hunter ($59)</a></li>
+          <li><a href="/#toolkit">Complete 6-Tool Toolkit ($179)</a></li>
+          <li><a href="/compare/">Software Comparisons</a></li>
+        </ul>
+      </div>
+      <div class="u-footer-col">
+        <h3>Free Tools &amp; Guides</h3>
+        <ul>
+          <li><a href="/free">All Free Browser Tools</a></li>
+          <li><a href="/tools/pallet-bid-calculator/">Pallet Max-Bid Calculator</a></li>
+          <li><a href="/ebay-whatnot-fee-calculator">Whatnot &amp; eBay Fee Calculator</a></li>
+          <li><a href="/b-stock-manifest-guide">B-Stock Manifest Guide</a></li>
+          <li><a href="/clean-large-csv-guide">Large CSV Cleaning Guide</a></li>
+        </ul>
+      </div>
+      <div class="u-footer-col">
+        <h3>Support &amp; Trust</h3>
+        <ul>
+          <li><a href="/support">Installation &amp; Onboarding</a></li>
+          <li><a href="/updates">Release Notes &amp; Updates</a></li>
+          <li><a href="/about">About Apex Local Labs</a></li>
+          <li><a href="/partners">Affiliate Program (50%)</a></li>
+          <li><a href="/contact">Contact Support</a></li>
+          <li><a href="/terms">Terms &amp; 30-Day Refund Policy</a></li>
+          <li><a href="/privacy-policy">Privacy Policy</a></li>
+        </ul>
+      </div>
     </div>
-
-            <div style="margin-top:10px;padding-top:10px;border-top:1px solid #1f2937;font-size:0.82rem;">
-                <strong>Compare Alternatives:</strong>
-                <a href="/compare/timebolt-alternative" style="color:#94a3b8;margin:0 6px;">CutFlow Pro vs TimeBolt</a> &bull;
-                <a href="/compare/opus-clip-alternative" style="color:#94a3b8;margin:0 6px;">ClipBounty vs OpusClip</a> &bull;
-                <a href="/compare/b-stock-manifest-analyzer" style="color:#94a3b8;margin:0 6px;">PalletProfit vs Excel</a> &bull;
-                <a href="/compare/builtwith-clay-alternative" style="color:#94a3b8;margin:0 6px;">AgencyPixel vs Clay / BuiltWith</a>
-            </div>
-    
+    <div class="u-footer-bottom">
+      <span>© 2026 Apex Local Labs (GetApexLocal.com). All Rights Reserved.</span>
+      <span>Windows 10/11 (64-bit) Desktop Utilities • Checkout &amp; delivery via Gumroad</span>
+    </div>
+  </div>
 </footer>
-
-<script>
-function calcPallet() {
-    const msrp = parseFloat(document.getElementById('msrp').value) || 0;
-    const recov = (parseFloat(document.getElementById('recov').value) || 0) / 100;
-    const fee = (parseFloat(document.getElementById('fee').value) || 0) / 100;
-    const freight = parseFloat(document.getElementById('freight').value) || 0;
-    const gross = msrp * recov;
-    const net = Math.max(0, gross * (1 - fee) - freight);
-    const maxBid = net / 2;
-    document.getElementById('bidOut').innerText = "Maximum Safe Bid (100% ROI): $" + maxBid.toFixed(2);
-    document.getElementById('netOut').innerText = "Expected Gross Sales: $" + gross.toFixed(2) + " | Net After Fees & Freight: $" + net.toFixed(2);
-}
-calcPallet();
-</script>
-
-<script>
-function toggleMobileNav(btn) {
-    var nav = btn.parentElement.querySelector('.nav-links');
-    if (!nav) return;
-    var isOpen = nav.classList.toggle('open');
-    btn.innerHTML = isOpen ? '&#10005; Close' : '&#9776; Menu';
-    btn.setAttribute('aria-expanded', isOpen ? 'true' : 'false');
-}
-function closeStickyBar(btn) {
-    var bar = btn.closest('.sticky-bar');
-    if (bar) bar.style.display = 'none';
-    document.body.style.paddingBottom = '0px';
-}
-</script>
-
-<script>
-document.addEventListener('DOMContentLoaded', function() {
-    document.querySelectorAll('.yt-facade').forEach(function(facade) {
-        facade.addEventListener('click', function() {
-            var vidId = this.getAttribute('data-video-id');
-            if (!vidId) return;
-            var iframe = document.createElement('iframe');
-            iframe.setAttribute('src', 'https://www.youtube-nocookie.com/embed/' + vidId + '?autoplay=1');
-            iframe.setAttribute('title', this.querySelector('img') ? this.querySelector('img').alt : 'Video');
-            iframe.setAttribute('style', 'position:absolute;top:0;left:0;width:100%;height:100%;border:0;border-radius:8px;');
-            iframe.setAttribute('allow', 'accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share');
-            iframe.setAttribute('allowfullscreen', 'true');
-            this.innerHTML = '';
-            this.appendChild(iframe);
-        });
-    });
-});
-</script>
-
-
-
-<!-- Full-Screen UI Lightbox Modal -->
-<div id="uiLightboxModal" class="ui-lightbox-modal" role="dialog" aria-modal="true" aria-label="Full-Screen UI Inspection">
-    <div class="ui-lightbox-card">
-        <div class="ui-lightbox-header">
-            <h4>
-                <span id="lbAppTitle">CutFlow Pro</span>
-                <span id="lbAppBadge" class="lb-badge">v1.0 Desktop Edition</span>
-            </h4>
-            <button type="button" class="ui-lightbox-close" onclick="closeUiLightbox()" aria-label="Close UI Lightbox">&times;</button>
-        </div>
-        <div class="ui-lightbox-body">
-            <img id="lbAppImg" src="/assets/media/cutflow-ui.webp?v=20261115" alt="Desktop UI Preview" width="1920" height="1080" loading="lazy">
-        </div>
-        <div class="ui-lightbox-footer">
-            <div id="lbAppCaption" class="ui-lightbox-caption">100% Offline Windows 10/11 Desktop Interface</div>
-            <a id="lbAppBtn" href="https://apexlocallabs.gumroad.com/l/cutflow-pro" target="_blank" rel="noopener" class="ui-lightbox-btn">Buy CutFlow Pro &rarr;</a>
-        </div>
-    </div>
-</div>
-
-
-<script>
-function openUiLightbox(imgSrc, title, badge, caption, buyUrl, buyText) {
-    var modal = document.getElementById('uiLightboxModal');
-    if (!modal) return;
-    document.getElementById('lbAppImg').src = imgSrc;
-    document.getElementById('lbAppImg').alt = title + ' ' + (badge || '');
-    document.getElementById('lbAppTitle').textContent = title || 'Desktop Application Preview';
-    var bElem = document.getElementById('lbAppBadge');
-    if (badge) {
-        bElem.textContent = badge;
-        bElem.style.display = 'inline-block';
-    } else {
-        bElem.style.display = 'none';
-    }
-    document.getElementById('lbAppCaption').innerHTML = caption || '100% Offline Windows Desktop UI • Pay Once, Own Forever';
-    var btn = document.getElementById('lbAppBtn');
-    if (buyUrl) {
-        btn.href = buyUrl;
-        btn.innerHTML = buyText || 'Get Lifetime License &rarr;';
-        btn.style.display = 'inline-flex';
-    } else {
-        btn.style.display = 'none';
-    }
-    modal.classList.add('active');
-    document.body.style.overflow = 'hidden';
-}
-
-function closeUiLightbox() {
-    var modal = document.getElementById('uiLightboxModal');
-    if (!modal) return;
-    modal.classList.remove('active');
-    document.body.style.overflow = '';
-}
-
-document.addEventListener('DOMContentLoaded', function() {
-    var modal = document.getElementById('uiLightboxModal');
-    if (modal) {
-        modal.addEventListener('click', function(e) {
-            if (e.target === modal) {
-                closeUiLightbox();
-            }
-        });
-    }
-    document.addEventListener('keydown', function(e) {
-        if (e.key === 'Escape') {
-            closeUiLightbox();
-        }
-    });
-});
-</script>
-
 </body>
 </html>

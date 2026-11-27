@@ -1,0 +1,334 @@
+# -*- coding: utf-8 -*-
+"""
+Complete Automated QA & Verification Suite for GetApexLocal.com Overhaul.
+Runs:
+  1. JS syntax validation (node --check) on all docs/**/*.js
+  2. Financial & Whatnot fee unit tests (node scripts/test_finance.js)
+  3. Static HTML / SEO / Link / Asset / Pricing / Policy / Sitemap / Robots / JSON-LD crawl
+  4. Real Chromium Playwright multi-viewport QA (1440px, 768px, 390px):
+     - Console errors, page errors, failed requests, broken images
+     - Horizontal overflow (0px tolerance)
+     - Mobile menu toggle, lightbox modal, contact form validation
+     - Live cross-page pallet calculator parity (/, /free, /tools/pallet-bid-calculator/, /embed/pallet-calc)
+     - Live Whatnot US tiered fee calculator verification
+     - Visual QA screenshots saved to artifact folder
+"""
+import os, re, sys, json, subprocess, threading, http.server, socketserver
+import xml.etree.ElementTree as ET
+from pathlib import Path
+from collections import Counter, defaultdict
+from html.parser import HTMLParser
+from playwright.sync_api import sync_playwright
+
+REPO = Path(r"C:\Users\Shawn\Desktop\profiles\3rd\home\.gemini\antigravity\scratch\getapexlocal-overhaul")
+DOCS = REPO / "docs"
+SCREENSHOT_DIR = Path(r"C:\Users\Shawn\Desktop\profiles\3rd\home\.gemini\antigravity\brain\5040a384-78c6-4e0d-ac52-41f7045bf5c2\qa_screenshots")
+SCREENSHOT_DIR.mkdir(parents=True, exist_ok=True)
+
+failures = []
+def check(label, cond, detail=""):
+    if cond:
+        print(f"  [PASS] {label}" + (f" ({detail})" if detail else ""))
+    else:
+        print(f"  [FAIL] {label}" + (f" -> {detail}" if detail else ""))
+        failures.append(f"{label}: {detail}")
+
+print("==========================================================")
+print("1. JAVASCRIPT SYNTAX CHECKS (node --check)")
+print("==========================================================")
+js_files = sorted(DOCS.rglob("*.js"))
+for jf in js_files:
+    r = subprocess.run(["node", "--check", str(jf)], capture_output=True, text=True)
+    check(f"JS syntax {jf.relative_to(DOCS)}", r.returncode == 0, r.stderr.strip())
+
+print("\n==========================================================")
+print("2. FINANCIAL & WHATNOT FEE UNIT TESTS")
+print("==========================================================")
+r_fin = subprocess.run(["node", str(REPO / "scripts" / "test_finance.js")], capture_output=True, text=True)
+check("ApexFinance unit test suite", r_fin.returncode == 0, r_fin.stdout.strip().splitlines()[-1] if r_fin.stdout else r_fin.stderr)
+
+print("\n==========================================================")
+print("3. STATIC SITE-WIDE HTML / SEO / ASSET / POLICY AUDIT")
+print("==========================================================")
+class QAHTMLParser(HTMLParser):
+    def __init__(self):
+        super().__init__()
+        self.titles, self.h1s, self.canonicals, self.ids, self.imgs, self.links, self.scripts, self.a_hrefs, self.metas, self.jsonld = [], [], [], [], [], [], [], [], [], []
+        self._in_t = self._in_h1 = self._in_ld = False
+        self._buf = []
+        self.has_main = False
+        self.html_lang = ""
+        self.videos = []
+        self.sources = []
+    def handle_starttag(self, tag, attrs):
+        d = dict(attrs)
+        if tag == "html": self.html_lang = d.get("lang", "")
+        if tag == "main": self.has_main = True
+        if d.get("id"): self.ids.append(d["id"])
+        if tag == "title": self._in_t = True; self._buf = []
+        elif tag == "h1": self._in_h1 = True; self._buf = []
+        elif tag == "meta": self.metas.append(d)
+        elif tag == "link":
+            self.links.append(d)
+            if d.get("rel") == "canonical": self.canonicals.append(d.get("href", ""))
+        elif tag == "img": self.imgs.append(d)
+        elif tag == "video": self.videos.append(d)
+        elif tag == "source": self.sources.append(d)
+        elif tag == "script":
+            self.scripts.append(d)
+            if d.get("type") == "application/ld+json": self._in_ld = True; self._buf = []
+        elif tag == "a": self.a_hrefs.append(d.get("href", ""))
+    def handle_endtag(self, tag):
+        if tag == "title" and self._in_t: self._in_t = False; self.titles.append("".join(self._buf).strip())
+        elif tag == "h1" and self._in_h1: self._in_h1 = False; self.h1s.append(" ".join("".join(self._buf).split()))
+        elif tag == "script" and self._in_ld: self._in_ld = False; self.jsonld.append("".join(self._buf).strip())
+    def handle_data(self, data):
+        if self._in_t or self._in_h1 or self._in_ld: self._buf.append(data)
+
+worker_paths = {"/free-tools", "/free-tools.html", "/agencypixel-hunter-pro", "/agencypixel-hunter-pro.html",
+    "/bundle", "/cutflow", "/pallet", "/palletprofit", "/scrubber", "/datascrubber", "/clipbounty", "/pixel", "/agencypixel", "/showbuilder", "/docs", "/changelog"}
+
+def resolve_local(from_file, url_path):
+    if not url_path or url_path.startswith(("#", "mailto:", "tel:", "javascript:", "data:", "http://", "https://")):
+        return None
+    clean = url_path.split("#")[0].split("?")[0]
+    if not clean or clean in worker_paths or clean.startswith("/pseo/"):
+        return True
+    cand = (DOCS / clean.lstrip("/")) if clean.startswith("/") else (from_file.parent / clean).resolve()
+    if cand.exists():
+        return (cand / "index.html").exists() if cand.is_dir() else True
+    return cand.with_suffix(".html").exists() or (cand / "index.html").exists()
+
+html_files = [f for f in sorted(DOCS.rglob("*.html")) if f.name != "googlec63f7e8032408675.html"]
+broken_links, broken_assets, missing_alt, dup_ids, h1_bad, canon_bad, og_bad, ld_bad, moj_bad = [], [], [], [], [], [], [], [], []
+bare_gumroad = []
+refund_14_hits = []
+titles_seen = defaultdict(list)
+descs_seen = defaultdict(list)
+moj_re = re.compile(r"(?:Ã©|Ã—|â€”|â€“|â€™|â€œ|â€¢|Â©|Â·)")
+
+for hf in html_files:
+    rel = str(hf.relative_to(DOCS)).replace("\\", "/")
+    txt = hf.read_text(encoding="utf-8", errors="replace")
+    p = QAHTMLParser()
+    p.feed(txt)
+    if rel != "free-tools.html": # free-tools.html is a 301-redirected legacy mirror of /free
+        if p.titles: titles_seen[p.titles[0]].append(rel)
+        desc = next((m.get("content", "").strip() for m in p.metas if m.get("name", "").lower() == "description"), "")
+        if desc: descs_seen[desc].append(rel)
+    if len(p.h1s) != 1: h1_bad.append((rel, len(p.h1s)))
+    if len(p.canonicals) != 1 or not p.canonicals[0].startswith("https://getapexlocal.com") or p.canonicals[0].endswith(".html"):
+        canon_bad.append((rel, p.canonicals))
+    og_props = {m.get("property") for m in p.metas if m.get("property", "").startswith("og:")}
+    if not {"og:title", "og:description", "og:image"}.issubset(og_props):
+        og_bad.append((rel, sorted({"og:title", "og:description", "og:image"} - og_props)))
+    dups = {k: v for k, v in Counter(p.ids).items() if v > 1}
+    if dups: dup_ids.append((rel, dups))
+    for j in p.jsonld:
+        try: json.loads(j)
+        except Exception as e: ld_bad.append((rel, str(e)))
+    for img in p.imgs:
+        if not img.get("alt", "").strip(): missing_alt.append((rel, img.get("src", "")))
+        if resolve_local(hf, img.get("src", "")) is False: broken_assets.append((rel, "img", img.get("src", "")))
+    for v in p.videos:
+        if v.get("poster") and resolve_local(hf, v["poster"]) is False: broken_assets.append((rel, "poster", v["poster"]))
+    for s in p.sources:
+        if s.get("src") and resolve_local(hf, s["src"]) is False: broken_assets.append((rel, "source", s["src"]))
+    for sc in p.scripts:
+        if sc.get("src") and resolve_local(hf, sc["src"]) is False: broken_assets.append((rel, "script", sc["src"]))
+    for l in p.links:
+        if l.get("rel") in ("stylesheet", "icon", "manifest") and resolve_local(hf, l.get("href", "")) is False:
+            broken_assets.append((rel, l.get("rel"), l.get("href", "")))
+    for href in p.a_hrefs:
+        if href in ("https://apexlocallabs.gumroad.com", "https://apexlocallabs.gumroad.com/"):
+            bare_gumroad.append((rel, href))
+        elif resolve_local(hf, href) is False:
+            broken_links.append((rel, href))
+    if moj_re.search(txt): moj_bad.append(rel)
+    if re.search(r"14-[Dd]ay", txt): refund_14_hits.append(rel)
+
+dup_titles = {k: v for k, v in titles_seen.items() if len(v) > 1}
+dup_descs = {k: v for k, v in descs_seen.items() if len(v) > 1}
+
+check(f"Crawled {len(html_files)} HTML pages: zero broken internal links", len(broken_links) == 0, str(broken_links[:5]))
+check("Zero broken local assets (img/video/css/js)", len(broken_assets) == 0, str(broken_assets[:5]))
+check("Zero missing image alt attributes", len(missing_alt) == 0, str(missing_alt[:5]))
+check("Zero duplicate HTML IDs", len(dup_ids) == 0, str(dup_ids[:5]))
+check("Exactly 1 H1 on every page", len(h1_bad) == 0, str(h1_bad[:5]))
+check("Valid extensionless canonical on every page", len(canon_bad) == 0, str(canon_bad[:5]))
+check("Complete og:title, og:description, og:image on every page", len(og_bad) == 0, str(og_bad[:5]))
+check("Valid JSON-LD structured data on every page", len(ld_bad) == 0, str(ld_bad[:5]))
+check("Zero duplicate page titles", len(dup_titles) == 0, str(list(dup_titles.items())[:3]))
+check("Zero duplicate meta descriptions", len(dup_descs) == 0, str(list(dup_descs.items())[:3]))
+check("Zero UTF-8 mojibake corruption", len(moj_bad) == 0, str(moj_bad[:5]))
+check("Zero bare storefront Gumroad links", len(bare_gumroad) == 0, str(bare_gumroad[:5]))
+check("Zero conflicting 14-day refund mentions (unified 30-day policy)", len(refund_14_hits) == 0, str(refund_14_hits[:5]))
+
+# Sitemap & robots check
+sm_root = ET.parse(DOCS / "sitemap.xml").getroot()
+ns = {"s": "http://www.sitemaps.org/schemas/sitemap/0.9"}
+sm_locs = [e.text.strip() for e in sm_root.findall(".//s:loc", ns)]
+sm_bad = []
+for u in sm_locs:
+    if not u.startswith("https://getapexlocal.com") or u.endswith(".html") or "/pseo/" in u or "/free-tools" in u:
+        sm_bad.append(("non-canonical", u))
+    else:
+        rel_p = u.replace("https://getapexlocal.com", "") or "/"
+        if rel_p != "/" and resolve_local(DOCS / "index.html", rel_p) is False:
+            sm_bad.append(("missing", u))
+check(f"sitemap.xml valid ({len(sm_locs)} URLs, zero .html/redirects/404s)", len(sm_bad) == 0, str(sm_bad[:5]))
+
+rob_txt = (DOCS / "robots.txt").read_text(encoding="utf-8")
+check("robots.txt preserves AI crawlers & sitemap directive",
+      all(tok in rob_txt for tok in ("GPTBot", "ClaudeBot", "PerplexityBot", "OAI-SearchBot", "Sitemap: https://getapexlocal.com/sitemap.xml")),
+      "verified")
+
+print("\n==========================================================")
+print("4. PLAYWRIGHT MULTI-VIEWPORT & INTERACTIVE BROWSER QA")
+print("==========================================================")
+class CleanUrlHandler(http.server.SimpleHTTPRequestHandler):
+    def __init__(self, *args, **kwargs):
+        super().__init__(*args, directory=str(DOCS), **kwargs)
+    def log_message(self, format, *args): pass
+    def translate_path(self, path):
+        clean = path.split("?")[0].split("#")[0]
+        p = super().translate_path(clean)
+        if not Path(p).exists() and not clean.endswith("/") and Path(p + ".html").exists():
+            return p + ".html"
+        return p
+
+httpd = socketserver.TCPServer(("127.0.0.1", 0), CleanUrlHandler)
+port = httpd.server_address[1]
+threading.Thread(target=httpd.serve_forever, daemon=True).start()
+
+routes = [
+    "/", "/cutflow-pro", "/clipbounty-studio", "/palletprofit-pro",
+    "/showbuilder-pro", "/datascrubber-pro", "/agencypixel-hunter",
+    "/free", "/ebay-whatnot-fee-calculator", "/support", "/updates",
+    "/partners", "/about", "/contact", "/terms", "/privacy-policy",
+    "/tools/pallet-bid-calculator/", "/tools/whatnot-fee-calculator/",
+    "/embed/pallet-calc", "/compare/", "/compare/cutflow-pro-vs-timebolt",
+    "/compare/agencypixel-vs-builtwith"
+]
+viewports = [("desktop", 1440, 900), ("tablet", 768, 1024), ("mobile", 390, 844)]
+vp_issues = []
+
+with sync_playwright() as pw:
+    browser = pw.chromium.launch(headless=True)
+    for vp_name, w, h in viewports:
+        ctx = browser.new_context(viewport={"width": w, "height": h})
+        for route in routes:
+            pg = ctx.new_page()
+            errs, req_fails = [], []
+            pg.on("pageerror", lambda e: errs.append(str(e)))
+            pg.on("console", lambda m: errs.append(m.text) if m.type == "error" and "googletagmanager" not in m.text and "google-analytics" not in m.text else None)
+            pg.on("response", lambda r: req_fails.append(f"{r.status} {r.url}") if f"127.0.0.1:{port}" in r.url and r.status >= 400 else None)
+            pg.goto(f"http://127.0.0.1:{port}{route}", wait_until="domcontentloaded", timeout=15000)
+            pg.wait_for_timeout(300)
+            info = pg.evaluate("""() => {
+                const overflow = document.documentElement.scrollWidth - window.innerWidth;
+                const brokenImgs = Array.from(document.querySelectorAll('img')).filter(i => i.complete && i.naturalWidth === 0).map(i => i.getAttribute('src'));
+                return { overflow, brokenImgs };
+            }""")
+            if info["overflow"] > 1 or info["brokenImgs"] or errs or req_fails:
+                vp_issues.append((vp_name, route, info["overflow"], info["brokenImgs"], errs, req_fails))
+            # Capture visual QA screenshots of key pages
+            if route in ("/", "/cutflow-pro", "/free", "/support") and vp_name in ("desktop", "mobile"):
+                sname = (route.strip("/") or "homepage").replace("/", "_") + f"_{vp_name}.png"
+                pg.screenshot(path=str(SCREENSHOT_DIR / sname), full_page=False)
+            pg.close()
+        ctx.close()
+
+    check(f"Playwright multi-viewport check ({len(routes)*len(viewports)} route×viewport runs: 0 overflow, 0 JS errors, 0 broken images)",
+          len(vp_issues) == 0, str(vp_issues[:5]))
+
+    # Live cross-page pallet calculator parity test in Chromium
+    ctx = browser.new_context(viewport={"width": 1440, "height": 900})
+    calc_outputs = {}
+    for route, pfx in [("/", "home_"), ("/free", "free_"), ("/tools/pallet-bid-calculator/", "tpal_"), ("/embed/pallet-calc", "emb_")]:
+        pg = ctx.new_page()
+        pg.goto(f"http://127.0.0.1:{port}{route}", wait_until="domcontentloaded")
+        pg.wait_for_timeout(300)
+        # Set identical known fixture: MSRP=5000, Recov=35, Damage=0, Unsold=0, Channel=ebay, Orders=0, Freight=220, BP=0, Bid=500, TargetROI=100
+        pg.fill(f"#{pfx}msrp", "5000")
+        pg.fill(f"#{pfx}recov", "35")
+        pg.fill(f"#{pfx}damage", "0")
+        pg.fill(f"#{pfx}unsold", "0")
+        pg.select_option(f"#{pfx}channel", "ebay")
+        pg.fill(f"#{pfx}orders", "0")
+        pg.fill(f"#{pfx}freight", "220")
+        pg.fill(f"#{pfx}bp", "0")
+        pg.fill(f"#{pfx}bid", "500")
+        pg.fill(f"#{pfx}target_roi", "100")
+        pg.wait_for_timeout(150)
+        calc_outputs[route] = {
+            "maxBid": pg.inner_text(f"#{pfx}out_maxbid").strip(),
+            "net": pg.inner_text(f"#{pfx}out_net").strip(),
+            "profit": pg.inner_text(f"#{pfx}out_profit").strip(),
+            "roi": pg.inner_text(f"#{pfx}out_roi").strip()
+        }
+        # Also test invalid negative input shows visible alert on homepage
+        if route == "/":
+            pg.fill(f"#{pfx}msrp", "-100")
+            pg.wait_for_timeout(100)
+            err_vis = pg.is_visible(f"#{pfx}err")
+            check("Pallet calculator shows validation error on negative MSRP", err_vis)
+        pg.close()
+
+    unique_outputs = {json.dumps(v, sort_keys=True) for v in calc_outputs.values()}
+    expected_fixture = {"maxBid": "$539.06", "net": "$1,518.13", "profit": "+$798.13", "roi": "110.9%"}
+    check("Cross-page pallet calculator parity across /, /free, /tools/pallet-bid-calculator/, /embed/pallet-calc",
+          len(unique_outputs) == 1 and calc_outputs["/"] == expected_fixture,
+          f"outputs={calc_outputs['/']} | unique_variants={len(unique_outputs)}")
+
+    # Live Whatnot US Tiered Fee Calculator test in Chromium
+    pg = ctx.new_page()
+    pg.goto(f"http://127.0.0.1:{port}/ebay-whatnot-fee-calculator", wait_until="domcontentloaded")
+    pg.wait_for_timeout(300)
+    pg.fill("#ew_price", "100")
+    pg.fill("#ew_qty", "1")
+    pg.select_option("#ew_cat", "coins")
+    pg.select_option("#ew_tier", "standard")
+    pg.fill("#ew_bship", "10")
+    pg.fill("#ew_tax", "8")
+    pg.fill("#ew_sship", "0")
+    pg.fill("#ew_cogs", "40")
+    pg.wait_for_timeout(150)
+    wn_rate = pg.inner_text("#ew_out_rate").strip()
+    wn_proc = pg.inner_text("#ew_out_proc").strip()
+    check("Whatnot US Coins & Money Standard (4%) + 2.9%+$0.30 on total buyer payment",
+          wn_rate == "4.00%" and wn_proc == "$3.75", f"rate={wn_rate}, proc={wn_proc}")
+    pg.close()
+
+    # Interactive Mobile Menu + Contact Form validation test
+    mctx = browser.new_context(viewport={"width": 390, "height": 844})
+    mpg = mctx.new_page()
+    mpg.goto(f"http://127.0.0.1:{port}/", wait_until="domcontentloaded")
+    mpg.wait_for_timeout(200)
+    mpg.click(".u-mobile-menu-btn")
+    mpg.wait_for_timeout(100)
+    nav_open = mpg.locator("#primary-nav.open").is_visible()
+    mpg.keyboard.press("Escape")
+    mpg.wait_for_timeout(100)
+    nav_closed = not mpg.locator("#primary-nav.open").is_visible()
+    check("Mobile navigation opens on click and closes on Escape", nav_open and nav_closed)
+
+    mpg.goto(f"http://127.0.0.1:{port}/contact", wait_until="domcontentloaded")
+    mpg.fill("#c_email", "bad-email")
+    mpg.fill("#c_msg", "hi")
+    mpg.click('button[type="submit"]')
+    mpg.wait_for_timeout(100)
+    check("Contact form validation rejects invalid email & short message", mpg.is_visible("#c_err"))
+    mctx.close()
+    ctx.close()
+    browser.close()
+
+httpd.shutdown()
+
+print("\n==========================================================")
+if failures:
+    print(f"QA FAILED with {len(failures)} failure(s):")
+    for f in failures: print(" -", f)
+    sys.exit(1)
+else:
+    print("ALL AUTOMATED QA CHECKS PASSED WITH ZERO FAILURES!")

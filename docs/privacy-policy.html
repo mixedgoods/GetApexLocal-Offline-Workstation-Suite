@@ -1,160 +1,140 @@
 <!DOCTYPE html>
-
 <html lang="en">
 <head>
-<script defer="" src="/site-config.js"></script>
-<meta charset="utf-8"/>
-<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
-<title>Privacy Policy | Apex Local Labs Desktop Utilities</title>
-<meta name="description" content="Privacy Policy for Apex Local Labs. Our standalone Windows desktop software processes your files locally on your machine with zero data harvesting.">
-<meta content="GetApexLocal.com" name="author"/>
-<meta content="index, follow" name="robots"/>
-<meta content="#07050d" name="theme-color"/>
-<link href="/favicon.svg" rel="icon" type="image/svg+xml"/>
-<link href="/manifest.json" rel="manifest"/>
-<link href="https://getapexlocal.com/privacy-policy" rel="canonical"/>
-<script type="application/ld+json">
-{
-  "@context": "https://schema.org",
-  "@graph": [
-    {
-      "@type": "BreadcrumbList",
-      "itemListElement": [
-        {
-          "@type": "ListItem",
-          "position": 1,
-          "name": "GetApexLocal.com",
-          "item": "https://getapexlocal.com/"
-        },
-        {
-          "@type": "ListItem",
-          "position": 2,
-          "name": "Privacy Policy",
-          "item": "https://getapexlocal.com/privacy-policy"
-        }
-      ]
-    },
-    {
-      "@type": "WebPage",
-      "@id": "https://getapexlocal.com/privacy-policy",
-      "url": "https://getapexlocal.com/privacy-policy",
-      "name": "Privacy Policy — GetApexLocal.com"
-    }
-  ]
-}
-</script>
-<style>
-        :root {
-            --bg-dark: #07050d; --bg-card: #120e1e; --border-card: #271e3d;
-            --neon-pink: #ff2a8d; --neon-cyan: #00f0ff; --neon-green: #00ff88;
-            --text-main: #f4f4f8; --text-muted: #9590a8;
-            --font-heading: 'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, sans-serif;
-            --font-mono: 'Consolas', 'Courier New', monospace;
-        }
-        * { box-sizing: border-box; margin: 0; padding: 0; font-family: var(--font-heading); }
-        body {
-            background-color: var(--bg-dark); color: var(--text-main); line-height: 1.7;
-            background-image:
-                radial-gradient(circle at 15% 10%, rgba(255, 42, 141, 0.08) 0%, transparent 45%),
-                radial-gradient(circle at 85% 85%, rgba(0, 240, 255, 0.07) 0%, transparent 45%),
-                linear-gradient(rgba(255, 255, 255, 0.015) 1px, transparent 1px),
-                linear-gradient(90deg, rgba(255, 255, 255, 0.015) 1px, transparent 1px);
-            background-size: 100% 100%, 100% 100%, 40px 40px, 40px 40px;
-            background-attachment: fixed;
-        }
-        .container { max-width: 960px; margin: 0 auto; padding: 0 1rem; }
-        header {
-            position: sticky; top: 0; z-index: 1000;
-            background: rgba(9, 7, 16, 0.96); backdrop-filter: blur(14px);
-            border-bottom: 1px solid rgba(255, 255, 255, 0.08);
-            padding: 0.65rem 1rem;
-        }
-        .nav { max-width: 1140px; margin: 0 auto; display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 0.8rem; }
-        .logo { font-weight: 900; font-size: 1.2rem; color: #fff; text-decoration: none; text-transform: uppercase; }
-        .nav-links { display: flex; align-items: center; gap: 0.55rem; flex-wrap: wrap; }
-        .nav-link {
-            background: rgba(255,255,255,0.06); border: 1px solid var(--border-card);
-            color: #cbd5e1; padding: 0.45rem 0.85rem; border-radius: 6px;
-            font-weight: 700; font-size: 0.8rem; text-transform: uppercase; text-decoration: none;
-        }
-        .nav-link:hover { border-color: var(--neon-cyan); color: #fff; }
-        .nav-btn { background: linear-gradient(90deg, #ff2a8d, #ff5e00); color: #fff; padding: 0.5rem 1rem; border-radius: 6px; font-weight: 900; font-size: 0.8rem; text-transform: uppercase; text-decoration: none; }
-        .mobile-menu-btn { display: none; background: rgba(255,255,255,0.08); border: 1px solid var(--border-card); color: #fff; padding: 8px 14px; border-radius: 6px; font-weight: 800; cursor: pointer; }
-        @media (max-width: 900px) {
-            .mobile-menu-btn { display: inline-flex; margin-left: auto; }
-            .nav-links { display: none; width: 100%; flex-direction: column; align-items: stretch; padding-top: 12px; }
-            .nav-links.open { display: flex; }
-        }
-        .doc-card { background: var(--bg-card); border: 1px solid var(--border-card); border-radius: 12px; padding: 2.25rem; margin: 2.5rem 0; }
-        h1 { font-size: 2.2rem; color: #fff; margin-bottom: 0.5rem; }
-        .meta { font-family: var(--font-mono); font-size: 0.82rem; color: var(--neon-cyan); margin-bottom: 1.75rem; }
-        h2 { font-size: 1.25rem; color: #fff; margin: 1.65rem 0 0.6rem; border-bottom: 1px solid var(--border-card); padding-bottom: 0.35rem; }
-        p, li { color: #cbd5e1; font-size: 0.96rem; margin-bottom: 0.75rem; }
-        ul { padding-left: 1.35rem; }
-        a { color: var(--neon-cyan); }
-        footer { border-top: 1px solid var(--border-card); padding: 2rem 1rem; text-align: center; color: var(--text-muted); font-size: 0.86rem; }
-        footer a { color: #cbd5e1; text-decoration: none; }
-    </style>
-</head>
-<body>
-<header>
-<div class="nav">
-<a class="logo" href="/">⚡ GetApexLocal.com</a>
-<button aria-expanded="false" aria-label="Toggle Menu" class="mobile-menu-btn" onclick="toggleMobileNav(this)" type="button">☰ Menu</button>
-<nav aria-label="Main Navigation" class="nav-links">
-<a class="nav-link" href="/">All 6 Tools</a>
-<a class="nav-link" href="/free">Free Calculators</a>
-<a class="nav-link" href="/partners">50% Affiliate</a>
-<a class="nav-link" href="/about">About</a>
-<a class="nav-link" href="/contact">Contact</a>
-<a class="nav-btn" data-platform="gumroad" data-product="bundle" href="https://apexlocallabs.gumroad.com/l/apex-pro-bundle" rel="noopener" target="_blank">Get 6-Tool Toolkit ($179) →</a>
-</nav>
-</div>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Privacy Policy | Apex Local Labs</title>
+  <meta name="description" content="Privacy policy for GetApexLocal.com and Apex Local Labs Windows desktop utilities. Local file handling, Gumroad payment processing, and minimal GA4 analytics disclosures.">
+  <meta name="author" content="Apex Local Labs">
+  <meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1">
+  <meta name="theme-color" content="#080d17">
+  <meta name="google-site-verification" content="XPL5lagliUJ9nubgveZVSSllqgfhy2aOAaixmYM0_dQ">
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg">
+  <link rel="manifest" href="/manifest.webmanifest">
+  <link rel="canonical" href="https://getapexlocal.com/privacy-policy">
+  <link rel="alternate" type="application/rss+xml" title="Apex Local Labs RSS Feed" href="https://getapexlocal.com/rss.xml">
+  <link rel="alternate" type="text/plain" href="/llms.txt" title="AI &amp; LLM Context">
+  <meta property="og:title" content="Privacy Policy | Apex Local Labs">
+  <meta property="og:description" content="Privacy policy for GetApexLocal.com and Apex Local Labs Windows desktop utilities. Local file handling, Gumroad payment processing, and minimal GA4 analytics disclosures.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://getapexlocal.com/privacy-policy">
+  <meta property="og:image" content="https://getapexlocal.com/og-banner.svg">
+  <meta property="og:site_name" content="Apex Local Labs">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Privacy Policy | Apex Local Labs">
+  <meta name="twitter:description" content="Privacy policy for GetApexLocal.com and Apex Local Labs Windows desktop utilities. Local file handling, Gumroad payment processing, and minimal GA4 analytics disclosures.">
+  <meta name="twitter:image" content="https://getapexlocal.com/og-banner.svg">
+  <link rel="stylesheet" href="/assets/unified.css">
+  <script defer src="/site-config.js"></script>
+  
+  
+</head><body>
+<a class="skip-link" href="#main-content">Skip to main content</a>
+<header class="u-header">
+  <div class="u-header-inner">
+    <a class="u-logo" href="/">
+      <span class="u-logo-mark" aria-hidden="true">A</span>
+      <span>Apex Local Labs</span>
+    </a>
+    <button type="button" class="u-mobile-menu-btn" aria-expanded="false" aria-controls="primary-nav" onclick="toggleMobileNav(this)">Menu ☰</button>
+    <nav id="primary-nav" class="u-nav-links" aria-label="Main Navigation">
+      <a href="/#products">Products</a>
+      <a href="/free">Free Tools</a>
+      <a href="/compare/">Comparisons</a>
+      <a href="/support">Support &amp; Docs</a>
+      <a href="/updates">Updates</a>
+      <a href="/partners">Affiliates</a>
+      <a class="u-nav-cta" data-product="bundle" href="https://apexlocallabs.gumroad.com/l/apex-pro-bundle" target="_blank" rel="noopener">All-6 Toolkit ($179)</a>
+    </nav>
+  </div>
 </header>
-<main class="container">
-<article class="doc-card">
-<h1>Privacy Policy</h1>
-<p class="meta">Effective Date: November 20, 2026 • Controller: GetApexLocal.com</p>
-<p><strong>GetApexLocal.com</strong> respects your data sovereignty. Our entire software suite is engineered around offline-first local execution so your sensitive video recordings, wholesale liquidation manifests, and B2B prospect spreadsheets stay strictly on your own computer.</p>
-<h2>1. Desktop Software Zero-Telemetry Guarantee</h2>
-<p>When you run CutFlow Pro, ClipBounty Studio, PalletProfit Pro, ShowBuilder Pro, DataScrubber Pro, or AgencyPixel Hunter Pro on Windows 10 or Windows 11:</p>
-<ul>
-<li>Videos, audio tracks, CSV spreadsheets, and manifests processed locally are never uploaded to GetApexLocal.com servers.</li>
-<li>We do not collect background usage logs, keystrokes, or contents of your input files.</li>
-<li>AgencyPixel Hunter Pro connects strictly from your local machine to the public business domains you supply so you remain in complete control of outbound scan traffic.</li>
-</ul>
-<h2>2. Free Browser Calculators (`/free` &amp; `/tools/`)</h2>
-<p>All free calculators and preview CSV scrubbers hosted on GetApexLocal.com run 100% client-side inside your web browser using JavaScript. Pasted CSV rows, pallet MSRPs, and phone lists remain exclusively in your browser session memory and are never transmitted to any backend database.</p>
-<h2>3. Website Analytics, Advertising &amp; Cookies</h2>
-<ul>
-<li><strong>Analytics:</strong> This website may use Google Analytics 4 (configured in <code>/site-config.js</code>) to measure aggregate pageviews and outbound checkout button interactions.</li>
-<li><strong>Local Browser Storage:</strong> Click-intent counters (`localStorage`) store anonymized product button click timestamps locally in your browser.</li>
-<li><strong>Optional Advertising:</strong> If Google AdSense or display partners are activated by the site operator in <code>/site-config.js</code> and <code>/ads.txt</code>, third-party ad cookies apply under Google's ad privacy standards.</li>
-</ul>
-<h2>4. Payment Processing &amp; Storefronts</h2>
-<p>Purchases and digital deliveries are processed securely through independent third-party merchant platforms: <strong>Gumroad</strong> (`apexlocallabs.gumroad.com`), <strong>Whop</strong> (`whop.com/apexlocallabs`), and <strong>Payhip</strong> (`payhip.com/getapexlocal`). GetApexLocal.com never stores full credit card numbers or PayPal credentials directly.</p>
-<h2>5. GDPR, CCPA &amp; Contact Rights</h2>
-<p>To request deletion of direct support email correspondence, verify an order receipt, or ask privacy questions, email <a data-contact-email="" href="mailto:support@getapexlocal.com">support@getapexlocal.com</a>.</p>
-</article>
+<main id="main-content">
+  <section class="u-section" style="padding-top:42px;">
+    <div class="u-container-narrow">
+      <nav class="u-breadcrumb" aria-label="Breadcrumb"><a href="/">Home</a> <span>/</span> <span aria-current="page">Privacy Policy</span></nav>
+      <article class="u-card" style="padding:32px;">
+        <h1>Privacy Policy</h1>
+        <p class="muted" style="font-family:var(--font-mono);font-size:0.84rem;">Last Updated: 2026-11-27 • Publisher: Apex Local Labs (GetApexLocal.com)</p>
+        <h2>1. Desktop Software Data Handling</h2>
+        <p>Apex Local Labs desktop utilities do not collect telemetry, do not require an account login, and do not upload your videos, liquidation manifests, or lead CSV files to Apex Local Labs servers. Specifically:</p>
+        <ul class="u-list">
+          <li><strong>100% Offline Apps:</strong> CutFlow Pro and DataScrubber Pro perform zero background network calls.</li>
+          <li><strong>Offline Core with Optional User-Triggered Lookups:</strong> ClipBounty Studio (optional BYO OpenAI/Groq API key), PalletProfit Pro (optional public Google Sheets URL fetch), and ShowBuilder Pro (optional OpenFoodFacts barcode lookup) only contact third-party services if you explicitly use those optional features.</li>
+          <li><strong>Direct Local Web Scanner:</strong> AgencyPixel Hunter Pro connects directly from your Windows PC to the public target websites you provide in your CSV/TXT list; your input lists and enriched exports stay solely on your local storage.</li>
+        </ul>
+        <h2>2. Browser Calculators</h2>
+        <p>All interactive calculators on GetApexLocal.com execute strictly client-side in your web browser. Numbers or text you enter are never sent to our servers.</p>
+        <h2>3. Website Analytics &amp; Checkout</h2>
+        <p>GetApexLocal.com uses Google Analytics 4 (with IP anonymization enabled) to measure page views, free-tool engagement, and outbound checkout button clicks. Payments, billing details, VAT/sales tax, and download delivery are processed exclusively by Gumroad under <a href="https://gumroad.com/privacy" target="_blank" rel="noopener">Gumroad's Privacy Policy</a>. We do not collect or store payment card numbers.</p>
+        <h2>4. Email Communications &amp; Consent</h2>
+        <p>We only reply to support emails you send us. Product release notifications are sent via Gumroad solely in accordance with your Gumroad buyer notification settings. We do not sell email lists or send unsolicited marketing emails.</p>
+        <h2>5. Contact</h2>
+        <p>Privacy questions or data deletion requests: <a data-contact-email href="mailto:support@getapexlocal.com">support@getapexlocal.com</a>.</p>
+      </article>
+    </div>
+  </section>
 </main>
-<footer>
-<div class="container">
-<p>© 2026 GetApexLocal.com. All Rights Reserved.</p>
-<p style="margin-top:8px;">
-<a href="/">Home</a> •
-            <a href="/free">Free Calculators</a> •
-            <a href="/about">About</a> •
-            <a href="/contact">Contact</a> •
-            <a href="/privacy-policy">Privacy Policy</a> •
-            <a href="/terms">Terms &amp; Refund Policy</a>
-</p>
-</div>
+<footer class="u-footer">
+  <div class="u-container">
+    <div class="u-footer-grid">
+      <div>
+        <a class="u-logo" href="/" style="margin-bottom:12px;">
+          <span class="u-logo-mark" aria-hidden="true">A</span>
+          <span>Apex Local Labs</span>
+        </a>
+        <p style="font-size:0.88rem;color:var(--text-muted);margin-bottom:12px;">
+          Practical Windows 10/11 desktop software for video creators, resellers, and data/agency operators. One-time commercial licenses. No mandatory subscriptions.
+        </p>
+        <p style="font-size:0.84rem;color:var(--text-muted);margin:0;">
+          Support: <a data-contact-email href="mailto:support@getapexlocal.com">support@getapexlocal.com</a>
+        </p>
+      </div>
+      <div class="u-footer-col">
+        <h3>Video &amp; Reselling</h3>
+        <ul>
+          <li><a href="/cutflow-pro">CutFlow Pro ($49)</a></li>
+          <li><a href="/clipbounty-studio">ClipBounty Studio ($49)</a></li>
+          <li><a href="/palletprofit-pro">PalletProfit Pro ($39)</a></li>
+          <li><a href="/showbuilder-pro">ShowBuilder Pro ($49)</a></li>
+        </ul>
+      </div>
+      <div class="u-footer-col">
+        <h3>Data &amp; Agency</h3>
+        <ul>
+          <li><a href="/datascrubber-pro">DataScrubber Pro ($39)</a></li>
+          <li><a href="/agencypixel-hunter">AgencyPixel Hunter ($59)</a></li>
+          <li><a href="/#toolkit">Complete 6-Tool Toolkit ($179)</a></li>
+          <li><a href="/compare/">Software Comparisons</a></li>
+        </ul>
+      </div>
+      <div class="u-footer-col">
+        <h3>Free Tools &amp; Guides</h3>
+        <ul>
+          <li><a href="/free">All Free Browser Tools</a></li>
+          <li><a href="/tools/pallet-bid-calculator/">Pallet Max-Bid Calculator</a></li>
+          <li><a href="/ebay-whatnot-fee-calculator">Whatnot &amp; eBay Fee Calculator</a></li>
+          <li><a href="/b-stock-manifest-guide">B-Stock Manifest Guide</a></li>
+          <li><a href="/clean-large-csv-guide">Large CSV Cleaning Guide</a></li>
+        </ul>
+      </div>
+      <div class="u-footer-col">
+        <h3>Support &amp; Trust</h3>
+        <ul>
+          <li><a href="/support">Installation &amp; Onboarding</a></li>
+          <li><a href="/updates">Release Notes &amp; Updates</a></li>
+          <li><a href="/about">About Apex Local Labs</a></li>
+          <li><a href="/partners">Affiliate Program (50%)</a></li>
+          <li><a href="/contact">Contact Support</a></li>
+          <li><a href="/terms">Terms &amp; 30-Day Refund Policy</a></li>
+          <li><a href="/privacy-policy">Privacy Policy</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="u-footer-bottom">
+      <span>© 2026 Apex Local Labs (GetApexLocal.com). All Rights Reserved.</span>
+      <span>Windows 10/11 (64-bit) Desktop Utilities • Checkout &amp; delivery via Gumroad</span>
+    </div>
+  </div>
 </footer>
-<script>
-function toggleMobileNav(btn) {
-    var nav = btn.parentElement.querySelector('.nav-links');
-    if (nav) nav.classList.toggle('open');
-}
-</script>
 </body>
 </html>

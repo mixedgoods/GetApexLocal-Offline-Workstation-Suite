@@ -3,437 +3,160 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Free Whatnot & eBay Seller Fee Calculator | ShowBuilder Pro</title>
-  <meta name="description" content="Compare Whatnot (8% + 2.9%) and eBay seller fees, shipping weights, and net auction profit per item in seconds. 100% free browser tool.">
+  <title>Free Whatnot US Fee Calculator (2026 Rolling 4-Week Tiers) | Apex Local Labs</title>
+  <meta name="description" content="Free Whatnot US seller fee calculator with rolling 4-week volume tiers, Coins &amp; Money 4% rate, $1,500 high-value cap, and 2.9% + $0.30 payment processing on total buyer payment.">
+  <meta name="author" content="Apex Local Labs">
   <meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1">
+  <meta name="theme-color" content="#080d17">
+  <meta name="google-site-verification" content="XPL5lagliUJ9nubgveZVSSllqgfhy2aOAaixmYM0_dQ">
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg">
+  <link rel="manifest" href="/manifest.webmanifest">
   <link rel="canonical" href="https://getapexlocal.com/tools/whatnot-fee-calculator/">
-  <link rel="icon" type="image/svg+xml" href="https://getapexlocal.com/favicon.svg">
-
-  <!-- OpenGraph / Social -->
+  <link rel="alternate" type="application/rss+xml" title="Apex Local Labs RSS Feed" href="https://getapexlocal.com/rss.xml">
+  <link rel="alternate" type="text/plain" href="/llms.txt" title="AI &amp; LLM Context">
+  <meta property="og:title" content="Free Whatnot US Fee Calculator (2026 Rolling 4-Week Tiers) | Apex Local Labs">
+  <meta property="og:description" content="Free Whatnot US seller fee calculator with rolling 4-week volume tiers, Coins &amp; Money 4% rate, $1,500 high-value cap, and 2.9% + $0.30 payment processing on total buyer payment.">
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://getapexlocal.com/tools/whatnot-fee-calculator/">
-  <meta property="og:title" content="Whatnot & eBay Live Auction Fee + Shipping Profit Calculator | ShowBuilder Pro">
-  <meta property="og:description" content="Calculate exact net take-home payout, platform commissions, payment processing cuts, and shipping costs on Whatnot, eBay Live, and TikTok Shop streams.">
-  <meta property="og:site_name" content="GetApexLocal.com">
+  <meta property="og:image" content="https://getapexlocal.com/og-banner.svg">
+  <meta property="og:site_name" content="Apex Local Labs">
   <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:title" content="Whatnot & eBay Live Auction Fee + Shipping Profit Calculator | ShowBuilder Pro">
-  <meta name="twitter:description" content="Calculate exact net take-home payout, platform commissions, payment processing cuts, and shipping costs on Whatnot, eBay Live, and TikTok Shop streams.">
-
-  <!-- Schema.org WebApplication -->
-  <script type="application/ld+json">
-  {
-    "@context": "https://schema.org",
-    "@type": "WebApplication",
-    "name": "Whatnot & eBay Live Auction Fee + Shipping Profit Calculator",
-    "url": "https://getapexlocal.com/tools/whatnot-fee-calculator/",
-    "applicationCategory": "BusinessApplication",
-    "operatingSystem": "All",
-    "offers": {
-      "@type": "Offer",
-      "price": "0.00",
-      "priceCurrency": "USD"
-    },
-    "author": {
-      "@type": "Organization",
-      "name": "GetApexLocal.com",
-      "url": "https://getapexlocal.com"
-    }
-  }
-  </script>
-
-  <style>
-
-:root {
-  --bg: #090d16;
-  --surface: #0f172a;
-  --card: #131c31;
-  --card-border: #1e293b;
-  --input-bg: #0b1120;
-  --input-border: #334155;
-  --text: #f8fafc;
-  --muted: #94a3b8;
-  --dim: #64748b;
-  --emerald: #10b981;
-  --emerald-glow: rgba(16, 185, 129, 0.2);
-  --blue: #38bdf8;
-  --blue-glow: rgba(56, 189, 248, 0.2);
-  --amber: #f59e0b;
-  --rose: #f43f5e;
-  --purple: #a855f7;
-}
-
-* { box-sizing: border-box; margin: 0; padding: 0; font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif; }
-body { background: var(--bg); color: var(--text); line-height: 1.5; padding: 0; min-height: 100vh; display: flex; flex-direction: column; }
-.header-nav { background: rgba(15, 23, 42, 0.85); backdrop-filter: blur(12px); border-bottom: 1px solid var(--card-border); padding: 14px 24px; display: flex; justify-content: space-between; align-items: center; position: sticky; top: 0; z-index: 50; }
-.brand-link { display: flex; align-items: center; gap: 10px; text-decoration: none; color: #fff; font-weight: 700; font-size: 1.1rem; }
-.brand-badge { background: linear-gradient(135deg, #2563eb, #38bdf8); color: #fff; font-size: 0.72rem; padding: 2px 8px; border-radius: 9999px; text-transform: uppercase; font-weight: 800; letter-spacing: 0.05em; }
-.nav-links { display: flex; gap: 16px; align-items: center; }
-.nav-links a { color: var(--muted); text-decoration: none; font-size: 0.9rem; transition: color 0.2s; }
-.nav-links a:hover { color: #fff; }
-.cta-pill { background: linear-gradient(135deg, #10b981, #059669); color: #fff; font-weight: 600; padding: 6px 14px; border-radius: 6px; font-size: 0.85rem; text-decoration: none; box-shadow: 0 4px 12px var(--emerald-glow); }
-.cta-pill:hover { opacity: 0.95; }
-
-.main-container { max-width: 1180px; margin: 32px auto 60px; padding: 0 20px; width: 100%; flex: 1; }
-.hero-sec { text-align: center; margin-bottom: 32px; }
-.tag-pill { display: inline-flex; align-items: center; gap: 6px; background: rgba(56, 189, 248, 0.1); border: 1px solid rgba(56, 189, 248, 0.3); color: var(--blue); padding: 4px 12px; border-radius: 9999px; font-size: 0.8rem; font-weight: 600; text-transform: uppercase; letter-spacing: 0.06em; margin-bottom: 12px; }
-.hero-sec h1 { font-size: 2.2rem; font-weight: 800; letter-spacing: -0.02em; color: #fff; margin-bottom: 12px; line-height: 1.25; }
-.hero-sec p { color: var(--muted); font-size: 1.05rem; max-width: 720px; margin: 0 auto; }
-
-.calc-grid { display: grid; grid-template-columns: 1.15fr 0.85fr; gap: 28px; }
-@media (max-width: 860px) { .calc-grid { grid-template-columns: 1fr; } }
-
-.card { background: var(--card); border: 1px solid var(--card-border); border-radius: 12px; padding: 24px; position: relative; }
-.card-header { font-size: 1.15rem; font-weight: 700; color: #fff; margin-bottom: 18px; display: flex; align-items: center; justify-content: space-between; border-bottom: 1px solid var(--card-border); padding-bottom: 12px; }
-.badge-free { background: rgba(16, 185, 129, 0.15); color: var(--emerald); font-size: 0.75rem; padding: 3px 8px; border-radius: 4px; font-weight: 700; }
-
-.field-group { margin-bottom: 20px; }
-.field-label { display: flex; justify-content: space-between; font-size: 0.88rem; font-weight: 600; color: var(--text); margin-bottom: 6px; }
-.field-label span.hint { color: var(--dim); font-size: 0.78rem; font-weight: 400; }
-.input-wrap { position: relative; display: flex; align-items: center; }
-.input-prefix { position: absolute; left: 12px; color: var(--dim); font-weight: 600; font-size: 0.95rem; pointer-events: none; }
-.input-suffix { position: absolute; right: 12px; color: var(--dim); font-size: 0.85rem; pointer-events: none; }
-.field-input { width: 100%; background: var(--input-bg); border: 1px solid var(--input-border); border-radius: 8px; color: #fff; font-size: 0.98rem; padding: 10px 12px; outline: none; transition: border-color 0.2s, box-shadow 0.2s; }
-.field-input.has-prefix { padding-left: 28px; }
-.field-input.has-suffix { padding-right: 48px; }
-.field-input:focus { border-color: var(--blue); box-shadow: 0 0 0 3px var(--blue-glow); }
-.field-select { width: 100%; background: var(--input-bg); border: 1px solid var(--input-border); border-radius: 8px; color: #fff; font-size: 0.95rem; padding: 10px 12px; outline: none; }
-.field-slider { width: 100%; margin-top: 8px; accent-color: var(--blue); cursor: pointer; }
-
-.results-card { background: linear-gradient(180deg, #16203a 0%, #111827 100%); border: 1px solid #2b3a58; }
-.metric-highlight { background: rgba(11, 17, 32, 0.7); border: 1px solid var(--card-border); border-radius: 10px; padding: 16px; margin-bottom: 16px; text-align: center; }
-.metric-title { font-size: 0.82rem; font-weight: 600; text-transform: uppercase; letter-spacing: 0.05em; color: var(--muted); margin-bottom: 4px; }
-.metric-val { font-size: 2.2rem; font-weight: 800; color: var(--emerald); line-height: 1.1; }
-.metric-val.amber { color: var(--amber); }
-.metric-val.blue { color: var(--blue); }
-.metric-val.rose { color: var(--rose); }
-.metric-subtitle { font-size: 0.8rem; color: var(--dim); margin-top: 4px; }
-
-.breakdown-row { display: flex; justify-content: space-between; align-items: center; padding: 10px 0; border-bottom: 1px solid rgba(255, 255, 255, 0.06); font-size: 0.9rem; }
-.breakdown-row:last-child { border-bottom: none; }
-.breakdown-label { color: var(--muted); }
-.breakdown-value { font-weight: 700; color: #fff; }
-.breakdown-value.pos { color: var(--emerald); }
-.breakdown-value.neg { color: var(--rose); }
-
-.pitch-box { margin-top: 24px; background: linear-gradient(135deg, rgba(37, 99, 235, 0.15), rgba(16, 185, 129, 0.15)); border: 1px solid rgba(56, 189, 248, 0.35); border-radius: 10px; padding: 20px; }
-.pitch-badge { background: #2563eb; color: #fff; font-size: 0.7rem; font-weight: 800; text-transform: uppercase; padding: 2px 8px; border-radius: 4px; display: inline-block; margin-bottom: 8px; }
-.pitch-title { font-size: 1.05rem; font-weight: 800; color: #fff; margin-bottom: 6px; }
-.pitch-desc { font-size: 0.85rem; color: #cbd5e1; line-height: 1.45; margin-bottom: 16px; }
-.pitch-cta-btn { display: block; text-align: center; background: linear-gradient(135deg, #10b981, #059669); color: #fff; font-weight: 700; font-size: 0.95rem; padding: 12px 18px; border-radius: 8px; text-decoration: none; box-shadow: 0 4px 14px var(--emerald-glow); transition: transform 0.15s, opacity 0.15s; }
-.pitch-cta-btn:hover { transform: translateY(-1px); opacity: 0.95; }
-.alt-buy-links { margin-top: 12px; display: flex; justify-content: center; gap: 12px; font-size: 0.78rem; }
-.alt-buy-links a { color: var(--muted); text-decoration: none; border-bottom: 1px dotted var(--dim); }
-.alt-buy-links a:hover { color: #fff; }
-
-.comparison-card { margin-top: 40px; background: var(--surface); border: 1px solid var(--card-border); border-radius: 12px; padding: 28px; }
-.comparison-card h2 { font-size: 1.4rem; font-weight: 700; color: #fff; margin-bottom: 16px; }
-.comparison-card p { color: var(--muted); font-size: 0.95rem; line-height: 1.6; margin-bottom: 16px; }
-.table-wrap { overflow-x: auto; margin-top: 20px; }
-table.seo-table { width: 100%; border-collapse: collapse; font-size: 0.9rem; text-align: left; }
-table.seo-table th { background: #0b1120; color: #fff; padding: 12px 16px; border-bottom: 2px solid var(--card-border); font-weight: 700; }
-table.seo-table td { padding: 12px 16px; border-bottom: 1px solid var(--card-border); color: #cbd5e1; }
-table.seo-table tr:hover td { background: rgba(255,255,255,0.02); }
-
-.faq-sec { margin-top: 40px; }
-.faq-sec h2 { font-size: 1.4rem; font-weight: 700; color: #fff; margin-bottom: 20px; }
-.faq-item { background: var(--card); border: 1px solid var(--card-border); border-radius: 8px; padding: 18px 20px; margin-bottom: 12px; }
-.faq-item h3 { font-size: 1rem; font-weight: 700; color: #fff; margin-bottom: 8px; }
-.faq-item p { color: var(--muted); font-size: 0.9rem; line-height: 1.5; }
-
-footer.site-footer { background: #070a11; border-top: 1px solid var(--card-border); padding: 40px 20px 30px; margin-top: auto; font-size: 0.85rem; color: var(--dim); }
-.footer-wrap { max-width: 1180px; margin: 0 auto; display: grid; grid-template-columns: 2fr 1fr 1fr 1fr; gap: 30px; margin-bottom: 30px; }
-@media (max-width: 768px) { .footer-wrap { grid-template-columns: 1fr; } }
-.footer-col h4 { color: #fff; font-size: 0.92rem; font-weight: 700; margin-bottom: 12px; text-transform: uppercase; letter-spacing: 0.05em; }
-.footer-col ul { list-style: none; }
-.footer-col ul li { margin-bottom: 8px; }
-.footer-col ul li a { color: var(--muted); text-decoration: none; transition: color 0.2s; }
-.footer-col ul li a:hover { color: #fff; }
-.footer-bottom { max-width: 1180px; margin: 0 auto; padding-top: 20px; border-top: 1px solid var(--card-border); text-align: center; color: var(--dim); }
-
-  </style>
-</head>
-<body>
-
-  <header class="header-nav">
-    <a href="https://getapexlocal.com" class="brand-link">
-      <span>GetApexLocal</span>
-      <span class="brand-badge">Tools</span>
+  <meta name="twitter:title" content="Free Whatnot US Fee Calculator (2026 Rolling 4-Week Tiers) | Apex Local Labs">
+  <meta name="twitter:description" content="Free Whatnot US seller fee calculator with rolling 4-week volume tiers, Coins &amp; Money 4% rate, $1,500 high-value cap, and 2.9% + $0.30 payment processing on total buyer payment.">
+  <meta name="twitter:image" content="https://getapexlocal.com/og-banner.svg">
+  <link rel="stylesheet" href="/assets/unified.css">
+  <script defer src="/site-config.js"></script>
+  
+  <script defer src="/assets/js/marketplace-fees.js"></script>
+  <script defer src="/assets/js/pallet-ui.js"></script>
+</head><body>
+<a class="skip-link" href="#main-content">Skip to main content</a>
+<header class="u-header">
+  <div class="u-header-inner">
+    <a class="u-logo" href="/">
+      <span class="u-logo-mark" aria-hidden="true">A</span>
+      <span>Apex Local Labs</span>
     </a>
-    <nav class="nav-links">
-      <a href="https://getapexlocal.com/#tools">All 6 Tools</a>
-      <a href="https://getapexlocal.com/compare/">Comparisons</a>
-      <a href="https://apexlocallabs.gumroad.com" target="_blank" rel="noopener">Gumroad</a>
-      <a href="https://getapexlocal.com" class="cta-pill">Explore Workstations</a>
+    <button type="button" class="u-mobile-menu-btn" aria-expanded="false" aria-controls="primary-nav" onclick="toggleMobileNav(this)">Menu ☰</button>
+    <nav id="primary-nav" class="u-nav-links" aria-label="Main Navigation">
+      <a href="/#products">Products</a>
+      <a href="/free" aria-current="page">Free Tools</a>
+      <a href="/compare/">Comparisons</a>
+      <a href="/support">Support &amp; Docs</a>
+      <a href="/updates">Updates</a>
+      <a href="/partners">Affiliates</a>
+      <a class="u-nav-cta" data-product="bundle" href="https://apexlocallabs.gumroad.com/l/apex-pro-bundle" target="_blank" rel="noopener">All-6 Toolkit ($179)</a>
     </nav>
-  </header>
-
-  <main class="main-container">
-    <section class="hero-sec">
-      <div class="tag-pill">Live Commerce Economics</div>
-      <h1>Whatnot & eBay Live Auction Fee + Shipping Profit Calculator</h1>
-      <p>Calculate exact net take-home payout, platform commissions, payment processing cuts, and shipping costs on Whatnot, eBay Live, and TikTok Shop streams.</p>
-    </section>
-
-    <div class="calc-grid">
-      <!-- INPUTS COLUMN -->
-      <div class="card">
-        <div class="card-header">
-          <span>Calculator Parameters</span>
-          <span class="badge-free">100% Free / Client-Side</span>
-        </div>
-        
-          <div class="field-group">
-            <div class="field-label"><span>Live Selling Platform</span><span class="hint">Commission structure</span></div>
-            <select id="streamPlatform" class="field-select">
-              <option value="whatnot" selected>Whatnot Live (8.0% + 2.9% + $0.30)</option>
-              <option value="ebaylive">eBay Live (13.25% + $0.40)</option>
-              <option value="tiktokshop">TikTok Shop Live (6.0% commission)</option>
-            </select>
-          </div>
-          <div class="field-group">
-            <div class="field-label"><span>Average Winning Hammer Price</span><span class="hint">Per lot sold</span></div>
-            <div class="input-wrap">
-              <span class="input-prefix">$</span>
-              <input type="number" id="hammerPrice" class="field-input has-prefix" value="28" step="1" min="1">
-            </div>
-          </div>
-          <div class="field-group">
-            <div class="field-label"><span>Average Unit Cost of Goods (COGS)</span><span class="hint">Wholesale cost</span></div>
-            <div class="input-wrap">
-              <span class="input-prefix">$</span>
-              <input type="number" id="cogsPrice" class="field-input has-prefix" value="9" step="0.5" min="0">
-            </div>
-          </div>
-          <div class="field-group">
-            <div class="field-label"><span>Auction Lots Sold per Stream</span><span class="hint">Items auctioned</span></div>
-            <input type="number" id="lotsCount" class="field-input" value="75" step="5" min="1">
-          </div>
-          <div class="field-group">
-            <div class="field-label"><span>Shipping Promo / Subsidies</span><span class="hint">Buyer vs Free promo</span></div>
-            <select id="shippingPromo" class="field-select">
-              <option value="0" selected>Buyer Pays Full Shipping ($0 Seller Cost)</option>
-              <option value="2.50">Seller Subsidizes Flat $2.50 / Order</option>
-              <option value="5.25">Free Shipping Promotion ($5.25 avg / Order)</option>
-            </select>
-          </div>
-          <div class="field-group">
-            <div class="field-label"><span>Packaging & Mailer Cost per Order</span><span class="hint">Poly mailers & labels</span></div>
-            <div class="input-wrap">
-              <span class="input-prefix">$</span>
-              <input type="number" id="packageCost" class="field-input has-prefix" value="0.65" step="0.05" min="0">
-            </div>
-          </div>
-        
+  </div>
+</header>
+<main id="main-content">
+  <section class="u-section" style="padding-top:36px;">
+    <div class="u-container">
+      <nav class="u-breadcrumb" aria-label="Breadcrumb"><a href="/">Home</a> <span>/</span> <a href="/free">Free Tools</a> <span>/</span> <span aria-current="page">Whatnot Fee Calculator</span></nav>
+      <h1>Whatnot US Seller Fee &amp; Net Payout Calculator</h1>
+      <p class="lead">Updated for Whatnot's US rolling 4-week commission tiers and separate 2.9% + $0.30 payment processing on item price, buyer-paid shipping, and sales tax.</p>
+      <div id="tool-whatnot-calc" style="margin-top:24px;"></div>
+      <div style="margin-top:32px;">
+        <h2>US Commission Tier Schedule</h2>
+        <div class="u-table-wrap">
+  <table class="u-table" aria-label="Whatnot US 4-Week Rolling Sales Volume Commission Tiers">
+    <thead>
+      <tr>
+        <th>4-Week Sales Volume Tier (US)</th>
+        <th class="num">Sports</th>
+        <th class="num">TCG</th>
+        <th class="num">Fashion</th>
+        <th class="num">Collectibles</th>
+        <th class="num">Coins &amp; Money</th>
+        <th class="num">Other Categories</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr><td><strong>Standard</strong> ($0 – $14,999)</td><td class="num">8.00%</td><td class="num">8.00%</td><td class="num">8.00%</td><td class="num">8.00%</td><td class="num">4.00%</td><td class="num">8.00%</td></tr>
+      <tr><td><strong>Tier 1</strong> ($15,000 – $34,999)</td><td class="num">7.75%</td><td class="num">7.75%</td><td class="num">7.00%</td><td class="num">7.25%</td><td class="num">3.90%</td><td class="num">7.00%</td></tr>
+      <tr><td><strong>Tier 2</strong> ($35,000 – $49,999)</td><td class="num">7.50%</td><td class="num">7.50%</td><td class="num">6.50%</td><td class="num">6.50%</td><td class="num">3.80%</td><td class="num">6.50%</td></tr>
+      <tr><td><strong>Tier 3</strong> ($50,000 – $99,999)</td><td class="num">7.25%</td><td class="num">7.25%</td><td class="num">5.50%</td><td class="num">6.00%</td><td class="num">3.70%</td><td class="num">5.50%</td></tr>
+      <tr><td><strong>Tier 4</strong> ($100,000 – $249,999)</td><td class="num">7.00%</td><td class="num">7.00%</td><td class="num">5.00%</td><td class="num">5.00%</td><td class="num">3.60%</td><td class="num">4.00%</td></tr>
+      <tr><td><strong>Tier 5</strong> ($250,000 – $499,999)</td><td class="num">6.75%</td><td class="num">6.75%</td><td class="num">4.50%</td><td class="num">5.00%</td><td class="num">3.55%</td><td class="num">4.00%</td></tr>
+      <tr><td><strong>Tier 6</strong> ($500,000+)</td><td class="num">6.50%</td><td class="num">6.50%</td><td class="num">4.50%</td><td class="num">5.00%</td><td class="num">3.50%</td><td class="num">4.00%</td></tr>
+    </tbody>
+  </table>
+</div>
+<p class="muted" style="font-size:0.84rem;">
+  <strong>US Fee Rules (Verified Nov 2026):</strong> Commission applies only to the item's final sale price (excluding buyer-paid shipping and tax). Eligible categories (Sports, TCG, Fashion, Collectibles, Coins &amp; Money) pay 0% commission on the portion of a single item price above $1,500. Payment processing is charged separately at <strong>2.9% + $0.30 per order</strong> on the <strong>total buyer payment</strong> (item price + buyer shipping + sales tax). Source: <a href="https://help.whatnot.com/hc/en-us/articles/4847069165965-Whatnot-seller-fees" target="_blank" rel="noopener">Official Whatnot Seller Fees Help Center</a>.
+</p>
       </div>
-
-      <!-- RESULTS COLUMN -->
+    </div>
+  </section>
+</main>
+<script>
+document.addEventListener('DOMContentLoaded', function() {
+  if (window.ApexCalcUI) {
+    window.ApexCalcUI.mountWhatnotFeeCalculator('tool-whatnot-calc', { prefix: 'twn_' });
+  }
+});
+</script>
+<footer class="u-footer">
+  <div class="u-container">
+    <div class="u-footer-grid">
       <div>
-        <div class="card results-card">
-          <div class="card-header">
-            <span>Real-Time Projections</span>
-            <span class="badge-free">Instant Calculation</span>
-          </div>
-          
-          <div class="metric-highlight">
-            <div class="metric-title">Total Stream Net Take-Home</div>
-            <div class="metric-val" id="outNetStream">$0</div>
-            <div class="metric-subtitle">Net profit after all commissions, fees, COGS & supplies</div>
-          </div>
-          <div class="breakdown-row">
-            <span class="breakdown-label">Net Profit per Sold Lot:</span>
-            <span class="breakdown-value pos" id="outNetLot">$0.00</span>
-          </div>
-          <div class="breakdown-row">
-            <span class="breakdown-label">Total Stream Gross Volume:</span>
-            <span class="breakdown-value" id="outGrossSales">$0</span>
-          </div>
-          <div class="breakdown-row">
-            <span class="breakdown-label">Total Platform Commissions:</span>
-            <span class="breakdown-value neg" id="outTotalFees">-$0</span>
-          </div>
-          <div class="breakdown-row">
-            <span class="breakdown-label">Effective Platform Fee Rate:</span>
-            <span class="breakdown-value" id="outTakeRate">0.0%</span>
-          </div>
-          <div class="breakdown-row">
-            <span class="breakdown-label">Stream Net Profit Margin:</span>
-            <span class="breakdown-value pos" id="outProfitMargin">0.0%</span>
-          </div>
-        
-
-          <!-- PITCH BOX -->
-          <div class="pitch-box">
-            <span class="pitch-badge">Desktop Workstation Alternative</span>
-            <div class="pitch-title">ShowBuilder Pro ($49 Lifetime)</div>
-            <p class="pitch-desc">Stop typing stream listings on your phone. ShowBuilder Pro generates sequential SKUs, thermal barcode labels, starting bids, and formatted Whatnot CSVs offline in seconds.</p>
-            <a href="https://getapexlocal.com/showbuilder-pro" class="pitch-cta-btn" target="_blank" rel="noopener">
-              Get ShowBuilder Pro Lifetime &rarr;
-            </a>
-            <div class="alt-buy-links">
-              <a href="https://apexlocallabs.gumroad.com" target="_blank" rel="noopener">Gumroad Store</a>
-              &bull;
-              <a href="https://payhip.com/getapexlocal" target="_blank" rel="noopener">Payhip Store</a>
-              &bull;
-              <a href="https://whop.com/apexlocallabs" target="_blank" rel="noopener">Whop Store</a>
-            </div>
-          </div>
-        </div>
-      </div>
-    </div>
-
-    <!-- COMPARISON SECTION -->
-    <div class="comparison-card">
-      <h2>Why Smart Operators Choose Offline Desktop Software over Cloud Subscriptions</h2>
-      <p>Cloud SaaS tools force creators, agencies, and liquidators into infinite monthly subscriptions, bandwidth-choking upload queues, and third-party data tracking. GetApexLocal workstation tools process 100% of your data offline on your local CPU/GPU with zero privacy leaks and zero recurring bills.</p>
-      <div class="table-wrap">
-        <table class="seo-table">
-          <thead>
-            <tr>
-              <th>Feature & Capability</th>
-              <th>Typical Cloud SaaS</th>
-              <th>GetApexLocal Offline Suite</th>
-            </tr>
-          </thead>
-          <tbody>
-            <tr>
-              <td><strong>Pricing Model</strong></td>
-              <td>Recurring monthly subscriptions compounding forever</td>
-              <td><strong>One-time lifetime license ($39 &ndash; $59)</strong></td>
-            </tr>
-            <tr>
-              <td><strong>Data Privacy & Security</strong></td>
-              <td>Uploads your proprietary data to cloud servers</td>
-              <td><strong>100% Offline. Zero telemetry, zero uploads</strong></td>
-            </tr>
-            <tr>
-              <td><strong>Processing Speed & Limits</strong></td>
-              <td>Throttled queue times, strict minute/row caps</td>
-              <td><strong>Hardware-accelerated C/GPU speed, unlimited runs</strong></td>
-            </tr>
-            <tr>
-              <td><strong>Internet Requirement</strong></td>
-              <td>Requires continuous high-speed broadband</td>
-              <td><strong>Works on airplanes, remote locations, no internet</strong></td>
-            </tr>
-          </tbody>
-        </table>
-      </div>
-    </div>
-
-    <!-- FAQS -->
-    <section class="faq-sec">
-      <h2>Frequently Asked Questions</h2>
-      
-        <div class="faq-item">
-          <h3>What are Whatnot's total seller commission fees in 2026?</h3>
-          <p>Whatnot charges an 8.0% commission on the hammer price plus a 2.9% + $0.30 payment processing fee on the total transaction amount (including shipping and applicable sales tax). On a $25 item, fees average roughly 11.1%.</p>
-        </div>
-        
-        <div class="faq-item">
-          <h3>How does ShowBuilder Pro help live sellers earn more per stream?</h3>
-          <p>Stream pacing is revenue. ShowBuilder Pro lets sellers prep 500 auction lots with barcodes and starting prices in 2 minutes. By running 60 auctions per hour instead of 25, sellers routinely double their stream revenue.</p>
-        </div>
-        
-        <div class="faq-item">
-          <h3>Can ShowBuilder Pro format CSV manifests for eBay Live and Whatnot?</h3>
-          <p>Yes. ShowBuilder Pro exports ready-to-upload CSV files with titles, quantities, categories, and weights specifically formatted for Whatnot and eBay Live batch import tools.</p>
-        </div>
-        
-    </section>
-  </main>
-
-  <footer class="site-footer">
-    <div class="footer-wrap">
-      <div class="footer-col">
-        <h4>GetApexLocal.com</h4>
-        <p style="color: var(--muted); margin-bottom: 12px; line-height: 1.5;">
-          High-performance, offline-first desktop tools built for video creators, live auction sellers, wholesale liquidators, and growth agencies. No subscriptions. No cloud locks.
+        <a class="u-logo" href="/" style="margin-bottom:12px;">
+          <span class="u-logo-mark" aria-hidden="true">A</span>
+          <span>Apex Local Labs</span>
+        </a>
+        <p style="font-size:0.88rem;color:var(--text-muted);margin-bottom:12px;">
+          Practical Windows 10/11 desktop software for video creators, resellers, and data/agency operators. One-time commercial licenses. No mandatory subscriptions.
         </p>
-        <p style="color: var(--dim);">&copy; 2026 GetApexLocal. All rights reserved.</p>
+        <p style="font-size:0.84rem;color:var(--text-muted);margin:0;">
+          Support: <a data-contact-email href="mailto:support@getapexlocal.com">support@getapexlocal.com</a>
+        </p>
       </div>
-      <div class="footer-col">
-        <h4>Offline Tools</h4>
+      <div class="u-footer-col">
+        <h3>Video &amp; Reselling</h3>
         <ul>
-          <li><a href="https://getapexlocal.com/cutflow-pro">CutFlow Pro ($49)</a></li>
-          <li><a href="https://getapexlocal.com/clipbounty-studio">ClipBounty Studio ($49)</a></li>
-          <li><a href="https://getapexlocal.com/palletprofit-pro">PalletProfit Pro ($39)</a></li>
-          <li><a href="https://getapexlocal.com/showbuilder-pro">ShowBuilder Pro ($49)</a></li>
-          <li><a href="https://getapexlocal.com/agencypixel-hunter-pro">AgencyPixel Hunter ($59)</a></li>
-          <li><a href="https://getapexlocal.com/datascrubber-pro">DataScrubber Pro ($39)</a></li>
+          <li><a href="/cutflow-pro">CutFlow Pro ($49)</a></li>
+          <li><a href="/clipbounty-studio">ClipBounty Studio ($49)</a></li>
+          <li><a href="/palletprofit-pro">PalletProfit Pro ($39)</a></li>
+          <li><a href="/showbuilder-pro">ShowBuilder Pro ($49)</a></li>
         </ul>
       </div>
-      <div class="footer-col">
-        <h4>Free Calculators</h4>
+      <div class="u-footer-col">
+        <h3>Data &amp; Agency</h3>
         <ul>
-          <li><a href="https://getapexlocal.com/tools/pallet-bid-calculator/">Pallet Bid Calculator</a></li>
-          <li><a href="https://getapexlocal.com/tools/silence-retention-calculator/">Silence Retention Tool</a></li>
-          <li><a href="https://getapexlocal.com/tools/whatnot-fee-calculator/">Whatnot Fee Calculator</a></li>
-          <li><a href="https://getapexlocal.com/tools/pixel-loss-estimator/">Pixel Loss Estimator</a></li>
-          <li><a href="https://getapexlocal.com/tools/csv-bounce-estimator/">CSV Bounce Estimator</a></li>
-          <li><a href="https://getapexlocal.com/tools/clipper-saas-comparison/">SaaS Cost Calculator</a></li>
+          <li><a href="/datascrubber-pro">DataScrubber Pro ($39)</a></li>
+          <li><a href="/agencypixel-hunter">AgencyPixel Hunter ($59)</a></li>
+          <li><a href="/#toolkit">Complete 6-Tool Toolkit ($179)</a></li>
+          <li><a href="/compare/">Software Comparisons</a></li>
         </ul>
       </div>
-      <div class="footer-col">
-        <h4>Storefronts</h4>
+      <div class="u-footer-col">
+        <h3>Free Tools &amp; Guides</h3>
         <ul>
-          <li><a href="https://getapexlocal.com" target="_blank" rel="noopener">Official Website</a></li>
-          <li><a href="https://apexlocallabs.gumroad.com" target="_blank" rel="noopener">Gumroad Store</a></li>
-          <li><a href="https://payhip.com/getapexlocal" target="_blank" rel="noopener">Payhip Store</a></li>
-          <li><a href="https://whop.com/apexlocallabs" target="_blank" rel="noopener">Whop Marketplace</a></li>
-          <li><a href="https://github.com/mixedgoods/GetApexLocal-Offline-Workstation-Suite" target="_blank" rel="noopener">GitHub Repository</a></li>
+          <li><a href="/free">All Free Browser Tools</a></li>
+          <li><a href="/tools/pallet-bid-calculator/">Pallet Max-Bid Calculator</a></li>
+          <li><a href="/ebay-whatnot-fee-calculator">Whatnot &amp; eBay Fee Calculator</a></li>
+          <li><a href="/b-stock-manifest-guide">B-Stock Manifest Guide</a></li>
+          <li><a href="/clean-large-csv-guide">Large CSV Cleaning Guide</a></li>
+        </ul>
+      </div>
+      <div class="u-footer-col">
+        <h3>Support &amp; Trust</h3>
+        <ul>
+          <li><a href="/support">Installation &amp; Onboarding</a></li>
+          <li><a href="/updates">Release Notes &amp; Updates</a></li>
+          <li><a href="/about">About Apex Local Labs</a></li>
+          <li><a href="/partners">Affiliate Program (50%)</a></li>
+          <li><a href="/contact">Contact Support</a></li>
+          <li><a href="/terms">Terms &amp; 30-Day Refund Policy</a></li>
+          <li><a href="/privacy-policy">Privacy Policy</a></li>
         </ul>
       </div>
     </div>
-    <div class="footer-bottom">
-      GetApexLocal.com &bull; Designed & engineered for private, offline desktop productivity.
+    <div class="u-footer-bottom">
+      <span>© 2026 Apex Local Labs (GetApexLocal.com). All Rights Reserved.</span>
+      <span>Windows 10/11 (64-bit) Desktop Utilities • Checkout &amp; delivery via Gumroad</span>
     </div>
-  </footer>
-
-  <script>
-
-          function calculate() {
-            const platform = document.getElementById('streamPlatform').value;
-            const hammer = parseFloat(document.getElementById('hammerPrice').value) || 0;
-            const cogs = parseFloat(document.getElementById('cogsPrice').value) || 0;
-            const lots = parseInt(document.getElementById('lotsCount').value) || 1;
-            const shipSubsidy = parseFloat(document.getElementById('shippingPromo').value) || 0;
-            const packing = parseFloat(document.getElementById('packageCost').value) || 0;
-
-            let feePercent = 0.08;
-            let processPercent = 0.029;
-            let fixedFee = 0.30;
-
-            if (platform === 'ebaylive') {
-              feePercent = 0.1325;
-              processPercent = 0.0;
-              fixedFee = 0.40;
-            } else if (platform === 'tiktokshop') {
-              feePercent = 0.06;
-              processPercent = 0.0;
-              fixedFee = 0.0;
-            }
-
-            const platformCutPerLot = (hammer * (feePercent + processPercent)) + fixedFee;
-            const netPerLot = hammer - platformCutPerLot - cogs - shipSubsidy - packing;
-            const grossSales = hammer * lots;
-            const totalFees = platformCutPerLot * lots;
-            const totalCogs = cogs * lots;
-            const totalNetProfit = netPerLot * lots;
-            const effectiveTakeRate = grossSales > 0 ? (totalFees / grossSales) * 100 : 0;
-            const profitMargin = grossSales > 0 ? (totalNetProfit / grossSales) * 100 : 0;
-
-            document.getElementById('outNetStream').innerText = '$' + Math.round(totalNetProfit).toLocaleString();
-            document.getElementById('outNetLot').innerText = '$' + netPerLot.toFixed(2);
-            document.getElementById('outGrossSales').innerText = '$' + Math.round(grossSales).toLocaleString();
-            document.getElementById('outTotalFees').innerText = '-$' + Math.round(totalFees).toLocaleString();
-            document.getElementById('outTakeRate').innerText = effectiveTakeRate.toFixed(1) + '%';
-            document.getElementById('outProfitMargin').innerText = profitMargin.toFixed(1) + '%';
-          }
-          ['streamPlatform', 'hammerPrice', 'cogsPrice', 'lotsCount', 'shippingPromo', 'packageCost'].forEach(id => {
-            document.getElementById(id).addEventListener('input', calculate);
-          });
-          calculate();
-        
-  </script>
+  </div>
+</footer>
 </body>
 </html>

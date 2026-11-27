@@ -1,7 +1,6 @@
 // Cloudflare Pages Advanced Mode Worker for getapexlocal.com
-// Handles canonical/legacy/vanity redirects and applies _headers rules explicitly,
-// because Cloudflare Pages does not run _redirects or _headers automatically
-// when _worker.js handles the request.
+// Handles canonical www -> apex 301, legacy/duplicate route 301s (including /pseo/* -> /compare/*),
+// Gumroad vanity shortcuts (302), and explicit security/caching headers.
 
 const PERMANENT_REDIRECTS = {
   "/free-tools": "/free",
@@ -10,6 +9,10 @@ const PERMANENT_REDIRECTS = {
   "/agencypixel-hunter-pro": "/agencypixel-hunter",
   "/agencypixel-hunter-pro/": "/agencypixel-hunter",
   "/agencypixel-hunter-pro.html": "/agencypixel-hunter",
+  "/docs": "/support",
+  "/docs/": "/support",
+  "/changelog": "/updates",
+  "/changelog/": "/updates",
 };
 
 const VANITY_REDIRECTS = {
@@ -44,30 +47,34 @@ export default {
     const normalizedPath = path.length > 1 && path.endsWith("/") ? path.slice(0, -1) : path;
 
     // 1. Canonical www -> apex 301 redirect (preserves path and query string)
-    // Note: www.getapexlocal.com must also be attached as a custom domain on the Pages project.
     if (url.hostname === "www.getapexlocal.com") {
       const target = new URL(url.pathname + url.search, "https://getapexlocal.com");
       return Response.redirect(target.toString(), 301);
     }
 
-    // 2. Permanent canonical & legacy redirects (301)
-    // NOTE: /pseo/* is intentionally NOT redirected; all 60 /pseo/<slug>.html URLs are canonical.
+    // 2. Consolidate legacy /pseo/<slug>(.html)? -> canonical /compare/<slug> (single-hop 301)
+    if (path.startsWith("/pseo/")) {
+      const slug = path.slice("/pseo/".length).replace(/\.html$/i, "").replace(/\/$/, "");
+      const dest = slug ? `/compare/${slug}` : "/compare/";
+      const target = new URL(dest + url.search, url.origin);
+      return Response.redirect(target.toString(), 301);
+    }
+
+    // 3. Permanent canonical & legacy redirects (301)
     const permTarget = PERMANENT_REDIRECTS[path];
     if (permTarget) {
       const target = new URL(permTarget + url.search, url.origin);
       return Response.redirect(target.toString(), 301);
     }
 
-    // 3. Gumroad vanity checkout shortcuts (302)
+    // 4. Gumroad vanity checkout shortcuts (302)
     const vanityTarget = VANITY_REDIRECTS[normalizedPath];
     if (vanityTarget) {
       return Response.redirect(vanityTarget, 302);
     }
 
-    // 4. Serve static assets from Cloudflare Pages
+    // 5. Serve static assets from Cloudflare Pages
     const assetResponse = await env.ASSETS.fetch(request);
-
-    // Clone headers so we can enforce all _headers rules consistently
     const headers = new Headers(assetResponse.headers);
 
     // Global security headers
@@ -84,12 +91,11 @@ export default {
       headers.set("X-Frame-Options", "SAMEORIGIN");
     }
 
-    // Asset caching & explicit content types (only for successful responses)
     if (assetResponse.status >= 200 && assetResponse.status < 300) {
       if (path.startsWith("/assets/media/")) {
         headers.set("Cache-Control", "public, max-age=31536000, immutable");
-      } else if (path.startsWith("/assets/js/")) {
-        headers.set("Cache-Control", "public, max-age=86400");
+      } else if (path.startsWith("/assets/js/") || path.startsWith("/assets/unified.css")) {
+        headers.set("Cache-Control", "public, max-age=3600");
       } else if (path === "/site-config.js") {
         headers.set("Content-Type", "application/javascript; charset=utf-8");
         headers.set("Cache-Control", "public, max-age=300");

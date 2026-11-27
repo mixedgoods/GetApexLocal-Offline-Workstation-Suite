@@ -1,500 +1,158 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <!-- Google tag (gtag.js) -->
-    <script async src="https://www.googletagmanager.com/gtag/js?id=G-WQDDD9FCFY"></script>
-    <script>
-      window.dataLayer = window.dataLayer || [];
-      function gtag(){dataLayer.push(arguments);}
-      gtag('js', new Date());
-
-      gtag('config', 'G-WQDDD9FCFY', {
-        send_page_view: true
-      });
-
-      // Track outbound Gumroad checkout clicks as conversions
-      document.addEventListener('DOMContentLoaded', function() {
-        document.querySelectorAll('a[href*="gumroad.com"]').forEach(function(link) {
-          link.addEventListener('click', function() {
-            var label = (this.textContent || this.innerText || '').trim().replace(/\s+/g, ' ');
-            var href = this.href;
-            var price = 49;
-            if (href.includes('palletprofit') || href.includes('datascrubber')) price = 39;
-            else if (href.includes('agencypixel')) price = 59;
-            else if (label.includes('179') || label.includes('Toolkit') || label.includes('Bundle')) price = 179;
-
-            gtag('event', 'begin_checkout', {
-              event_category: 'ecommerce',
-              event_label: label,
-              value: price,
-              currency: 'USD',
-              checkout_url: href
-            });
-          });
-        });
-      });
-    </script>
-
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Affiliate Partner Program — 50% Commission | Apex Local Labs</title>
-    <meta name="description" content="Join the Apex Local Labs Affiliate Program. Earn 50% commission ($19.50 to $89.50/sale) promoting offline Windows software for creators, resellers & agencies.">
-    <meta name="keywords" content="software affiliate program 50% commission, gumroad affiliate program high paying, reseller tools affiliate program, video editing software affiliate program, promote offline windows tools">
-    <meta name="author" content="Apex Local Labs">
-    <meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1">
-    <meta name="theme-color" content="#0b0f19">
-    <link rel="canonical" href="https://getapexlocal.com/partners">
-    <link rel="alternate" type="text/plain" href="/llms.txt" title="AI & LLM Structured Context">
-
-    <!-- OpenGraph -->
-    <meta property="og:title" content="Affiliate Partner Program — 50% Commission | Apex Local Labs">
-    <meta property="og:description" content="Join the Apex Local Labs Affiliate Program. Earn 50% commission ($19.50 to $89.50/sale) promoting offline Windows software for creators, resellers & agencies.">
-    <meta property="og:type" content="website">
-    <meta property="og:url" content="https://getapexlocal.com/partners">
-    <meta property="og:site_name" content="Apex Local Labs">
-
-    <!-- Structured Data -->
-    <script type="application/ld+json">
-{
-  "@context": "https://schema.org",
-  "@graph": [
-    {
-      "@type": "BreadcrumbList",
-      "itemListElement": [
-        {
-          "@type": "ListItem",
-          "position": 1,
-          "name": "Apex Local Labs",
-          "item": "https://getapexlocal.com/"
-        },
-        {
-          "@type": "ListItem",
-          "position": 2,
-          "name": "Affiliate Partner Program (50% Commission)",
-          "item": "https://getapexlocal.com/partners"
-        }
-      ]
-    },
-    {
-      "@type": "WebPage",
-      "url": "https://getapexlocal.com/partners",
-      "name": "Apex Local Labs 50% Affiliate Partner Program",
-      "description": "Earn 50% commission ($19.50 to $89.50 per sale) promoting CutFlow Pro, PalletProfit Pro, and DataScrubber Pro via Gumroad (PayPal Payouts) automated affiliate payouts."
-    }
-  ]
-}
-</script>
-
-    <style>
-        :root { --bg: #0b0f19; --card: #111827; --border: #1f2937; --text: #f9fafb; --muted: #9ca3af; --blue: #38bdf8; --green: #10b981; --gold: #facc15; }
-        * { box-sizing: border-box; margin: 0; padding: 0; font-family: 'Segoe UI', system-ui, -apple-system, sans-serif; }
-        body { background: var(--bg); color: var(--text); line-height: 1.6; }
-        .container { max-width: 1080px; margin: 0 auto; padding: 0 20px; }
-        header { border-bottom: 1px solid var(--border); padding: 16px 0; background: rgba(17,24,39,0.92); position: sticky; top: 0; z-index: 50; backdrop-filter: blur(8px); }
-        .nav { display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 14px; }
-        .logo { font-size: 1.2rem; font-weight: 800; color: var(--blue); text-decoration: none; }
-        .nav-links { display: flex; align-items: center; gap: 18px; flex-wrap: wrap; }
-        .nav-link { color: var(--muted); text-decoration: none; font-size: 0.9rem; font-weight: 600; }
-        .nav-link:hover { color: var(--text); }
-        .nav-btn { background: var(--gold); color: #0f172a !important; padding: 9px 16px; border-radius: 6px; font-weight: 800; text-decoration: none; font-size: 0.9rem; }
-        .hero { padding: 60px 0 40px; text-align: center; }
-        .badge { display: inline-block; background: #065f46; color: #a7f3d0; padding: 6px 14px; border-radius: 99px; font-size: 0.85rem; font-weight: 700; margin-bottom: 16px; }
-        h1 { font-size: 2.65rem; line-height: 1.15; margin-bottom: 16px; font-weight: 800; }
-        .hero p { color: var(--muted); font-size: 1.15rem; max-width: 760px; margin: 0 auto 28px; }
-        .cta-primary { display: inline-block; background: var(--gold); color: #0f172a !important; padding: 15px 32px; border-radius: 8px; font-weight: 800; font-size: 1.08rem; text-decoration: none; margin: 6px; cursor: pointer; border: none; }
-        .cta-secondary { display: inline-block; background: #1e293b; color: var(--text); border: 1px solid #334155; padding: 15px 26px; border-radius: 8px; font-weight: 700; font-size: 1rem; text-decoration: none; margin: 6px; }
-        .grid-3 { display: grid; grid-template-columns: repeat(auto-fit, minmax(290px, 1fr)); gap: 22px; margin: 35px 0; }
-        .card { background: var(--card); border: 1px solid var(--border); border-radius: 12px; padding: 26px; }
-        .card h2, .card h3 { color: var(--blue); margin-bottom: 10px; }
-        .comm-tag { font-size: 1.85rem; font-weight: 900; color: var(--green); margin: 10px 0; display: block; }
-        .calc-box { background: linear-gradient(135deg, #064e3b 0%, #111827 100%); border: 2px solid var(--green); border-radius: 14px; padding: 34px; margin: 45px 0; }
-        .calc-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 18px; margin-top: 18px; }
-        label { display: block; font-size: 0.88rem; color: #d1fae5; margin-bottom: 6px; font-weight: 700; }
-        input, select { width: 100%; padding: 11px; background: #030712; border: 1px solid #374151; color: white; border-radius: 6px; font-size: 1rem; }
-        .calc-out { background: #030712; border: 1px solid var(--gold); padding: 22px; border-radius: 10px; margin-top: 22px; text-align: center; }
-        .swipe-box { background: #030712; border: 1px solid #374151; border-radius: 8px; padding: 16px; margin-top: 12px; font-family: monospace; font-size: 0.88rem; color: #e5e7eb; white-space: pre-wrap; }
-        .copy-btn { background: var(--blue); color: #082f49; border: none; padding: 8px 16px; border-radius: 6px; font-weight: 800; cursor: pointer; margin-top: 10px; font-size: 0.85rem; }
-        footer { border-top: 1px solid var(--border); padding: 35px 0; text-align: center; color: var(--muted); font-size: 0.9rem; margin-top: 60px; }
-        footer a { color: var(--muted); }        /* === Mobile-Friendly Compact Header & Slim Sticky Bar Upgrade === */
-        .mobile-menu-btn {
-            display: none;
-            background: #1e293b;
-            color: var(--text);
-            border: 1px solid #334155;
-            padding: 7px 12px;
-            border-radius: 6px;
-            font-size: 0.85rem;
-            font-weight: 700;
-            cursor: pointer;
-            align-items: center;
-            gap: 6px;
-        }
-        .sticky-close-btn {
-            background: transparent;
-            color: #a7f3d0;
-            border: 1px solid rgba(167,243,208,0.35);
-            border-radius: 6px;
-            padding: 4px 8px;
-            font-size: 0.8rem;
-            font-weight: 800;
-            cursor: pointer;
-            line-height: 1;
-            flex-shrink: 0;
-        }
-        @media (max-width: 860px) {
-            body { padding-bottom: 52px !important; }
-            .container { padding: 0 14px !important; }
-            header { padding: 9px 0 !important; }
-            .nav { flex-wrap: nowrap !important; gap: 8px !important; position: relative; }
-            .logo { font-size: 1.05rem !important; white-space: nowrap; }
-            .mobile-menu-btn { display: inline-flex !important; }
-            .nav-links {
-                display: none !important;
-                position: absolute;
-                top: calc(100% + 9px);
-                left: -14px;
-                right: -14px;
-                background: rgba(15, 23, 42, 0.98);
-                border-bottom: 2px solid var(--blue);
-                padding: 14px 18px;
-                flex-direction: column !important;
-                align-items: stretch !important;
-                gap: 10px !important;
-                box-shadow: 0 14px 30px rgba(0,0,0,0.65);
-                max-height: 75vh;
-                overflow-y: auto;
-                z-index: 100;
-            }
-            .nav-links.open { display: flex !important; }
-            .nav-link { padding: 6px 4px; font-size: 0.95rem !important; border-bottom: 1px solid rgba(51,65,85,0.45); }
-            .nav-btn { text-align: center; padding: 10px 14px !important; margin-top: 4px; }
-
-            /* Ultra-slim single-row bottom bar on mobile */
-            .sticky-bar {
-                padding: 6px 10px !important;
-                flex-wrap: nowrap !important;
-                gap: 8px !important;
-            }
-            .sticky-inner {
-                flex-wrap: nowrap !important;
-                gap: 8px !important;
-                width: 100%;
-            }
-            .sticky-text, .sticky-bar > div:first-child {
-                font-size: 0.76rem !important;
-                line-height: 1.2 !important;
-                white-space: nowrap !important;
-                overflow: hidden !important;
-                text-overflow: ellipsis !important;
-                flex: 1 1 auto !important;
-                min-width: 0 !important;
-            }
-            .sticky-btn, .sticky-bar a {
-                padding: 6px 11px !important;
-                font-size: 0.76rem !important;
-                white-space: nowrap !important;
-                flex-shrink: 0 !important;
-            }
-
-            /* Spacious mobile reading layout */
-            .hero { padding: 26px 0 20px !important; }
-            h1 { font-size: 1.72rem !important; line-height: 1.22 !important; margin-bottom: 12px !important; }
-            .hero p, .sub { font-size: 0.98rem !important; margin-bottom: 18px !important; }
-            .card, .bundle-box, .demo-section, .scrubber-section, .calc-section, .ai-summary-section {
-                padding: 18px !important;
-            }
-            .cta-primary, .cta-secondary, .btn-main, .btn-sec {
-                padding: 12px 18px !important;
-                font-size: 0.95rem !important;
-                width: 100%;
-                text-align: center;
-                margin: 4px 0 !important;
-            }
-            .grid, .grid-3, .scrubber-grid, .calc-grid {
-                grid-template-columns: 1fr !important;
-                gap: 16px !important;
-            }
-        }
-    </style>
-    <meta property="og:image" content="https://getapexlocal.com/assets/media/bundle-6pack-cover.webp">
-    <meta name="twitter:card" content="summary_large_image">
-    <meta name="twitter:title" content="Earn 50% Commission ($89.50/Sale) — Apex Local Labs Partner Program">
-    <meta name="twitter:description" content="Get paid $19.50 to $89.50 per sale instantly via Gumroad (PayPal Payouts). Promote local Windows desktop utilities with one-time commercial licenses to YouTubers, liquidation pallet buyers, and B2B agencies.">
-    <meta name="twitter:image" content="https://getapexlocal.com/assets/media/bundle-6pack-cover.webp">
-</head>
-<body>
-<header>
-    <div class="container nav">
-        <a class='logo' href='/'>⚡ APEX LOCAL LABS</a>
-        <button type="button" class="mobile-menu-btn" onclick="toggleMobileNav(this)" aria-label="Toggle Menu" aria-expanded="false">&#9776; Menu</button>
-        <nav class="nav-links" aria-label="Page Navigation">
-            <a class='nav-link' href='/'>All 6 Tools</a>
-            <a class='nav-link' href='/free-tools.html'>Free Calculators</a>
-            <a class='nav-link' href='/cutflow-pro'>CutFlow Pro</a>
-            <a class='nav-link' href='/clipbounty-studio'>ClipBounty</a>
-            <a class='nav-link' href='/palletprofit-pro'>PalletProfit</a>
-            <a class='nav-link' href='/showbuilder-pro'>ShowBuilder</a>
-            <a class='nav-link' href='/datascrubber-pro'>DataScrubber</a>
-            <a class='nav-link' href='/agencypixel-hunter'>AgencyPixel</a>
-            <a href="https://apexlocallabs.gumroad.com/affiliates" target="_blank" rel="noopener" class="nav-btn">Grab Affiliate Link on Gumroad →</a>
-        </nav>
-    </div>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Affiliate Partner Program (50% Commission via Gumroad) | Apex Local Labs</title>
+  <meta name="description" content="Earn 50% commission promoting practical one-time-priced Windows utilities from Apex Local Labs via Gumroad Affiliates. Transparent payouts and real UI media kit.">
+  <meta name="author" content="Apex Local Labs">
+  <meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1">
+  <meta name="theme-color" content="#080d17">
+  <meta name="google-site-verification" content="XPL5lagliUJ9nubgveZVSSllqgfhy2aOAaixmYM0_dQ">
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg">
+  <link rel="manifest" href="/manifest.webmanifest">
+  <link rel="canonical" href="https://getapexlocal.com/partners">
+  <link rel="alternate" type="application/rss+xml" title="Apex Local Labs RSS Feed" href="https://getapexlocal.com/rss.xml">
+  <link rel="alternate" type="text/plain" href="/llms.txt" title="AI &amp; LLM Context">
+  <meta property="og:title" content="Affiliate Partner Program (50% Commission via Gumroad) | Apex Local Labs">
+  <meta property="og:description" content="Earn 50% commission promoting practical one-time-priced Windows utilities from Apex Local Labs via Gumroad Affiliates. Transparent payouts and real UI media kit.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://getapexlocal.com/partners">
+  <meta property="og:image" content="https://getapexlocal.com/og-banner.svg">
+  <meta property="og:site_name" content="Apex Local Labs">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Affiliate Partner Program (50% Commission via Gumroad) | Apex Local Labs">
+  <meta name="twitter:description" content="Earn 50% commission promoting practical one-time-priced Windows utilities from Apex Local Labs via Gumroad Affiliates. Transparent payouts and real UI media kit.">
+  <meta name="twitter:image" content="https://getapexlocal.com/og-banner.svg">
+  <link rel="stylesheet" href="/assets/unified.css">
+  <script defer src="/site-config.js"></script>
+  
+  
+</head><body>
+<a class="skip-link" href="#main-content">Skip to main content</a>
+<header class="u-header">
+  <div class="u-header-inner">
+    <a class="u-logo" href="/">
+      <span class="u-logo-mark" aria-hidden="true">A</span>
+      <span>Apex Local Labs</span>
+    </a>
+    <button type="button" class="u-mobile-menu-btn" aria-expanded="false" aria-controls="primary-nav" onclick="toggleMobileNav(this)">Menu ☰</button>
+    <nav id="primary-nav" class="u-nav-links" aria-label="Main Navigation">
+      <a href="/#products">Products</a>
+      <a href="/free">Free Tools</a>
+      <a href="/compare/">Comparisons</a>
+      <a href="/support">Support &amp; Docs</a>
+      <a href="/updates">Updates</a>
+      <a href="/partners" aria-current="page">Affiliates</a>
+      <a class="u-nav-cta" data-product="bundle" href="https://apexlocallabs.gumroad.com/l/apex-pro-bundle" target="_blank" rel="noopener">All-6 Toolkit ($179)</a>
+    </nav>
+  </div>
 </header>
+<main id="main-content">
+  <section class="u-section" style="padding-top:42px;">
+    <div class="u-container">
+      <nav class="u-breadcrumb" aria-label="Breadcrumb"><a href="/">Home</a> <span>/</span> <span aria-current="page">Affiliates</span></nav>
+      <span class="u-eyebrow">Gumroad Affiliate Program • 50% Revenue Share</span>
+      <h1>Partner With Apex Local Labs (50% Commission)</h1>
+      <p class="lead" style="max-width:740px;">Recommend practical, one-time-priced Windows desktop utilities to video creators, liquidation resellers, and agency operators. Affiliates earn 50% per referred sale tracked and paid directly through Gumroad.</p>
+      <div class="u-btn-row" style="margin-top:20px;">
+        <a class="u-btn u-btn-primary" data-product="affiliate" href="https://apexlocallabs.gumroad.com/affiliates" target="_blank" rel="noopener">Apply via Gumroad Affiliates &rarr;</a>
+        <a class="u-btn u-btn-secondary" href="/assets/media/Apex_Local_Labs_Affiliate_Media_Kit.zip">Download Real UI Media Kit (.zip)</a>
+      </div>
 
-<main class="container">
-    <section class="hero">
-        <span class="badge">💸 OFFICIAL PARTNER PROGRAM • 50% GUMROAD COMMISSIONS (PAYPAL PAYOUTS)</span>
-        <h1>Earn Up to $89.50 Per Sale Promoting Windows Desktop Utilities.</h1>
-        <p>Everyone hates monthly SaaS subscriptions. Partner with Apex Local Labs and earn a massive <strong>50% commission</strong> on every sale—tracked and paid automatically through Gumroad.</p>
+      <div class="u-grid-2" style="margin-top:36px;align-items:start;">
         <div>
-            <a href="https://apexlocallabs.gumroad.com/affiliates" target="_blank" rel="noopener" class="cta-primary">Become an Affiliate on Gumroad (50% Split) →</a>
-            <a href="#media-kit" class="cta-secondary">📦 Download Affiliate Media Kit (Videos &amp; Images)</a>
-            <a href="#swipe-files" class="cta-secondary">📋 Copy Promo Scripts</a>
+          <h2>Commission Breakdown (50% Per Sale)</h2>
+          <div class="u-table-wrap">
+            <table class="u-table" aria-label="Affiliate 50 percent commission payout table">
+              <thead><tr><th>Product</th><th class="num">Customer Price</th><th class="num">50% Affiliate Share (Gross)</th></tr></thead>
+              <tbody>
+                <tr><td><strong>CutFlow Pro</strong></td><td class="num">$49</td><td class="num" style="color:var(--emerald-text);font-weight:700;">$24.50</td></tr><tr><td><strong>ClipBounty Studio</strong></td><td class="num">$49</td><td class="num" style="color:var(--emerald-text);font-weight:700;">$24.50</td></tr><tr><td><strong>PalletProfit Pro</strong></td><td class="num">$39</td><td class="num" style="color:var(--emerald-text);font-weight:700;">$19.50</td></tr><tr><td><strong>ShowBuilder Pro</strong></td><td class="num">$49</td><td class="num" style="color:var(--emerald-text);font-weight:700;">$24.50</td></tr><tr><td><strong>DataScrubber Pro</strong></td><td class="num">$39</td><td class="num" style="color:var(--emerald-text);font-weight:700;">$19.50</td></tr><tr><td><strong>AgencyPixel Hunter Pro</strong></td><td class="num">$59</td><td class="num" style="color:var(--emerald-text);font-weight:700;">$29.50</td></tr>
+                <tr style="background:rgba(16,185,129,0.08);">
+                  <td><strong>Complete 6-Product Toolkit</strong></td>
+                  <td class="num"><strong>$179</strong></td>
+                  <td class="num" style="color:var(--emerald-text);font-weight:800;"><strong>$89.50</strong></td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+          <p class="muted" style="font-size:0.84rem;">Note: Gumroad deducts standard payment processing fees according to Gumroad's affiliate payout terms before net disbursement.</p>
         </div>
-    </section>
-
-    <!-- Commission Structure Cards -->
-    <section class="grid-3" aria-label="Commission Tiers">
-        <div class="card">
-            <div style="color:var(--gold);font-weight:800;font-size:0.82rem;text-transform:uppercase;">Highest Converting Offer</div>
-            <h3>Apex Local Labs 6-Tool Toolkit ($179)</h3>
-            <span class="comm-tag">You Earn: $89.50 / Sale</span>
-            <p style="color:var(--muted);font-size:0.93rem;">Includes all 6 local Windows desktop utilities ($284 value). Refer just 2 bundle buyers and you earn $179.</p>
+        <div class="u-card">
+          <h2>Partner Guidelines (Honest Promotion)</h2>
+          <ul class="u-list">
+            <li>Describe each utility accurately using verified capabilities (e.g., note Windows 10/11 64-bit requirement and that AgencyPixel Hunter requires internet to scan websites).</li>
+            <li>Do not promise guaranteed income, guaranteed viral reach, or guaranteed outreach reply rates.</li>
+            <li>Disclose affiliate links clearly in accordance with FTC guidelines.</li>
+            <li>No self-referrals, cookie stuffing, or bidding on Apex Local Labs / GetApexLocal brand keywords.</li>
+          </ul>
+          <a class="u-btn u-btn-primary u-btn-block" data-product="affiliate" href="https://apexlocallabs.gumroad.com/affiliates" target="_blank" rel="noopener">Join on Gumroad Affiliates &rarr;</a>
         </div>
-        <div class="card">
-            <div style="color:var(--blue);font-weight:800;font-size:0.82rem;text-transform:uppercase;">For Creator &amp; Editing Channels</div>
-            <h3>CutFlow / ClipBounty / ShowBuilder ($49)</h3>
-            <span class="comm-tag">You Earn: $24.50 / Sale</span>
-            <p style="color:var(--muted);font-size:0.93rem;">Easy sell to YouTubers, Whop clippers, and Whatnot sellers tired of monthly subscriptions.</p>
-        </div>
-        <div class="card">
-            <div style="color:var(--blue);font-weight:800;font-size:0.82rem;text-transform:uppercase;">For Reseller &amp; Agency Niches</div>
-            <h3>AgencyPixel ($59) / PalletProfit &amp; DataScrubber ($39)</h3>
-            <span class="comm-tag">You Earn: $19.50–$29.50 / Sale</span>
-            <p style="color:var(--muted);font-size:0.93rem;">Essential utilities for B-Stock/Whatnot pallet flippers, SMMA prospectors, and cold email lead agencies.</p>
-        </div>
-    </section>
-
-    <!-- Interactive Affiliate Earnings Calculator -->
-    <section class="calc-box" aria-labelledby="aff-calc-heading">
-        <h2 id="aff-calc-heading" style="color:#fff;font-size:1.75rem;">Calculate Your Monthly Affiliate Payout</h2>
-        <p style="color:#d1fae5;margin-top:4px;">See how fast 50% commissions add up when you share our tools in videos, Discords, newsletters, or Reddit threads:</p>
-        <div class="calc-grid">
-            <div>
-                <label for="salesPerDay">Referrals Per Week</label>
-                <input type="number" id="salesPerDay" value="5" min="1" oninput="calcAff()">
-            </div>
-            <div>
-                <label for="prodMix">Average Product Sold</label>
-                <select id="prodMix" onchange="calcAff()">
-                    <option value="89.50" selected>Apex Local Labs 6-Tool Toolkit ($179 &rarr; $89.50 Commission)</option>
-                    <option value="29.50">AgencyPixel Hunter Pro ($59 &rarr; $29.50 Commission)</option>
-                    <option value="24.50">CutFlow Pro / ClipBounty / ShowBuilder ($49 &rarr; $24.50 Commission)</option>
-                    <option value="19.50">PalletProfit / DataScrubber ($39 &rarr; $19.50 Commission)</option>
-                </select>
-            </div>
-        </div>
-        <div class="calc-out" aria-live="polite">
-            <h3 id="affOut" style="color:var(--gold);font-size:1.55rem;">Your Estimated Monthly Commission: $1,790.00 / month ($21,480 / year)</h3>
-            <p style="color:var(--muted);margin:8px 0 16px;">Automated tracking, instant payouts, and zero customer support required on your part.</p>
-            <a href="https://apexlocallabs.gumroad.com/affiliates" target="_blank" rel="noopener" class="cta-primary" style="padding:12px 24px;font-size:0.98rem;">Get Your Gumroad Affiliate Link Now →</a>
-        </div>
-    </section>
-
-    <!-- Ready-to-Download Affiliate Media Kit Vault (9:16 Reels/TikToks, 16:9 UI Demos & Product Covers) -->
-    <section id="media-kit" style="margin:55px 0;">
-        <div class="card" style="border:2px solid var(--gold);background:linear-gradient(145deg,#111827 0%,#0f172a 100%);margin-bottom:28px;">
-            <span class="badge" style="margin-bottom:10px;">🎬 OFFICIAL AFFILIATE MEDIA KIT VAULT • ZERO WATERMARKS</span>
-            <h2 style="font-size:1.95rem;color:#fff;margin-bottom:10px;">Download Ready-to-Post Promo Videos, UI Demos &amp; Cover Art</h2>
-            <p style="color:var(--muted);margin-bottom:18px;">Repost these privacy-cleaned 9:16 vertical videos and 16:9 desktop UI captures directly to TikTok, YouTube Shorts, Instagram Reels, X, Reddit, or Discord with your Gumroad affiliate link in your bio or description to earn <strong>50% commission ($19.50 to $89.50 per sale)</strong>.</p>
-            <div>
-                <a href="/assets/media/Apex_Local_Labs_Affiliate_Media_Kit.zip" download class="cta-primary">📦 Download Full Affiliate Media Kit (.ZIP — All Videos, Covers &amp; Scripts) →</a>
-                <a href="https://whop.com/apexlocallabs/products/official-50-affiliate-media-kit-promo-videos-ui-demos-swipe-scripts/" target="_blank" rel="noopener" class="cta-secondary">⚡ Claim Free Media Kit Product on Whop →</a>
-                <a href="https://apexlocallabs.gumroad.com" target="_blank" rel="noopener" class="cta-secondary">⚡ Claim Free Media Kit Product on Gumroad →</a>
-            </div>
-        </div>
-
-        <h3 style="font-size:1.4rem;color:var(--blue);margin-bottom:14px;">📱 1. Vertical 9:16 Promo Videos (Ready for TikTok, Shorts &amp; Reels)</h3>
-        <div class="grid-3" style="margin-top:0;margin-bottom:32px;">
-            <div class="card" style="padding:18px;">
-                <div style="color:var(--gold);font-weight:800;font-size:0.8rem;text-transform:uppercase;margin-bottom:6px;">All 6 Tools Toolkit ($179 &rarr; Earn $89.50)</div>
-                <video controls preload="metadata" style="width:100%;max-height:340px;border-radius:8px;border:1px solid #374151;margin-bottom:10px;">
-                    <source src="/assets/media/bundle-promo-vertical.mp4" type="video/mp4">
-                </video>
-                <a href="/assets/media/bundle-promo-vertical.mp4" download="01_All_6_Tools_Toolkit_179_Promo_9x16.mp4" class="copy-btn" style="display:inline-block;text-decoration:none;">⬇️ Download 9:16 MP4</a>
-            </div>
-            <div class="card" style="padding:18px;">
-                <div style="color:var(--blue);font-weight:800;font-size:0.8rem;text-transform:uppercase;margin-bottom:6px;">AgencyPixel Hunter Pro ($59 &rarr; Earn $29.50)</div>
-                <video controls preload="metadata" style="width:100%;max-height:340px;border-radius:8px;border:1px solid #374151;margin-bottom:10px;">
-                    <source src="/assets/media/agencypixel-promo-vertical.mp4" type="video/mp4">
-                </video>
-                <a href="/assets/media/agencypixel-promo-vertical.mp4" download="02_AgencyPixel_Hunter_59_Promo_9x16.mp4" class="copy-btn" style="display:inline-block;text-decoration:none;">⬇️ Download 9:16 MP4</a>
-                <a href="/assets/media/agencypixel-howto-vertical.mp4" download="03_AgencyPixel_Hunter_3Step_9x16.mp4" class="copy-btn" style="display:inline-block;text-decoration:none;background:#10b981;">⬇️ 3-Step Clip</a>
-            </div>
-            <div class="card" style="padding:18px;">
-                <div style="color:var(--blue);font-weight:800;font-size:0.8rem;text-transform:uppercase;margin-bottom:6px;">CutFlow Pro ($49 &rarr; Earn $24.50)</div>
-                <video controls preload="metadata" style="width:100%;max-height:340px;border-radius:8px;border:1px solid #374151;margin-bottom:10px;">
-                    <source src="/assets/media/cutflow-promo-vertical.mp4" type="video/mp4">
-                </video>
-                <a href="/assets/media/cutflow-promo-vertical.mp4" download="04_CutFlow_Pro_49_Promo_9x16.mp4" class="copy-btn" style="display:inline-block;text-decoration:none;">⬇️ Download 9:16 MP4</a>
-            </div>
-            <div class="card" style="padding:18px;">
-                <div style="color:var(--blue);font-weight:800;font-size:0.8rem;text-transform:uppercase;margin-bottom:6px;">ClipBounty Studio ($49 &rarr; Earn $24.50)</div>
-                <video controls preload="metadata" style="width:100%;max-height:340px;border-radius:8px;border:1px solid #374151;margin-bottom:10px;">
-                    <source src="/assets/media/clipbounty-promo-vertical.mp4" type="video/mp4">
-                </video>
-                <a href="/assets/media/clipbounty-promo-vertical.mp4" download="05_ClipBounty_Studio_49_Promo_9x16.mp4" class="copy-btn" style="display:inline-block;text-decoration:none;">⬇️ Download 9:16 MP4</a>
-            </div>
-            <div class="card" style="padding:18px;">
-                <div style="color:var(--blue);font-weight:800;font-size:0.8rem;text-transform:uppercase;margin-bottom:6px;">PalletProfit Pro ($39 &rarr; Earn $19.50)</div>
-                <video controls preload="metadata" style="width:100%;max-height:340px;border-radius:8px;border:1px solid #374151;margin-bottom:10px;">
-                    <source src="/assets/media/palletprofit-promo-vertical.mp4" type="video/mp4">
-                </video>
-                <a href="/assets/media/palletprofit-promo-vertical.mp4" download="06_PalletProfit_Pro_39_Promo_9x16.mp4" class="copy-btn" style="display:inline-block;text-decoration:none;">⬇️ Download 9:16 MP4</a>
-            </div>
-            <div class="card" style="padding:18px;">
-                <div style="color:var(--blue);font-weight:800;font-size:0.8rem;text-transform:uppercase;margin-bottom:6px;">ShowBuilder Pro ($49) &amp; DataScrubber ($39)</div>
-                <video controls preload="metadata" style="width:100%;max-height:340px;border-radius:8px;border:1px solid #374151;margin-bottom:10px;">
-                    <source src="/assets/media/showbuilder-promo-vertical.mp4" type="video/mp4">
-                </video>
-                <a href="/assets/media/showbuilder-promo-vertical.mp4" download="07_ShowBuilder_Pro_49_Promo_9x16.mp4" class="copy-btn" style="display:inline-block;text-decoration:none;">⬇️ ShowBuilder MP4</a>
-                <a href="/assets/media/datascrubber-promo-vertical.mp4" download="08_DataScrubber_Pro_39_Promo_9x16.mp4" class="copy-btn" style="display:inline-block;text-decoration:none;background:#10b981;">⬇️ DataScrubber MP4</a>
-            </div>
-        </div>
-
-        <h3 style="font-size:1.4rem;color:var(--green);margin-bottom:14px;">🖥️ 2. Desktop UI Demo Clips &amp; High-Converting Product Graphics</h3>
-        <div class="grid-3" style="margin-top:0;">
-            <div class="card" style="padding:18px;">
-                <img src="/assets/media/bundle-6pack-cover.webp" alt="6-Tool Complete Toolkit Cover" style="width:100%;border-radius:8px;border:1px solid #374151;margin-bottom:10px;">
-                <div style="font-weight:800;margin-bottom:6px;">6-Tool Complete Toolkit ($179) Cover</div>
-                <a href="/assets/media/bundle-6pack-cover.webp" download="ApexLocalLabs_6Tool_Toolkit_Cover.webp" class="copy-btn" style="display:inline-block;text-decoration:none;">⬇️ Download Cover</a>
-                <a href="/assets/media/store-banner.webp" download="ApexLocalLabs_Store_Banner.webp" class="copy-btn" style="display:inline-block;text-decoration:none;background:#10b981;">⬇️ Store Banner</a>
-            </div>
-            <div class="card" style="padding:18px;">
-                <img src="/assets/media/agencypixel-ui.webp?v=20261115" alt="AgencyPixel Hunter Pro UI" style="width:100%;border-radius:8px;border:1px solid #374151;margin-bottom:10px;" loading="lazy">
-                <div style="font-weight:800;margin-bottom:6px;">AgencyPixel Hunter UI + CSV Demos</div>
-                <a href="/assets/media/agencypixel-ui-demo.mp4" download="AgencyPixel_UI_Demo.mp4" class="copy-btn" style="display:inline-block;text-decoration:none;">⬇️ UI Demo MP4</a>
-                <a href="/assets/media/agencypixel-leads-demo.mp4" download="AgencyPixel_CSV_Leads_Demo.mp4" class="copy-btn" style="display:inline-block;text-decoration:none;background:#10b981;">⬇️ CSV Demo MP4</a>
-            </div>
-            <div class="card" style="padding:18px;">
-                <img src="/assets/media/cutflow-ui.webp?v=20261115" alt="CutFlow Pro & ClipBounty UI Demos" style="width:100%;border-radius:8px;border:1px solid #374151;margin-bottom:10px;" loading="lazy">
-                <div style="font-weight:800;margin-bottom:6px;">All 6 Desktop UI Screen Recordings</div>
-                <a href="/assets/media/cutflow-ui-demo.mp4" download="CutFlow_UI_Demo.mp4" class="copy-btn" style="display:inline-block;text-decoration:none;">⬇️ CutFlow UI</a>
-                <a href="/assets/media/clipbounty-ui-demo.mp4" download="ClipBounty_UI_Demo.mp4" class="copy-btn" style="display:inline-block;text-decoration:none;">⬇️ ClipBounty UI</a>
-                <a href="/assets/media/palletprofit-ui-demo.mp4" download="PalletProfit_UI_Demo.mp4" class="copy-btn" style="display:inline-block;text-decoration:none;">⬇️ PalletProfit UI</a>
-                <a href="/assets/media/showbuilder-ui-demo.mp4" download="ShowBuilder_UI_Demo.mp4" class="copy-btn" style="display:inline-block;text-decoration:none;">⬇️ ShowBuilder UI</a>
-            </div>
-        </div>
-    </section>
-
-    <!-- Ready-to-Copy Affiliate Swipe Files -->
-    <section id="swipe-files" style="margin:55px 0;">
-        <h2 style="font-size:1.85rem;margin-bottom:10px;">Done-For-You Promo Scripts (All 6 Tools + $179 Complete Toolkit)</h2>
-        <p style="color:var(--muted);margin-bottom:24px;">Grab your affiliate link from <a href="https://apexlocallabs.gumroad.com" target="_blank" rel="noopener" style="color:var(--blue);">apexlocallabs.gumroad.com</a> (click the Affiliate/Refer button on the store page) and use these proven templates:</p>
-
-        <div class="card" style="margin-bottom:20px;border-color:var(--gold);">
-            <h3 style="color:var(--gold);">⭐ 1. Highest-Commission Offer: Complete 6-Tool Toolkit ($179 &rarr; You Earn $89.50/Sale)</h3>
-            <div class="swipe-box" id="swipe0">Stop bleeding money on recurring cloud software subscriptions. The Apex Local Labs 6-Tool Complete Toolkit gives you all 6 local Windows desktop apps—CutFlow Pro (silence cutter), ClipBounty Studio (9:16 split-screen Shorts clipper), PalletProfit Pro (liquidation manifest analyzer), ShowBuilder Pro (Whatnot/eBay barcode CSV suite), DataScrubber Pro (50k CSV cleaner), and AgencyPixel Hunter Pro (B2B pixel &amp; lead auditor; requires internet to fetch target business URLs)—for a one-time $179 payment (saves $105, zero monthly fees): [YOUR GUMROAD AFFILIATE LINK]</div>
-            <button type="button" class="copy-btn" onclick="copySwipe('swipe0', this)">📋 Copy 6-Tool Toolkit Script</button>
-        </div>
-
-        <div class="card" style="margin-bottom:20px;">
-            <h3>2. For Cold Emailers, SMMA &amp; Lead Generation Agencies (AgencyPixel Hunter Pro — $59 &rarr; Earn $29.50)</h3>
-            <div class="swipe-box" id="swipe4">Want 4x higher cold email reply rates? Instead of sending generic pitches, drop 2,000 local business URLs into AgencyPixel Hunter Pro on Windows. It scans them multi-threaded locally to detect missing Meta/Facebook Pixels, TikTok Pixels, and Google Ads tags, extracts owner emails + phone numbers, and auto-writes custom cold email openers for a one-time $59 payment (runs locally on Windows with zero per-credit fees; requires internet connection to fetch target URLs): [YOUR GUMROAD AFFILIATE LINK]</div>
-            <button type="button" class="copy-btn" onclick="copySwipe('swipe4', this)">📋 Copy AgencyPixel Script</button>
-        </div>
-
-        <div class="card" style="margin-bottom:20px;">
-            <h3>3. For Whop Content Rewards Clippers &amp; Shorts Creators (ClipBounty Studio — $49 &rarr; Earn $24.50)</h3>
-            <div class="swipe-box" id="swipe5">Tired of OpusClip credit limits and CapCut Pro locking 9:16 split-screen exports behind a monthly paywall? ClipBounty Studio runs 100% offline on Windows—drop a 1-hour stream or podcast on top + gameplay B-roll on bottom and batch-slice 10 to 50 vertical 1080x1920 Shorts with -14 LUFS audio, viral hook banners, and scrubbed EXIF metadata for $49 one-time: [YOUR GUMROAD AFFILIATE LINK]</div>
-            <button type="button" class="copy-btn" onclick="copySwipe('swipe5', this)">📋 Copy ClipBounty Script</button>
-        </div>
-
-        <div class="card" style="margin-bottom:20px;">
-            <h3>4. For Video Editors, YouTubers &amp; Podcasters (CutFlow Pro — $49 &rarr; Earn $24.50)</h3>
-            <div class="swipe-box" id="swipe1">Stop paying recurring subscription fees just to remove silent pauses from talking-head videos. I switched to CutFlow Pro—it runs 100% offline on Windows, cuts dead air below -35 dB with 0.08s breath padding, and normalizes audio to -14 LUFS for a one-time $49 payment: [YOUR GUMROAD AFFILIATE LINK]</div>
-            <button type="button" class="copy-btn" onclick="copySwipe('swipe1', this)">📋 Copy CutFlow Script</button>
-        </div>
-
-        <div class="card" style="margin-bottom:20px;">
-            <h3>5. For eBay, Whatnot &amp; Liquidation Pallet Flippers (PalletProfit Pro — $39 &rarr; Earn $19.50)</h3>
-            <div class="swipe-box" id="swipe2">Before you bid on another B-Stock or Amazon return pallet, run the raw CSV manifest through PalletProfit Pro. It strips out $0 salvage filler rows, deducts eBay 13.25% / Whatnot fees + LTL freight, and tells you your exact Max Safe Bid in 2 seconds ($39 one-time, zero subscriptions): [YOUR GUMROAD AFFILIATE LINK]</div>
-            <button type="button" class="copy-btn" onclick="copySwipe('swipe2', this)">📋 Copy PalletProfit Script</button>
-        </div>
-
-        <div class="card" style="margin-bottom:20px;">
-            <h3>6. For Whatnot Live Auction Sellers &amp; eBay Bulk Listers (ShowBuilder Pro — $49 &rarr; Earn $24.50)</h3>
-            <div class="swipe-box" id="swipe6">Prepping 200+ items for a Whatnot live auction or eBay drop takes 5 hours of manual typing. ShowBuilder Pro lets you scan UPC barcodes or drop a manifest CSV offline on Windows, calculates your minimum profitable starting bid after Whatnot's 8% + 2.9% + $0.30 fees, and exports ready-to-upload Whatnot Live Show &amp; eBay bulk CSVs in 1 click ($49 one-time): [YOUR GUMROAD AFFILIATE LINK]</div>
-            <button type="button" class="copy-btn" onclick="copySwipe('swipe6', this)">📋 Copy ShowBuilder Script</button>
-        </div>
-
-        <div class="card">
-            <h3>7. For Cold Emailers, Lead Agencies &amp; E-Commerce (DataScrubber Pro — $39 &rarr; Earn $19.50)</h3>
-            <div class="swipe-box" id="swipe3">If Excel freezes when you deduplicate 50,000+ row lead lists from Apollo or scrapers, grab DataScrubber Pro. It cleans 50k CSV rows in 2 seconds offline on Windows, removes duplicate emails, and formats US phone numbers to (XXX) XXX-XXXX for $39 once (zero credit fees): [YOUR GUMROAD AFFILIATE LINK]</div>
-            <button type="button" class="copy-btn" onclick="copySwipe('swipe3', this)">📋 Copy DataScrubber Script</button>
-        </div>
-    </section>
+      </div>
+    </div>
+  </section>
 </main>
-
-<footer>
-    <div class="container">
-        <p>© 2026 Apex Local Labs. | <a href='/'>Home</a> • <a href='/free-tools.html'>Free Calculators</a> • <a href='/cutflow-pro'>CutFlow Pro</a> • <a href='/clipbounty-studio'>ClipBounty Studio</a> • <a href='/palletprofit-pro'>PalletProfit Pro</a> • <a href='/showbuilder-pro'>ShowBuilder Pro</a> • <a href='/datascrubber-pro'>DataScrubber Pro</a> • <a href='/agencypixel-hunter'>AgencyPixel Hunter</a></p>
-    </div>
-
-    <div style="margin: 20px auto 10px; max-width: 900px; padding: 16px 20px; background: rgba(255,255,255,0.02); border: 1px solid #1e293b; border-radius: 8px; text-align: center;">
-        <span style="color: #64748b; font-size: 0.78rem; text-transform: uppercase; font-weight: 700; letter-spacing: 0.05em;">Featured Directory and Software Partners</span>
-        <p style="color: #94a3b8; font-size: 0.85rem; margin-top: 6px;">
-            Proudly indexed and verified on 
-            <a href="https://www.toolpilot.ai" target="_blank" rel="noopener" style="color: #38bdf8; text-decoration: underline;">ToolPilot.ai</a> &bull; 
-            <a href="https://whatsthebigdata.com/ai-tools/" target="_blank" rel="noopener" style="color: #38bdf8; text-decoration: underline;">What's The Big Data</a> &bull; 
-            <a href="https://sourceforge.net/projects/cutflow-pro" target="_blank" rel="noopener" style="color: #38bdf8; text-decoration: underline;">SourceForge</a> &bull; 
-            <a href="https://alternativeto.net/software/cutflow-pro" target="_blank" rel="noopener" style="color: #38bdf8; text-decoration: underline;">AlternativeTo</a> &bull; 
-            <a href="https://fazier.com/launches/getapexlocal.com" target="_blank" rel="noopener" style="color: #38bdf8; text-decoration: underline;">Fazier</a> &bull; 
-            <a href="https://postmake.io" target="_blank" rel="noopener" style="color: #38bdf8; text-decoration: underline;">PostMake</a> &bull; 
-            <a href="https://www.producthunt.com/products/apex-local-labs-offline-windows-suite" target="_blank" rel="noopener" style="color: #38bdf8; text-decoration: underline;">Product Hunt</a>
+<footer class="u-footer">
+  <div class="u-container">
+    <div class="u-footer-grid">
+      <div>
+        <a class="u-logo" href="/" style="margin-bottom:12px;">
+          <span class="u-logo-mark" aria-hidden="true">A</span>
+          <span>Apex Local Labs</span>
+        </a>
+        <p style="font-size:0.88rem;color:var(--text-muted);margin-bottom:12px;">
+          Practical Windows 10/11 desktop software for video creators, resellers, and data/agency operators. One-time commercial licenses. No mandatory subscriptions.
         </p>
-        <div style="margin-top:12px;display:flex;align-items:center;justify-content:center;gap:16px;flex-wrap:wrap;">
-            <a href="https://fazier.com/launches/getapexlocal.com" target="_blank" rel="noopener">
-                <img src="https://fazier.com/api/v1//public/badges/launch_badges.svg?badge_type=launched&theme=light" width="120" alt="Fazier badge"  loading="lazy"/>
-            </a>
-            <a href="https://postmake.io/submit" target="_blank" rel="noopener">
-                <img src="https://postmake.io/postmake_badge_light.png" alt="Featured on the Postmake directory" width="150"  loading="lazy"/>
-            </a>
-        </div>
+        <p style="font-size:0.84rem;color:var(--text-muted);margin:0;">
+          Support: <a data-contact-email href="mailto:support@getapexlocal.com">support@getapexlocal.com</a>
+        </p>
+      </div>
+      <div class="u-footer-col">
+        <h3>Video &amp; Reselling</h3>
+        <ul>
+          <li><a href="/cutflow-pro">CutFlow Pro ($49)</a></li>
+          <li><a href="/clipbounty-studio">ClipBounty Studio ($49)</a></li>
+          <li><a href="/palletprofit-pro">PalletProfit Pro ($39)</a></li>
+          <li><a href="/showbuilder-pro">ShowBuilder Pro ($49)</a></li>
+        </ul>
+      </div>
+      <div class="u-footer-col">
+        <h3>Data &amp; Agency</h3>
+        <ul>
+          <li><a href="/datascrubber-pro">DataScrubber Pro ($39)</a></li>
+          <li><a href="/agencypixel-hunter">AgencyPixel Hunter ($59)</a></li>
+          <li><a href="/#toolkit">Complete 6-Tool Toolkit ($179)</a></li>
+          <li><a href="/compare/">Software Comparisons</a></li>
+        </ul>
+      </div>
+      <div class="u-footer-col">
+        <h3>Free Tools &amp; Guides</h3>
+        <ul>
+          <li><a href="/free">All Free Browser Tools</a></li>
+          <li><a href="/tools/pallet-bid-calculator/">Pallet Max-Bid Calculator</a></li>
+          <li><a href="/ebay-whatnot-fee-calculator">Whatnot &amp; eBay Fee Calculator</a></li>
+          <li><a href="/b-stock-manifest-guide">B-Stock Manifest Guide</a></li>
+          <li><a href="/clean-large-csv-guide">Large CSV Cleaning Guide</a></li>
+        </ul>
+      </div>
+      <div class="u-footer-col">
+        <h3>Support &amp; Trust</h3>
+        <ul>
+          <li><a href="/support">Installation &amp; Onboarding</a></li>
+          <li><a href="/updates">Release Notes &amp; Updates</a></li>
+          <li><a href="/about">About Apex Local Labs</a></li>
+          <li><a href="/partners">Affiliate Program (50%)</a></li>
+          <li><a href="/contact">Contact Support</a></li>
+          <li><a href="/terms">Terms &amp; 30-Day Refund Policy</a></li>
+          <li><a href="/privacy-policy">Privacy Policy</a></li>
+        </ul>
+      </div>
     </div>
+    <div class="u-footer-bottom">
+      <span>© 2026 Apex Local Labs (GetApexLocal.com). All Rights Reserved.</span>
+      <span>Windows 10/11 (64-bit) Desktop Utilities • Checkout &amp; delivery via Gumroad</span>
+    </div>
+  </div>
 </footer>
-
-<script>
-function calcAff() {
-    const weekly = parseFloat(document.getElementById('salesPerDay').value) || 0;
-    const comm = parseFloat(document.getElementById('prodMix').value) || 39.50;
-    const monthly = weekly * comm * 4;
-    const yearly = monthly * 12;
-    document.getElementById('affOut').innerText =
-        "Your Estimated Monthly Commission: $" + monthly.toFixed(2) + " / month ($" + yearly.toLocaleString() + " / year)";
-}
-function copySwipe(id, btn) {
-    navigator.clipboard.writeText(document.getElementById(id).innerText);
-    const old = btn.innerText;
-    btn.innerText = "✅ Copied!";
-    setTimeout(() => btn.innerText = old, 2000);
-}
-calcAff();
-</script>
-
-<script>
-function toggleMobileNav(btn) {
-    var nav = btn.parentElement.querySelector('.nav-links');
-    if (!nav) return;
-    var isOpen = nav.classList.toggle('open');
-    btn.innerHTML = isOpen ? '&#10005; Close' : '&#9776; Menu';
-    btn.setAttribute('aria-expanded', isOpen ? 'true' : 'false');
-}
-function closeStickyBar(btn) {
-    var bar = btn.closest('.sticky-bar');
-    if (bar) bar.style.display = 'none';
-    document.body.style.paddingBottom = '0px';
-}
-</script>
 </body>
 </html>

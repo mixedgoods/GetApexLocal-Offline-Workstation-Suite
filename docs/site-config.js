@@ -1,505 +1,389 @@
 /**
  * ============================================================================
- *  GETAPEXLOCAL.COM — MASTER 1-FILE REVENUE, ANALYTICS & CLICK-PROOF CONFIG
+ *  GETAPEXLOCAL.COM — SINGLE SOURCE OF TRUTH: PRICING, CHECKOUTS & ANALYTICS
  * ============================================================================
- *  60-SECOND OWNER TAKEOVER GUIDE:
- *  To switch every checkout link, affiliate link, contact email, GA4 tag,
- *  or AdSense ID across the entire website in 60 seconds, edit ONLY the
- *  values inside `window.GETAPEXLOCAL_CONFIG` below and re-deploy.
+ *  All prices verified against live Gumroad checkout pages (Nov 27, 2026):
+ *    CutFlow Pro ($49) + ClipBounty Studio ($49) + PalletProfit Pro ($39) +
+ *    ShowBuilder Pro ($49) + DataScrubber Pro ($39) + AgencyPixel Hunter ($59)
+ *    = $284 individual total | Complete 6-Tool Toolkit = $179 (Save $105)
+ *
+ *  To run the $149 Complete Toolkit experiment:
+ *    1. Update https://apexlocallabs.gumroad.com/l/apex-pro-bundle to $149
+ *    2. Change products.bundle.price below from 179 to 149
+ *    3. Run `python scripts/sync_pricing.py` to update all static HTML & JSON-LD
  * ============================================================================
  */
-
 window.GETAPEXLOCAL_CONFIG = {
-  // Brand & Support Contact
-  brandName: "GetApexLocal.com",
+  brandName: "Apex Local Labs",
+  domainName: "GetApexLocal.com",
   siteUrl: "https://getapexlocal.com",
   ownerContactEmail: "support@getapexlocal.com",
 
-  // Master Storefront Base URLs (swap these or individual URLs below)
   gumroadBaseUrl: "https://apexlocallabs.gumroad.com",
-  payhipBaseUrl: "https://payhip.com/getapexlocal",
-  whopBaseUrl: "https://whop.com/apexlocallabs/products/",
   affiliateUrl: "https://apexlocallabs.gumroad.com/affiliates",
 
-  // Analytics & Ad Monetization Toggles
-  // Leave adsensePublisherId as "" to keep the site ad-free, or set e.g. "ca-pub-XXXXXXXXXXXXXXXX"
-  adsensePublisherId: "",
-  // Set to "" to disable Google Analytics 4, or replace with buyer's GA4 Measurement ID
+  // Analytics (single-loader GA4 — no duplicate tags)
   ga4MeasurementId: "G-WQDDD9FCFY",
+  adsensePublisherId: "",
 
-  // All 6 Offline Windows Utilities + $179 6-Tool Bundle Checkout Mapping
+  // Unified Refund & License Policy
+  refundPolicyDays: 30,
+  refundPolicyShort: "30-day technical compatibility refund policy",
+
+  // Pricing totals (single source of truth)
+  individualTotal: 284,
+
   products: {
     bundle: {
-      name: "GetApexLocal.com 6-Tool Toolkit Bundle",
+      id: "bundle",
+      name: "Complete 6-Product Windows Toolkit",
+      shortName: "All-6 Toolkit",
+      version: "2026 Suite",
       price: 179,
+      savings: 105,
       gumroadUrl: "https://apexlocallabs.gumroad.com/l/apex-pro-bundle",
-      payhipUrl: "https://payhip.com/getapexlocal",
-      whopUrl: "https://whop.com/apexlocallabs/products/ultimate-creator-reseller-bundle/"
+      pageUrl: "/#toolkit",
+      audience: "all"
     },
     cutflow: {
-      name: "CutFlow Pro (v1.0)",
+      id: "cutflow",
+      name: "CutFlow Pro",
+      version: "v1.0",
       price: 49,
       gumroadUrl: "https://apexlocallabs.gumroad.com/l/cutflow-pro",
-      payhipUrl: "https://payhip.com/getapexlocal",
-      whopUrl: "https://whop.com/apexlocallabs/products/cutflowpro/"
+      pageUrl: "/cutflow-pro",
+      audience: "video",
+      networkMode: "100% Offline"
     },
     clipbounty: {
-      name: "ClipBounty Studio (v1.0)",
+      id: "clipbounty",
+      name: "ClipBounty Studio",
+      version: "v1.0",
       price: 49,
       gumroadUrl: "https://apexlocallabs.gumroad.com/l/clipbounty-studio",
-      payhipUrl: "https://payhip.com/getapexlocal",
-      whopUrl: "https://whop.com/apexlocallabs/products/clipbounty-studio-offline-9-16-split-screen-clipper-caption-burner/"
+      pageUrl: "/clipbounty-studio",
+      audience: "video",
+      networkMode: "Offline Core (Optional BYO AI API)"
     },
     palletprofit: {
-      name: "PalletProfit Pro (v1.1.1)",
+      id: "palletprofit",
+      name: "PalletProfit Pro",
+      version: "v1.1.1",
       price: 39,
       gumroadUrl: "https://apexlocallabs.gumroad.com/l/palletprofit-pro",
-      payhipUrl: "https://payhip.com/getapexlocal",
-      whopUrl: "https://whop.com/apexlocallabs/products/palletprofitpro/"
+      pageUrl: "/palletprofit-pro",
+      audience: "reselling",
+      networkMode: "Offline Core (Optional Sheet URL Fetch)"
     },
     showbuilder: {
-      name: "ShowBuilder Pro (v1.0)",
+      id: "showbuilder",
+      name: "ShowBuilder Pro",
+      version: "v1.0",
       price: 49,
       gumroadUrl: "https://apexlocallabs.gumroad.com/l/showbuilder-pro",
-      payhipUrl: "https://payhip.com/getapexlocal",
-      whopUrl: "https://whop.com/apexlocallabs/products/showbuilderpro/"
+      pageUrl: "/showbuilder-pro",
+      audience: "reselling",
+      networkMode: "Offline Core (Optional UPC Lookup)"
     },
     datascrubber: {
-      name: "DataScrubber Pro (v1.0)",
+      id: "datascrubber",
+      name: "DataScrubber Pro",
+      version: "v1.0",
       price: 39,
       gumroadUrl: "https://apexlocallabs.gumroad.com/l/datascrubber-pro",
-      payhipUrl: "https://payhip.com/getapexlocal",
-      whopUrl: "https://whop.com/apexlocallabs/products/datascrubberpro/"
+      pageUrl: "/datascrubber-pro",
+      audience: "data-agency",
+      networkMode: "100% Offline"
     },
     agencypixel: {
-      name: "AgencyPixel Hunter Pro (v2.4)",
+      id: "agencypixel",
+      name: "AgencyPixel Hunter Pro",
+      version: "v2.4.0",
       price: 59,
       gumroadUrl: "https://apexlocallabs.gumroad.com/l/agencypixel-hunter-pro",
-      payhipUrl: "https://payhip.com/getapexlocal",
-      whopUrl: "https://whop.com/apexlocallabs/products/agencypixelhunter/"
+      pageUrl: "/agencypixel-hunter",
+      audience: "data-agency",
+      networkMode: "Local App — Internet Required to Scan URLs"
     }
   }
 };
 
-/**
- * ============================================================================
- *  RUNTIME ENGINE: ANALYTICS, LINK BINDER & CHECKOUT CLICK-PROOF TRACKER
- *  (No need to edit below this line for standard checkout/owner swaps)
- * ============================================================================
- */
 (function () {
+  "use strict";
   var cfg = window.GETAPEXLOCAL_CONFIG || {};
-  var STORAGE_KEY = "getapexlocal_click_proof_v1";
 
-  // 1. Dynamic Google Analytics 4 Loader
-  if (cfg.ga4MeasurementId && typeof cfg.ga4MeasurementId === "string" && cfg.ga4MeasurementId.trim()) {
-    var gaId = cfg.ga4MeasurementId.trim();
-    if (!document.querySelector('script[src*="googletagmanager.com/gtag/js"]')) {
-      var gaScript = document.createElement("script");
-      gaScript.async = true;
-      gaScript.src = "https://www.googletagmanager.com/gtag/js?id=" + encodeURIComponent(gaId);
-      document.head.appendChild(gaScript);
-    }
+  // 1. Single-load GA4 (prevents duplicate page_view firing)
+  function initGA4() {
+    if (window.__apexGa4Initialized) return;
+    var gaId = typeof cfg.ga4MeasurementId === "string" ? cfg.ga4MeasurementId.trim() : "";
+    if (!gaId) return;
+    window.__apexGa4Initialized = true;
+
     window.dataLayer = window.dataLayer || [];
     if (typeof window.gtag !== "function") {
       window.gtag = function () { window.dataLayer.push(arguments); };
     }
+    if (!document.querySelector('script[src*="googletagmanager.com/gtag/js"]')) {
+      var s = document.createElement("script");
+      s.async = true;
+      s.src = "https://www.googletagmanager.com/gtag/js?id=" + encodeURIComponent(gaId);
+      document.head.appendChild(s);
+    }
     window.gtag("js", new Date());
-    window.gtag("config", gaId, { send_page_view: true });
+    window.gtag("config", gaId, { send_page_view: true, anonymize_ip: true });
   }
 
-  // 2. Optional Google AdSense Loader
-  if (cfg.adsensePublisherId && typeof cfg.adsensePublisherId === "string" && cfg.adsensePublisherId.trim()) {
-    var pubId = cfg.adsensePublisherId.trim();
-    if (!document.querySelector('script[src*="pagead2.googlesyndication.com"]')) {
-      var adScript = document.createElement("script");
-      adScript.async = true;
-      adScript.crossOrigin = "anonymous";
-      adScript.src = "https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=" + encodeURIComponent(pubId);
-      document.head.appendChild(adScript);
-    }
-  }
-
-  // 3. Helper: Resolve Checkout URL from Config
-  function resolveCheckoutUrl(productKey, platformKey) {
-    var platform = (platformKey || "gumroad").toLowerCase();
-    var prod = (cfg.products && productKey) ? cfg.products[productKey] : null;
-
-    if (productKey === "affiliate") {
-      if (platform === "whop") return cfg.whopBaseUrl || "https://whop.com/apexlocallabs/products/";
-      if (platform === "payhip") return cfg.payhipBaseUrl || "https://payhip.com/getapexlocal";
-      return cfg.affiliateUrl || (cfg.gumroadBaseUrl + "/affiliates");
-    }
-
-    if (prod) {
-      if (platform === "gumroad" && prod.gumroadUrl) return prod.gumroadUrl;
-      if (platform === "payhip" && prod.payhipUrl) return prod.payhipUrl;
-      if (platform === "whop" && prod.whopUrl) return prod.whopUrl;
-    }
-
-    if (platform === "payhip") return cfg.payhipBaseUrl;
-    if (platform === "whop") return cfg.whopBaseUrl;
-    return cfg.gumroadBaseUrl;
-  }
-
-  // 4. Helper: Infer product/platform/price from anchor element
-  function inferClickMeta(anchor) {
-    var href = anchor.getAttribute("href") || anchor.href || "";
-    var lower = href.toLowerCase();
-    var product = anchor.getAttribute("data-product") || "";
-    var platform = anchor.getAttribute("data-platform") || "";
-
-    if (!platform) {
-      if (lower.indexOf("gumroad.com") !== -1) platform = "gumroad";
-      else if (lower.indexOf("payhip.com") !== -1) platform = "payhip";
-      else if (lower.indexOf("whop.com") !== -1) platform = "whop";
-    }
-
-    if (!product) {
-      if (lower.indexOf("affiliates") !== -1) product = "affiliate";
-      else if (lower.indexOf("cutflow") !== -1) product = "cutflow";
-      else if (lower.indexOf("clipbounty") !== -1) product = "clipbounty";
-      else if (lower.indexOf("palletprofit") !== -1) product = "palletprofit";
-      else if (lower.indexOf("showbuilder") !== -1) product = "showbuilder";
-      else if (lower.indexOf("datascrubber") !== -1) product = "datascrubber";
-      else if (lower.indexOf("agencypixel") !== -1) product = "agencypixel";
-      else if (lower.indexOf("bundle") !== -1 || lower.indexOf("toolkit") !== -1) product = "bundle";
-      else product = "storefront";
-    }
-
-    var price = 0;
-    if (cfg.products && cfg.products[product] && typeof cfg.products[product].price === "number") {
-      price = cfg.products[product].price;
-    } else if (product === "palletprofit" || product === "datascrubber") {
-      price = 39;
-    } else if (product === "agencypixel") {
-      price = 59;
-    } else if (product === "bundle") {
-      price = 179;
-    } else if (product !== "affiliate" && product !== "storefront") {
-      price = 49;
-    }
-
-    return {
-      product: product,
-      platform: platform || "gumroad",
-      price: price,
-      url: anchor.href || href,
-      label: (anchor.textContent || anchor.innerText || "").trim().replace(/\s+/g, " ").slice(0, 90)
-    };
-  }
-
-  // 5. LocalStorage Click-Proof Persistence
-  function readStats() {
-    var empty = {
-      totalClicks: 0,
-      estimatedValue: 0,
-      byProduct: {},
-      byPlatform: { gumroad: 0, payhip: 0, whop: 0 },
-      byPage: {},
-      recent: []
-    };
+  function sendEvent(eventName, params) {
+    if (typeof window.gtag !== "function") return;
     try {
-      var raw = window.localStorage.getItem(STORAGE_KEY);
-      if (!raw) return empty;
-      var parsed = JSON.parse(raw);
-      return {
-        totalClicks: Number(parsed.totalClicks) || 0,
-        estimatedValue: Number(parsed.estimatedValue) || 0,
-        byProduct: parsed.byProduct || {},
-        byPlatform: parsed.byPlatform || { gumroad: 0, payhip: 0, whop: 0 },
-        byPage: parsed.byPage || {},
-        recent: Array.isArray(parsed.recent) ? parsed.recent : []
-      };
+      window.gtag("event", eventName, params || {});
     } catch (e) {
-      return empty;
+      // Never interfere with UI or calculators
     }
   }
 
-  function writeStats(stats) {
-    try {
-      window.localStorage.setItem(STORAGE_KEY, JSON.stringify(stats));
-    } catch (e) {
-      // Fail silently in private browsing modes with disabled storage
-    }
+  // Debounced tool-usage tracking
+  var toolFired = {};
+  function trackToolUse(toolName, extra) {
+    if (!toolName || toolFired[toolName]) return;
+    toolFired[toolName] = true;
+    sendEvent("free_tool_use", Object.assign({
+      event_category: "engagement",
+      tool_name: toolName,
+      page_path: window.location.pathname
+    }, extra || {}));
   }
 
-  function recordCheckoutClick(meta) {
-    var stats = readStats();
-    var pagePath = window.location.pathname || "/";
-    stats.totalClicks += 1;
-    stats.estimatedValue += Number(meta.price) || 0;
-    stats.byProduct[meta.product] = (stats.byProduct[meta.product] || 0) + 1;
-    stats.byPlatform[meta.platform] = (stats.byPlatform[meta.platform] || 0) + 1;
-    stats.byPage[pagePath] = (stats.byPage[pagePath] || 0) + 1;
-    stats.recent.unshift({
-      ts: new Date().toISOString(),
-      product: meta.product,
-      platform: meta.platform,
-      price: meta.price,
-      page: pagePath,
-      url: meta.url
-    });
-    if (stats.recent.length > 250) {
-      stats.recent = stats.recent.slice(0, 250);
-    }
-    writeStats(stats);
-
-    if (typeof window.gtag === "function") {
-      try {
-        window.gtag("event", "begin_checkout", {
-          event_category: "ecommerce",
-          event_label: meta.label || (meta.product + " via " + meta.platform),
-          product_id: meta.product,
-          platform: meta.platform,
-          value: meta.price,
-          currency: "USD",
-          checkout_url: meta.url
-        });
-      } catch (e) {
-        // Ignore gtag transport errors
-      }
-    }
-  }
-
-  // 6. Bind Config Values to DOM Elements
-  function applySiteConfig() {
-    var links = document.querySelectorAll("a[data-product][data-platform]");
-    for (var i = 0; i < links.length; i++) {
-      var el = links[i];
-      var pKey = el.getAttribute("data-product");
-      var plat = el.getAttribute("data-platform");
-      var resolved = resolveCheckoutUrl(pKey, plat);
-      if (resolved) el.setAttribute("href", resolved);
-    }
-
-    var contactEmail = cfg.ownerContactEmail || "support@getapexlocal.com";
-    var emailNodes = document.querySelectorAll("[data-contact-email]");
-    for (var j = 0; j < emailNodes.length; j++) {
-      var node = emailNodes[j];
-      node.textContent = contactEmail;
-      if (node.tagName === "A") {
-        node.setAttribute("href", "mailto:" + contactEmail);
-      }
-    }
-  }
-
-  // 7. Escape helper for safe HTML rendering in stats drawer
-  function esc(str) {
-    return String(str == null ? "" : str)
-      .replace(/&/g, "&amp;")
-      .replace(/</g, "&lt;")
-      .replace(/>/g, "&gt;")
-      .replace(/"/g, "&quot;");
-  }
-
-  // 8. Owner Click-Proof Stats Admin Drawer (?clickstats=1 or Ctrl+Shift+A)
-  function exportStatsCsv() {
-    var stats = readStats();
-    var lines = ["timestamp_utc,product,platform,price_usd,source_page,checkout_url"];
-    for (var i = 0; i < stats.recent.length; i++) {
-      var r = stats.recent[i];
-      lines.push([
-        '"' + String(r.ts || "").replace(/"/g, '""') + '"',
-        '"' + String(r.product || "").replace(/"/g, '""') + '"',
-        '"' + String(r.platform || "").replace(/"/g, '""') + '"',
-        Number(r.price || 0),
-        '"' + String(r.page || "").replace(/"/g, '""') + '"',
-        '"' + String(r.url || "").replace(/"/g, '""') + '"'
-      ].join(","));
-    }
-    var blob = new Blob([lines.join("\n")], { type: "text/csv;charset=utf-8;" });
-    var a = document.createElement("a");
-    a.href = URL.createObjectURL(blob);
-    a.download = "getapexlocal-click-proof.csv";
-    document.body.appendChild(a);
-    a.click();
-    document.body.removeChild(a);
-  }
-
-  function closeStatsModal() {
-    var modal = document.getElementById("getapexlocal-clickstats-modal");
-    if (modal) modal.remove();
-  }
-
-  function openStatsModal() {
-    closeStatsModal();
-    var stats = readStats();
-
-    var overlay = document.createElement("div");
-    overlay.id = "getapexlocal-clickstats-modal";
-    overlay.style.cssText = [
-      "position:fixed", "inset:0", "z-index:2147483647",
-      "background:rgba(5,4,10,0.88)", "backdrop-filter:blur(8px)",
-      "display:flex", "align-items:center", "justify-content:center",
-      "padding:16px", "font-family:'Segoe UI',system-ui,sans-serif", "color:#f4f4f8"
-    ].join(";");
-
-    var productRows = "";
-    var allKeys = ["bundle", "cutflow", "clipbounty", "palletprofit", "showbuilder", "datascrubber", "agencypixel", "affiliate", "storefront"];
-    for (var k = 0; k < allKeys.length; k++) {
-      var key = allKeys[k];
-      var count = stats.byProduct[key] || 0;
-      var pInfo = cfg.products && cfg.products[key];
-      var pName = pInfo ? pInfo.name : (key === "affiliate" ? "Affiliate Portal" : "Storefront Link");
-      var pPrice = pInfo ? ("$" + pInfo.price) : "—";
-      productRows += '<tr>' +
-        '<td style="padding:8px 10px;border-bottom:1px solid #271e3d;font-weight:700;color:#fff;">' + esc(pName) + '</td>' +
-        '<td style="padding:8px 10px;border-bottom:1px solid #271e3d;color:#00f0ff;font-family:monospace;">' + esc(pPrice) + '</td>' +
-        '<td style="padding:8px 10px;border-bottom:1px solid #271e3d;text-align:right;font-weight:800;color:#00ff88;">' + count + '</td>' +
-        '</tr>';
-    }
-
-    var pageRows = "";
-    var pageKeys = Object.keys(stats.byPage || {}).sort(function (a, b) {
-      return (stats.byPage[b] || 0) - (stats.byPage[a] || 0);
-    }).slice(0, 6);
-    for (var p = 0; p < pageKeys.length; p++) {
-      var pg = pageKeys[p];
-      pageRows += '<div style="display:flex;justify-content:space-between;padding:5px 0;border-bottom:1px solid #1e1633;font-size:12px;">' +
-        '<span style="color:#cbd5e1;font-family:monospace;">' + esc(pg) + '</span>' +
-        '<strong style="color:#00f0ff;">' + (stats.byPage[pg] || 0) + '</strong></div>';
-    }
-    if (!pageRows) {
-      pageRows = '<div style="color:#9590a8;font-size:12px;">No checkout clicks recorded in this browser yet. Click any Buy button to test live tracking.</div>';
-    }
-
-    var recentRows = "";
-    var recList = stats.recent.slice(0, 10);
-    for (var r = 0; r < recList.length; r++) {
-      var item = recList[r];
-      recentRows += '<tr>' +
-        '<td style="padding:6px 8px;border-bottom:1px solid #1e1633;font-family:monospace;font-size:11px;color:#9590a8;">' + esc(String(item.ts || "").replace("T", " ").slice(0, 19)) + '</td>' +
-        '<td style="padding:6px 8px;border-bottom:1px solid #1e1633;font-size:12px;color:#fff;font-weight:700;">' + esc(item.product) + '</td>' +
-        '<td style="padding:6px 8px;border-bottom:1px solid #1e1633;font-size:12px;color:#00f0ff;text-transform:uppercase;">' + esc(item.platform) + '</td>' +
-        '<td style="padding:6px 8px;border-bottom:1px solid #1e1633;font-size:12px;color:#ffb800;">$' + esc(item.price) + '</td>' +
-        '<td style="padding:6px 8px;border-bottom:1px solid #1e1633;font-family:monospace;font-size:11px;color:#cbd5e1;">' + esc(item.page) + '</td>' +
-        '</tr>';
-    }
-    if (!recentRows) {
-      recentRows = '<tr><td colspan="5" style="padding:12px;text-align:center;color:#9590a8;font-size:12px;">No click events logged yet.</td></tr>';
-    }
-
-    overlay.innerHTML =
-      '<div style="max-width:860px;width:100%;max-height:90vh;overflow-y:auto;background:#120e1e;border:2px solid #00f0ff;border-radius:14px;padding:24px;box-shadow:0 0 40px rgba(0,240,255,0.28);">' +
-        '<div style="display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap;margin-bottom:18px;padding-bottom:14px;border-bottom:1px solid #271e3d;">' +
-          '<div>' +
-            '<div style="font-size:11px;font-family:monospace;color:#00f0ff;font-weight:800;letter-spacing:1px;">GETAPEXLOCAL.COM • BUYER DUE-DILIGENCE TELEMETRY</div>' +
-            '<h2 style="margin:4px 0 0;font-size:20px;font-weight:900;color:#fff;">Outbound Checkout Click-Proof Tracker</h2>' +
-          '</div>' +
-          '<button id="gal-close-stats" type="button" style="background:#1e1633;color:#fff;border:1px solid #3c2f5e;padding:7px 14px;border-radius:6px;cursor:pointer;font-weight:800;">✕ Close</button>' +
-        '</div>' +
-
-        '<div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(160px,1fr));gap:12px;margin-bottom:20px;">' +
-          '<div style="background:#07050d;border:1px solid #271e3d;border-radius:10px;padding:14px;">' +
-            '<div style="font-size:11px;color:#9590a8;text-transform:uppercase;">Total Checkout Clicks</div>' +
-            '<div style="font-size:28px;font-weight:900;color:#00ff88;margin-top:4px;">' + stats.totalClicks + '</div>' +
-          '</div>' +
-          '<div style="background:#07050d;border:1px solid #271e3d;border-radius:10px;padding:14px;">' +
-            '<div style="font-size:11px;color:#9590a8;text-transform:uppercase;">Click Intent Pipeline</div>' +
-            '<div style="font-size:28px;font-weight:900;color:#ffb800;margin-top:4px;">$' + stats.estimatedValue.toLocaleString() + '</div>' +
-          '</div>' +
-          '<div style="background:#07050d;border:1px solid #271e3d;border-radius:10px;padding:14px;">' +
-            '<div style="font-size:11px;color:#9590a8;text-transform:uppercase;">By Platform</div>' +
-            '<div style="font-size:13px;font-weight:800;color:#cbd5e1;margin-top:8px;">Gumroad: <span style="color:#00f0ff;">' + (stats.byPlatform.gumroad || 0) + '</span> &bull; Whop: <span style="color:#ff2a8d;">' + (stats.byPlatform.whop || 0) + '</span> &bull; Payhip: <span style="color:#00ff88;">' + (stats.byPlatform.payhip || 0) + '</span></div>' +
-          '</div>' +
-        '</div>' +
-
-        '<div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:16px;margin-bottom:20px;">' +
-          '<div style="background:#07050d;border:1px solid #271e3d;border-radius:10px;padding:14px;">' +
-            '<div style="font-size:12px;font-weight:800;color:#00f0ff;margin-bottom:8px;text-transform:uppercase;">Clicks Per Utility / Bundle</div>' +
-            '<table style="width:100%;border-collapse:collapse;font-size:13px;">' + productRows + '</table>' +
-          '</div>' +
-          '<div style="background:#07050d;border:1px solid #271e3d;border-radius:10px;padding:14px;">' +
-            '<div style="font-size:12px;font-weight:800;color:#ff2a8d;margin-bottom:8px;text-transform:uppercase;">Top Converting Pages + Config Status</div>' +
-            pageRows +
-            '<div style="margin-top:14px;padding-top:10px;border-top:1px solid #271e3d;font-size:11px;color:#9590a8;line-height:1.5;">' +
-              '<strong>Config File:</strong> <code>/site-config.js</code><br>' +
-              '<strong>GA4 ID:</strong> <code>' + esc(cfg.ga4MeasurementId || "disabled") + '</code> | <strong>AdSense:</strong> <code>' + esc(cfg.adsensePublisherId || "off") + '</code><br>' +
-              '<strong>Contact:</strong> <code>' + esc(cfg.ownerContactEmail || "support@getapexlocal.com") + '</code>' +
-            '</div>' +
-          '</div>' +
-        '</div>' +
-
-        '<div style="background:#07050d;border:1px solid #271e3d;border-radius:10px;padding:14px;margin-bottom:18px;overflow-x:auto;">' +
-          '<div style="font-size:12px;font-weight:800;color:#fff;margin-bottom:8px;text-transform:uppercase;">Recent Outbound Checkout Events (Browser Local Log)</div>' +
-          '<table style="width:100%;border-collapse:collapse;">' +
-            '<thead><tr style="text-align:left;font-size:11px;color:#9590a8;border-bottom:1px solid #271e3d;"><th style="padding:6px 8px;">UTC Timestamp</th><th style="padding:6px 8px;">Product</th><th style="padding:6px 8px;">Platform</th><th style="padding:6px 8px;">Price</th><th style="padding:6px 8px;">Source Page</th></tr></thead>' +
-            '<tbody>' + recentRows + '</tbody>' +
-          '</table>' +
-        '</div>' +
-
-        '<div style="display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap;">' +
-          '<div style="font-size:11px;color:#9590a8;">Tip: Open anytime with <code>?clickstats=1</code> or <code>Ctrl+Shift+A</code>. Global GA4 <code>begin_checkout</code> fires simultaneously.</div>' +
-          '<div style="display:flex;gap:10px;">' +
-            '<button id="gal-export-csv" type="button" style="background:linear-gradient(90deg,#ff2a8d,#ff5e00);color:#fff;border:none;padding:9px 16px;border-radius:6px;font-weight:800;cursor:pointer;font-size:12px;">Export Click-Proof CSV</button>' +
-            '<button id="gal-reset-stats" type="button" style="background:#1e1633;color:#fca5a5;border:1px solid #7f1d1d;padding:9px 14px;border-radius:6px;font-weight:700;cursor:pointer;font-size:12px;">Reset Local Log</button>' +
-          '</div>' +
-        '</div>' +
-      '</div>';
-
-    document.body.appendChild(overlay);
-    document.getElementById("gal-close-stats").addEventListener("click", closeStatsModal);
-    document.getElementById("gal-export-csv").addEventListener("click", exportStatsCsv);
-    document.getElementById("gal-reset-stats").addEventListener("click", function () {
-      try { window.localStorage.removeItem(STORAGE_KEY); } catch (e) {}
-      openStatsModal();
-    });
-    overlay.addEventListener("click", function (e) {
-      if (e.target === overlay) closeStatsModal();
+  function trackDemoPlay(productId, demoType) {
+    sendEvent("product_demo_play", {
+      event_category: "engagement",
+      product_id: productId || "suite",
+      demo_type: demoType || "video",
+      page_path: window.location.pathname
     });
   }
 
-  // Expose small API for testing / owner use
-  window.GetApexLocalStats = {
-    open: openStatsModal,
-    close: closeStatsModal,
-    getStats: readStats,
-    exportCsv: exportStatsCsv,
-    resolveUrl: resolveCheckoutUrl
+  function trackSupportRequest(channel, topic) {
+    sendEvent("support_request_submit", {
+      event_category: "support",
+      support_channel: channel || "email",
+      support_topic: topic || "general",
+      page_path: window.location.pathname
+    });
+  }
+
+  window.ApexAnalytics = {
+    trackToolUse: trackToolUse,
+    trackDemoPlay: trackDemoPlay,
+    trackSupportRequest: trackSupportRequest,
+    sendEvent: sendEvent
   };
 
-  // 9. Document-level Outbound Checkout Click Listener
-  document.addEventListener("click", function (evt) {
-    var target = evt.target;
-    while (target && target.tagName !== "A") {
-      target = target.parentElement;
+  function inferProductMeta(anchor) {
+    var href = anchor.getAttribute("href") || anchor.href || "";
+    var lower = href.toLowerCase();
+    var key = anchor.getAttribute("data-product") || "";
+    if (!key) {
+      if (lower.indexOf("affiliates") !== -1) key = "affiliate";
+      else if (lower.indexOf("cutflow") !== -1) key = "cutflow";
+      else if (lower.indexOf("clipbounty") !== -1) key = "clipbounty";
+      else if (lower.indexOf("palletprofit") !== -1) key = "palletprofit";
+      else if (lower.indexOf("showbuilder") !== -1) key = "showbuilder";
+      else if (lower.indexOf("datascrubber") !== -1) key = "datascrubber";
+      else if (lower.indexOf("agencypixel") !== -1) key = "agencypixel";
+      else if (lower.indexOf("bundle") !== -1) key = "bundle";
+      else key = "storefront";
     }
-    if (!target) return;
+    var prod = cfg.products && cfg.products[key];
+    return {
+      productKey: key,
+      name: prod ? prod.name : key,
+      price: prod ? prod.price : 0,
+      url: anchor.href || href,
+      label: (anchor.textContent || "").trim().replace(/\s+/g, " ").slice(0, 90)
+    };
+  }
 
-    var hasData = target.hasAttribute("data-product") && target.hasAttribute("data-platform");
-    var href = (target.getAttribute("href") || "").toLowerCase();
-    var isCheckoutDomain = (
-      href.indexOf("gumroad.com") !== -1 ||
-      href.indexOf("payhip.com") !== -1 ||
-      href.indexOf("whop.com") !== -1
-    );
-
-    if (hasData || isCheckoutDomain) {
-      recordCheckoutClick(inferClickMeta(target));
+  function bindConfigAndTracking() {
+    // Sync data-product checkout links from single source of truth
+    var productLinks = document.querySelectorAll("a[data-product]");
+    for (var i = 0; i < productLinks.length; i++) {
+      var el = productLinks[i];
+      var pKey = el.getAttribute("data-product");
+      if (pKey === "affiliate" && cfg.affiliateUrl) {
+        el.setAttribute("href", cfg.affiliateUrl);
+      } else if (cfg.products && cfg.products[pKey] && cfg.products[pKey].gumroadUrl) {
+        el.setAttribute("href", cfg.products[pKey].gumroadUrl);
+      }
     }
-  }, true);
 
-  // 10. Keyboard Shortcut (Ctrl+Shift+A) & Query Param Trigger (?clickstats=1 / #clickstats)
-  document.addEventListener("keydown", function (evt) {
-    if (evt.ctrlKey && evt.shiftKey && (evt.key === "A" || evt.key === "a")) {
-      evt.preventDefault();
-      openStatsModal();
+    // Sync contact email nodes
+    var email = cfg.ownerContactEmail || "support@getapexlocal.com";
+    var emailNodes = document.querySelectorAll("[data-contact-email]");
+    for (var j = 0; j < emailNodes.length; j++) {
+      emailNodes[j].textContent = email;
+      if (emailNodes[j].tagName === "A") {
+        emailNodes[j].setAttribute("href", "mailto:" + email);
+      }
+    }
+
+    // Auto-fire view_product_page on the 6 product pages
+    var path = window.location.pathname.replace(/\.html$/, "").replace(/\/$/, "");
+    var pathMap = {
+      "/cutflow-pro": "cutflow",
+      "/clipbounty-studio": "clipbounty",
+      "/palletprofit-pro": "palletprofit",
+      "/showbuilder-pro": "showbuilder",
+      "/datascrubber-pro": "datascrubber",
+      "/agencypixel-hunter": "agencypixel"
+    };
+    if (pathMap[path] && cfg.products[pathMap[path]]) {
+      var vp = cfg.products[pathMap[path]];
+      sendEvent("view_product_page", {
+        event_category: "product",
+        product_id: vp.id,
+        product_name: vp.name,
+        price: vp.price,
+        currency: "USD"
+      });
+    }
+
+    // Track demo video plays once per video
+    var videos = document.querySelectorAll("video");
+    for (var v = 0; v < videos.length; v++) {
+      (function (vid) {
+        var played = false;
+        vid.addEventListener("play", function () {
+          if (played) return;
+          played = true;
+          trackDemoPlay(vid.getAttribute("data-product") || pathMap[path] || "suite", "video");
+        });
+      })(videos[v]);
+    }
+
+    // Delegated click listener for outbound checkout, affiliate, and support actions
+    // NOTE: Checkout button clicks are tracked as outbound clicks, NOT completed purchases.
+    document.addEventListener("click", function (ev) {
+      var a = ev.target && ev.target.closest ? ev.target.closest("a") : null;
+      if (!a) return;
+      var href = a.getAttribute("href") || "";
+      if (href.indexOf("mailto:") === 0) {
+        trackSupportRequest("mailto", a.getAttribute("data-support-topic") || "direct_email");
+        return;
+      }
+      if (href.indexOf("gumroad.com") === -1) return;
+      var meta = inferProductMeta(a);
+      if (meta.productKey === "affiliate") {
+        sendEvent("affiliate_referral_click", {
+          event_category: "partner",
+          link_label: meta.label,
+          destination_url: meta.url,
+          source_page: window.location.pathname
+        });
+      } else if (meta.productKey === "bundle") {
+        sendEvent("bundle_button_click", {
+          event_category: "checkout_intent",
+          product_id: "bundle",
+          listed_price: meta.price,
+          currency: "USD",
+          link_label: meta.label,
+          destination_url: meta.url,
+          source_page: window.location.pathname
+        });
+      } else {
+        sendEvent("purchase_button_click", {
+          event_category: "checkout_intent",
+          product_id: meta.productKey,
+          product_name: meta.name,
+          listed_price: meta.price,
+          currency: "USD",
+          link_label: meta.label,
+          destination_url: meta.url,
+          source_page: window.location.pathname
+        });
+      }
+    });
+  }
+
+  // Global accessible mobile navigation toggle
+  window.toggleMobileNav = function (btn) {
+    var header = btn.closest ? btn.closest("header") : btn.parentElement;
+    var nav = header ? header.querySelector(".u-nav-links, .nav-links") : null;
+    if (!nav) return;
+    var isOpen = nav.classList.toggle("open");
+    btn.setAttribute("aria-expanded", isOpen ? "true" : "false");
+  };
+
+  // Global accessible UI Screenshot Lightbox
+  window.openUiLightbox = function (src, title, subtitle, caption, buyUrl, buyLabel) {
+    var modal = document.getElementById("apex-ui-lightbox");
+    if (!modal) {
+      modal = document.createElement("div");
+      modal.id = "apex-ui-lightbox";
+      modal.className = "u-lightbox";
+      modal.setAttribute("role", "dialog");
+      modal.setAttribute("aria-modal", "true");
+      modal.setAttribute("aria-labelledby", "apex-lb-title");
+      modal.innerHTML =
+        '<div class="u-lightbox-dialog">' +
+          '<div class="u-lightbox-head">' +
+            '<div><strong id="apex-lb-title"></strong> <span id="apex-lb-sub" class="u-badge-subtle"></span></div>' +
+            '<button type="button" class="u-lightbox-close" aria-label="Close screenshot preview" onclick="closeUiLightbox()">&times;</button>' +
+          '</div>' +
+          '<div class="u-lightbox-body"><img id="apex-lb-img" src="" alt=""></div>' +
+          '<div class="u-lightbox-foot">' +
+            '<p id="apex-lb-cap"></p>' +
+            '<a id="apex-lb-buy" class="u-btn u-btn-primary u-btn-sm" target="_blank" rel="noopener"></a>' +
+          '</div>' +
+        '</div>';
+      modal.addEventListener("click", function (e) {
+        if (e.target === modal) window.closeUiLightbox();
+      });
+      document.body.appendChild(modal);
+    }
+    var img = document.getElementById("apex-lb-img");
+    img.src = src;
+    img.alt = (title || "Apex Local Labs") + " desktop interface screenshot";
+    document.getElementById("apex-lb-title").textContent = title || "Software Interface";
+    document.getElementById("apex-lb-sub").textContent = subtitle || "";
+    document.getElementById("apex-lb-cap").textContent = caption || "";
+    var buyBtn = document.getElementById("apex-lb-buy");
+    if (buyUrl) {
+      buyBtn.href = buyUrl;
+      buyBtn.textContent = buyLabel || "View on Gumroad";
+      buyBtn.style.display = "inline-flex";
+    } else {
+      buyBtn.style.display = "none";
+    }
+    modal.classList.add("open");
+    document.body.style.overflow = "hidden";
+    trackDemoPlay((title || "").toLowerCase().split(" ")[0], "screenshot_lightbox");
+  };
+
+  window.closeUiLightbox = function () {
+    var modal = document.getElementById("apex-ui-lightbox");
+    if (modal) modal.classList.remove("open");
+    document.body.style.overflow = "";
+  };
+
+  document.addEventListener("keydown", function (e) {
+    if (e.key === "Escape") {
+      window.closeUiLightbox();
+      var openNavs = document.querySelectorAll(".u-nav-links.open, .nav-links.open");
+      for (var i = 0; i < openNavs.length; i++) {
+        openNavs[i].classList.remove("open");
+      }
+      var btns = document.querySelectorAll('[aria-expanded="true"]');
+      for (var j = 0; j < btns.length; j++) {
+        btns[j].setAttribute("aria-expanded", "false");
+      }
     }
   });
 
-  function init() {
-    applySiteConfig();
-    var search = window.location.search || "";
-    var hash = window.location.hash || "";
-    if (search.indexOf("clickstats=1") !== -1 || hash === "#clickstats") {
-      openStatsModal();
-    }
-  }
-
+  initGA4();
   if (document.readyState === "loading") {
-    document.addEventListener("DOMContentLoaded", init);
+    document.addEventListener("DOMContentLoaded", bindConfigAndTracking);
   } else {
-    init();
+    bindConfigAndTracking();
   }
 })();

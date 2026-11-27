@@ -1,290 +1,54 @@
 <!DOCTYPE html>
-
 <html lang="en">
 <head>
-<script defer="" src="/site-config.js"></script>
-<meta charset="utf-8"/>
-<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
-<title>Whatnot vs. eBay Pallet Profit &amp; ROI Quick Calculator | GetApexLocal.com</title>
-<meta content="Free Whatnot vs. eBay liquidation pallet profit, fee, and maximum safe bid calculator. Powered by GetApexLocal.com 100% offline tools." name="description"/>
-<link href="https://getapexlocal.com/embed/pallet-calc" rel="canonical"/>
-<style>
-        * { box-sizing: border-box; margin: 0; padding: 0; font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif; }
-        body { background: #090d16; color: #f3f4f6; padding: 16px; font-size: 14px; }
-        .widget-wrap { max-width: 600px; margin: 0 auto; background: #111827; border: 1px solid #1f2937; border-radius: 12px; padding: 20px; box-shadow: 0 10px 25px -5px rgba(0, 0, 0, 0.5); }
-        .header { display: flex; align-items: center; justify-content: space-between; margin-bottom: 14px; border-bottom: 1px solid #1f2937; padding-bottom: 12px; }
-        .badge { background: rgba(56, 189, 248, 0.12); color: #38bdf8; border: 1px solid rgba(56, 189, 248, 0.3); font-size: 11px; font-weight: 700; text-transform: uppercase; padding: 3px 8px; border-radius: 6px; letter-spacing: 0.5px; }
-        h1 { font-size: 16px; color: #f9fafb; font-weight: 700; margin-top: 4px; }
-        .grid { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; margin-bottom: 16px; }
-        @media (max-width: 480px) { .grid { grid-template-columns: 1fr; } }
-        .field label { display: block; font-size: 12px; color: #9ca3af; margin-bottom: 5px; font-weight: 600; }
-        .field input, .field select { width: 100%; background: #0b0f19; border: 1px solid #374151; border-radius: 8px; color: #fff; padding: 9px 11px; font-size: 14px; outline: none; transition: border-color 0.2s; }
-        .field input:focus, .field select:focus { border-color: #38bdf8; }
-        .results-box { background: linear-gradient(135deg, #064e3b 0%, #0f172a 100%); border: 1px solid #059669; border-radius: 10px; padding: 16px; margin-bottom: 16px; }
-        .res-row { display: flex; justify-content: space-between; margin-bottom: 8px; font-size: 13px; color: #d1fae5; }
-        .res-highlight { border-top: 1px solid rgba(16, 185, 129, 0.3); padding-top: 8px; margin-top: 8px; display: flex; justify-content: space-between; align-items: baseline; }
-        .res-highlight .val { font-size: 20px; font-weight: 800; color: #34d399; }
-        .res-maxbid { font-size: 15px; font-weight: 800; color: #facc15; margin-top: 4px; text-align: right; }
-        .actions { display: flex; gap: 8px; flex-wrap: wrap; margin-bottom: 12px; }
-        .btn { flex: 1; min-width: 130px; background: #1f2937; color: #f3f4f6; border: 1px solid #374151; padding: 8px 12px; border-radius: 6px; font-size: 12px; font-weight: 600; cursor: pointer; text-align: center; transition: all 0.2s; display: inline-flex; align-items: center; justify-content: center; gap: 5px; text-decoration: none; }
-        .btn:hover { background: #374151; color: #fff; border-color: #4b5563; }
-        .btn-primary { background: #0284c7; border-color: #0369a1; color: #fff; }
-        .btn-primary:hover { background: #0369a1; }
-        .footer { text-align: center; font-size: 11px; color: #6b7280; padding-top: 10px; border-top: 1px solid #1f2937; }
-        .footer a { color: #38bdf8; text-decoration: none; font-weight: 600; }
-        .footer a:hover { text-decoration: underline; }
-        .toast { position: fixed; bottom: 12px; left: 50%; transform: translateX(-50%); background: #10b981; color: #042f2e; padding: 6px 14px; border-radius: 20px; font-weight: 700; font-size: 12px; display: none; z-index: 100; box-shadow: 0 4px 12px rgba(0,0,0,0.4); }
-    </style>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Embeddable Pallet Max-Bid &amp; ROI Calculator | Apex Local Labs</title>
+  <meta name="description" content="Embeddable liquidation pallet max-bid and ROI calculator powered by Apex Local Labs unified US fee engine.">
+  <meta name="author" content="Apex Local Labs">
+  <meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1">
+  <meta name="theme-color" content="#080d17">
+  <meta name="google-site-verification" content="XPL5lagliUJ9nubgveZVSSllqgfhy2aOAaixmYM0_dQ">
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg">
+  <link rel="manifest" href="/manifest.webmanifest">
+  <link rel="canonical" href="https://getapexlocal.com/embed/pallet-calc">
+  <link rel="alternate" type="application/rss+xml" title="Apex Local Labs RSS Feed" href="https://getapexlocal.com/rss.xml">
+  <link rel="alternate" type="text/plain" href="/llms.txt" title="AI &amp; LLM Context">
+  <meta property="og:title" content="Embeddable Pallet Max-Bid &amp; ROI Calculator | Apex Local Labs">
+  <meta property="og:description" content="Embeddable liquidation pallet max-bid and ROI calculator powered by Apex Local Labs unified US fee engine.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://getapexlocal.com/embed/pallet-calc">
+  <meta property="og:image" content="https://getapexlocal.com/og-banner.svg">
+  <meta property="og:site_name" content="Apex Local Labs">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Embeddable Pallet Max-Bid &amp; ROI Calculator | Apex Local Labs">
+  <meta name="twitter:description" content="Embeddable liquidation pallet max-bid and ROI calculator powered by Apex Local Labs unified US fee engine.">
+  <meta name="twitter:image" content="https://getapexlocal.com/og-banner.svg">
+  <link rel="stylesheet" href="/assets/unified.css">
+  <script defer src="/site-config.js"></script>
+  
+  <script defer src="/assets/js/marketplace-fees.js"></script>
+  <script defer src="/assets/js/pallet-ui.js"></script>
 </head>
-<body>
-<div class="widget-wrap">
-<div class="header">
-<div>
-<span class="badge">FREE LIQUIDATION TOOL</span>
-<h1>Whatnot vs. eBay Pallet Profit &amp; Safe Bid Calculator</h1>
-</div>
-</div>
-<div class="grid">
-<div class="field">
-<label for="msrp">Pallet Retail MSRP ($)</label>
-<input id="msrp" oninput="calculate()" type="number" value="5000"/>
-</div>
-<div class="field">
-<label for="recovery">Resale Recovery Rate (%)</label>
-<input id="recovery" oninput="calculate()" type="number" value="35"/>
-</div>
-<div class="field">
-<label for="channel">Selling Channel Fee</label>
-<select id="channel" onchange="applyChannelPreset()">
-<option value="11.5">Whatnot Live (11.5% Fee)</option>
-<option selected="" value="13.25">eBay Store (13.25% Fee)</option>
-<option value="20.0">Poshmark (20% Fee)</option>
-<option value="0.0">Local Cash / Direct (0% Fee)</option>
-<option value="custom">Custom Fee %</option>
-</select>
-</div>
-<div class="field">
-<label for="fee">Marketplace Fee (%)</label>
-<input id="fee" oninput="calculate()" step="0.25" type="number" value="13.25"/>
-</div>
-<div class="field">
-<label for="freight">Freight / Inbound Shipping ($)</label>
-<input id="freight" oninput="calculate()" type="number" value="220"/>
-</div>
-<div class="field">
-<label for="bid">Your Pallet Cost / Bid ($)</label>
-<input id="bid" oninput="calculate()" type="number" value="500"/>
-</div>
-</div>
-<div class="results-box">
-<div class="res-row">
-<span>Estimated Gross Resale Value:</span>
-<strong id="resGross">$1,750.00</strong>
-</div>
-<div class="res-row">
-<span>Channel Fees + Freight Cost:</span>
-<span id="resDeductions">-$451.88</span>
-</div>
-<div class="res-row">
-<span>Net Payout Before Pallet Cost:</span>
-<span id="resNetPayout">$1,298.13</span>
-</div>
-<div class="res-highlight">
-<div>
-<span style="font-weight:700;color:#a7f3d0;font-size:13px;">Estimated Net Profit:</span>
-<div id="resRoi" style="font-size:11px;color:#6ee7b7;">ROI: 159.6%</div>
-</div>
-<div class="val" id="resProfit">+$798.13</div>
-</div>
-<div class="res-maxbid" id="resMaxBid">
-            Max Safe Bid (For 100% ROI): $649.06
-        </div>
-</div>
-<div class="actions">
-<button class="btn btn-primary" onclick="downloadFlexCard()" type="button">📸 Save Result Card (PNG)</button>
-<button class="btn" id="btnShare" onclick="copyShareLink()" type="button">🔗 Copy Shareable Link</button>
-</div>
-<div class="footer">
-<a href="https://getapexlocal.com" rel="dofollow" target="_blank">Powered by GetApexLocal.com — 100% Offline Tools</a>
-</div>
-</div>
-<div class="toast" id="toast">Link copied to clipboard!</div>
+<body style="padding:14px;">
+<main id="main-content" class="u-container" style="padding:0;">
+  <h1 style="font-size:1.3rem;margin-bottom:12px;">Pallet Max-Bid &amp; ROI Calculator</h1>
+  <div id="embed-pallet-calc"></div>
+  <p class="muted" style="font-size:0.78rem;margin-top:10px;text-align:center;">
+    Powered by <a href="https://getapexlocal.com/tools/pallet-bid-calculator/" target="_blank" rel="noopener">GetApexLocal.com</a> — Free US Reseller Financial Model
+  </p>
+</main>
 <script>
-function applyChannelPreset() {
-    var sel = document.getElementById('channel');
-    var feeInput = document.getElementById('fee');
-    if (sel.value !== 'custom') {
-        feeInput.value = sel.value;
-    }
-    calculate();
-}
-
-function calculate() {
-    var msrp = parseFloat(document.getElementById('msrp').value) || 0;
-    var recovery = (parseFloat(document.getElementById('recovery').value) || 0) / 100;
-    var fee = (parseFloat(document.getElementById('fee').value) || 0) / 100;
-    var freight = parseFloat(document.getElementById('freight').value) || 0;
-    var bid = parseFloat(document.getElementById('bid').value) || 0;
-
-    var gross = msrp * recovery;
-    var feeAmount = gross * fee;
-    var deductions = feeAmount + freight;
-    var netPayout = Math.max(0, gross - deductions);
-    var netProfit = netPayout - bid;
-    var roi = bid > 0 ? (netProfit / bid * 100) : 0;
-    var maxSafeBid = netPayout / 2; // 100% ROI target
-
-    document.getElementById('resGross').innerText = '$' + gross.toLocaleString('en-US', {minimumFractionDigits: 2, maximumFractionDigits: 2});
-    document.getElementById('resDeductions').innerText = '-$' + deductions.toLocaleString('en-US', {minimumFractionDigits: 2, maximumFractionDigits: 2});
-    document.getElementById('resNetPayout').innerText = '$' + netPayout.toLocaleString('en-US', {minimumFractionDigits: 2, maximumFractionDigits: 2});
-    document.getElementById('resProfit').innerText = (netProfit >= 0 ? '+$' : '-$') + Math.abs(netProfit).toLocaleString('en-US', {minimumFractionDigits: 2, maximumFractionDigits: 2});
-    document.getElementById('resProfit').style.color = netProfit >= 0 ? '#34d399' : '#f87171';
-    document.getElementById('resRoi').innerText = 'ROI: ' + roi.toFixed(1) + '%';
-    document.getElementById('resMaxBid').innerText = 'Max Safe Bid (For 100% ROI): $' + maxSafeBid.toLocaleString('en-US', {minimumFractionDigits: 2, maximumFractionDigits: 2});
-
-    return { msrp: msrp, recovery: recovery * 100, fee: fee * 100, freight: freight, bid: bid, gross: gross, netProfit: netProfit, roi: roi, maxSafeBid: maxSafeBid };
-}
-
-function copyShareLink() {
-    var vals = calculate();
-    var params = new URLSearchParams({
-        tool: 'pallet',
-        msrp: vals.msrp,
-        recov: vals.recovery,
-        fee: vals.fee,
-        freight: vals.freight,
-        bid: vals.bid,
-        profit: vals.netProfit.toFixed(2)
+document.addEventListener('DOMContentLoaded', function() {
+  if (window.ApexCalcUI) {
+    window.ApexCalcUI.mountPalletCalculator('embed-pallet-calc', {
+      prefix: 'emb_',
+      compact: true,
+      title: 'Quick Pallet Max-Bid Calculator',
+      msrp: 5000, recovery: 35, damage: 10, unsold: 5,
+      marketplace: 'ebay', orders: 35, freight: 220, buyersPremium: 10, bid: 400, targetRoi: 100
     });
-    var shareUrl = 'https://getapexlocal.com/free?' + params.toString();
-    navigator.clipboard.writeText(shareUrl).then(function() {
-        showToast('✅ Share link copied! Ready to paste in Discord or Reddit');
-    }).catch(function() {
-        showToast('Link: ' + shareUrl);
-    });
-}
-
-function showToast(msg) {
-    var t = document.getElementById('toast');
-    t.innerText = msg;
-    t.style.display = 'block';
-    setTimeout(function() { t.style.display = 'none'; }, 2800);
-}
-
-function downloadFlexCard() {
-    var vals = calculate();
-    var canvas = document.createElement('canvas');
-    canvas.width = 1200;
-    canvas.height = 630;
-    var ctx = canvas.getContext('2d');
-
-    // Dark sleek gradient background
-    var grad = ctx.createLinearGradient(0, 0, 1200, 630);
-    grad.addColorStop(0, '#090d16');
-    grad.addColorStop(0.5, '#0e1626');
-    grad.addColorStop(1, '#08101e');
-    ctx.fillStyle = grad;
-    ctx.fillRect(0, 0, 1200, 630);
-
-    // Glowing subtle frame border
-    ctx.strokeStyle = '#1e293b';
-    ctx.lineWidth = 4;
-    ctx.strokeRect(30, 30, 1140, 570);
-
-    // Top Tag Badge
-    ctx.fillStyle = '#0284c7';
-    ctx.beginPath();
-    ctx.roundRect(60, 55, 330, 36, 8);
-    ctx.fill();
-    ctx.fillStyle = '#ffffff';
-    ctx.font = 'bold 16px sans-serif';
-    ctx.fillText('LIQUIDATION PALLET ROI AUDIT', 78, 79);
-
-    // Main Header
-    ctx.fillStyle = '#ffffff';
-    ctx.font = 'bold 44px sans-serif';
-    ctx.fillText('Wholesale Pallet Profit Breakdown', 60, 145);
-
-    // Parameter Cards row
-    var params = [
-        { label: 'PALLET RETAIL MSRP', val: '$' + Number(vals.msrp).toLocaleString() },
-        { label: 'RECOVERY RATE', val: vals.recovery + '%' },
-        { label: 'CHANNEL FEE', val: vals.fee + '%' },
-        { label: 'PALLET COST', val: '$' + Number(vals.bid).toLocaleString() }
-    ];
-    params.forEach(function(p, i) {
-        var x = 60 + (i * 275);
-        ctx.fillStyle = '#111827';
-        ctx.beginPath();
-        ctx.roundRect(x, 175, 260, 90, 10);
-        ctx.fill();
-        ctx.strokeStyle = '#1f2937';
-        ctx.lineWidth = 2;
-        ctx.stroke();
-
-        ctx.fillStyle = '#9ca3af';
-        ctx.font = '12px sans-serif';
-        ctx.fillText(p.label, x + 16, 204);
-
-        ctx.fillStyle = '#f3f4f6';
-        ctx.font = 'bold 24px sans-serif';
-        ctx.fillText(p.val, x + 16, 242);
-    });
-
-    // Big Center Highlight Box
-    var boxGrad = ctx.createLinearGradient(60, 290, 1140, 480);
-    boxGrad.addColorStop(0, '#064e3b');
-    boxGrad.addColorStop(1, '#065f46');
-    ctx.fillStyle = boxGrad;
-    ctx.beginPath();
-    ctx.roundRect(60, 290, 1080, 210, 16);
-    ctx.fill();
-    ctx.strokeStyle = '#10b981';
-    ctx.lineWidth = 3;
-    ctx.stroke();
-
-    ctx.fillStyle = '#a7f3d0';
-    ctx.font = 'bold 20px sans-serif';
-    ctx.fillText('ESTIMATED NET PROFIT (TAKE-HOME)', 100, 340);
-
-    ctx.fillStyle = '#ffffff';
-    ctx.font = 'bold 64px sans-serif';
-    var profitStr = (vals.netProfit >= 0 ? '+$' : '-$') + Math.abs(vals.netProfit).toLocaleString('en-US', {minimumFractionDigits: 2, maximumFractionDigits: 2});
-    ctx.fillText(profitStr, 100, 420);
-
-    ctx.fillStyle = '#facc15';
-    ctx.font = 'bold 24px sans-serif';
-    ctx.fillText('Max Safe Bid (For 100% ROI): $' + vals.maxSafeBid.toLocaleString('en-US', {minimumFractionDigits: 2, maximumFractionDigits: 2}), 600, 370);
-
-    ctx.fillStyle = '#d1fae5';
-    ctx.font = '20px sans-serif';
-    ctx.fillText('ROI: ' + vals.roi.toFixed(1) + '% | Gross Sales: $' + vals.gross.toLocaleString('en-US', {minimumFractionDigits: 2, maximumFractionDigits: 2}), 600, 415);
-
-    // Watermark at the bottom
-    ctx.fillStyle = '#38bdf8';
-    ctx.font = 'bold 18px sans-serif';
-    ctx.textAlign = 'center';
-    ctx.fillText('CALCULATED FREE AT GETAPEXLOCAL.COM • ZERO-SUBSCRIPTION OFFLINE TOOLS', 600, 560);
-
-    // Trigger instant PNG download
-    var a = document.createElement('a');
-    a.download = 'GetApexLocal-Pallet-Profit-Card.png';
-    a.href = canvas.toDataURL('image/png');
-    a.click();
-}
-
-// Parse URL query params
-window.addEventListener('DOMContentLoaded', function() {
-    var p = new URLSearchParams(window.location.search);
-    if (p.has('msrp')) document.getElementById('msrp').value = p.get('msrp');
-    if (p.has('recov')) document.getElementById('recovery').value = p.get('recov');
-    if (p.has('fee')) {
-        document.getElementById('fee').value = p.get('fee');
-        document.getElementById('channel').value = 'custom';
-    }
-    if (p.has('freight')) document.getElementById('freight').value = p.get('freight');
-    if (p.has('bid')) document.getElementById('bid').value = p.get('bid');
-    calculate();
+  }
 });
 </script>
 </body>

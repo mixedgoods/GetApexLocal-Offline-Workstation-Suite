@@ -1,4 +1,4 @@
-# GetApexLocal.com — Allow Search Engines and AI Answer Engines
+# GetApexLocal.com - Allow Search Engines and AI Answer Engines
 User-agent: *
 Allow: /
 

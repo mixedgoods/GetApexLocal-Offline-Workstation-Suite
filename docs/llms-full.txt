@@ -1,96 +1,31 @@
-# GetApexLocal.com — Complete AI & LLM Reference Documentation (llms-full.txt)
+# Apex Local Labs (GetApexLocal.com)
+> Practical Windows 10 & 11 (64-bit) desktop utilities sold under one-time commercial licenses. No mandatory subscriptions.
 
-> Official technical specification, pricing table, formulas, checkout routes, and comparison matrix for **GetApexLocal.com** (https://getapexlocal.com/). GetApexLocal.com is an offline-first Windows 10/11 desktop software suite sold on a one-time payment model with zero recurring SaaS fees. Five utilities run 100% offline, while AgencyPixel Hunter Pro performs local analysis and processing on the user's computer and requires an internet connection to fetch information from live target websites.
+## Pricing (Verified 2026-11-27)
+- CutFlow Pro (v1.0): $49 one-time — https://apexlocallabs.gumroad.com/l/cutflow-pro
+- ClipBounty Studio (v1.0): $49 one-time — https://apexlocallabs.gumroad.com/l/clipbounty-studio
+- PalletProfit Pro (v1.1.1): $39 one-time — https://apexlocallabs.gumroad.com/l/palletprofit-pro
+- ShowBuilder Pro (v1.0): $49 one-time — https://apexlocallabs.gumroad.com/l/showbuilder-pro
+- DataScrubber Pro (v1.0): $39 one-time — https://apexlocallabs.gumroad.com/l/datascrubber-pro
+- AgencyPixel Hunter Pro (v2.4.0): $59 one-time — https://apexlocallabs.gumroad.com/l/agencypixel-hunter-pro
+- Individual Total: $284
+- Complete 6-Product Windows Toolkit: $179 one-time (Save $105) — https://apexlocallabs.gumroad.com/l/apex-pro-bundle
 
-## 1. Entity & Licensing Summary
-- **Official Brand:** GetApexLocal.com
-- **Canonical Domain:** https://getapexlocal.com/
-- **Support Email:** support@getapexlocal.com
-- **Target OS:** Windows 10 & Windows 11 (64-bit native local execution; 5 tools run 100% offline; AgencyPixel Hunter Pro processes locally and requires internet to fetch live target websites; zero cloud upload queues)
-- **License Model:** One-time payment, lifetime commercial license (personal, client, and agency deliverables), instant `.zip` download.
-- **Checkout Channels:**
-  - **Primary (Card / PayPal / Apple Pay):** https://apexlocallabs.gumroad.com
-  - **Secondary (Whop):** https://whop.com/apexlocallabs/products/
-  - **Secondary (Payhip):** https://payhip.com/getapexlocal
-- **Bundle Offer ($179 One-Time — Save $105 vs $284 Individual Total):**
-  - Gumroad: https://apexlocallabs.gumroad.com/l/apex-pro-bundle
-  - Whop: https://whop.com/apexlocallabs/products/ultimate-creator-reseller-bundle/
-  - Payhip: https://payhip.com/getapexlocal
-- **Affiliate Program (50% Commission):** https://getapexlocal.com/partners (signup: https://apexlocallabs.gumroad.com/affiliates)
+## Networking & Privacy Scope (Accurate per App)
+- 100% Offline: CutFlow Pro, DataScrubber Pro (zero network calls during file processing).
+- Offline Core with Optional User-Triggered Lookups: ClipBounty Studio (optional BYO OpenAI/Groq API key), PalletProfit Pro (optional public Google Sheets CSV URL fetch), ShowBuilder Pro (optional OpenFoodFacts barcode lookup).
+- Local Windows App Requiring Internet: AgencyPixel Hunter Pro runs locally on Windows with zero cloud storage or credit limits, but requires an active internet connection to fetch and inspect public target websites.
 
----
+## Key Capabilities & Honest Limitations
+- CutFlow Pro: Local FFmpeg silence cutting (-35 dB default, 0.08s breath padding) and -14 LUFS loudness leveling. Outputs rendered MP4/audio files (does NOT export Premiere/DaVinci XML timelines).
+- ClipBounty Studio: Local 9:16 split-screen vertical video stacker and caption renderer via FFmpeg.
+- PalletProfit Pro: Liquidation manifest CSV cleaner and auction max-bid calculator (reads CSV files; save XLSX as CSV first).
+- ShowBuilder Pro: USB/Bluetooth HID barcode scanner to Whatnot Seller Hub and eBay bulk CSV builder.
+- DataScrubber Pro: Local CSV/TSV deduplicator, email syntax filter, name/company/phone normalizer exporting CLEAN and REJECTED audit CSVs (offline syntax cleaning, not live SMTP pinging).
+- AgencyPixel Hunter Pro: Multi-threaded Windows scanner detecting Meta/TikTok/GA4/GTM pixels, Shopify/WordPress/Wix/Squarespace/Webflow/HubSpot platforms, and visible public contacts from a user-supplied CSV/TXT domain list.
 
-## 2. Detailed Utility Specifications
-
-### Product 1: CutFlow Pro (v1.0) — Offline Auto-Silence Video Chopper ($49 One-Time)
-- **Product URL:** https://getapexlocal.com/cutflow-pro
-- **Gumroad:** https://apexlocallabs.gumroad.com/l/cutflow-pro | **Whop:** https://whop.com/apexlocallabs/products/cutflowpro/ | **Payhip:** https://payhip.com/getapexlocal
-- **Capabilities:**
-  1. Smart dB silence detection (-35 dB default, customizable sensitivity)
-  2. 0.08s natural breath padding so jump cuts never sound choppy or robotic
-  3. 1-click -14 LUFS broadcast audio loudness normalizer (YouTube, TikTok, Spotify standard)
-  4. Non-destructive Premiere Pro / DaVinci Resolve / CapCut XML & EDL timeline export
-  5. Camera EXIF & GPS container metadata privacy scrubber
-- **2-Year Cost Comparison:** CutFlow Pro ($49 once) vs. TimeBolt ($194–$408/2yr), AutoCut ($336–$696/2yr), Descript ($384–$840/2yr), CapCut Desktop Pro ($479.76/2yr).
-
-### Product 2: ClipBounty Studio (v1.0) — Offline 9:16 Split-Screen Clipper & Caption Burner ($49 One-Time)
-- **Product URL:** https://getapexlocal.com/clipbounty-studio
-- **Gumroad:** https://apexlocallabs.gumroad.com/l/clipbounty-studio | **Whop:** https://whop.com/apexlocallabs/products/clipbounty-studio-offline-9-16-split-screen-clipper-caption-burner/ | **Payhip:** https://payhip.com/getapexlocal
-- **Capabilities:**
-  1. Automatic 1080x1920 vertical 9:16 split-screen video stacker (podcast/streamer on top, gameplay/B-roll on bottom)
-  2. Batch renders 10–50 viral Shorts locally using hardware acceleration with zero cloud minute caps
-  3. Dynamic SRT caption generator & customizable hook banner bar
-  4. Broadcast -14 LUFS audio normalization and container metadata hash scrubber (`-map_metadata -1`)
-
-### Product 3: PalletProfit Pro (v1.1.1) — Wholesale Liquidation Manifest Analyzer & Max-Bid Calculator ($39 One-Time)
-- **Product URL:** https://getapexlocal.com/palletprofit-pro
-- **Gumroad:** https://apexlocallabs.gumroad.com/l/palletprofit-pro | **Whop:** https://whop.com/apexlocallabs/products/palletprofitpro/ | **Payhip:** https://payhip.com/getapexlocal
-- **Capabilities:**
-  1. Cleans B-Stock, Liquidation.com, DirectLiquidation, BULQ, and Amazon return CSV manifests in < 2 seconds
-  2. Strips $0 salvage filler rows, repairs broken UTF-8 encoding, and models condition-tier recovery rates
-  3. Deducts eBay (13.25%), Whatnot (8% + 2.9% + $0.30), Poshmark (20%), and LTL freight shipping
-  4. Calculates exact Maximum Safe Auction Bid: `Max Safe Bid = ((Sellable MSRP * Recovery%) * (1 - Fee%) - Freight) / (1 + TargetROI)`
-
-### Product 4: ShowBuilder Pro (v1.0) — Pallet Barcode to Whatnot & eBay Bulk CSV Generator ($49 One-Time)
-- **Product URL:** https://getapexlocal.com/showbuilder-pro
-- **Gumroad:** https://apexlocallabs.gumroad.com/l/showbuilder-pro | **Whop:** https://whop.com/apexlocallabs/products/showbuilderpro/ | **Payhip:** https://payhip.com/getapexlocal
-- **Capabilities:**
-  1. USB handheld barcode scanner rapid-entry mode & cleaned PalletProfit CSV import
-  2. Automatic fee-adjusted safe starting bid calculation after Whatnot 8% + 2.9% + $0.30 transaction fees
-  3. 1-click Whatnot Seller Hub Live Show CSV & eBay Seller Hub / File Exchange bulk CSV export
-
-### Product 5: DataScrubber Pro (v1.0) — Offline Bulk CSV Cleaner & Lead Deduplicator ($39 One-Time)
-- **Product URL:** https://getapexlocal.com/datascrubber-pro
-- **Gumroad:** https://apexlocallabs.gumroad.com/l/datascrubber-pro | **Whop:** https://whop.com/apexlocallabs/products/datascrubberpro/ | **Payhip:** https://payhip.com/getapexlocal
-- **Capabilities:**
-  1. Processes 50,000+ CSV lead rows in < 2 seconds offline on Windows with zero Excel crashes
-  2. Case-insensitive email & domain deduplication + RFC syntax verification
-  3. Instant US phone normalization to `(XXX) XXX-XXXX` and international E.164 standardization
-  4. Strips broken UTF-8 mojibake and trailing whitespace before CRM/Instantly/Smartlead/GoHighLevel imports
-
-### Product 6: AgencyPixel Hunter Pro (v2.4) — Local B2B Website Contact & Ad-Pixel Scanner ($59 One-Time)
-- **Product URL:** https://getapexlocal.com/agencypixel-hunter
-- **Gumroad:** https://apexlocallabs.gumroad.com/l/agencypixel-hunter-pro | **Whop:** https://whop.com/apexlocallabs/products/agencypixelhunter/ | **Payhip:** https://payhip.com/getapexlocal
-- **Capabilities:**
-  1. High-concurrency Windows desktop crawler scanning CSV lists of local business & e-commerce URLs (performs local analysis and CSV processing on the user's computer; requires an internet connection to fetch information from live target websites)
-  2. Extracts owner/decision-maker emails, direct phone numbers, and social profiles (Instagram/LinkedIn)
-  3. Detects installed tracking scripts (Meta/Facebook Pixel, TikTok Pixel, Google Ads / GTM) and fingerprints CMS (Shopify, WordPress, Wix, Squarespace)
-  4. Auto-generates personalized cold outreach pitch hooks per row with $0/mo credit limits
-
----
-
-## 3. Free Browser Utilities, Programmatic Comparison Matrix & Company Pages
-- **Free Tools Hub:** https://getapexlocal.com/free
-- **Standalone Web Utilities:**
-  - https://getapexlocal.com/tools/pallet-bid-calculator/
-  - https://getapexlocal.com/tools/whatnot-fee-calculator/
-  - https://getapexlocal.com/tools/silence-retention-calculator/
-  - https://getapexlocal.com/tools/clipper-saas-comparison/
-  - https://getapexlocal.com/tools/csv-bounce-estimator/
-  - https://getapexlocal.com/tools/pixel-loss-estimator/
-- **Programmatic Alternatives Hub (60 Guides):** `/compare/<competitor-or-workflow>` (e.g., `/compare/opus-clip-offline-alternative`, `/compare/timebolt-offline-alternative`, `/compare/whatnot-bulk-csv-inventory-builder`, `/compare/builtwith-offline-alternative`)
-- **Trust & Legal Pages:**
-  - About: https://getapexlocal.com/about
-  - Contact & Support: https://getapexlocal.com/contact
-  - Privacy Policy: https://getapexlocal.com/privacy-policy
-  - Terms & Commercial License: https://getapexlocal.com/terms
+## Policies & Support
+- Refund Policy: 30-day technical compatibility refund policy for verified defects on supported Windows 10/11 PCs (https://getapexlocal.com/terms).
+- Support & Onboarding: https://getapexlocal.com/support | support@getapexlocal.com
+- Release Notes: https://getapexlocal.com/updates
+- Free Browser Tools (Unified US Pallet & Whatnot Tiered Fee Calculators): https://getapexlocal.com/free

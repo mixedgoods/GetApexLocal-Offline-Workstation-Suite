@@ -11,7 +11,7 @@
 <meta content="GetApexLocal.com" name="author"/>
 <meta content="index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1" name="robots"/>
 <link href="/favicon.svg" rel="icon" type="image/svg+xml"/>
-<link href="https://getapexlocal.com/free-phone-email-formatter" rel="canonical"/>
+<link rel="canonical" href="https://getapexlocal.com/free-phone-email-formatter">
 <link href="/llms.txt" rel="alternate" title="AI &amp; LLM Structured Context" type="text/plain"/>
 <script type="application/ld+json">
 {
@@ -442,6 +442,12 @@
         .product-ui-img { width: 100%; height: auto; display: block; }
 
     </style>
+  <meta property="og:url" content="https://getapexlocal.com/free-phone-email-formatter">
+  <meta property="og:image" content="https://getapexlocal.com/og-banner.svg">
+  <meta name="twitter:image" content="https://getapexlocal.com/og-banner.svg">
+  <style>html,body{overflow-x:clip;max-width:100%;}table{display:block;overflow-x:auto;max-width:100%;}</style>
+  <meta property="og:title" content="Free US Phone Number Formatter & Duplicate Email Remover">
+  <meta property="og:description" content="Free browser tool to standardize messy US phone numbers into (XXX) XXX-XXXX format and remove duplicate email rows. Fast, private client-side processing.">
 </head>
 <body>
 <header>
@@ -467,10 +473,10 @@
 <div class="grid-2">
 <div>
 <label for="inBox" style="display:block;margin-bottom:6px;font-weight:700;color:var(--muted);">Raw Messy Phones &amp; Emails (Max 25 Preview):</label>
-<textarea id="inBox" oninput="formatList()">JOHN@ACME.COM, +1-555.234.5678, Acme CorpÃ©
+<textarea id="inBox" oninput="formatList()">JOHN@ACME.COM, +1-555.234.5678, Acme Corp [bad-encoding]
 sarah@growth.io, 8005550199, Growth LLC™
 john@acme.com, (555) 234-5678, Duplicate Row
-mike@omega.org, 1 (888) 444-9876, Omegaâ€”Inc</textarea>
+mike@omega.org, 1 (888) 444-9876, Omega—Inc</textarea>
 </div>
 <div>
 <label for="outBox" style="display:block;margin-bottom:6px;font-weight:700;color:var(--green);">Formatted &amp; Deduplicated Output:</label>
@@ -500,7 +506,7 @@ function formatList() {
     const seen = new Set();
     const out = [];
     lines.forEach(l => {
-        let s = l.replace(/Ã©/g, 'e').replace(/â€”/g, '-').replace(/[™©®Ã]/g, '');
+        let s = l.replace(/e/g, 'e').replace(/—/g, '-').replace(/[™©®Ã]/g, '');
         const em = s.match(/[a-zA-Z0-9._%+-]+@[a-zA-Z0-9.-]+\.[a-zA-Z]{2,}/);
         if (em) {
             const k = em[0].toLowerCase();
