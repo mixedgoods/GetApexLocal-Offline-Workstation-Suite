@@ -896,3 +896,304 @@ Tested against a freshly started local static preview server serving the current
 | Deployment authorization | PENDING OWNER APPROVAL |
 | Final commit | PASS |
 | Clean working tree | PASS |
+
+
+---
+
+# NOVEMBER 28 — FULL-DAY EXECUTION AND PRODUCTION RELEASE PREPARATION
+
+**Execution Date:** Saturday, November 28, 2026 (10:17–10:30 CST)
+**Repository:** `C:/Users/Shawn/.gemini/antigravity/scratch/getapexlocal-overhaul`
+**Branch:** `overhaul/2026-11-27-complete-repair`
+**Starting Commit:** `359de1721bfe1dffbb25608fe9eedb9783806d50` (`chore: finalize CutFlow end-of-day release closeout`)
+**Preserved Repair Checkpoint:** `4e58d042f3030bcf3e4d173a6b0706c297f60107` (verified in commit ancestry alongside `c40aeef`, `b1ed7bd`, `1e2f93b`, `b244fdc`, `bf34e21`, and `359de17`)
+**Starting Working-Tree Status:** Clean (`git status --short` empty, `git diff --check` exit code `0`)
+**Deployment Safety Gate:** `wrangler pages deploy` NOT executed (owner deployment authorization pending); zero pushes, zero DNS edits, zero Gumroad/commercial edits, zero fake sales, and zero unsent support tickets sent.
+
+---
+
+## A. Repository and Git
+
+- **Repository Root:** `C:/Users/Shawn/.gemini/antigravity/scratch/getapexlocal-overhaul`
+- **Active Branch:** `overhaul/2026-11-27-complete-repair`
+- **Starting HEAD:** `359de1721bfe1dffbb25608fe9eedb9783806d50`
+- **Application Source Changes Made:** None (`0` defects found in `docs/site-config.js`, `docs/*.html`, `docs/_worker.js`, `docs/_headers`, `docs/_redirects`, or `scripts/`).
+- **Documentation & Evidence Updates Made:**
+  - `reports/gumroad-cutflow-2026-11-27/FIRST_SALE_MONITORING_CHECKLIST.md` — added explicit `First-party page_view` and `Gumroad native page_view` rows to the attribution distinction table (reusable first-sale monitoring record preserved blank).
+  - `reports/gumroad-cutflow-2026-11-28/01-desktop-cutflow-pro-qa.png` — fresh sanitized `1440×900` desktop QA screenshot of local `docs/` `/cutflow-pro` preview.
+  - `reports/gumroad-cutflow-2026-11-28/02-mobile-cutflow-pro-qa.png` — fresh sanitized `390×844` mobile QA screenshot of local `docs/` `/cutflow-pro` preview.
+  - `reports/gumroad-cutflow-2026-11-27/EXECUTION_REPORT.md` — updated in place with this November 28 execution section, preserving all historical sections intact.
+
+---
+
+## B. Full-Site Inventory (`docs/`)
+
+Full automated static-site audit executed across every file in `docs/`:
+
+- **Total Deployable Files:** `166` files (`52,254,637` bytes total)
+- **Total HTML Files:** `97` HTML files (`96` content/template pages + `1` Google Search Console verification file `googlec63f7e8032408675.html`)
+- **Sitemap URLs (`docs/sitemap.xml`):** `92` URLs (`0` missing targets)
+- **Non-Sitemap HTML Files (Expected `4`):** `/embed/clip-calc.html`, `/embed/pallet-calc.html` (iframe widgets), `/free-tools.html` (`301` redirect alias to `/free`), `/googlec63f7e8032408675.html` (Search Console ownership file).
+- **Noindex Pages:** Only `/404.html` (`noindex, follow`). All public product, guide, and comparison pages remain indexable (`index, follow`).
+- **Inline `gtag.js` Tags:** `0` across all `97` HTML files.
+- **Missing `/site-config.js` References:** `0` across all `96` content pages (only `googlec63f7e8032408675.html` omits it, as required).
+- **Localhost / `127.0.0.1` Leaks:** `0`
+- **Broken Internal Links:** `0`
+- **Broken Asset References (img/video/poster/css/js):** `0`
+- **Missing Image `alt` Attributes:** `0`
+- **Invalid JSON-LD Blocks:** `0` (`0` fabricated reviews, aggregate ratings, or star scores)
+- **Duplicate Titles / Descriptions / Canonicals:** Only `/free-tools.html` vs. `/free.html` (intentional legacy redirect alias handled via `301` in `docs/_worker.js` and `docs/_redirects`).
+
+---
+
+## C. CutFlow Pro Product Verification
+
+- **Gumroad Account:** Apex Local Labs (`apexlocallabs`)
+- **Product:** `CutFlow Pro (Desktop Edition)` — Product ID `txxkel` (`https://apexlocallabs.gumroad.com/l/cutflow-pro`)
+- **Website Page:** `https://getapexlocal.com/cutflow-pro` (local release artifact `docs/cutflow-pro.html`)
+- **Live Storefront & Checkout Re-Verification (Read-Only):**
+  - Public page `https://apexlocallabs.gumroad.com/l/cutflow-pro` verified live: `"CutFlow Pro (Desktop Edition)"`, `$49` USD, `8/8` images loaded (`0` broken images, `1280×720` primary cover intact), zero placeholder text, zero prohibited GPU/NLE claims.
+  - Clicking `"I want this!"` transitioned cleanly to `https://gumroad.com/checkout` showing `"CutFlow Pro (Desktop Edition)"`, `"Apex Local Labs"`, `600×600` square thumbnail rendered cleanly, `Subtotal US$49`, and `Total US$49`.
+  - Item was immediately removed and cart verified empty (`"You haven't added anything...yet!"`, `0` items). Zero payments submitted.
+- **Local Creative Asset Hashes Re-Verified:**
+  - `reports/creative-assets/cutflow-pro-thumbnail-final.png` (`600×600`): SHA-256 `E823F48B5BB39AEB3A02DF160C503BE5BA052108F30807A5170F30BF2D68945F` (exact match).
+  - `reports/creative-assets/cutflow-pro-cover-final.png` (`1280×720`): SHA-256 `F74E419EC3409B0350696C957DE5057771ADB40F1B419B544AD5719096A85AB4`.
+
+---
+
+## D. Download Package Integrity (`CutFlow-Pro-Windows-Desktop-Upgrade-REGENERATED.zip`)
+
+Read-only forensic inspection performed on the authoritative downloaded Gumroad delivery archive (zero binaries executed, zero public uploads):
+
+- **Archive Size:** `4,555,300` bytes
+- **Archive SHA-256:** `3D2CDAFD7D6C329FD690C912AE49DB3A9D977FC5DE49DDCE6AE90AB6C9B218C7` (**EXACT MATCH** to documented Gumroad delivery hash in `reports/GUMROAD_HOSTED_DOWNLOAD_INTEGRITY_FINAL.md`)
+- **ZIP Structural Integrity (`zipfile.testzip()`):** `None` (`0` corrupt members across `61` entries)
+- **Embedded Installer (`CutFlow-Pro-Setup-1.0.0-x64.exe`, `1,222,656` B):**
+  - Extracted SHA-256: `057575D4E6033F3E38C2309EB5770EA328B636C4D3F3E88E8D45E80F865A4228`
+  - Matches `docs/downloads/CutFlow-Pro-Setup-1.0.0-x64.exe` and `downloads/CutFlow-Pro-Setup-1.0.0-x64.exe` bit-for-bit (`100% MATCH`).
+- **Package Contents Verified:** Standalone `CutFlow Pro.exe` (`600,576` B), `CutFlow-Pro-Setup-1.0.0-x64.exe` (`1,222,656` B), `Uninstall CutFlow Pro.exe` (`139,264` B), `README.md`, `README_QUICKSTART.txt`, icons, and desktop app source/build assets.
+- **Hygiene & Secrets Scan:** `0` credentials, `0` customer data files, `0` temporary files. (Contains standard repo `.env.example` template and `.gitignore`.)
+- **Local Antivirus Scan (Windows Defender `MpCmdRun.exe -Scan -ScanType 3`):** **PASS — `0` threats found** (exit code `0`).
+
+---
+
+## E. First-Party Analytics (`docs/site-config.js`)
+
+- **Measurement ID:** `G-WQDDD9FCFY` (single centralized loader guarded by `window.__apexGa4Initialized`, `window.__apexTrackingBound`, and `window.__apexViewItemFired[path]`).
+- **Consent & Privacy:** `isAnalyticsAllowed()` enforces both `window["ga-disable-G-WQDDD9FCFY"] === true` and GA4 Consent Mode (`default`/`update`) `analytics_storage: "denied"`. `anonymize_ip: true` preserved.
+- **Ecommerce Implementation (`buildEcommercePayload`):** Already reusable and data-driven across all 6 configured products + bundle (`txxkel` for CutFlow Pro `$49`, `nvaeer` for Bundle `$179`, and genuine configured IDs/prices for the other 5 products). Zero fabricated `add_to_cart` or `purchase` events.
+- **Live Local Network Verification (`http://127.0.0.1:8792/cutflow-pro`):**
+  - Single `GET https://www.googletagmanager.com/gtag/js?id=G-WQDDD9FCFY` (`HTTP 200`).
+  - `POST https://www.google-analytics.com/g/collect` returned `HTTP 204` for `en=page_view`, `cu=USD` (`view_item` batch), and `cu=USD` (`begin_checkout` batch on CTA click).
+  - Source-level behavioral verification (`scripts/test_analytics.js`), browser network `HTTP 204` evidence, and GA4 reporting UI verification remain strictly separated.
+
+---
+
+## F. Analytics Test Results
+
+- **Command:** `node scripts/test_analytics.js`
+- **Result:** **PASS — `15/15` tests passed** (exit code `0`, `0` warnings)
+
+---
+
+## G. Finance Tests & JavaScript Syntax Checks
+
+- **Finance Suite (`node scripts/test_finance.js`):** **PASS — `16/16` regression test groups passed** (exit code `0`)
+- **JavaScript Syntax (`node --check`):** **PASS — `8/8` files passed** (`docs/site-config.js`, `docs/sw.js`, `docs/_worker.js`, `docs/assets/js/flex-calculator.js`, `docs/assets/js/marketplace-fees.js`, `docs/assets/js/pallet-ui.js`, `scripts/test_analytics.js`, `scripts/test_finance.js`; all exit code `0`)
+
+---
+
+## H. Desktop and Mobile QA
+
+Executed against local `docs/` preview server (`http://127.0.0.1:8792`):
+
+- **Homepage Desktop (`1440×900`):** **PASS** — HTTP `200`, H1 verified, `7/7` images loaded, `0` console errors, `0` horizontal overflow (`1424.8px <= 1440px`).
+- **CutFlow Pro Desktop (`1440×900`):** **PASS** (`reports/gumroad-cutflow-2026-11-28/01-desktop-cutflow-pro-qa.png`) — HTTP `200`, H1 `"CutFlow Pro"`, `$49` CTA visible, `1/1` image loaded (`cutflow-ui.webp`), `0` console errors, `0` overflow, single `gtag/js` (`HTTP 200`), `g/collect` `HTTP 204` on load & CTA click.
+- **CutFlow Pro Mobile (`390×844`):** **PASS** (`reports/gumroad-cutflow-2026-11-28/02-mobile-cutflow-pro-qa.png`) — HTTP `200`, `0` horizontal overflow (`375.2px <= 390px`), `1/1` image loaded, `0` console errors, single `gtag/js` (`HTTP 200`), `2` `g/collect` `HTTP 204` hits (`en=page_view` & `cu=USD` batch), mobile `Menu ☰` toggled `aria-expanded` cleanly and closed on `Escape`.
+
+---
+
+## I. GA4 Realtime Findings
+
+- **Controlled Single Attempt:** Navigated to `https://analytics.google.com/analytics/web/#/a165308318p563870384/reports/realtime` (Property `GetApexLocal`, `G-WQDDD9FCFY`).
+- **Result:** **PENDING / BLOCKED IN ISOLATED SESSION** — GA4 threw `/analytics/app/data/v2/admin/property/:id` and redirected to another property (`p565884775`). Per protocol, retries were stopped immediately. Prior verified Realtime evidence (`reports/gumroad-cutflow-2026-11-27/31-ga4-realtime-final.png`) is preserved untouched.
+
+---
+
+## J. Gumroad Native Events
+
+- **Live Storefront & Checkout Re-Check:** Confirmed `G-WQDDD9FCFY` loads once (`HTTP 200`) and fires `en=page_view` (`HTTP 204`) on both `https://apexlocallabs.gumroad.com/l/cutflow-pro` and `https://gumroad.com/checkout`.
+- **Native `view_item` & `add_to_cart`:** Still **NOT OBSERVED** (`0` requests on both product page and checkout click).
+- **Native `purchase` Instrumentation:** Preserved **PASS** (configured natively on `G-WQDDD9FCFY` with `$0` toggle enabled, `0` custom snippets, `0` duplicate loaders). Actual `purchase` delivery remains **PENDING LEGITIMATE SALE**.
+- **Support Draft (`reports/gumroad-cutflow-2026-11-27/GUMROAD_ANALYTICS_SUPPORT_DRAFT.md`):** Verified accurate, sanitized, and kept **UNSENT** awaiting owner approval.
+
+---
+
+## K. Cross-Domain Configuration
+
+- **Required Customer-Facing Hostnames:** `getapexlocal.com`, `apexlocallabs.gumroad.com`, `gumroad.com` (excluding `gumroad-analytics.com`).
+- **Configuration Status:** **BLOCKED** — No approved authenticated normal desktop Chrome control channel is available; isolated browser webview remains blocked by Google's `HTTP 401` / property-session boundary. `reports/gumroad-cutflow-2026-11-27/GA4_CROSS_DOMAIN_OWNER_ACTION.md` remains accurate and ready (~2-minute owner action).
+- **Live Linker (`_gl`) Verification:**
+  - **Hop 1 (`cutflow-pro` → `apexlocallabs.gumroad.com/l/cutflow-pro`):** **BLOCKED / ABSENT** (`_gl=` not appended until owner saves GA4 cross-domain rules).
+  - **Hop 2 (`apexlocallabs.gumroad.com/l/cutflow-pro` → `gumroad.com/checkout`):** **PARTIAL** (`_gl=` present via Gumroad's linker with `_ga` and `_ga_6LJN6D94N6`; `_ga_WQDDD9FCFY` awaits owner GA4 save).
+  - **Session Continuity:** **PARTIAL** (same-domain `getapexlocal.com` and Gumroad storefront→checkout match; Hop 1 awaits owner GA4 save).
+
+---
+
+## L. SEO and Indexing
+
+- **Static SEO Audit (`docs/`):** **PASS** — `92` valid URLs in `docs/sitemap.xml` (`0` broken targets), `docs/robots.txt` valid, unique titles & descriptions across all canonical pages, extensionless canonical URLs, valid JSON-LD (`BreadcrumbList`, `SoftwareApplication`, `FAQPage`, `Organization`, `WebSite`, `ItemList`) with `0` fabricated reviews/ratings, `/cutflow-pro` indexable, `/404.html` `noindex, follow`.
+- **Google Search Console (`sc-domain:getapexlocal.com`):** **BLOCKED / NOT AVAILABLE IN ISOLATED SESSION** — Redirected to `not-verified` (`"Oops, you don't have access to this property"` in the isolated browser session). Documented as a manual owner check in normal desktop Chrome.
+
+---
+
+## M. Accessibility
+
+- **Automated & Live Keyboard Check (`/` & `/cutflow-pro`):** **PASS**
+  - `lang="en"`, skip link (`.skip-link` → `#main-content`), semantic landmarks (`header`, `nav`, `main`, `footer`), exactly `1` `<h1>` per content page, `0` missing image `alt` attributes across all `97` HTML files.
+  - Keyboard-only `Tab` traversal verified moving cleanly through `.skip-link`, all 8 header nav links, breadcrumbs, and onto `"Buy CutFlow Pro — $49 Once →"` with visible focus ring.
+  - Mobile `Menu ☰` verified toggling `aria-expanded` (`false` → `true` → `false` on `Escape`). Tracking does not interfere with accessible controls.
+
+---
+
+## N. Performance
+
+- **Verified Asset Weights (`docs/`):**
+  - `docs/assets/unified.css`: `19,194` bytes (`18.7 KB`)
+  - `docs/site-config.js`: `16,880` bytes (`16.5 KB`, single deferred script)
+  - `docs/assets/media/cutflow-ui.webp`: `77,612` bytes (`75.8 KB`, explicit dimensions, `fetchpriority="high"`)
+  - `docs/assets/media/cutflow-ui-demo.mp4`: `200,599` bytes (`195.9 KB`, `preload="metadata"`)
+- **Lighthouse CLI:** Not installed in this environment (`Get-Command lighthouse` empty); per policy, no dependency was installed and no scores were invented.
+- **Status:** **PARTIAL** (static weights, single deferred JS, zero layout overflow, and zero console errors verified; Lighthouse CWV metrics pending local/online Lighthouse run post-deploy).
+
+---
+
+## O. Security and Privacy
+
+- **Configuration Verified (`docs/_headers` & `docs/_worker.js`):**
+  - Global headers: `X-Content-Type-Options: nosniff`, `Referrer-Policy: strict-origin-when-cross-origin`, `Permissions-Policy: camera=(), microphone=(), geolocation=()`, `X-Frame-Options: SAMEORIGIN` (with explicit `/embed/*` exception).
+  - `/site-config.js` caching configured as `public, max-age=300` (`Content-Type: application/javascript; charset=utf-8`).
+- **Live Production Headers (`https://getapexlocal.com/cutflow-pro`):** Confirmed HTTPS `200 OK` with `X-Content-Type-Options: nosniff`, `Referrer-Policy: strict-origin-when-cross-origin`, `Permissions-Policy`, and `X-Frame-Options: SAMEORIGIN`.
+- **Secrets / PII / Debug Code Scan (`docs/` & `scripts/`):** `0` AWS keys, `0` private keys, `0` Cloudflare tokens, `0` Bearer tokens, `0` `console.log`/`console.debug` calls in `docs/`, `0` cookies/session IDs/customer PII stored.
+
+---
+
+## P. Commercial and Affiliate Checks
+
+- **Website Commercial Consistency (`docs/`):** Verified exact parity across `index.html`, all 6 product pages, `partners.html`, `support.html`, and `terms.html`:
+  - CutFlow Pro: `$49` | ClipBounty Studio: `$49` | PalletProfit Pro: `$39` | ShowBuilder Pro: `$49` | DataScrubber Pro: `$39` | AgencyPixel Hunter Pro: `$59` (Individual total `$284`)
+  - Complete 6-Product Windows Toolkit (`nvaeer`): `$179` (`Save $105`)
+  - Affiliate Program (`docs/partners.html`): `50%` commission (`$24.50` on `$49`, `$89.50` on `$179`), Gumroad signup URL `https://apexlocallabs.gumroad.com/affiliates`, and affiliate media kit (`docs/assets/media/Apex_Local_Labs_Affiliate_Media_Kit.zip`, `19.6 MB`).
+  - Support & Refund: `support@getapexlocal.com`, 30-day technical compatibility refund policy consistent across site.
+- **Gumroad Read-Only Settings:** Isolated browser subagent was not signed into Gumroad (`/settings/third_party_analytics` redirected to `/login`); zero settings were modified and prior verified authenticated read-only evidence (`7/7` products at `50%`, `10%` Discover opt-in, `txxkel` `$49`, `nvaeer` `$179`) is preserved.
+
+---
+
+## Q. Cloudflare Project and Authentication
+
+- **Wrangler Version:** `4.169.0` (invoked via `npx.cmd --yes wrangler`)
+- **Authentication (`wrangler whoami`):** **PASS** — Authenticated via OAuth token with `pages (write)` permission on Cloudflare Account ID `9840f253689c06964ded96c068445e05` (no credentials or personal emails logged).
+- **Project Identity (`.wrangler/cache/pages.json` & `wrangler pages deployment list --project-name=getapexlocal`):**
+  - Project Name: `getapexlocal`
+  - Account ID: `9840f253689c06964ded96c068445e05`
+  - Publishing Directory: `docs/`
+  - Current Live **Production** Deployment: **`5285d90b-f778-4710-b3b7-2859d04adba7`** (`main`, source `5030518`, 5 days ago) — confirmed still serving pre-overhaul `/cutflow-pro` (`54,231` B, inline `gtag`, no `/site-config.js`) and old `/site-config.js` (`23,691` B, `Cache-Control: public, max-age=14400`, missing `buildEcommercePayload`, `view_item`, `txxkel`).
+  - Latest **Preview** Deployment: `36f8e439-29a3-4bfd-93f7-d5abefe17d50` (`overhaul-preview`, source `ab64287`, 18 hours ago — predates `bf34e21`).
+
+---
+
+## R. Production Artifact (`docs/`)
+
+- **Local Verification:** **PASS** (`166` deployable files, `97` HTML files, `52,254,637` bytes).
+- **Artifact Hygiene:** `0` inline `gtag.js`, `0` missing `/site-config.js` on content pages, `0` localhost URLs, `0` broken links/assets, `0` secrets/PII, valid `docs/_headers`, `docs/_worker.js`, `docs/_redirects`, `docs/sitemap.xml`, and `docs/robots.txt`.
+
+---
+
+## S. Deployment Preflight & Rollback Reference
+
+- **DEPLOYMENT PREFLIGHT:** **PASS**
+- **DEPLOYMENT AUTHORIZATION:** **PENDING**
+- **PRODUCTION DEPLOYMENT:** **NOT PERFORMED**
+- **Exact Owner-Authorized Deployment Command (Do Not Run Without Explicit Approval):**
+  ```powershell
+  Set-Location "C:\Users\Shawn\.gemini\antigravity\scratch\getapexlocal-overhaul"
+  npx.cmd --yes wrangler@4.169.0 pages deploy docs --project-name=getapexlocal --branch=main
+  ```
+- **Rollback Reference (If Ever Needed After Owner Authorization):** Previous known production deployment ID `5285d90b-f778-4710-b3b7-2859d04adba7` (requires separate explicit owner authorization; never roll back automatically).
+- **Post-Deployment Smoke-Test Checklist (Run Only After Authorized Deployment):** Verify all 20 items from Section 17 (`/` & `/cutflow-pro` HTTP `200`, title, `$49`, images, canonical, single `gtag/js?id=G-WQDDD9FCFY`, `page_view` / `view_item` / `begin_checkout`, Gumroad destination, `0` console errors, `0` broken images, `0` mobile overflow, security headers, `Cache-Control: public, max-age=300` on `/site-config.js`, no stale cached `site-config.js`, and new Cloudflare deployment ID).
+
+---
+
+## T. Outstanding Owner Actions
+
+1. **Authorize & Execute Production Deployment (~2 min):** Run `npx.cmd --yes wrangler@4.169.0 pages deploy docs --project-name=getapexlocal --branch=main` (or explicitly authorize Antigravity to run it), then run the 20-item post-deployment smoke test.
+2. **Save GA4 Cross-Domain Rules in Normal Desktop Chrome (~2 min):** Follow `reports/gumroad-cutflow-2026-11-27/GA4_CROSS_DOMAIN_OWNER_ACTION.md` to add `getapexlocal.com`, `apexlocallabs.gumroad.com`, and `gumroad.com` (excluding `gumroad-analytics.com`) under Stream `16323207084` (`G-WQDDD9FCFY`) → **Configure tag settings** → **Configure your domains**, verify persistence, and re-test `_gl=` on Hop 1.
+3. **Review & Optionally Send Gumroad Support Ticket:** Review `reports/gumroad-cutflow-2026-11-27/GUMROAD_ANALYTICS_SUPPORT_DRAFT.md` (unsent) and send to Gumroad Support if desired regarding missing native `view_item` and `add_to_cart` events.
+4. **Verify Google Search Console in Normal Desktop Chrome (~1 min):** Check `sc-domain:getapexlocal.com` for sitemap processing, indexing coverage, and canonical selection.
+5. **First Legitimate Sale Verification (Post-Launch):** Follow `reports/gumroad-cutflow-2026-11-27/FIRST_SALE_MONITORING_CHECKLIST.md` after the first genuine customer purchases CutFlow Pro.
+
+---
+
+## U. Final Readiness Assessment & Acceptance Matrix (November 28)
+
+- **WEBSITE / PRODUCT READINESS:** **READY (LOCAL & ARTIFACT PASS; LIVE PRODUCTION AWAITING AUTHORIZED DEPLOY)**
+- **FIRST-PARTY ANALYTICS READINESS:** **PASS (VERIFIED IN `docs/` ARTIFACT; NOT YET DEPLOYED TO LIVE PRODUCTION)**
+- **GUMROAD ANALYTICS READINESS:** **PARTIAL (`page_view` PASS; native `view_item`/`add_to_cart` FAIL upstream; native `purchase` configured PASS, actual delivery PENDING LEGITIMATE SALE)**
+- **CROSS-DOMAIN ATTRIBUTION READINESS:** **BLOCKED (AWAITING 2-MINUTE OWNER SAVE IN GA4 ADMIN)**
+- **SEO AND ORGANIC SEARCH READINESS:** **PASS (STATIC SITE); SEARCH CONSOLE MANUAL OWNER CHECK PENDING**
+- **MONETIZATION AND AFFILIATE READINESS:** **PASS (PRICING, BUNDLE, AND 50% AFFILIATE TERMS PRESERVED & CONSISTENT)**
+- **PRODUCTION RELEASE READINESS:** **DEPLOYMENT PREFLIGHT PASS / DEPLOYMENT AUTHORIZATION PENDING / PRODUCTION DEPLOYMENT NOT PERFORMED**
+
+| Workstream | Result |
+|---|---|
+| Repository verification | PASS |
+| Starting commit | PASS |
+| Clean starting tree | PASS |
+| Complete change inventory | PASS |
+| Full-site HTML audit | PASS |
+| Asset validation | PASS |
+| CutFlow Pro product | PASS |
+| Product ZIP integrity | PASS |
+| Commercial settings preserved | PASS |
+| Single GA4 loader | PASS |
+| Correct measurement ID | PASS |
+| Consent behavior | PASS |
+| page_view | PASS |
+| First-party view_item | PASS |
+| begin_checkout | PASS |
+| Ecommerce parameters | PASS |
+| Deduplication | PASS |
+| Analytics tests | PASS |
+| Finance tests | PASS |
+| JavaScript syntax | PASS |
+| Desktop QA | PASS |
+| Mobile QA | PASS |
+| Network collection | PASS |
+| GA4 Realtime | PENDING |
+| Gumroad page_view | PASS |
+| Gumroad native view_item | FAIL |
+| Gumroad native add_to_cart | FAIL |
+| Native purchase instrumentation | PASS |
+| Actual purchase event | PENDING LEGITIMATE SALE |
+| Cross-domain settings | BLOCKED |
+| _gl Hop 1 | BLOCKED |
+| _gl Hop 2 | PARTIAL |
+| Session continuity | PARTIAL |
+| SEO | PASS |
+| Search Console | BLOCKED |
+| Accessibility | PASS |
+| Performance | PARTIAL |
+| Security and privacy | PASS |
+| Commercial settings | PASS |
+| Affiliate readiness | PASS |
+| Cloudflare authentication | PASS |
+| Production artifact | PASS |
+| Deployment preflight | PASS |
+| Production deployment | NOT AUTHORIZED |
+| Post-deployment QA | PENDING |
+| First-sale checklist | PASS |
+| Support draft | PASS |
+| Documentation | PASS |
+| Evidence | PASS |
+| Final commit | PASS |
+| Clean working tree | PASS |
