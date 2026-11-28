@@ -1,0 +1,110 @@
+{
+  "source_commit": "4db67271d2ca98a40499bb809361500fe83a766a",
+  "publishing_directory": "docs/",
+  "total_files": 166,
+  "total_bytes": 52254637,
+  "categories": {
+    "html": 97,
+    "js": 6,
+    "css": 1,
+    "images": 21,
+    "videos": 16,
+    "downloads": 6,
+    "other": 19
+  },
+  "key_file_hashes": {
+    "docs/site-config.js": {
+      "bytes": 16880,
+      "sha256": "15453E2566D21FBDB2EF51615E248AB23F731358ABF1A393BBEFB93144C9886E"
+    },
+    "docs/cutflow-pro.html": {
+      "bytes": 26603,
+      "sha256": "CFF205C661FDEBC83301B7C414E909C4A3DDAE62E3FFCAA35A953FFA462301FE"
+    },
+    "docs/index.html": {
+      "bytes": 61568,
+      "sha256": "62F7F74E4C8CF349590C9E633AB5D11745DC3E53F7797172EB6152A869B2DE71"
+    },
+    "docs/_headers": {
+      "bytes": 1347,
+      "sha256": "7370056AE3B7134209218A85D66559208F14B8333DB93AF35EDF6CAF333512B0"
+    },
+    "docs/_worker.js": {
+      "bytes": 5459,
+      "sha256": "4C69F88DC8314319A69CD40CCE0D90D484B72B496135A54DE953E336DD03D37E"
+    },
+    "docs/_redirects": {
+      "bytes": 1064,
+      "sha256": "F553BC831262C3DB4B6BC77A7C40A535A56023592FA23386BFCF833E724A774F"
+    },
+    "docs/robots.txt": {
+      "bytes": 477,
+      "sha256": "8036EEF38B359DA682CD8B9AFE5967565DAC26EA5BE0AB2587D44A54ED6127C3"
+    },
+    "docs/sitemap.xml": {
+      "bytes": 18076,
+      "sha256": "2B278701407F8895FBBB02DE9C75B3054363BAE40F786D4AFC2B3348478C13E0"
+    },
+    "docs/assets/unified.css": {
+      "bytes": 19194,
+      "sha256": "C9C99EABF732AE98A2BB9DBC8F2D26D8800F221824C77E36B1E6FACB694A1A4D"
+    },
+    "docs/assets/media/cutflow-ui.webp": {
+      "bytes": 77612,
+      "sha256": "0A4C8454D15806D05D7A34954CDB273E3FB7E850436C7A4C711B319466B5F2D2"
+    },
+    "docs/assets/media/cutflow-ui-demo.mp4": {
+      "bytes": 200599,
+      "sha256": "33D500488FACE8102EA6015F485BDACA8326B8860C9E57DC910B1B970899CA41"
+    },
+    "docs/downloads/CutFlow-Pro-Setup-1.0.0-x64.exe": {
+      "bytes": 1222656,
+      "sha256": "057575D4E6033F3E38C2309EB5770EA328B636C4D3F3E88E8D45E80F865A4228"
+    },
+    "reports/creative-assets/cutflow-pro-thumbnail-final.png": {
+      "bytes": 94643,
+      "sha256": "E823F48B5BB39AEB3A02DF160C503BE5BA052108F30807A5170F30BF2D68945F"
+    },
+    "reports/creative-assets/cutflow-pro-cover-final.png": {
+      "bytes": 272484,
+      "sha256": "F74E419EC3409B0350696C957DE5057771ADB40F1B419B544AD5719096A85AB4"
+    }
+  },
+  "html_audit": {
+    "html_count": 97,
+    "inline_gtag": [],
+    "missing_site_config": [],
+    "localhost_leaks": [],
+    "missing_alt_count": 0,
+    "invalid_jsonld": [],
+    "broken_assets": [],
+    "secret_hits": [],
+    "noindex_pages": [
+      "404.html"
+    ],
+    "duplicate_titles": {
+      "Free Browser Calculators &amp; Reseller Utilities | Apex Local Labs": [
+        "free-tools.html",
+        "free.html"
+      ]
+    },
+    "sitemap_urls": 92,
+    "missing_sitemap_targets": []
+  },
+  "zip_verification": [
+    {
+      "path": "C:\\Users\\Shawn\\.gemini\\antigravity\\brain\\25a165e8-5d8f-4561-9518-df01b238422f\\browser_sandbox\\downloads\\CutFlow-Pro-Windows-Desktop-Upgrade-REGENERATED.zip",
+      "bytes": 4555300,
+      "sha256": "3D2CDAFD7D6C329FD690C912AE49DB3A9D977FC5DE49DDCE6AE90AB6C9B218C7",
+      "testzip": null,
+      "entry_count": 61,
+      "embedded_installer": [
+        {
+          "entry": "CutFlow-Pro-GetApexLocal.com-main/CutFlow-Pro-Setup-1.0.0-x64.exe",
+          "bytes": 1222656,
+          "sha256": "057575D4E6033F3E38C2309EB5770EA328B636C4D3F3E88E8D45E80F865A4228"
+        }
+      ]
+    }
+  ]
+}

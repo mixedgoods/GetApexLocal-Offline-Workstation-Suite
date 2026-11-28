@@ -1,0 +1,99 @@
+{
+  "captured_at_utc": "2026-11-28T16:40:07.388217+00:00",
+  "endpoints": {
+    "homepage": {
+      "url": "https://getapexlocal.com/",
+      "status": 200,
+      "bytes": 152458,
+      "sha256": "B3B1878118A4B65E9BE89C2569A336A5C19AC2407FD9674116CF22336534888C",
+      "headers": {
+        "content-type": "text/html; charset=utf-8",
+        "x-frame-options": "SAMEORIGIN",
+        "cache-control": "public, max-age=0, must-revalidate",
+        "x-content-type-options": "nosniff",
+        "permissions-policy": "camera=(), microphone=(), geolocation=()",
+        "referrer-policy": "strict-origin-when-cross-origin",
+        "server": "cloudflare"
+      },
+      "title": "Offline Windows Desktop Utilities | Apex Local Labs",
+      "canonical": "https://getapexlocal.com/",
+      "loads_site_config": false,
+      "inline_gtag_count": 1,
+      "has_ga4_id": true
+    },
+    "cutflow_pro": {
+      "url": "https://getapexlocal.com/cutflow-pro",
+      "status": 200,
+      "bytes": 54269,
+      "sha256": "82EEA5F00C244579398DF77778458BC9768ADD0CE25A1CE472BB20CDEC0DB0C9",
+      "headers": {
+        "content-type": "text/html; charset=utf-8",
+        "x-frame-options": "SAMEORIGIN",
+        "cache-control": "public, max-age=0, must-revalidate",
+        "x-content-type-options": "nosniff",
+        "permissions-policy": "camera=(), microphone=(), geolocation=()",
+        "referrer-policy": "strict-origin-when-cross-origin",
+        "server": "cloudflare"
+      },
+      "title": "Automatic Video Silence Remover for Windows | CutFlow Pro",
+      "canonical": "https://getapexlocal.com/cutflow-pro",
+      "loads_site_config": false,
+      "inline_gtag_count": 1,
+      "has_ga4_id": true
+    },
+    "site_config": {
+      "url": "https://getapexlocal.com/site-config.js",
+      "status": 200,
+      "bytes": 23699,
+      "sha256": "42F80EB84C85538CCF38A10CF0B0B589EA93BFA15054BA78F57FBD19B421D691",
+      "headers": {
+        "content-type": "application/javascript; charset=utf-8",
+        "x-frame-options": "SAMEORIGIN",
+        "cache-control": "public, max-age=14400",
+        "x-content-type-options": "nosniff",
+        "permissions-policy": "camera=(), microphone=(), geolocation=()",
+        "referrer-policy": "strict-origin-when-cross-origin",
+        "etag": "W/\"4cb09ccef7af6c40c353055200e4bbb0\"",
+        "server": "cloudflare"
+      },
+      "has_ga4_id": true,
+      "has_buildEcommercePayload": false,
+      "has_view_item": false,
+      "has_begin_checkout": true,
+      "has_txxkel": false,
+      "has_nvaeer": false
+    },
+    "robots": {
+      "url": "https://getapexlocal.com/robots.txt",
+      "status": 200,
+      "bytes": 479,
+      "sha256": "5CC17E6BE015C1779A834C8688DD1D6C6DA079A9AC6B19CF87D79E951B63B282",
+      "headers": {
+        "content-type": "text/plain; charset=utf-8",
+        "x-frame-options": "SAMEORIGIN",
+        "cache-control": "public, max-age=14400, must-revalidate",
+        "x-content-type-options": "nosniff",
+        "permissions-policy": "camera=(), microphone=(), geolocation=()",
+        "referrer-policy": "strict-origin-when-cross-origin",
+        "etag": "W/\"7caeb0b7cc4bfe2bee9489f63a1f3043\"",
+        "server": "cloudflare"
+      }
+    },
+    "sitemap": {
+      "url": "https://getapexlocal.com/sitemap.xml",
+      "status": 200,
+      "bytes": 17956,
+      "sha256": "E4F06D3706B6BD04810A504F01FFB64736E27FE20286048B3651CA4869252241",
+      "headers": {
+        "content-type": "application/xml; charset=utf-8",
+        "x-frame-options": "SAMEORIGIN",
+        "cache-control": "public, max-age=0, must-revalidate",
+        "etag": "\"035b4dae86a7f2da4603a56b53c550de\"",
+        "permissions-policy": "camera=(), microphone=(), geolocation=()",
+        "referrer-policy": "strict-origin-when-cross-origin",
+        "x-content-type-options": "nosniff",
+        "server": "cloudflare"
+      }
+    }
+  }
+}

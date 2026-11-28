@@ -1,0 +1,238 @@
+{
+  "captured_at_utc": "2026-11-28T16:52:51.653807+00:00",
+  "deployment_url": "https://192e31c4.getapexlocal.pages.dev",
+  "endpoints": {
+    "deploy_url_cutflow": {
+      "url": "https://192e31c4.getapexlocal.pages.dev/cutflow-pro",
+      "status": 200,
+      "bytes": 26603,
+      "sha256": "CFF205C661FDEBC83301B7C414E909C4A3DDAE62E3FFCAA35A953FFA462301FE",
+      "headers": {
+        "content-type": "text/html; charset=utf-8",
+        "cache-control": "public, max-age=0, must-revalidate",
+        "permissions-policy": "camera=(), microphone=(), geolocation=()",
+        "referrer-policy": "strict-origin-when-cross-origin",
+        "x-content-type-options": "nosniff",
+        "x-frame-options": "SAMEORIGIN",
+        "server": "cloudflare"
+      },
+      "title": "CutFlow Pro (v1.0) \u2014 $49 One-Time Windows License | Apex Local Labs",
+      "canonical": "https://getapexlocal.com/cutflow-pro",
+      "robots": "index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1",
+      "loads_site_config": true,
+      "inline_gtag_count": 0,
+      "has_price_49": true
+    },
+    "deploy_url_site_config": {
+      "url": "https://192e31c4.getapexlocal.pages.dev/site-config.js",
+      "status": 200,
+      "bytes": 16880,
+      "sha256": "15453E2566D21FBDB2EF51615E248AB23F731358ABF1A393BBEFB93144C9886E",
+      "headers": {
+        "content-type": "application/javascript; charset=utf-8",
+        "cache-control": "public, max-age=300",
+        "etag": "\"dc1b48ac8be625ea5ee8da74ff4c7287\"",
+        "permissions-policy": "camera=(), microphone=(), geolocation=()",
+        "referrer-policy": "strict-origin-when-cross-origin",
+        "x-content-type-options": "nosniff",
+        "x-frame-options": "SAMEORIGIN",
+        "server": "cloudflare"
+      },
+      "has_ga4_id": true,
+      "has_buildEcommercePayload": true,
+      "has_view_item": true,
+      "has_begin_checkout": true,
+      "has_txxkel": true,
+      "has_nvaeer": true
+    },
+    "homepage": {
+      "url": "https://getapexlocal.com/",
+      "status": 200,
+      "bytes": 62840,
+      "sha256": "93CF5E1312B28AD23A4FD39AAEAC50C7F85EAA696954EEFE892E6ED2BC3EC48F",
+      "headers": {
+        "content-type": "text/html; charset=utf-8",
+        "x-frame-options": "SAMEORIGIN",
+        "cache-control": "public, max-age=0, must-revalidate",
+        "x-content-type-options": "nosniff",
+        "permissions-policy": "camera=(), microphone=(), geolocation=()",
+        "referrer-policy": "strict-origin-when-cross-origin",
+        "server": "cloudflare",
+        "cf-cache-status": "DYNAMIC"
+      },
+      "title": "Practical Windows Desktop Software (One-Time Pricing) | Apex Local Labs",
+      "canonical": "https://getapexlocal.com/",
+      "robots": "index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1",
+      "loads_site_config": true,
+      "inline_gtag_count": 0,
+      "has_price_49": true
+    },
+    "cutflow_pro": {
+      "url": "https://getapexlocal.com/cutflow-pro",
+      "status": 200,
+      "bytes": 27640,
+      "sha256": "A7087DB1F957BBAEF5D14E483A0675F47F421EDD5D8E965E615245E8BE1A542F",
+      "headers": {
+        "content-type": "text/html; charset=utf-8",
+        "x-frame-options": "SAMEORIGIN",
+        "cache-control": "public, max-age=0, must-revalidate",
+        "x-content-type-options": "nosniff",
+        "permissions-policy": "camera=(), microphone=(), geolocation=()",
+        "referrer-policy": "strict-origin-when-cross-origin",
+        "server": "cloudflare",
+        "cf-cache-status": "DYNAMIC"
+      },
+      "title": "CutFlow Pro (v1.0) \u2014 $49 One-Time Windows License | Apex Local Labs",
+      "canonical": "https://getapexlocal.com/cutflow-pro",
+      "robots": "index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1",
+      "loads_site_config": true,
+      "inline_gtag_count": 0,
+      "has_price_49": true
+    },
+    "site_config": {
+      "url": "https://getapexlocal.com/site-config.js",
+      "status": 200,
+      "bytes": 16880,
+      "sha256": "15453E2566D21FBDB2EF51615E248AB23F731358ABF1A393BBEFB93144C9886E",
+      "headers": {
+        "content-type": "application/javascript; charset=utf-8",
+        "x-frame-options": "SAMEORIGIN",
+        "cache-control": "public, max-age=14400",
+        "etag": "\"dc1b48ac8be625ea5ee8da74ff4c7287\"",
+        "permissions-policy": "camera=(), microphone=(), geolocation=()",
+        "referrer-policy": "strict-origin-when-cross-origin",
+        "x-content-type-options": "nosniff",
+        "server": "cloudflare",
+        "cf-cache-status": "EXPIRED"
+      },
+      "has_ga4_id": true,
+      "has_buildEcommercePayload": true,
+      "has_view_item": true,
+      "has_begin_checkout": true,
+      "has_txxkel": true,
+      "has_nvaeer": true
+    },
+    "robots": {
+      "url": "https://getapexlocal.com/robots.txt",
+      "status": 200,
+      "bytes": 477,
+      "sha256": "8036EEF38B359DA682CD8B9AFE5967565DAC26EA5BE0AB2587D44A54ED6127C3",
+      "headers": {
+        "content-type": "text/plain; charset=utf-8",
+        "x-frame-options": "SAMEORIGIN",
+        "cache-control": "public, max-age=14400, must-revalidate",
+        "etag": "\"1d2d2be473d97b0a2da7c935df7310c3\"",
+        "permissions-policy": "camera=(), microphone=(), geolocation=()",
+        "referrer-policy": "strict-origin-when-cross-origin",
+        "x-content-type-options": "nosniff",
+        "server": "cloudflare",
+        "cf-cache-status": "EXPIRED"
+      }
+    },
+    "sitemap": {
+      "url": "https://getapexlocal.com/sitemap.xml",
+      "status": 200,
+      "bytes": 18076,
+      "sha256": "2B278701407F8895FBBB02DE9C75B3054363BAE40F786D4AFC2B3348478C13E0",
+      "headers": {
+        "content-type": "application/xml; charset=utf-8",
+        "x-frame-options": "SAMEORIGIN",
+        "cache-control": "public, max-age=0, must-revalidate",
+        "etag": "\"e1b22c2a8bf9fda6cca5d96c6cb785e2\"",
+        "permissions-policy": "camera=(), microphone=(), geolocation=()",
+        "referrer-policy": "strict-origin-when-cross-origin",
+        "x-content-type-options": "nosniff",
+        "server": "cloudflare",
+        "cf-cache-status": "DYNAMIC"
+      }
+    },
+    "cutflow_img": {
+      "url": "https://getapexlocal.com/assets/media/cutflow-ui.webp",
+      "status": 200,
+      "bytes": 77612,
+      "sha256": "0A4C8454D15806D05D7A34954CDB273E3FB7E850436C7A4C711B319466B5F2D2",
+      "headers": {
+        "content-type": "image/webp",
+        "x-frame-options": "SAMEORIGIN",
+        "cache-control": "public, max-age=31536000, immutable",
+        "etag": "\"37c59d96f1c1e7511562745cda328612\"",
+        "permissions-policy": "camera=(), microphone=(), geolocation=()",
+        "referrer-policy": "strict-origin-when-cross-origin",
+        "x-content-type-options": "nosniff",
+        "server": "cloudflare",
+        "cf-cache-status": "MISS"
+      }
+    },
+    "unified_css": {
+      "url": "https://getapexlocal.com/assets/unified.css",
+      "status": 200,
+      "bytes": 19194,
+      "sha256": "C9C99EABF732AE98A2BB9DBC8F2D26D8800F221824C77E36B1E6FACB694A1A4D",
+      "headers": {
+        "content-type": "text/css; charset=utf-8",
+        "x-frame-options": "SAMEORIGIN",
+        "cache-control": "public, max-age=14400",
+        "etag": "\"f1193337a7d22a042fb762f1ff5e88e4\"",
+        "permissions-policy": "camera=(), microphone=(), geolocation=()",
+        "referrer-policy": "strict-origin-when-cross-origin",
+        "x-content-type-options": "nosniff",
+        "server": "cloudflare",
+        "cf-cache-status": "EXPIRED"
+      }
+    }
+  },
+  "redirects": {
+    "free_tools": {
+      "url": "https://getapexlocal.com/free-tools",
+      "status": 301,
+      "location": "https://getapexlocal.com/free"
+    },
+    "agencypixel_pro": {
+      "url": "https://getapexlocal.com/agencypixel-hunter-pro",
+      "status": 301,
+      "location": "https://getapexlocal.com/agencypixel-hunter"
+    },
+    "vanity_cutflow": {
+      "url": "https://getapexlocal.com/cutflow",
+      "status": 302,
+      "location": "https://apexlocallabs.gumroad.com/l/cutflow-pro"
+    }
+  },
+  "local_hash_matches": {
+    "homepage": {
+      "local_sha256": "62F7F74E4C8CF349590C9E633AB5D11745DC3E53F7797172EB6152A869B2DE71",
+      "live_sha256": "93CF5E1312B28AD23A4FD39AAEAC50C7F85EAA696954EEFE892E6ED2BC3EC48F",
+      "exact_match": false
+    },
+    "cutflow_pro": {
+      "local_sha256": "CFF205C661FDEBC83301B7C414E909C4A3DDAE62E3FFCAA35A953FFA462301FE",
+      "live_sha256": "A7087DB1F957BBAEF5D14E483A0675F47F421EDD5D8E965E615245E8BE1A542F",
+      "exact_match": false
+    },
+    "site_config": {
+      "local_sha256": "15453E2566D21FBDB2EF51615E248AB23F731358ABF1A393BBEFB93144C9886E",
+      "live_sha256": "15453E2566D21FBDB2EF51615E248AB23F731358ABF1A393BBEFB93144C9886E",
+      "exact_match": true
+    },
+    "robots": {
+      "local_sha256": "8036EEF38B359DA682CD8B9AFE5967565DAC26EA5BE0AB2587D44A54ED6127C3",
+      "live_sha256": "8036EEF38B359DA682CD8B9AFE5967565DAC26EA5BE0AB2587D44A54ED6127C3",
+      "exact_match": true
+    },
+    "sitemap": {
+      "local_sha256": "2B278701407F8895FBBB02DE9C75B3054363BAE40F786D4AFC2B3348478C13E0",
+      "live_sha256": "2B278701407F8895FBBB02DE9C75B3054363BAE40F786D4AFC2B3348478C13E0",
+      "exact_match": true
+    },
+    "cutflow_img": {
+      "local_sha256": "0A4C8454D15806D05D7A34954CDB273E3FB7E850436C7A4C711B319466B5F2D2",
+      "live_sha256": "0A4C8454D15806D05D7A34954CDB273E3FB7E850436C7A4C711B319466B5F2D2",
+      "exact_match": true
+    },
+    "unified_css": {
+      "local_sha256": "C9C99EABF732AE98A2BB9DBC8F2D26D8800F221824C77E36B1E6FACB694A1A4D",
+      "live_sha256": "C9C99EABF732AE98A2BB9DBC8F2D26D8800F221824C77E36B1E6FACB694A1A4D",
+      "exact_match": true
+    }
+  }
+}

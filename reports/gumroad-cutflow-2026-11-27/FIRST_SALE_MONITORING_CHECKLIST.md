@@ -14,9 +14,9 @@
 
 | Event | Source / Platform | Status |
 | :--- | :--- | :--- |
-| First-party `page_view` | `getapexlocal.com` (`docs/site-config.js`) | **IMPLEMENTED & VERIFIED IN `docs/` ARTIFACT** (also live on pre-overhaul production) |
-| First-party `view_item` | `getapexlocal.com/cutflow-pro` (`docs/site-config.js`) | **IMPLEMENTED & VERIFIED IN `docs/` ARTIFACT** (not yet deployed to live production) |
-| First-party `begin_checkout` | `getapexlocal.com/cutflow-pro` (`docs/site-config.js`) | **IMPLEMENTED & VERIFIED IN `docs/` ARTIFACT** (not yet deployed to live production) |
+| First-party `page_view` | `getapexlocal.com` (`docs/site-config.js`) | **DEPLOYED & VERIFIED LIVE** (`192e31c4-24ab-4562-bb73-ab56b877bcb1`, `HTTP 204`) |
+| First-party `view_item` | `getapexlocal.com/cutflow-pro` (`docs/site-config.js`) | **DEPLOYED & VERIFIED LIVE** (`192e31c4-24ab-4562-bb73-ab56b877bcb1`, `cu=USD` `HTTP 204`) |
+| First-party `begin_checkout` | `getapexlocal.com/cutflow-pro` (`docs/site-config.js`) | **DEPLOYED & VERIFIED LIVE** (`192e31c4-24ab-4562-bb73-ab56b877bcb1`, `cu=USD` `HTTP 204`) |
 | Gumroad native `page_view` | `apexlocallabs.gumroad.com/l/cutflow-pro` & `gumroad.com/checkout` | **PASS (OBSERVED)** (`HTTP 204`, `0` duplicates) |
 | Gumroad native `view_item` | `apexlocallabs.gumroad.com/l/cutflow-pro` | **NOT OBSERVED** (upstream Gumroad runtime gap; unsent support draft ready) |
 | Gumroad native `add_to_cart` | `apexlocallabs.gumroad.com/l/cutflow-pro` → `gumroad.com/checkout` | **NOT OBSERVED** (upstream Gumroad runtime gap; never fabricated first-party) |
