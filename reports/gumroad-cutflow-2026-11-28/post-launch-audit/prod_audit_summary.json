@@ -1,0 +1,327 @@
+{
+  "timestamp": "2026-11-28T17:24:52.284Z",
+  "coreResults": [
+    {
+      "url": "https://getapexlocal.com/",
+      "status": 200,
+      "location": null,
+      "bytes": 62840,
+      "contentType": "text/html; charset=utf-8",
+      "cacheControl": "public, max-age=0, must-revalidate",
+      "etag": null,
+      "cfCacheStatus": "DYNAMIC",
+      "security": {
+        "xContentTypeOptions": "nosniff",
+        "xFrameOptions": "SAMEORIGIN",
+        "referrerPolicy": "strict-origin-when-cross-origin",
+        "permissionsPolicy": "camera=(), microphone=(), geolocation=()",
+        "hsts": null
+      },
+      "localParity": {
+        "localBytes": 61568,
+        "liveBytes": 62840,
+        "sha256Match": false
+      },
+      "tls": null
+    },
+    {
+      "url": "https://getapexlocal.com/cutflow-pro",
+      "status": 200,
+      "location": null,
+      "bytes": 27640,
+      "contentType": "text/html; charset=utf-8",
+      "cacheControl": "public, max-age=0, must-revalidate",
+      "etag": null,
+      "cfCacheStatus": "DYNAMIC",
+      "security": {
+        "xContentTypeOptions": "nosniff",
+        "xFrameOptions": "SAMEORIGIN",
+        "referrerPolicy": "strict-origin-when-cross-origin",
+        "permissionsPolicy": "camera=(), microphone=(), geolocation=()",
+        "hsts": null
+      },
+      "localParity": {
+        "localBytes": 26603,
+        "liveBytes": 27640,
+        "sha256Match": false
+      }
+    },
+    {
+      "url": "https://getapexlocal.com/site-config.js",
+      "status": 200,
+      "location": null,
+      "bytes": 16880,
+      "contentType": "application/javascript; charset=utf-8",
+      "cacheControl": "public, max-age=14400",
+      "etag": "\"dc1b48ac8be625ea5ee8da74ff4c7287\"",
+      "cfCacheStatus": "REVALIDATED",
+      "security": {
+        "xContentTypeOptions": "nosniff",
+        "xFrameOptions": "SAMEORIGIN",
+        "referrerPolicy": "strict-origin-when-cross-origin",
+        "permissionsPolicy": "camera=(), microphone=(), geolocation=()",
+        "hsts": null
+      },
+      "localParity": {
+        "localBytes": 16880,
+        "liveBytes": 16880,
+        "sha256Match": true
+      }
+    },
+    {
+      "url": "https://getapexlocal.com/robots.txt",
+      "status": 200,
+      "location": null,
+      "bytes": 477,
+      "contentType": "text/plain; charset=utf-8",
+      "cacheControl": "public, max-age=14400, must-revalidate",
+      "etag": "\"1d2d2be473d97b0a2da7c935df7310c3\"",
+      "cfCacheStatus": "REVALIDATED",
+      "security": {
+        "xContentTypeOptions": "nosniff",
+        "xFrameOptions": "SAMEORIGIN",
+        "referrerPolicy": "strict-origin-when-cross-origin",
+        "permissionsPolicy": "camera=(), microphone=(), geolocation=()",
+        "hsts": null
+      },
+      "localParity": {
+        "localBytes": 477,
+        "liveBytes": 477,
+        "sha256Match": true
+      }
+    },
+    {
+      "url": "https://getapexlocal.com/sitemap.xml",
+      "status": 200,
+      "location": null,
+      "bytes": 18076,
+      "contentType": "application/xml; charset=utf-8",
+      "cacheControl": "public, max-age=0, must-revalidate",
+      "etag": "\"e1b22c2a8bf9fda6cca5d96c6cb785e2\"",
+      "cfCacheStatus": "DYNAMIC",
+      "security": {
+        "xContentTypeOptions": "nosniff",
+        "xFrameOptions": "SAMEORIGIN",
+        "referrerPolicy": "strict-origin-when-cross-origin",
+        "permissionsPolicy": "camera=(), microphone=(), geolocation=()",
+        "hsts": null
+      },
+      "localParity": {
+        "localBytes": 18076,
+        "liveBytes": 18076,
+        "sha256Match": true
+      }
+    },
+    {
+      "url": "https://getapexlocal.com/assets/unified.css",
+      "status": 200,
+      "location": null,
+      "bytes": 19194,
+      "contentType": "text/css; charset=utf-8",
+      "cacheControl": "public, max-age=14400",
+      "etag": "\"f1193337a7d22a042fb762f1ff5e88e4\"",
+      "cfCacheStatus": "HIT",
+      "security": {
+        "xContentTypeOptions": "nosniff",
+        "xFrameOptions": "SAMEORIGIN",
+        "referrerPolicy": "strict-origin-when-cross-origin",
+        "permissionsPolicy": "camera=(), microphone=(), geolocation=()",
+        "hsts": null
+      },
+      "localParity": {
+        "localBytes": 19194,
+        "liveBytes": 19194,
+        "sha256Match": true
+      }
+    },
+    {
+      "url": "https://getapexlocal.com/assets/cutflow-ui.webp",
+      "status": 404,
+      "location": null,
+      "bytes": 7388,
+      "contentType": "text/html; charset=utf-8",
+      "cacheControl": "no-store",
+      "etag": null,
+      "cfCacheStatus": "BYPASS",
+      "security": {
+        "xContentTypeOptions": "nosniff",
+        "xFrameOptions": "SAMEORIGIN",
+        "referrerPolicy": "strict-origin-when-cross-origin",
+        "permissionsPolicy": "camera=(), microphone=(), geolocation=()",
+        "hsts": null
+      },
+      "localParity": null
+    },
+    {
+      "url": "https://getapexlocal.com/assets/cutflow-ui-demo.mp4",
+      "status": 404,
+      "location": null,
+      "bytes": 7388,
+      "contentType": "text/html; charset=utf-8",
+      "cacheControl": "no-store",
+      "etag": null,
+      "cfCacheStatus": "BYPASS",
+      "security": {
+        "xContentTypeOptions": "nosniff",
+        "xFrameOptions": "SAMEORIGIN",
+        "referrerPolicy": "strict-origin-when-cross-origin",
+        "permissionsPolicy": "camera=(), microphone=(), geolocation=()",
+        "hsts": null
+      },
+      "localParity": null
+    },
+    {
+      "url": "https://www.getapexlocal.com/",
+      "status": 301,
+      "location": "https://getapexlocal.com/",
+      "bytes": 0,
+      "contentType": null,
+      "cacheControl": null,
+      "etag": null,
+      "cfCacheStatus": "DYNAMIC",
+      "security": {
+        "xContentTypeOptions": null,
+        "xFrameOptions": null,
+        "referrerPolicy": null,
+        "permissionsPolicy": null,
+        "hsts": null
+      },
+      "localParity": null
+    },
+    {
+      "url": "https://getapexlocal.com/nonexistent-404-probe-test",
+      "status": 404,
+      "location": null,
+      "bytes": 7388,
+      "contentType": "text/html; charset=utf-8",
+      "cacheControl": "no-store",
+      "etag": null,
+      "cfCacheStatus": "DYNAMIC",
+      "security": {
+        "xContentTypeOptions": "nosniff",
+        "xFrameOptions": "SAMEORIGIN",
+        "referrerPolicy": "strict-origin-when-cross-origin",
+        "permissionsPolicy": "camera=(), microphone=(), geolocation=()",
+        "hsts": null
+      },
+      "localParity": null
+    },
+    {
+      "url": "https://getapexlocal.com/.git/HEAD",
+      "status": 404,
+      "location": null,
+      "bytes": 7388,
+      "contentType": "text/html; charset=utf-8",
+      "cacheControl": "no-store",
+      "etag": null,
+      "cfCacheStatus": "DYNAMIC",
+      "security": {
+        "xContentTypeOptions": "nosniff",
+        "xFrameOptions": "SAMEORIGIN",
+        "referrerPolicy": "strict-origin-when-cross-origin",
+        "permissionsPolicy": "camera=(), microphone=(), geolocation=()",
+        "hsts": null
+      },
+      "localParity": null
+    },
+    {
+      "url": "https://getapexlocal.com/.env",
+      "status": 404,
+      "location": null,
+      "bytes": 7388,
+      "contentType": "text/html; charset=utf-8",
+      "cacheControl": "no-store",
+      "etag": null,
+      "cfCacheStatus": "DYNAMIC",
+      "security": {
+        "xContentTypeOptions": "nosniff",
+        "xFrameOptions": "SAMEORIGIN",
+        "referrerPolicy": "strict-origin-when-cross-origin",
+        "permissionsPolicy": "camera=(), microphone=(), geolocation=()",
+        "hsts": null
+      },
+      "localParity": null
+    },
+    {
+      "url": "https://getapexlocal.com/_headers",
+      "status": 404,
+      "location": null,
+      "bytes": 7388,
+      "contentType": "text/html; charset=utf-8",
+      "cacheControl": "no-store",
+      "etag": null,
+      "cfCacheStatus": "DYNAMIC",
+      "security": {
+        "xContentTypeOptions": "nosniff",
+        "xFrameOptions": "SAMEORIGIN",
+        "referrerPolicy": "strict-origin-when-cross-origin",
+        "permissionsPolicy": "camera=(), microphone=(), geolocation=()",
+        "hsts": null
+      },
+      "localParity": null
+    },
+    {
+      "url": "https://getapexlocal.com/_redirects",
+      "status": 404,
+      "location": null,
+      "bytes": 7388,
+      "contentType": "text/html; charset=utf-8",
+      "cacheControl": "no-store",
+      "etag": null,
+      "cfCacheStatus": "DYNAMIC",
+      "security": {
+        "xContentTypeOptions": "nosniff",
+        "xFrameOptions": "SAMEORIGIN",
+        "referrerPolicy": "strict-origin-when-cross-origin",
+        "permissionsPolicy": "camera=(), microphone=(), geolocation=()",
+        "hsts": null
+      },
+      "localParity": null
+    },
+    {
+      "url": "https://getapexlocal.com/_worker.js",
+      "status": 404,
+      "location": null,
+      "bytes": 7388,
+      "contentType": "text/html; charset=utf-8",
+      "cacheControl": "no-store",
+      "etag": null,
+      "cfCacheStatus": "BYPASS",
+      "security": {
+        "xContentTypeOptions": "nosniff",
+        "xFrameOptions": "SAMEORIGIN",
+        "referrerPolicy": "strict-origin-when-cross-origin",
+        "permissionsPolicy": "camera=(), microphone=(), geolocation=()",
+        "hsts": null
+      },
+      "localParity": null
+    }
+  ],
+  "sitemapCount": 92,
+  "statusCounts": {
+    "200": 92
+  },
+  "failureCount": 0,
+  "failures": [],
+  "redirectCount": 0,
+  "redirects": [],
+  "offHostRedirects": [],
+  "noindexCount": 0,
+  "noindexPages": [],
+  "missingTitleCount": 0,
+  "missingH1Count": 0,
+  "missingH1": [],
+  "missingCanonCount": 0,
+  "dupCanonicalCount": 0,
+  "dupCanonicals": [],
+  "dupTitleCount": 0,
+  "dupTitles": [],
+  "invalidLdCount": 0,
+  "invalidLd": [],
+  "totalValidLdBlocks": 82,
+  "inlineGtagPages": [],
+  "missingAltPages": [],
+  "uniqueAssetsChecked": 20,
+  "brokenAssetCount": 0,
+  "brokenAssets": []
+}

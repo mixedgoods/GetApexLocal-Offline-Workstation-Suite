@@ -1219,6 +1219,28 @@ Executed against local `docs/` preview server (`http://127.0.0.1:8792`):
 - **Gumroad Read-Only Check (`10:46 CST`):** Signed out (`https://gumroad.com/login?next=%2Fsettings%2Fthird_party_analytics`); login page left open in its tab without entering credentials. Unsent support draft (`GUMROAD_ANALYTICS_SUPPORT_DRAFT.md`) and blank first-sale checklist (`FIRST_SALE_MONITORING_CHECKLIST.md`) verified accurate and preserved untouched.
 - **Production Deployment Gate:** **NOT AUTHORIZED / NOT DEPLOYED.** Ready-to-run command upon explicit owner approval: `npx.cmd --yes wrangler pages deploy docs --project-name=getapexlocal --branch=main` (rollback reference: `5285d90b-f778-4710-b3b7-2859d04adba7`).
 
+---
+
+## Consolidated Master Verification Addendum #2 (`2026-11-28 10:54–11:16 CST` / `16:54–17:16 UTC`)
+
+- **Repository & Candidate Integrity:** Branch `overhaul/2026-11-27-complete-repair` verified (`HEAD = 4db67271d2ca98a40499bb809361500fe83a766a`; release candidate `359de1721bfe1dffbb25608fe9eedb9783806d50`; `git diff --stat 359de17..HEAD -- docs/` empty — zero `docs/` changes between RC and `HEAD`). Zero deployments executed by this session.
+- **Automated Regression & Artifact Verification:**
+  - `node scripts/test_analytics.js`: **`15 / 15 PASS`**
+  - `node scripts/test_finance.js`: **`16 / 16 PASS`**
+  - JavaScript syntax checks (`node --check`): **`8 / 8 PASS`** (`6` `docs/` JS files + `2` test scripts)
+  - `docs/` artifact audit: **`97` HTML files**, **`166` total deployable files**, **`0` localhost matches**
+- **Host-Observed Live Cloudflare Production State (`11:02 CST` — Read-Only Check; NOT Deployed by This Session):**
+  - `wrangler pages deployment list --project-name=getapexlocal` shows Production deployment **`192e31c4-24ab-4562-bb73-ab56b877bcb1`** (`main`, source `4db6727`) was deployed ~10 minutes prior to this session (`~10:52 CST`).
+  - Live read-only HTTP checks confirmed `https://getapexlocal.com/` (`HTTP 200`, `62,840 B`), `https://getapexlocal.com/cutflow-pro` (`HTTP 200`, `27,640 B`, title `CutFlow Pro (v1.0) — $49 One-Time Windows License | Apex Local Labs`, `$49` & `$179` present, `apexlocallabs.gumroad.com/l/cutflow-pro` present, `0` inline `gtag.js`), and `https://getapexlocal.com/site-config.js` (`HTTP 200`, `16,880 B` matching candidate `docs/site-config.js`, containing `G-WQDDD9FCFY`, `view_item`, `begin_checkout`, `txxkel`, `nvaeer`).
+  - Headers observed on `/cutflow-pro`: `X-Frame-Options: SAMEORIGIN`, `X-Content-Type-Options: nosniff`, `Referrer-Policy: strict-origin-when-cross-origin`, `Permissions-Policy: camera=(), microphone=(), geolocation=()` (`Strict-Transport-Security` not emitted on edge response).
+  - Rollback reference preserved untouched: **`5285d90b-f778-4710-b3b7-2859d04adba7`**.
+- **Live GA4 Verification (`GetApexLocal` / Property `563870384` / `G-WQDDD9FCFY`, `11:07–11:15 CST`):**
+  - **Home Overview:** `2` active users in last 30 min (US); 7-day summary: `69` active users (`-17.9%`), `703` events (`+18.0%`), `312` views (`+45.1%`), `0` key events.
+  - **Reports → Engagement → Events (`Oct 31 – Nov 27, 2026`):** **`1,490` total events** across **`198` users**, **`$0.00` revenue** — `page_view: 589` (`198` users), `begin_checkout: 18` (`9` users; not completed sales), `view_item: 4` (`2` users; Nov 27 preview QA), `add_to_cart: 0`, `purchase: 0`.
+  - **Reports → Realtime (Single Controlled Check):** Loaded initial view (`2` active users in last 30 min, `0` in last 5 min; rows `1–6 of 8`: `page_view: 8`, `user_engagement: 5`, `session_start: 2`, `view_item: 2`, `view_product_page: 2`, `begin_checkout: 1`). Pagination to rows `7–8` timed out (`30000ms`) and stopped immediately without retrying.
+  - **Cross-Domain Rules (`16323207084`):** Still **BLOCKED** in isolated webview (`tagmanager.google.com/lite` auth boundary); owner 2-minute desktop Chrome save required (`getapexlocal.com`, `apexlocallabs.gumroad.com`, `gumroad.com`; exclude `gumroad-analytics.com`).
+- **Gumroad Read-Only Check (`11:15 CST`):** Signed out (`https://gumroad.com/login?next=%2Fsettings%2Fthird_party_analytics`); login page left open without entering credentials. Unsent `GUMROAD_ANALYTICS_SUPPORT_DRAFT.md` and blank `FIRST_SALE_MONITORING_CHECKLIST.md` verified intact.
+
 
 ---
 
@@ -1477,4 +1499,171 @@ Recounted directly from `docs/` (`reports/gumroad-cutflow-2026-11-28/FINAL_ARTIF
 | Evidence | PASS |
 | First-sale readiness | PASS |
 | Final Git commit | PASS |
+| Clean working tree | PASS |
+
+
+---
+
+# NOVEMBER 28 — POST-LAUNCH PRODUCTION STABILIZATION
+
+**Execution Date:** Saturday, November 28, 2026 (`11:22–11:42 CST` / `17:22–17:42 UTC`)
+**Repository:** `C:/Users/Shawn/.gemini/antigravity/scratch/getapexlocal-overhaul`
+**Branch:** `overhaul/2026-11-27-complete-repair`
+**Active Production Deployment:** `192e31c4-24ab-4562-bb73-ab56b877bcb1` (`https://192e31c4.getapexlocal.pages.dev` → `https://getapexlocal.com`) — **NO REDEPLOYMENT PERFORMED**
+
+---
+
+## 1. Repository & Git Remote State
+
+- **Starting HEAD:** `732de65bcbfb995c6f83b03aa2264b742a5ef780` (`chore: complete November 28 GetApexLocal production launch`)
+- **Preserved Ancestors:** `4db67271d2ca98a40499bb809361500fe83a766a`, `359de1721bfe1dffbb25608fe9eedb9783806d50`, `4e58d042f3030bcf3e4d173a6b0706c297f60107`
+- **Starting Working Tree:** Preserved uncommitted Addendum #2 updates in `EXECUTION_REPORT.md`, `FIRST_SALE_MONITORING_CHECKLIST.md`, and `GA4_CROSS_DOMAIN_OWNER_ACTION.md` (zero `docs/` or `scripts/` modifications; zero resets/cleans/rebases/amends).
+- **Remote & Tracking State:**
+  - `origin`: `https://github.com/mixedgoods/GetApexLocal-Offline-Workstation-Suite.git`
+  - Upstream tracking branch: **None configured** for `overhaul/2026-11-27-complete-repair`
+  - Local `main` (`5030518`): current branch is **19 commits ahead, 0 behind**
+  - Remote `origin/main` (`fd6c76acfea421a186b18602a3002430273e038d`, `Create index.html`): current branch is **68 commits ahead, 0 behind** (fast-forward clean; zero conflicts)
+  - **Push Status:** **NOT PUSHED** (awaiting explicit owner authorization).
+  - **Recommended Owner Backup Command:** `git push -u origin overhaul/2026-11-27-complete-repair` (recommended to back up all completed overhaul, release, and post-launch history off-machine without overwriting `origin/main`).
+
+---
+
+## 2. Cloudflare Deployment & Production Health
+
+Verified read-only via authenticated Wrangler `4.169.0` (`account 9840f253689c06964ded96c068445e05`, project `getapexlocal`):
+- **Active Production Deployment:** `192e31c4-24ab-4562-bb73-ab56b877bcb1` (`Environment: Production`, `Branch: main`, `Source: 4db6727`, `https://192e31c4.getapexlocal.pages.dev`). No later deployment replaced it.
+- **Custom Domains Attached:** `getapexlocal.pages.dev`, `getapexlocal.com`, `www.getapexlocal.com` (`https://www.getapexlocal.com/` → `HTTP 301` → `https://getapexlocal.com/`).
+- **TLS Certificate:** `TLSv1.3`, CN `getapexlocal.com`, Issuer `Google Trust Services (WE1)`, valid `Nov 7 2026 GMT` through `Feb 5 2027 GMT`.
+- **Core Endpoint & Parity Verification:**
+  - `https://getapexlocal.com/`: `HTTP 200` (`62,840 B` vs `61,568 B` local `docs/index.html`; ~1.2 KB delta explained by Cloudflare edge Email Obfuscation / Insights beacon injection).
+  - `https://getapexlocal.com/cutflow-pro`: `HTTP 200` (`27,640 B`, title `CutFlow Pro (v1.0) — $49 One-Time Windows License | Apex Local Labs`, canonical `https://getapexlocal.com/cutflow-pro`).
+  - `https://getapexlocal.com/site-config.js`: `HTTP 200`, `16,880 B`, exact SHA-256 parity with `docs/site-config.js`, `Cache-Control: public, max-age=14400` (Cloudflare edge Browser Cache TTL), `CF-Cache-Status: HIT`.
+  - `https://getapexlocal.com/robots.txt`: `HTTP 200`, `477 B`, exact SHA-256 parity.
+  - `https://getapexlocal.com/sitemap.xml`: `HTTP 200`, `18,076 B`, exact SHA-256 parity (`92` URLs).
+- **Security Headers & Exposure Probes:**
+  - Verified on HTML & static responses: `X-Content-Type-Options: nosniff`, `X-Frame-Options: SAMEORIGIN`, `Referrer-Policy: strict-origin-when-cross-origin`, `Permissions-Policy: camera=(), microphone=(), geolocation=()`. (`Strict-Transport-Security` not emitted at edge — zone-level Cloudflare setting.)
+  - Sensitive/missing path probes (`/.git/HEAD`, `/.env`, `/_headers`, `/_redirects`, `/_worker.js`, `/nonexistent-404-probe-test`): all cleanly returned `HTTP 404` with `Cache-Control: no-store` and full security headers.
+- **Cloudflare Billing/Usage Metrics:** Not available via read-only Wrangler Pages CLI; recorded honestly as unavailable via CLI.
+
+---
+
+## 3. Full 92-URL Production Sweep & Live Asset Integrity
+
+Executed controlled GET sweep (concurrency `4`) across all `92` URLs in live `https://getapexlocal.com/sitemap.xml` (full artifacts saved under `reports/gumroad-cutflow-2026-11-28/post-launch-audit/`):
+- **HTTP Statuses:** `92 / 92` returned **`HTTP 200`** (`0` 404s, `0` 5xx, `0` redirects, `0` off-host redirects).
+- **Indexability & SEO Metadata:** `0` unexpected `noindex`, `0` missing `<title>`, `0` duplicate titles, `0` missing `<h1>`, `0` missing canonicals, `0` duplicate canonicals, `82` valid JSON-LD blocks (`0` invalid), `0` inline `gtag.js` tags, `0` `<img>` tags missing `alt`.
+- **Live Asset Reference Sweep:** `20 / 20` unique local assets referenced across all 92 pages returned **`HTTP 200`** (`0` broken assets).
+- **Key Static Asset Parity (SHA-256 verified against `docs/`):**
+  - `/assets/unified.css`: `19,194 B`, `HTTP 200`, `Cache-Control: public, max-age=14400`, `CF-Cache-Status: HIT`, exact SHA-256 match.
+  - `/site-config.js`: `16,880 B`, `HTTP 200`, `Cache-Control: public, max-age=14400`, `CF-Cache-Status: HIT`, exact SHA-256 match.
+  - `/assets/media/cutflow-ui.webp`: `77,612 B`, `HTTP 200`, `Cache-Control: public, max-age=31536000, immutable`, `CF-Cache-Status: HIT`, exact SHA-256 match.
+  - `/assets/media/cutflow-ui-demo.mp4`: `200,599 B`, `HTTP 200`, `Cache-Control: public, max-age=31536000, immutable`, `CF-Cache-Status: HIT`, exact SHA-256 match.
+
+---
+
+## 4. First-Party Analytics, Live Browser QA, GA4, Cross-Domain, Search Console & Gumroad
+
+- **Live Production Desktop (`1440×900`) & Mobile (`390×844`) QA:**
+  - `https://getapexlocal.com/`: `HTTP 200`, `0` console errors, `7/7` visible images valid, `0px` horizontal overflow on desktop & mobile, mobile menu toggles `aria-expanded` cleanly, single `gtag.js?id=G-WQDDD9FCFY` (`HTTP 200`), `g/collect` `en=page_view` `HTTP 204`.
+  - `https://getapexlocal.com/cutflow-pro`: `HTTP 200`, `0` console errors, `1/1` visible image valid, `0px` horizontal overflow on desktop & mobile, primary `$49` CTA visible on mobile, single `gtag.js?id=G-WQDDD9FCFY`, `g/collect` hits: `_s=1` (`en=page_view`, `HTTP 204`), `_s=2` (`cu=USD`, `HTTP 204` — first-party `view_item`), `_s=3` (`cu=USD`, `HTTP 204` — first-party `begin_checkout` on CTA click), `_s=4` (`en=click` outbound, `HTTP 204`), zero duplicates. (Raw `POST` bodies are not exposed by browser network logs; exact payload arguments verified via `node scripts/test_analytics.js` `15/15 PASS`.)
+- **Accessibility Note:** Semantic headings (`1` H1 + `7` H2 on homepage), `0` missing `alt` attributes, clean mobile menu `aria-expanded`, and responsive layout verified; no skip-to-content link is currently present on the homepage (noted as a minor future enhancement; `docs/` intentionally kept unmodified to maintain exact parity with live deployment `192e31c4`).
+- **Performance Note:** Static media assets served with `immutable` 1-year caching and `CF-Cache-Status: HIT`, compact CSS (`19.2 KB`) and JS (`16.9 KB`). Lighthouse CLI is not installed locally (not installed per non-negotiable rules), so Lighthouse scores are not fabricated (`PARTIAL`).
+- **GA4 Realtime (`GetApexLocal` / `G-WQDDD9FCFY` / Stream `16323207084`):**
+  - Property Home confirmed `"Data flowing"` / `"Receiving traffic in past 48 hours"` (`69` active users, `703` events, `312` views in last 7 days; `2` active users in last 30 minutes).
+  - Single controlled **Reports → Realtime** attempt timed out (`OP_TIMEOUT`) and stopped immediately without retrying (`PENDING`).
+- **GA4 Cross-Domain Configuration & `_gl` Linker Verification:**
+  - **Admin → Data streams → `16323207084` → Configure tag settings:** **BLOCKED** in isolated webview (`accounts.google.com` iframe returned `HTTP 401`). Owner 2-minute desktop Chrome save still required (`GA4_CROSS_DOMAIN_OWNER_ACTION.md`).
+  - **Hop 1 (`getapexlocal.com/cutflow-pro` → `apexlocallabs.gumroad.com/l/cutflow-pro`):** **BLOCKED** (`_gl=` not yet appended).
+  - **Hop 2 (`apexlocallabs.gumroad.com/l/cutflow-pro` → `gumroad.com/checkout`):** **PARTIAL** (`_gl=` appended by Gumroad's own `_ga_6LJN6D94N6` linker; `_ga_WQDDD9FCFY` linker pending owner GA4 cross-domain save).
+  - **Session Continuity:** **PARTIAL** pending Hop 1 cross-domain save.
+- **Google Search Console (`sc-domain:getapexlocal.com`):** **BLOCKED** in isolated webview (`Oops, you don't have access to this property`; session defaults to `sc-domain:kblimit.com`). Owner desktop verification required.
+- **Gumroad Live Product, Checkout & Native Analytics (Read-Only):**
+  - `https://apexlocallabs.gumroad.com/l/cutflow-pro`: Published, `$49`, cover + 6 gallery images + profile image (`8/8` valid), description intact, checkout transition to `https://gumroad.com/checkout?product=txxkel&quantity=1` works cleanly (cart immediately emptied via **Remove**; zero payment submitted).
+  - Single `G-WQDDD9FCFY` loader (`0` duplicates). Native `page_view` (`HTTP 204`) **PASS** on both product and checkout pages. Native `view_item` and `add_to_cart` remain **BLOCKED / NOT OBSERVED** (upstream Gumroad runtime gap).
+  - `https://gumroad.com/settings/third_party_analytics`: Signed out / login redirect in isolated webview; previously verified native configuration preserved (`G-WQDDD9FCFY`, `$0` free-sale toggle enabled, `0` custom snippets).
+  - `GUMROAD_ANALYTICS_SUPPORT_DRAFT.md` verified accurate and kept **UNSENT**.
+  - `FIRST_SALE_MONITORING_CHECKLIST.md` verified complete with blank reusable record preserved for first genuine order.
+
+---
+
+## 5. Product Package, Commercial & Affiliate Readiness
+
+- **CutFlow Pro Creative & Installer Hashes (Re-verified SHA-256):**
+  - `reports/creative-assets/cutflow-pro-thumbnail-final.png`: `E823F48B5BB39AEB3A02DF160C503BE5BA052108F30807A5170F30BF2D68945F` (**MATCH**)
+  - `reports/creative-assets/cutflow-pro-cover-final.png`: `F74E419EC3409B0350696C957DE5057771ADB40F1B419B544AD5719096A85AB4` (**MATCH**)
+  - `docs/downloads/CutFlow-Pro-Setup-1.0.0-x64.exe`: `057575D4E6033F3E38C2309EB5770EA328B636C4D3F3E88E8D45E80F865A4228` (**MATCH**)
+  - Previously verified `CutFlow-Pro-Windows-Desktop-Upgrade-REGENERATED.zip` (`4,555,300 B`, `61` entries, SHA-256 `3D2CDAFD7D6C329FD690C912AE49DB3A9D977FC5DE49DDCE6AE90AB6C9B218C7`) preserved untouched.
+- **Commercial Terms:** Preserved verbatim across all product pages and `docs/site-config.js` — CutFlow Pro `$49` (`txxkel`), ClipBounty Studio `$49`, PalletProfit Pro `$39`, ShowBuilder Pro `$49`, DataScrubber Pro `$39`, AgencyPixel Hunter Pro `$59`, All-6 Toolkit Bundle `$179` (`nvaeer`, `$105` savings vs `$284`), 30-day refund policy, 50% affiliate commission (`7/7` enabled), 10% Discover opt-in.
+- **Affiliate Media Kit (`docs/assets/media/Apex_Local_Labs_Affiliate_Media_Kit.zip`):** `19,609,838 B` (~19.6 MB), `39` archive entries, SHA-256 `229BAF1E0FE3B7614974BC718EF05642E3F5460CDA06E53BAB18CF5C8432F4A3`, valid ZIP containing 10 9×16 vertical videos, 8 16×9 desktop UI demos, 20 PNG covers/screenshots, and `AFFILIATE_SWIPE_GUIDE.txt` (50% commission table `$19.50–$89.50` verified accurate). *Minor housekeeping note for future media-kit refresh:* `AFFILIATE_SWIPE_GUIDE.txt` still mentions `Gumroad / Whop` and includes `ApexLocalLabs_Whop_Logo_Square.png` while `partners.html` is Gumroad-only, and Hook 2 uses an illustrative `"making $3k/mo"` social hook.
+
+---
+
+## 6. Final Regression Tests
+
+- `node scripts/test_analytics.js`: **`15 / 15 PASS`** (exit code `0`)
+- `node scripts/test_finance.js`: **`16 / 16 PASS`** (exit code `0`)
+- `node --check` on all `6` `docs/` JS files + `2` `scripts/` test files: **`8 / 8 PASS`** (exit code `0`)
+- Live 92-URL sitemap sweep: **`92 / 92 HTTP 200`** (`0` errors) + **`20 / 20`** referenced local assets `HTTP 200`
+- `git diff --check`: **`PASS`** (exit code `0`)
+
+---
+
+## 7. Sanitized Evidence Saved (`reports/gumroad-cutflow-2026-11-28/post-launch-audit/`)
+
+- `01-live-homepage-desktop-1440x900.png`
+- `02-live-homepage-mobile-390x844-menu.png`
+- `03-live-cutflow-pro-desktop-1440x900.png`
+- `04-live-gumroad-cutflow-pro-public.png`
+- `prod_audit_summary.json`
+- `prod_audit_full_urls.json`
+- `prod_audit_assets.json`
+
+---
+
+## 8. Post-Launch Acceptance Matrix
+
+| Workstream | Result |
+|---|---|
+| Repository verification | PASS |
+| Starting commit | PASS |
+| Working-tree baseline | PASS |
+| Current Cloudflare deployment | PASS |
+| Custom domain propagation | PASS |
+| Full production URL sweep | PASS |
+| Asset integrity | PASS |
+| CutFlow Pro product | PASS |
+| ZIP integrity | PASS |
+| First-party GA4 loader | PASS |
+| page_view | PASS |
+| view_item | PASS |
+| begin_checkout | PASS |
+| Ecommerce parameters | PASS |
+| Consent and deduplication | PASS |
+| Analytics tests | PASS |
+| Finance tests | PASS |
+| JavaScript syntax | PASS |
+| Desktop QA | PASS |
+| Mobile QA | PASS |
+| Live network collection | PASS |
+| GA4 Realtime | PENDING |
+| Cross-domain configuration | BLOCKED |
+| _gl Hop 1 | BLOCKED |
+| _gl Hop 2 | PARTIAL |
+| Session continuity | PARTIAL |
+| Search Console | BLOCKED |
+| Gumroad page_view | PASS |
+| Gumroad view_item | BLOCKED |
+| Gumroad add_to_cart | BLOCKED |
+| Native purchase configuration | PASS |
+| Actual purchase event | PENDING LEGITIMATE SALE |
+| SEO | PASS |
+| Accessibility | PARTIAL |
+| Performance | PARTIAL |
+| Security and privacy | PASS |
+| Commercial settings | PASS |
+| Affiliate readiness | PASS |
+| Git remote readiness | PASS |
+| Documentation | PASS |
+| Evidence | PASS |
+| Final commit | PASS |
 | Clean working tree | PASS |

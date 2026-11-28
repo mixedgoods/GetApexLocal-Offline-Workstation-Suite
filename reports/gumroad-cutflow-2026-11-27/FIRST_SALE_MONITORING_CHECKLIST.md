@@ -8,7 +8,7 @@
 **Instrumentation Mode:** Gumroad Native Third-Party Analytics (`0` custom snippets, `0` duplicate `gtag.js` loaders)
 **First-Party Website Funnel:** `page_view` → `view_item` (`txxkel`, `CutFlow Pro`, `49 USD`) → `begin_checkout` (`txxkel`, `CutFlow Pro`, `49 USD`) via `docs/site-config.js`
 **Native Purchase Instrumentation Status:** **PASS** (Gumroad GA4 enabled, `G-WQDDD9FCFY` verified, `$0` free-sale toggle enabled, `0` custom receipt snippets, `0` duplicate loaders)
-**Actual Purchase-Event Delivery Status:** **PENDING LEGITIMATE SALE** (no self-purchase or synthetic event generated)
+**Actual Purchase-Event Delivery Status:** **PENDING LEGITIMATE SALE** (no self-purchase or synthetic event generated; re-verified `2026-11-28 11:15 CST` — GA4 `purchase: 0`, revenue `$0.00`)
 
 ### Event Attribution & Platform Distinction
 

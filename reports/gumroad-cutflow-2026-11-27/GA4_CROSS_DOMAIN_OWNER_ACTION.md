@@ -3,7 +3,7 @@
 **Property:** `GetApexLocal` (Account `a165308318` / Property `p563870384`)
 **Web Data Stream:** `GetApexLocal` (Stream ID `16323207084`)
 **Measurement ID:** `G-WQDDD9FCFY`
-**Current Status:** **BLOCKED** (awaiting owner save in normal signed-in desktop browser)
+**Current Status:** **BLOCKED** (awaiting owner save in normal signed-in desktop browser; re-verified `2026-11-28 11:15 CST`)
 **Estimated Owner Effort:** ~2 minutes
 
 ---
