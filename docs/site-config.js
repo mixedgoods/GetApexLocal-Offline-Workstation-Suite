@@ -36,6 +36,7 @@ window.GETAPEXLOCAL_CONFIG = {
   products: {
     bundle: {
       id: "bundle",
+      gumroadId: "nvaeer",
       name: "Complete 6-Product Windows Toolkit",
       shortName: "All-6 Toolkit",
       version: "2026 Suite",
@@ -47,6 +48,7 @@ window.GETAPEXLOCAL_CONFIG = {
     },
     cutflow: {
       id: "cutflow",
+      gumroadId: "txxkel",
       name: "CutFlow Pro",
       version: "v1.0",
       price: 49,
@@ -112,11 +114,55 @@ window.GETAPEXLOCAL_CONFIG = {
   "use strict";
   var cfg = window.GETAPEXLOCAL_CONFIG || {};
 
+  function getGaMeasurementId() {
+    return typeof cfg.ga4MeasurementId === "string" ? cfg.ga4MeasurementId.trim() : "";
+  }
+
+  // Respect standard Google opt-out flag and GA4 Consent Mode denied state
+  function isAnalyticsAllowed() {
+    var gaId = getGaMeasurementId();
+    if (!gaId) return false;
+    if (window["ga-disable-" + gaId] === true) return false;
+    var dl = window.dataLayer;
+    if (Array.isArray(dl)) {
+      var analyticsStorage = null;
+      for (var i = 0; i < dl.length; i++) {
+        var entry = dl[i];
+        if (!entry || entry[0] !== "consent") continue;
+        var mode = entry[1];
+        var params = entry[2];
+        if ((mode === "default" || mode === "update") && params && typeof params.analytics_storage === "string") {
+          analyticsStorage = params.analytics_storage.toLowerCase();
+        }
+      }
+      if (analyticsStorage === "denied") return false;
+    }
+    return true;
+  }
+
+  // Build GA4 recommended ecommerce payload for a configured product
+  function buildEcommercePayload(productKey) {
+    var prod = cfg.products && productKey ? cfg.products[productKey] : null;
+    if (!prod || typeof prod.price !== "number") return null;
+    return {
+      currency: "USD",
+      value: prod.price,
+      items: [
+        {
+          item_id: prod.gumroadId || prod.id,
+          item_name: prod.name,
+          price: prod.price,
+          quantity: 1
+        }
+      ]
+    };
+  }
+
   // 1. Single-load GA4 (prevents duplicate page_view firing)
   function initGA4() {
     if (window.__apexGa4Initialized) return;
-    var gaId = typeof cfg.ga4MeasurementId === "string" ? cfg.ga4MeasurementId.trim() : "";
-    if (!gaId) return;
+    var gaId = getGaMeasurementId();
+    if (!gaId || !isAnalyticsAllowed()) return;
     window.__apexGa4Initialized = true;
 
     window.dataLayer = window.dataLayer || [];
@@ -129,16 +175,21 @@ window.GETAPEXLOCAL_CONFIG = {
       s.src = "https://www.googletagmanager.com/gtag/js?id=" + encodeURIComponent(gaId);
       document.head.appendChild(s);
     }
-    window.gtag("js", new Date());
-    window.gtag("config", gaId, { send_page_view: true, anonymize_ip: true });
+    try {
+      window.gtag("js", new Date());
+      window.gtag("config", gaId, { send_page_view: true, anonymize_ip: true });
+    } catch (e) {
+      // Never let analytics initialization errors break page functionality
+    }
   }
 
   function sendEvent(eventName, params) {
+    if (!isAnalyticsAllowed()) return;
     if (typeof window.gtag !== "function") return;
     try {
       window.gtag("event", eventName, params || {});
     } catch (e) {
-      // Never interfere with UI or calculators
+      // Never interfere with UI, calculators, or checkout navigation
     }
   }
 
@@ -176,7 +227,9 @@ window.GETAPEXLOCAL_CONFIG = {
     trackToolUse: trackToolUse,
     trackDemoPlay: trackDemoPlay,
     trackSupportRequest: trackSupportRequest,
-    sendEvent: sendEvent
+    sendEvent: sendEvent,
+    buildEcommercePayload: buildEcommercePayload,
+    isAnalyticsAllowed: isAnalyticsAllowed
   };
 
   function inferProductMeta(anchor) {
@@ -205,6 +258,9 @@ window.GETAPEXLOCAL_CONFIG = {
   }
 
   function bindConfigAndTracking() {
+    if (window.__apexTrackingBound) return;
+    window.__apexTrackingBound = true;
+
     // Sync data-product checkout links from single source of truth
     var productLinks = document.querySelectorAll("a[data-product]");
     for (var i = 0; i < productLinks.length; i++) {
@@ -227,8 +283,8 @@ window.GETAPEXLOCAL_CONFIG = {
       }
     }
 
-    // Auto-fire view_product_page on the 6 product pages
-    var path = window.location.pathname.replace(/\.html$/, "").replace(/\/$/, "");
+    // Auto-fire GA4 recommended view_item (and legacy view_product_page) once per product page view
+    var path = (window.location.pathname || "/").replace(/\.html$/, "").replace(/\/$/, "");
     var pathMap = {
       "/cutflow-pro": "cutflow",
       "/clipbounty-studio": "clipbounty",
@@ -237,8 +293,15 @@ window.GETAPEXLOCAL_CONFIG = {
       "/datascrubber-pro": "datascrubber",
       "/agencypixel-hunter": "agencypixel"
     };
-    if (pathMap[path] && cfg.products[pathMap[path]]) {
-      var vp = cfg.products[pathMap[path]];
+    window.__apexViewItemFired = window.__apexViewItemFired || {};
+    var matchedProductKey = pathMap[path];
+    if (matchedProductKey && cfg.products && cfg.products[matchedProductKey] && !window.__apexViewItemFired[path]) {
+      window.__apexViewItemFired[path] = true;
+      var vp = cfg.products[matchedProductKey];
+      var viewItemPayload = buildEcommercePayload(matchedProductKey);
+      if (viewItemPayload) {
+        sendEvent("view_item", viewItemPayload);
+      }
       sendEvent("view_product_page", {
         event_category: "product",
         product_id: vp.id,
@@ -262,7 +325,8 @@ window.GETAPEXLOCAL_CONFIG = {
     }
 
     // Delegated click listener for outbound checkout, affiliate, and support actions
-    // NOTE: Checkout button clicks are tracked as outbound clicks, NOT completed purchases.
+    // NOTE: Checkout button clicks emit begin_checkout (and outbound intent events),
+    // NEVER fabricated add_to_cart or completed purchase events.
     document.addEventListener("click", function (ev) {
       var a = ev.target && ev.target.closest ? ev.target.closest("a") : null;
       if (!a) return;
@@ -281,6 +345,10 @@ window.GETAPEXLOCAL_CONFIG = {
           source_page: window.location.pathname
         });
       } else if (meta.productKey === "bundle") {
+        var bundlePayload = buildEcommercePayload("bundle");
+        if (bundlePayload) {
+          sendEvent("begin_checkout", bundlePayload);
+        }
         sendEvent("bundle_button_click", {
           event_category: "checkout_intent",
           product_id: "bundle",
@@ -291,6 +359,10 @@ window.GETAPEXLOCAL_CONFIG = {
           source_page: window.location.pathname
         });
       } else {
+        var checkoutPayload = buildEcommercePayload(meta.productKey);
+        if (checkoutPayload) {
+          sendEvent("begin_checkout", checkoutPayload);
+        }
         sendEvent("purchase_button_click", {
           event_category: "checkout_intent",
           product_id: meta.productKey,

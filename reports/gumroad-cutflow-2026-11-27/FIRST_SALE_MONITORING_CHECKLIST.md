@@ -1,11 +1,14 @@
-# CutFlow Pro — First-Sale GA4 Purchase Monitoring Checklist & Verification Template
+# CutFlow Pro â€” First-Sale GA4 Purchase Monitoring Checklist & Verification Template
 
-**Product:** `CutFlow Pro` (Gumroad Product ID `txxkel`, shortlink `cutflow-pro`)  
-**Public Product URL:** `https://apexlocallabs.gumroad.com/l/cutflow-pro`  
-**GA4 Property:** `GetApexLocal` (`a165308318` / `p563870384`)  
-**GA4 Web Data Stream:** `GetApexLocal` (`16323207084`)  
-**Expected Measurement ID:** `G-WQDDD9FCFY`  
+**Product:** `CutFlow Pro` (Gumroad Product ID `txxkel`, shortlink `cutflow-pro`)
+**Public Product URL:** `https://apexlocallabs.gumroad.com/l/cutflow-pro`
+**GA4 Property:** `GetApexLocal` (`a165308318` / `p563870384`)
+**GA4 Web Data Stream:** `GetApexLocal` (`16323207084`)
+**Expected Measurement ID:** `G-WQDDD9FCFY`
 **Instrumentation Mode:** Gumroad Native Third-Party Analytics (`0` custom snippets, `0` duplicate `gtag.js` loaders)
+**First-Party Website Funnel:** `page_view` â†’ `view_item` (`txxkel`, `CutFlow Pro`, `49 USD`) â†’ `begin_checkout` (`txxkel`, `CutFlow Pro`, `49 USD`) via `docs/site-config.js`
+**Native Purchase Instrumentation Status:** **PASS** (Gumroad GA4 enabled, `G-WQDDD9FCFY` verified, `$0` free-sale toggle enabled, `0` custom receipt snippets, `0` duplicate loaders)
+**Actual Purchase-Event Delivery Status:** **PENDING LEGITIMATE SALE** (no self-purchase or synthetic event generated)
 
 > **Policy:** Gumroad's own sales records are authoritative for revenue and order accounting. Do **not** purchase the product yourself, send fabricated `purchase` requests, invent transaction IDs, create dummy revenue in GA4, or ask a customer to purchase solely for analytics testing. Do **not** record customer PII (names, emails, physical addresses, IP addresses, client IDs, session IDs, payment details, full order IDs, or tokens) in this repository.
 
@@ -15,7 +18,7 @@
 
 ### 1. Locate the first legitimate CutFlow Pro sale in Gumroad
 1. Sign in to Gumroad as **Apex Local Labs (`apexlocallabs`)**.
-2. Open **Sales** (`https://gumroad.com/customers` or **Analytics → Sales**).
+2. Open **Sales** (`https://gumroad.com/customers` or **Analytics â†’ Sales**).
 3. Filter by product **CutFlow Pro (Desktop Edition)** (`cutflow-pro` / `txxkel`).
 
 ### 2. Confirm successful transaction status
@@ -24,19 +27,19 @@
 
 ### 3. Record the sale time without customer-identifying details
 1. Record only the exact Gumroad sale date/time (including timezone, e.g., UTC or CST) in the monitoring template below.
-2. Keep the customer's name, email address, billing details, and full Gumroad order ID inside Gumroad only — never copy them into repository logs or screenshots.
+2. Keep the customer's name, email address, billing details, and full Gumroad order ID inside Gumroad only â€” never copy them into repository logs or screenshots.
 
 ### 4. Open GA4 Realtime
 1. Open Google Analytics (`https://analytics.google.com/analytics/web/`) for property **GetApexLocal** (`G-WQDDD9FCFY`).
-2. If checking within **30 minutes** of the sale, open **Reports → Realtime** (`Reports → Realtime overview`).
+2. If checking within **30 minutes** of the sale, open **Reports â†’ Realtime** (`Reports â†’ Realtime overview`).
 
 ### 5. Look for the `purchase` event
 1. Inspect **Event count by Event name** in GA4 Realtime for the exact event name `purchase`.
-2. Inspect only the actual parameters present in real GA4 data — do **not** assume parameters exist unless observed live.
+2. Inspect only the actual parameters present in real GA4 data â€” do **not** assume parameters exist unless observed live.
 
 ### 6. Check Events reporting after reasonable processing time
-1. Allow normal GA4 standard reporting latency (**24–48 hours**) before concluding an event is missing.
-2. Open **Reports → Engagement → Events** (and **Reports → Monetization → Ecommerce purchases**) filtered to the transaction date and inspect `purchase`.
+1. Allow normal GA4 standard reporting latency (**24â€“48 hours**) before concluding an event is missing.
+2. Open **Reports â†’ Engagement â†’ Events** (and **Reports â†’ Monetization â†’ Ecommerce purchases**) filtered to the transaction date and inspect `purchase`.
 
 ### 7. Check product association
 1. Confirm whether the GA4 `purchase` event is associated with `CutFlow Pro` (via `items` / item name / page context as actually reported by GA4).
@@ -46,7 +49,7 @@
 
 ### 9. Compare value with the genuine sale record
 1. Compare the GA4 `purchase` event's reported `value` against the authoritative Gumroad sale amount.
-2. Record only whether the value is consistent (`YES` / `NO`). If GA4 differs or is absent due to ad blockers, tracking-prevention browsers (Brave, Safari ITP, Firefox ETP), or declined consent, document the gap — Gumroad sales data remains authoritative.
+2. Record only whether the value is consistent (`YES` / `NO`). If GA4 differs or is absent due to ad blockers, tracking-prevention browsers (Brave, Safari ITP, Firefox ETP), or declined consent, document the gap â€” Gumroad sales data remains authoritative.
 
 ### 10. Check event duplication
 1. Confirm the `purchase` event count for that single order equals `1` (not `2+` from receipt refresh or duplicate tags).
@@ -57,14 +60,14 @@
 2. If `purchase` is still `0` after 48 hours on an unblocked/normal sale, re-check Gumroad Third-Party Analytics (`G-WQDDD9FCFY` enabled) and document the discrepancy for verification on the next legitimate sale.
 
 ### 12. Preserve sanitized evidence
-1. Capture a redacted screenshot of the GA4 Realtime or Engagement → Events `purchase` row (blur/crop all customer details, emails, IPs, raw client/session IDs, and order IDs).
+1. Capture a redacted screenshot of the GA4 Realtime or Engagement â†’ Events `purchase` row (blur/crop all customer details, emails, IPs, raw client/session IDs, and order IDs).
 2. Save the sanitized screenshot under `reports/gumroad-cutflow-2026-11-27/` and update `reports/gumroad-cutflow-2026-11-27/EXECUTION_REPORT.md` to change **Actual purchase event** from `PENDING LEGITIMATE SALE` to `PASS` once confirmed.
 
 ---
 
 ## Reusable First-Sale Monitoring Record
 
-*(Leave blank until the first legitimate customer order occurs — do not pre-populate with fictional data or customer PII.)*
+*(Leave blank until the first legitimate customer order occurs â€” do not pre-populate with fictional data or customer PII.)*
 
 | Field | Recorded Value |
 | :--- | :--- |

@@ -1,10 +1,10 @@
-# CutFlow Pro / Apex Local Labs — Gumroad & GA4 Integration Execution Report
+# CutFlow Pro / Apex Local Labs â€” Gumroad & GA4 Integration Execution Report
 
-**Execution Date:** November 27, 2026 (17:28–17:40 CST)  
-**Repository:** `C:/Users/Shawn/.gemini/antigravity/scratch/getapexlocal-overhaul`  
-**Branch:** `overhaul/2026-11-27-complete-repair`  
-**Gumroad Product:** CutFlow Pro (Desktop Edition) — Product ID `txxkel` (`https://apexlocallabs.gumroad.com/l/cutflow-pro`)  
-**Gumroad Account:** Apex Local Labs (`apexlocallabs`)  
+**Execution Date:** November 27, 2026 (17:28â€“17:40 CST)
+**Repository:** `C:/Users/Shawn/.gemini/antigravity/scratch/getapexlocal-overhaul`
+**Branch:** `overhaul/2026-11-27-complete-repair`
+**Gumroad Product:** CutFlow Pro (Desktop Edition) â€” Product ID `txxkel` (`https://apexlocallabs.gumroad.com/l/cutflow-pro`)
+**Gumroad Account:** Apex Local Labs (`apexlocallabs`)
 **GA4 Property / Stream:** Account `a165308318` / Property `p563870384` / Web Stream `GetApexLocal` (`16323207084`, `G-WQDDD9FCFY`)
 
 ---
@@ -32,19 +32,19 @@
 
 - **Authoritative File Path:** `reports/creative-assets/cutflow-pro-thumbnail-final.png`
 - **Format:** Valid PNG (`ImageFormat.Png`), not truncated or malformed
-- **Dimensions:** `600 × 600` pixels (verified via `System.Drawing.Image`)
+- **Dimensions:** `600 Ã— 600` pixels (verified via `System.Drawing.Image`)
 - **File Size:** `94,643` bytes
 - **Verified SHA-256:** `E823F48B5BB39AEB3A02DF160C503BE5BA052108F30807A5170F30BF2D68945F` (exact match)
-- **Visual Inspection:** Dark-theme square card displaying `APEX LOCAL LABS`, silence-removal waveform graphic, `CutFlow Pro`, `Local Silence Removal & -14 LUFS Audio Cleanup`, and `100% OFFLINE • WINDOWS • $49`. Zero prohibited claims (no NLE XML/EDL/FCPXML, no GPU acceleration).
+- **Visual Inspection:** Dark-theme square card displaying `APEX LOCAL LABS`, silence-removal waveform graphic, `CutFlow Pro`, `Local Silence Removal & -14 LUFS Audio Cleanup`, and `100% OFFLINE â€¢ WINDOWS â€¢ $49`. Zero prohibited claims (no NLE XML/EDL/FCPXML, no GPU acceleration).
 - **Gumroad Upload & Saved-State Verification:** Confirmed already uploaded and persisted on `https://gumroad.com/products/txxkel/edit` (`https://public-files.gumroad.com/xofe5ysgsue91me45b9uzasrxim1`), with primary cover (`https://public-files.gumroad.com/jjlkb3d55htr28jjt8ouv93wuv58`) intact and untouched. No redundant re-upload was performed.
-- **Public & Checkout Preview Verification:** Verified live on `https://apexlocallabs.gumroad.com/l/cutflow-pro` (primary `1280×720` cover crisp, `0` broken images) and in Gumroad Checkout cart row (separate `600×600` thumbnail rendered cleanly next to `Apex Local Labs` and `US$49`).
+- **Public & Checkout Preview Verification:** Verified live on `https://apexlocallabs.gumroad.com/l/cutflow-pro` (primary `1280Ã—720` cover crisp, `0` broken images) and in Gumroad Checkout cart row (separate `600Ã—600` thumbnail rendered cleanly next to `Apex Local Labs` and `US$49`).
 
 ### CutFlow Pro Asset Inventory
 
 | Asset | Path | Classification | Status |
 | :--- | :--- | :--- | :---: |
-| `cutflow-pro-thumbnail-final.png` | `reports/creative-assets/cutflow-pro-thumbnail-final.png` | Primary product thumbnail (`600×600`, `94,643` B) | Verified & live on Gumroad |
-| `cutflow-pro-cover-final.png` | `reports/creative-assets/cutflow-pro-cover-final.png` | Primary Gumroad cover (`1280×720`, `272,484` B) | Verified & live on Gumroad |
+| `cutflow-pro-thumbnail-final.png` | `reports/creative-assets/cutflow-pro-thumbnail-final.png` | Primary product thumbnail (`600Ã—600`, `94,643` B) | Verified & live on Gumroad |
+| `cutflow-pro-cover-final.png` | `reports/creative-assets/cutflow-pro-cover-final.png` | Primary Gumroad cover (`1280Ã—720`, `272,484` B) | Verified & live on Gumroad |
 | `cutflow-pro-thumbnail-master.svg` | `reports/creative-assets/cutflow-pro-thumbnail-master.svg` | Source vector master (`4,342` B) | Verified |
 | `cutflow-pro-cover-master.svg` | `reports/creative-assets/cutflow-pro-cover-master.svg` | Source vector master (`16,187` B) | Verified |
 | `cutflow-cover.webp` | `docs/assets/media/cutflow-cover.webp` | Website hero cover | Verified |
@@ -60,10 +60,10 @@ All settings below were verified live read-only; **zero commercial terms, prices
 - **Product Identity:** `CutFlow Pro (Desktop Edition)`, Product ID `txxkel`, Public URL `https://apexlocallabs.gumroad.com/l/cutflow-pro`
 - **Publication Status:** `Published` (`Unpublish` button present in editor)
 - **Price & Currency:** `$49` USD (one-time payment, unchanged)
-- **Thumbnail:** `600×600` PNG live and persisted (`xofe5ysgsue91me45b9uzasrxim1`)
-- **Gallery / Cover:** `1280×720` verified primary cover live (`jjlkb3d55htr28jjt8ouv93wuv58`); legacy misleading NLE/EDL/GPU cover previously removed and backed up in `reports/asset-backups/cutflow-pre-correction/`
+- **Thumbnail:** `600Ã—600` PNG live and persisted (`xofe5ysgsue91me45b9uzasrxim1`)
+- **Gallery / Cover:** `1280Ã—720` verified primary cover live (`jjlkb3d55htr28jjt8ouv93wuv58`); legacy misleading NLE/EDL/GPU cover previously removed and backed up in `reports/asset-backups/cutflow-pre-correction/`
 - **Description:** Verified accurate offline Windows 10/11 + local FFmpeg + `-14 LUFS` copy; zero GPU claims; `XML`/`EDL`/`FCPXML` appear only inside the explicit negative disclaimer (`"It does NOT export Adobe Premiere Pro (.xml), DaVinci Resolve (.edl), or Final Cut Pro (.fcpxml) timeline interchange files."`)
-- **Delivery:** Public badge verified `Includes: 1 file · ZIP · 4.3 MB`
+- **Delivery:** Public badge verified `Includes: 1 file Â· ZIP Â· 4.3 MB`
 - **Bundle (`nvaeer`):** Existing approved `Complete 6-Tool Bundle` (`$179`, `https://apexlocallabs.gumroad.com/l/apex-pro-bundle`) preserved untouched. Prior closeout verification (`c40aeef`, `reports/bundle-cleanup/FINAL_BUNDLE_CONTENTS_VERIFICATION.md`) verified `1` folder containing all `6` unique product ZIPs (`37.8 MB`) and `0` duplicates.
 - **Affiliate Settings:** Read-only audit of `https://gumroad.com/affiliates/onboarding` confirmed all **7/7 products enabled (`true`) at `50%` commission** (matching `docs/partners.html`), affiliate signup URL `https://apexlocallabs.gumroad.com/affiliates`, and Gumroad Affiliate Program (`10%` Discover) opted in (`opt-out` unchecked).
 - **Checkout & Receipt:** Checkout transition tested cleanly (`US$49` subtotal/total, cart emptied immediately afterward); no live payment or real receipt transaction was executed.
@@ -84,32 +84,32 @@ All settings below were verified live read-only; **zero commercial terms, prices
 - **Product-Page Tracking:** `https://www.googletagmanager.com/gtag/js?id=G-WQDDD9FCFY` loads **once** (HTTP `200`, `0` duplicate `G-WQDDD9FCFY` tags) and fires `en=page_view` (`g/collect` HTTP `204`) on both `https://apexlocallabs.gumroad.com/l/cutflow-pro` and `https://gumroad.com/checkout`.
 - **Receipt Tracking:** **BLOCKED / ARCHITECTURALLY UNSUPPORTED WITHOUT DUPLICATE TAG.** Gumroad custom receipt snippets execute inside an isolated cross-origin `gumroad-analytics.com` iframe with no `gtag.js` loaded; no competing `gtag.js` loader was injected, and no real purchase was performed to test live `purchase` event delivery.
 - **Event Validation & Duplicate-Event Audit:**
-  - Website (`docs/site-config.js`): Single-loader `initGA4()` (`window.__apexGa4Initialized` guard), `anonymize_ip: true`, outbound intent events (`view_product_page`, `purchase_button_click`, `bundle_button_click`, `affiliate_referral_click`) — zero fake `purchase` events.
+  - Website (`docs/site-config.js`): Single-loader `initGA4()` (`window.__apexGa4Initialized` guard), `anonymize_ip: true`, outbound intent events (`view_product_page`, `purchase_button_click`, `bundle_button_click`, `affiliate_referral_click`) â€” zero fake `purchase` events.
   - Gumroad: `en=page_view` verified (`204`) on product page & checkout; Gumroad does not natively emit `view_item` or `add_to_cart`; `0` duplicate Google tags.
 - **Cross-Domain Configuration:** **BLOCKED.** In GA4 Admin (`https://analytics.google.com/analytics/web/#/a165308318p563870384/admin/streams/table/16323207084`), clicking **Configure tag settings** opens `https://tagmanager.google.com/lite/?app=GAFE&...`, which redirects inside the iframe to protected `https://accounts.google.com` and fails with a Google `401 / malformed` error.
-- **`_gl` Linker Testing:** Navigated from `https://overhaul-preview.getapexlocal.pages.dev/cutflow-pro` by clicking `"Buy CutFlow Pro — $49 Once →"` → landed cleanly on `https://apexlocallabs.gumroad.com/l/cutflow-pro` (HTTP `200`). `_gl=` parameter is **absent (`false`)** because GA4 cross-domain rules have not yet been saved in GA4 Admin.
+- **`_gl` Linker Testing:** Navigated from `https://overhaul-preview.getapexlocal.pages.dev/cutflow-pro` by clicking `"Buy CutFlow Pro â€” $49 Once â†’"` â†’ landed cleanly on `https://apexlocallabs.gumroad.com/l/cutflow-pro` (HTTP `200`). `_gl=` parameter is **absent (`false`)** because GA4 cross-domain rules have not yet been saved in GA4 Admin.
 
 ---
 
 ## E. QA, Regression Tests, Privacy & Security
 
-- **Finance Regression Suite (`node scripts/test_finance.js`):** **PASS — 16/16 regression test groups passed** (exit code `0`).
-- **Broader Automated Tests:** **PASS** — `node --check` passed **6/6** JS files in `docs/` (`site-config.js`, `sw.js`, `_worker.js`, `flex-calculator.js`, `marketplace-fees.js`, `pallet-ui.js`). Note: `scripts/run_full_qa.py` was inspected and intentionally not re-run because it writes into `reports/final-release-screenshots/` and targets a hardcoded alternate path; zero repository source code was modified in this run.
-- **Desktop Preview (`1440×900`):** **PASS** — `https://apexlocallabs.gumroad.com/l/cutflow-pro` renders cleanly, `0` broken images, `0` console errors.
-- **Mobile Preview (`390×844`):** **PASS** — `0` horizontal overflow (`body` `375.2px`, `article` `343.2px`), readable typography, full-width `"I want this!"` button.
-- **Checkout Navigation:** **PASS** — `"I want this!"` → `https://gumroad.com/checkout?...` shows `CutFlow Pro (Desktop Edition)`, `600×600` thumbnail, `US$49` subtotal/total; item removed and cart verified empty.
-- **Security & Privacy Audit:** **PASS** — Zero passwords entered into scripts; zero cookies, browser profiles, tokens, or `.env` files committed; checkout screenshot sanitized to redact prefilled email field; zero unauthorized price/commercial edits; zero PII transmitted to GA4.
+- **Finance Regression Suite (`node scripts/test_finance.js`):** **PASS â€” 16/16 regression test groups passed** (exit code `0`).
+- **Broader Automated Tests:** **PASS** â€” `node --check` passed **6/6** JS files in `docs/` (`site-config.js`, `sw.js`, `_worker.js`, `flex-calculator.js`, `marketplace-fees.js`, `pallet-ui.js`). Note: `scripts/run_full_qa.py` was inspected and intentionally not re-run because it writes into `reports/final-release-screenshots/` and targets a hardcoded alternate path; zero repository source code was modified in this run.
+- **Desktop Preview (`1440Ã—900`):** **PASS** â€” `https://apexlocallabs.gumroad.com/l/cutflow-pro` renders cleanly, `0` broken images, `0` console errors.
+- **Mobile Preview (`390Ã—844`):** **PASS** â€” `0` horizontal overflow (`body` `375.2px`, `article` `343.2px`), readable typography, full-width `"I want this!"` button.
+- **Checkout Navigation:** **PASS** â€” `"I want this!"` â†’ `https://gumroad.com/checkout?...` shows `CutFlow Pro (Desktop Edition)`, `600Ã—600` thumbnail, `US$49` subtotal/total; item removed and cart verified empty.
+- **Security & Privacy Audit:** **PASS** â€” Zero passwords entered into scripts; zero cookies, browser profiles, tokens, or `.env` files committed; checkout screenshot sanitized to redact prefilled email field; zero unauthorized price/commercial edits; zero PII transmitted to GA4.
 
 ---
 
 ## F. Blockers
 
-1. **GA4 Cross-Domain Configuration (`Configure your domains`) — External Platform/Auth Blocker:**
+1. **GA4 Cross-Domain Configuration (`Configure your domains`) â€” External Platform/Auth Blocker:**
    - **What was attempted:** Opened authenticated GA4 Data Stream `16323207084` (`G-WQDDD9FCFY`) and clicked **Configure tag settings**.
    - **Why blocked:** The embedded `tagmanager.google.com/lite/` iframe redirected to `https://accounts.google.com` and returned a Google `401 / malformed` error inside the isolated browser webview.
    - **What was verified:** GA4 authentication, stream ownership (`G-WQDDD9FCFY`), active data collection, and live `_gl=` absence (`false`) on outbound click.
-   - **Required Owner Action (2 minutes in normal desktop browser):** Open GA4 Admin → Data Streams → **GetApexLocal** (`G-WQDDD9FCFY`) → **Configure tag settings** → **Configure your domains** → add `getapexlocal.com`, `apexlocallabs.gumroad.com`, and `gumroad.com` → **Save**, then re-test `_gl=` on outbound click.
-2. **GA4 Receipt / Live `purchase` Event Verification — External Platform & Commercial Safety Blocker:**
+   - **Required Owner Action (2 minutes in normal desktop browser):** Open GA4 Admin â†’ Data Streams â†’ **GetApexLocal** (`G-WQDDD9FCFY`) â†’ **Configure tag settings** â†’ **Configure your domains** â†’ add `getapexlocal.com`, `apexlocallabs.gumroad.com`, and `gumroad.com` â†’ **Save**, then re-test `_gl=` on outbound click.
+2. **GA4 Receipt / Live `purchase` Event Verification â€” External Platform & Commercial Safety Blocker:**
    - **What was attempted:** Audited Gumroad Third-Party Analytics and prior custom-snippet isolation proof (`gumroad-analytics.com` iframe without `gtag.js`).
    - **Why blocked:** Custom receipt snippets cannot reuse parent `gtag.js` without injecting a prohibited duplicate tag, and live `purchase` tracking cannot be verified without a real completed transaction (real payment submission is prohibited).
    - **Required Action:** Verify live `purchase` event in GA4 after the first legitimate customer transaction (Gumroad sales records remain authoritative).
@@ -119,11 +119,11 @@ All settings below were verified live read-only; **zero commercial terms, prices
 ## G. Evidence
 
 ### Freshly Captured & Sanitized Screenshots (`reports/gumroad-cutflow-2026-11-27/`)
-- `reports/gumroad-cutflow-2026-11-27/03-gumroad-thumbnail-editor-verified.png` — Authenticated Gumroad `txxkel` editor showing persisted `600×600` CutFlow Pro thumbnail and live preview
-- `reports/gumroad-cutflow-2026-11-27/04-product-public-desktop-preview.png` — Desktop (`1440×900`) live public Gumroad product page
-- `reports/gumroad-cutflow-2026-11-27/05-product-public-mobile-preview.png` — Mobile (`390×844`) live public Gumroad product page
-- `reports/gumroad-cutflow-2026-11-27/06-checkout-transition-sanitized.png` — Gumroad Checkout transition showing `600×600` thumbnail and `US$49` (email input redacted)
-- `reports/gumroad-cutflow-2026-11-27/10-ga4-cross-domain-iframe-blocked.png` — GA4 `tagmanager.google.com/lite/` iframe error proof
+- `reports/gumroad-cutflow-2026-11-27/03-gumroad-thumbnail-editor-verified.png` â€” Authenticated Gumroad `txxkel` editor showing persisted `600Ã—600` CutFlow Pro thumbnail and live preview
+- `reports/gumroad-cutflow-2026-11-27/04-product-public-desktop-preview.png` â€” Desktop (`1440Ã—900`) live public Gumroad product page
+- `reports/gumroad-cutflow-2026-11-27/05-product-public-mobile-preview.png` â€” Mobile (`390Ã—844`) live public Gumroad product page
+- `reports/gumroad-cutflow-2026-11-27/06-checkout-transition-sanitized.png` â€” Gumroad Checkout transition showing `600Ã—600` thumbnail and `US$49` (email input redacted)
+- `reports/gumroad-cutflow-2026-11-27/10-ga4-cross-domain-iframe-blocked.png` â€” GA4 `tagmanager.google.com/lite/` iframe error proof
 
 ### Preserved Prior Evidence (Commit `c40aeef`)
 - `reports/CUTFLOW_THUMBNAIL_FINAL_STATUS.md`
@@ -137,7 +137,7 @@ All settings below were verified live read-only; **zero commercial terms, prices
 
 ## H. Outstanding Work
 
-1. **Owner Desktop Browser (2 min):** Save GA4 cross-domain rules (`getapexlocal.com`, `apexlocallabs.gumroad.com`, `gumroad.com`) under **Configure tag settings → Configure your domains** for stream `16323207084` (`G-WQDDD9FCFY`), then re-verify `_gl=` propagation.
+1. **Owner Desktop Browser (2 min):** Save GA4 cross-domain rules (`getapexlocal.com`, `apexlocallabs.gumroad.com`, `gumroad.com`) under **Configure tag settings â†’ Configure your domains** for stream `16323207084` (`G-WQDDD9FCFY`), then re-verify `_gl=` propagation.
 2. **Post-Launch Observation:** Confirm live GA4 `purchase` event reporting after the first legitimate customer order.
 
 ---
@@ -180,9 +180,9 @@ All settings below were verified live read-only; **zero commercial terms, prices
 
 # Final GA4 Cross-Domain and Purchase Tracking Closeout
 
-**Closeout Execution Date:** November 27, 2026 (17:47–18:45 CST)  
-**Scope:** Final GA4 domain inventory, cross-domain configuration recovery attempt, live `_gl` linker & session continuity check, Gumroad native event audit (`view_item`, `add_to_cart`, `purchase`, `page_view`), first-sale monitoring readiness, desktop & mobile (`390×844`) attribution QA, regression re-verification, and final closeout commit.  
-**Commercial / Product Integrity:** Zero changes made to Gumroad pricing (`$49`), bundle (`nvaeer`, `$179`), affiliate settings (`7/7` at `50%`), thumbnail (`600×600`), gallery, delivery ZIP, or application source code. Zero real purchases, fake transactions, or duplicate GA4 loaders introduced.
+**Closeout Execution Date:** November 27, 2026 (17:47â€“18:45 CST)
+**Scope:** Final GA4 domain inventory, cross-domain configuration recovery attempt, live `_gl` linker & session continuity check, Gumroad native event audit (`view_item`, `add_to_cart`, `purchase`, `page_view`), first-sale monitoring readiness, desktop & mobile (`390Ã—844`) attribution QA, regression re-verification, and final closeout commit.
+**Commercial / Product Integrity:** Zero changes made to Gumroad pricing (`$49`), bundle (`nvaeer`, `$179`), affiliate settings (`7/7` at `50%`), thumbnail (`600Ã—600`), gallery, delivery ZIP, or application source code. Zero real purchases, fake transactions, or duplicate GA4 loaders introduced.
 
 ---
 
@@ -203,7 +203,7 @@ All settings below were verified live read-only; **zero commercial terms, prices
 
 ## B. Domains
 
-Live end-to-end customer journey navigation was observed from `https://getapexlocal.com/` and `https://getapexlocal.com/cutflow-pro` → `https://apexlocallabs.gumroad.com/l/cutflow-pro` → `https://gumroad.com/checkout?product=txxkel&quantity=1` (cart immediately emptied afterward).
+Live end-to-end customer journey navigation was observed from `https://getapexlocal.com/` and `https://getapexlocal.com/cutflow-pro` â†’ `https://apexlocallabs.gumroad.com/l/cutflow-pro` â†’ `https://gumroad.com/checkout?product=txxkel&quantity=1` (cart immediately emptied afterward).
 
 | Hostname | Role in Customer Journey | Same GA4 ID (`G-WQDDD9FCFY`) Present | `page_view` Observed (`g/collect`) | Cross-Domain Rule Configured | Genuinely Part of Purchase Journey |
 | :--- | :--- | :---: | :---: | :---: | :---: |
@@ -221,7 +221,7 @@ Live end-to-end customer journey navigation was observed from `https://getapexlo
 - **Property Name:** `GetApexLocal` (Account `a165308318` / Property `p563870384`)
 - **Measurement ID:** `G-WQDDD9FCFY`
 - **Data Stream:** `GetApexLocal` (`https://getapexlocal.com`, Stream ID `16323207084`, status: `Receiving traffic in past 48 hours` / `Data flowing`)
-- **Top-Level GA4 Access:** Authenticated and functional for Property overview, Data stream details, and **Reports → Realtime** (loaded cleanly with no 401 error).
+- **Top-Level GA4 Access:** Authenticated and functional for Property overview, Data stream details, and **Reports â†’ Realtime** (loaded cleanly with no 401 error).
 - **Existing Rules / New Rules Added:** **Unable to inspect or save** due to authentication boundary below; zero rules modified or deleted.
 - **Saved-State Verification:** **BLOCKED** (not saved).
 - **Exact Authentication / Permission Blocker:**
@@ -235,16 +235,16 @@ Live end-to-end customer journey navigation was observed from `https://getapexlo
 ## D. `_gl` Verification
 
 - **Source Page:** `https://getapexlocal.com/cutflow-pro` (real customer CTA: `Buy CutFlow Pro ($49 Lifetime) ->`, `href="https://apexlocallabs.gumroad.com/l/cutflow-pro"`, `target="_blank"`)
-- **Hop 1 (`getapexlocal.com/cutflow-pro` → `apexlocallabs.gumroad.com/l/cutflow-pro`):**
+- **Hop 1 (`getapexlocal.com/cutflow-pro` â†’ `apexlocallabs.gumroad.com/l/cutflow-pro`):**
   - **Redirect Sequence:** Direct navigation (`HTTP 200`, no intermediate redirects).
-  - **`_gl` Present:** **NO (`false`)** — expected because GA4 cross-domain rules have not yet been saved in GA4 Admin.
-  - **Client ID Continuity:** Same-domain `getapexlocal.com/` ↔ `getapexlocal.com/cutflow-pro` matched (`YES`); cross-domain `getapexlocal.com/cutflow-pro` → `apexlocallabs.gumroad.com/l/cutflow-pro` did **not** match (`NO`).
-- **Hop 2 (`apexlocallabs.gumroad.com/l/cutflow-pro` → `gumroad.com/checkout?product=txxkel&quantity=1`):**
-  - **`_gl` Present:** **YES (`true`)** — appended automatically by Gumroad's linker (`*_ga*` / `*_ga_6LJN6D94N6*`) on the `"I want this!"` transition.
+  - **`_gl` Present:** **NO (`false`)** â€” expected because GA4 cross-domain rules have not yet been saved in GA4 Admin.
+  - **Client ID Continuity:** Same-domain `getapexlocal.com/` â†” `getapexlocal.com/cutflow-pro` matched (`YES`); cross-domain `getapexlocal.com/cutflow-pro` â†’ `apexlocallabs.gumroad.com/l/cutflow-pro` did **not** match (`NO`).
+- **Hop 2 (`apexlocallabs.gumroad.com/l/cutflow-pro` â†’ `gumroad.com/checkout?product=txxkel&quantity=1`):**
+  - **`_gl` Present:** **YES (`true`)** â€” appended automatically by Gumroad's linker (`*_ga*` / `*_ga_6LJN6D94N6*`) on the `"I want this!"` transition.
   - **Destination Acceptance & Client ID Continuity:** `gumroad.com/checkout` accepted `_gl`, fired `page_view` to `G-WQDDD9FCFY` (`dl` = `gumroad.com/checkout?_gl=...`, `dr` = `https://apexlocallabs.gumroad.com/`), and client ID matched `apexlocallabs.gumroad.com` (`YES`).
 - **Session Continuity (`sid` & GA4 Realtime):**
   - Raw `sid` values are automatically redacted by the browser sandbox (`[REDACTED]`), and no raw `cid`/`sid` values are stored in this report.
-  - **GA4 Realtime (`Reports → Realtime`):** Loaded cleanly and showed `1` active user in the last 30 minutes with `1` `page_view` for `Offline Windows Desktop Utilities | Apex Local Labs` (`/`). Full cross-domain session continuity from `getapexlocal.com` → `apexlocallabs.gumroad.com` cannot pass until the owner saves the cross-domain rules in GA4 Admin and re-tests `_gl`.
+  - **GA4 Realtime (`Reports â†’ Realtime`):** Loaded cleanly and showed `1` active user in the last 30 minutes with `1` `page_view` for `Offline Windows Desktop Utilities | Apex Local Labs` (`/`). Full cross-domain session continuity from `getapexlocal.com` â†’ `apexlocallabs.gumroad.com` cannot pass until the owner saves the cross-domain rules in GA4 Admin and re-tests `_gl`.
 - **Outcome:** Outbound `_gl` generation on Hop 1 is **FAIL** (awaiting GA4 Admin cross-domain save); Hop 2 redirect preservation and destination acceptance are **PARTIAL**; overall session continuity is **PARTIAL**.
 
 ---
@@ -259,15 +259,15 @@ Read-only audit of `https://gumroad.com/products/txxkel/edit` and `https://gumro
 | :--- | :---: | :---: | :---: | :---: | :--- |
 | `page_view` (Storefront & Checkout) | YES | **YES** (`HTTP 204` on both `apexlocallabs.gumroad.com/l/cutflow-pro` and `gumroad.com/checkout`, `tid=G-WQDDD9FCFY`) | YES (`/` observed; Gumroad pages subject to processing/privacy latency) | `0` duplicates | Single `gtag/js?id=G-WQDDD9FCFY` loader (`HTTP 200`) |
 | `view_item` | YES (Gumroad third-party analytics docs) | **NOT OBSERVED** (`0` requests on both `G-WQDDD9FCFY` and `G-6LJN6D94N6`) | NOT OBSERVED | `0` duplicates | Not emitted on live product page load in current Gumroad runtime |
-| `add_to_cart` | YES (Gumroad third-party analytics docs) | **NOT OBSERVED** (`0` requests on `"I want this!"` → `gumroad.com/checkout`) | NOT OBSERVED | `0` duplicates | Not emitted on live checkout transition in current Gumroad runtime; cart emptied afterward |
+| `add_to_cart` | YES (Gumroad third-party analytics docs) | **NOT OBSERVED** (`0` requests on `"I want this!"` â†’ `gumroad.com/checkout`) | NOT OBSERVED | `0` duplicates | Not emitted on live checkout transition in current Gumroad runtime; cart emptied afterward |
 | `purchase` | YES (Gumroad third-party analytics docs) | **NOT YET OBSERVED** (no real purchase executed) | NOT YET OBSERVED | N/A | Awaiting first legitimate customer transaction |
 
 ---
 
 ## F. Purchase Readiness
 
-- **Native Purchase Instrumentation:** **CONFIGURED (`PASS`)** — Gumroad's native Google Analytics integration is enabled for `G-WQDDD9FCFY` with `0` competing tags and `0` custom snippets.
-- **First Actual Purchase:** **NOT YET OBSERVED (`PENDING LEGITIMATE SALE`)** — No self-purchase, fake transaction, or synthetic revenue event was created.
+- **Native Purchase Instrumentation:** **CONFIGURED (`PASS`)** â€” Gumroad's native Google Analytics integration is enabled for `G-WQDDD9FCFY` with `0` competing tags and `0` custom snippets.
+- **First Actual Purchase:** **NOT YET OBSERVED (`PENDING LEGITIMATE SALE`)** â€” No self-purchase, fake transaction, or synthetic revenue event was created.
 - **Revenue Authority:** Gumroad's own sales records are authoritative. GA4 may legitimately undercount transactions due to ad blockers, tracking-prevention browsers, or consent restrictions; never alter Gumroad sales records to match GA4.
 
 ---
@@ -284,19 +284,19 @@ Read-only audit of `https://gumroad.com/products/txxkel/edit` and `https://gumro
 ## H. First-Sale Monitoring
 
 - **Checklist & Template File:** `reports/gumroad-cutflow-2026-11-27/FIRST_SALE_MONITORING_CHECKLIST.md`
-- Covers the complete 9-step verification procedure (locating the first legitimate `CutFlow Pro` / `cutflow-pro` order in Gumroad, recording transaction timestamp, checking GA4 Realtime and 24–48h Events reports for `G-WQDDD9FCFY`, inspecting actual `purchase` event parameters, verifying currency/value without PII, checking for duplicate purchases, distinguishing latency from missing instrumentation, documenting privacy/ad-blocker discrepancies, and recording sanitized evidence).
+- Covers the complete 9-step verification procedure (locating the first legitimate `CutFlow Pro` / `cutflow-pro` order in Gumroad, recording transaction timestamp, checking GA4 Realtime and 24â€“48h Events reports for `G-WQDDD9FCFY`, inspecting actual `purchase` event parameters, verifying currency/value without PII, checking for duplicate purchases, distinguishing latency from missing instrumentation, documenting privacy/ad-blocker discrepancies, and recording sanitized evidence).
 - Includes a blank reusable First-Sale Verification Record Template (not pre-populated with any fictional sale).
 
 ---
 
 ## I. Tests
 
-- **Finance Regression Suite (`node scripts/test_finance.js`):** **PASS** — `16/16` financial and Whatnot US fee regression test groups passed (exit code `0`).
-- **Documentation / JS Syntax Checks (`node --check`):** **PASS** — `6/6` JavaScript files in `docs/` passed (`docs/site-config.js`, `docs/sw.js`, `docs/_worker.js`, `docs/assets/js/flex-calculator.js`, `docs/assets/js/marketplace-fees.js`, `docs/assets/js/pallet-ui.js`, all exit code `0`).
+- **Finance Regression Suite (`node scripts/test_finance.js`):** **PASS** â€” `16/16` financial and Whatnot US fee regression test groups passed (exit code `0`).
+- **Documentation / JS Syntax Checks (`node --check`):** **PASS** â€” `6/6` JavaScript files in `docs/` passed (`docs/site-config.js`, `docs/sw.js`, `docs/_worker.js`, `docs/assets/js/flex-calculator.js`, `docs/assets/js/marketplace-fees.js`, `docs/assets/js/pallet-ui.js`, all exit code `0`).
 - **Broader Automated Tests / Build:** No `package.json` test scripts exist in this static repository. Source audit of `docs/*.html` and `docs/site-config.js` confirmed a single centralized `G-WQDDD9FCFY` loader with `window.__apexGa4Initialized` guard, `anonymize_ip: true`, zero duplicate tags, zero custom `_gl` generators, and zero fake `purchase` events. Zero application code modifications were required.
-- **Desktop Attribution QA:** **PASS** — Verified `getapexlocal.com/` → `getapexlocal.com/cutflow-pro` → `apexlocallabs.gumroad.com/l/cutflow-pro` → `gumroad.com/checkout`; `0` console errors, `0` broken images, `G-WQDDD9FCFY` loaded once per page (`HTTP 200`), cart emptied cleanly (`"You haven't added anything...yet!"`).
-- **Mobile Attribution QA (`390×844`):** **PASS** — Verified `getapexlocal.com/cutflow-pro` → `apexlocallabs.gumroad.com/l/cutflow-pro` → `gumroad.com/checkout` at `390×844`; `0` horizontal overflow, `0` broken images, `0` console errors, `G-WQDDD9FCFY` loaded once per page (`HTTP 200`) and fired `page_view`, `US$49` and CutFlow Pro thumbnail rendered cleanly, cart emptied cleanly.
-- **Privacy & Security Audit:** **PASS** — Zero secrets, credentials, cookies, browser profiles, session tokens, customer PII, or raw `cid`/`sid` identifiers committed; zero unauthorized commercial changes; zero fake purchases; zero consent bypasses.
+- **Desktop Attribution QA:** **PASS** â€” Verified `getapexlocal.com/` â†’ `getapexlocal.com/cutflow-pro` â†’ `apexlocallabs.gumroad.com/l/cutflow-pro` â†’ `gumroad.com/checkout`; `0` console errors, `0` broken images, `G-WQDDD9FCFY` loaded once per page (`HTTP 200`), cart emptied cleanly (`"You haven't added anything...yet!"`).
+- **Mobile Attribution QA (`390Ã—844`):** **PASS** â€” Verified `getapexlocal.com/cutflow-pro` â†’ `apexlocallabs.gumroad.com/l/cutflow-pro` â†’ `gumroad.com/checkout` at `390Ã—844`; `0` horizontal overflow, `0` broken images, `0` console errors, `G-WQDDD9FCFY` loaded once per page (`HTTP 200`) and fired `page_view`, `US$49` and CutFlow Pro thumbnail rendered cleanly, cart emptied cleanly.
+- **Privacy & Security Audit:** **PASS** â€” Zero secrets, credentials, cookies, browser profiles, session tokens, customer PII, or raw `cid`/`sid` identifiers committed; zero unauthorized commercial changes; zero fake purchases; zero consent bypasses.
 - **Evidence Retained:** Preserved all existing sanitized screenshots in `reports/gumroad-cutflow-2026-11-27/` (including `10-ga4-cross-domain-iframe-blocked.png`); zero fabricated screenshots created.
 
 ---
@@ -305,16 +305,16 @@ Read-only audit of `https://gumroad.com/products/txxkel/edit` and `https://gumro
 
 Only two genuine post-closeout actions remain:
 
-1. **Owner Desktop Browser Action (2 minutes) — Save GA4 Cross-Domain Rules & Re-Test `_gl`:**
+1. **Owner Desktop Browser Action (2 minutes) â€” Save GA4 Cross-Domain Rules & Re-Test `_gl`:**
    - Open `https://analytics.google.com/analytics/web/` in your normal signed-in desktop browser.
-   - Go to **Admin → Data collection and modification → Data streams → GetApexLocal (`16323207084` / `G-WQDDD9FCFY`) → Configure tag settings → Configure your domains**.
+   - Go to **Admin â†’ Data collection and modification â†’ Data streams â†’ GetApexLocal (`16323207084` / `G-WQDDD9FCFY`) â†’ Configure tag settings â†’ Configure your domains**.
    - Add match rules (preserving any existing valid rules) for the three verified customer-facing hostnames:
      - `getapexlocal.com`
      - `apexlocallabs.gumroad.com`
      - `gumroad.com`
      *(Do **not** add `gumroad-analytics.com`.)*
    - Click **Save**, navigate away and back to confirm persistence, and click `"Buy CutFlow Pro"` from `https://getapexlocal.com/cutflow-pro` to verify `_gl=` now appends on `https://apexlocallabs.gumroad.com/l/cutflow-pro`.
-2. **Post-Launch Observation — First Legitimate Sale `purchase` Verification:**
+2. **Post-Launch Observation â€” First Legitimate Sale `purchase` Verification:**
    - Follow `reports/gumroad-cutflow-2026-11-27/FIRST_SALE_MONITORING_CHECKLIST.md` after the first real customer purchases CutFlow Pro.
 
 ---
@@ -365,11 +365,11 @@ Only two genuine post-closeout actions remain:
 
 ---
 
-# FINAL GA4 BLOCKER RESOLUTION AND EVENT DIAGNOSTIC — NOVEMBER 27, 2026
+# FINAL GA4 BLOCKER RESOLUTION AND EVENT DIAGNOSTIC â€” NOVEMBER 27, 2026
 
-**Execution Date:** November 27, 2026 (18:45–19:00 CST)  
-**Scope:** Browser context inventory & GA4 Admin access re-verification, cross-domain rule configuration check, full Hop 1 & Hop 2 `_gl` linker and client-ID continuity verification, deep Gumroad native event diagnostics (`page_view`, `view_item`, `add_to_cart`, `purchase`) cross-referenced against GA4 Realtime and 28-day Events reports, first-sale monitoring checklist completion, full regression re-verification, and final documented Git closeout.  
-**Commercial & Source Integrity:** Zero changes to Gumroad product price (`$49`), bundle (`nvaeer`, `$179`), affiliate settings (`7/7` at `50%`, `10%` Discover opt-in), thumbnail (`600×600`), gallery, delivery ZIP, or application source code. Zero fake purchases, zero duplicate Google tags, zero credential/cookie extraction, and zero pushes or deployments.
+**Execution Date:** November 27, 2026 (18:45â€“19:00 CST)
+**Scope:** Browser context inventory & GA4 Admin access re-verification, cross-domain rule configuration check, full Hop 1 & Hop 2 `_gl` linker and client-ID continuity verification, deep Gumroad native event diagnostics (`page_view`, `view_item`, `add_to_cart`, `purchase`) cross-referenced against GA4 Realtime and 28-day Events reports, first-sale monitoring checklist completion, full regression re-verification, and final documented Git closeout.
+**Commercial & Source Integrity:** Zero changes to Gumroad product price (`$49`), bundle (`nvaeer`, `$179`), affiliate settings (`7/7` at `50%`, `10%` Discover opt-in), thumbnail (`600Ã—600`), gallery, delivery ZIP, or application source code. Zero fake purchases, zero duplicate Google tags, zero credential/cookie extraction, and zero pushes or deployments.
 
 ---
 
@@ -397,9 +397,9 @@ Only two genuine post-closeout actions remain:
 - **Account / Property:** `GetApexLocal` (`a165308318` / `p563870384`), authenticated owner Google session.
 - **Web Data Stream:** `GetApexLocal` (`https://getapexlocal.com`, Stream ID `16323207084`, active data collection in past 48 hours).
 - **Measurement ID:** `G-WQDDD9FCFY` (exact match).
-- **Permission Status:** **BLOCKED (unverifiable in isolated webview).** Clicking **Admin → Property → Property access management** triggered GET requests to `https://analyticssuitefrontend-pa.clients6.google.com` (`/v1/usermanagement/selfgaiaid`, `/v1/access/gaProperties/563870384/accessEntries/users/me/detailed`, `/v1/access/users/me/headers`), all returning `HTTP 401`. This is a Google session-cookie/iframe boundary in the isolated webview rather than confirmed lack of Editor permission.
+- **Permission Status:** **BLOCKED (unverifiable in isolated webview).** Clicking **Admin â†’ Property â†’ Property access management** triggered GET requests to `https://analyticssuitefrontend-pa.clients6.google.com` (`/v1/usermanagement/selfgaiaid`, `/v1/access/gaProperties/563870384/accessEntries/users/me/detailed`, `/v1/access/users/me/headers`), all returning `HTTP 401`. This is a Google session-cookie/iframe boundary in the isolated webview rather than confirmed lack of Editor permission.
 - **Configure Tag Settings Access:** **BLOCKED.** Clicking **Configure tag settings** once opened the embedded iframe `https://tagmanager.google.com/lite/?app=GAFE&hl=en-US&instanceId=1&origin=https%3A%2F%2Fanalytics.google.com`, which redirected to `https://accounts.google.com` and returned `HTTP 401` (`401. That's an error. The server cannot process the request because it is malformed.`). Per protocol, the failing iframe was not retried repeatedly.
-- **Top-Level GA4 Reporting Access:** **WORKING.** Both **Reports → Engagement → Events** (`Last 28 days: Oct 30 – Nov 26, 2026`, `1,205` total events across `186` users) and **Reports → Realtime** (`2` active users in last 30 minutes, `4` `page_view` events including `CutFlow Pro (Desktop Edition)` and `Gumroad`) loaded cleanly.
+- **Top-Level GA4 Reporting Access:** **WORKING.** Both **Reports â†’ Engagement â†’ Events** (`Last 28 days: Oct 30 â€“ Nov 26, 2026`, `1,205` total events across `186` users) and **Reports â†’ Realtime** (`2` active users in last 30 minutes, `4` `page_view` events including `CutFlow Pro (Desktop Edition)` and `Gumroad`) loaded cleanly.
 
 ---
 
@@ -410,32 +410,32 @@ Only two genuine post-closeout actions remain:
   2. `apexlocallabs.gumroad.com`
   3. `gumroad.com`
 - **Explicitly Excluded Hostname:** `gumroad-analytics.com` (internal hidden custom-snippet iframe; not a customer-facing domain).
-- **Saved State:** **BLOCKED (not yet saved)** — `Configure tag settings → Configure your domains` could not be reached in the isolated webview due to the `tagmanager.google.com/lite/` `HTTP 401` auth boundary.
-- **Persistence After Reload:** **BLOCKED** — awaiting 2-minute owner save in normal desktop Chrome.
+- **Saved State:** **BLOCKED (not yet saved)** â€” `Configure tag settings â†’ Configure your domains` could not be reached in the isolated webview due to the `tagmanager.google.com/lite/` `HTTP 401` auth boundary.
+- **Persistence After Reload:** **BLOCKED** â€” awaiting 2-minute owner save in normal desktop Chrome.
 
 ---
 
 ## D. `_gl` Verification
 
 ### Hop 1: Main Website to Gumroad Storefront
-- **Source:** `https://getapexlocal.com/cutflow-pro` (real CTA: `"Buy CutFlow Pro ($49 Lifetime) →"`)
+- **Source:** `https://getapexlocal.com/cutflow-pro` (real CTA: `"Buy CutFlow Pro ($49 Lifetime) â†’"`)
 - **Destination:** `https://apexlocallabs.gumroad.com/l/cutflow-pro`
 - **Linker Generated (`_gl`):** **NO** (`initialPopupUrl`, `finalPopupUrl`, and post-click `href` were all `https://apexlocallabs.gumroad.com/l/cutflow-pro` with no `_gl=` parameter)
 - **Linker Delivered:** **NO**
 - **Redirect Behavior:** Direct navigation (`HTTP 200`, `0` intermediate redirects)
 - **Destination Accepted:** **NO** (no `_gl` parameter generated because GA4 cross-domain rules have not yet been saved in GA4 Admin)
 - **Session / Client ID Continuity:**
-  - Same-domain `getapexlocal.com/` ↔ `getapexlocal.com/cutflow-pro`: **MATCH** (`G-WQDDD9FCFY`)
-  - Cross-domain `getapexlocal.com/cutflow-pro` → `apexlocallabs.gumroad.com/l/cutflow-pro`: **MISMATCH** (`G-WQDDD9FCFY`)
+  - Same-domain `getapexlocal.com/` â†” `getapexlocal.com/cutflow-pro`: **MATCH** (`G-WQDDD9FCFY`)
+  - Cross-domain `getapexlocal.com/cutflow-pro` â†’ `apexlocallabs.gumroad.com/l/cutflow-pro`: **MISMATCH** (`G-WQDDD9FCFY`)
 
 ### Hop 2: Gumroad Storefront to Gumroad Checkout
 - **Source:** `https://apexlocallabs.gumroad.com/l/cutflow-pro` (real CTA: `"I want this!"`)
 - **Destination:** `https://gumroad.com/checkout?product=txxkel&quantity=1`
-- **Linker Generated (`_gl`):** **YES** (`https://gumroad.com/checkout?product=txxkel&quantity=1&_gl=[PRESENT]`) — keys observed in `_gl` were `_ga` and `_ga_6LJN6D94N6` (Gumroad's own GA4 property); `_ga_WQDDD9FCFY` was not yet present because `G-WQDDD9FCFY` cross-domain rules have not yet been saved in GA4 Admin.
+- **Linker Generated (`_gl`):** **YES** (`https://gumroad.com/checkout?product=txxkel&quantity=1&_gl=[PRESENT]`) â€” keys observed in `_gl` were `_ga` and `_ga_6LJN6D94N6` (Gumroad's own GA4 property); `_ga_WQDDD9FCFY` was not yet present because `G-WQDDD9FCFY` cross-domain rules have not yet been saved in GA4 Admin.
 - **Linker Delivered:** **YES**
-- **Redirect Behavior:** Initial navigation returned `HTTP 200`, followed by `PATCH https://gumroad.com/checkout` → `HTTP 303` (`Location: https://gumroad.com/checkout`), while the browser URL preserved `?_gl=[PRESENT]`.
+- **Redirect Behavior:** Initial navigation returned `HTTP 200`, followed by `PATCH https://gumroad.com/checkout` â†’ `HTTP 303` (`Location: https://gumroad.com/checkout`), while the browser URL preserved `?_gl=[PRESENT]`.
 - **Destination Accepted:** **YES** (`G-6LJN6D94N6` `/g/collect` included `ir=1` and `dr=https://apexlocallabs.gumroad.com/`, and `G-WQDDD9FCFY` fired `en=page_view` `HTTP 204` on `gumroad.com/checkout?_gl=...`).
-- **Session / Client ID Continuity:** `apexlocallabs.gumroad.com/l/cutflow-pro` → `gumroad.com/checkout`: **MATCH** (for both `G-WQDDD9FCFY` and `G-6LJN6D94N6`).
+- **Session / Client ID Continuity:** `apexlocallabs.gumroad.com/l/cutflow-pro` â†’ `gumroad.com/checkout`: **MATCH** (for both `G-WQDDD9FCFY` and `G-6LJN6D94N6`).
 
 *(Per security policy, raw `cid` and `sid` values were compared locally in-memory and are never stored in this report.)*
 
@@ -455,22 +455,22 @@ Only two genuine post-closeout actions remain:
 
 | Event | Officially Documented (Gumroad) | Configured (Native) | Observed in Live Network (`g/collect`, `G-WQDDD9FCFY`) | Observed in GA4 (Realtime & 28-Day Events) | Status / Notes |
 | :--- | :---: | :---: | :---: | :---: | :--- |
-| `page_view` | YES | YES | **YES** (`HTTP 204` `Golfe2` on `getapexlocal.com`, `apexlocallabs.gumroad.com/l/cutflow-pro`, and `gumroad.com/checkout`) | **YES** (`461` in 28-day Events; `4` in Realtime including `CutFlow Pro (Desktop Edition)` & `Gumroad`) | **PASS** — `0` duplicates |
-| `view_item` | YES | YES (native toggle enabled) | **NO** (`0` observed in URL query params on `apexlocallabs.gumroad.com/l/cutflow-pro`; `postData` body not exposed by webview API) | **NO** (`0` in Realtime and `0` in 28-day Events across `1,205` events) | **FAIL — Reproducible Gumroad native integration gap** |
-| `add_to_cart` | YES | YES (native toggle enabled) | **NO** (`0` observed on `"I want this!"` click or `gumroad.com/checkout`; only `page_view` fired to `G-WQDDD9FCFY`) | **NO** (`0` in Realtime and `0` in 28-day Events) | **FAIL — Reproducible Gumroad native integration gap** |
+| `page_view` | YES | YES | **YES** (`HTTP 204` `Golfe2` on `getapexlocal.com`, `apexlocallabs.gumroad.com/l/cutflow-pro`, and `gumroad.com/checkout`) | **YES** (`461` in 28-day Events; `4` in Realtime including `CutFlow Pro (Desktop Edition)` & `Gumroad`) | **PASS** â€” `0` duplicates |
+| `view_item` | YES | YES (native toggle enabled) | **NO** (`0` observed in URL query params on `apexlocallabs.gumroad.com/l/cutflow-pro`; `postData` body not exposed by webview API) | **NO** (`0` in Realtime and `0` in 28-day Events across `1,205` events) | **FAIL â€” Reproducible Gumroad native integration gap** |
+| `add_to_cart` | YES | YES (native toggle enabled) | **NO** (`0` observed on `"I want this!"` click or `gumroad.com/checkout`; only `page_view` fired to `G-WQDDD9FCFY`) | **NO** (`0` in Realtime and `0` in 28-day Events) | **FAIL â€” Reproducible Gumroad native integration gap** |
 | `purchase` | YES | YES (native toggle + `$0` toggle enabled) | **NOT TESTED** (no fake/self-purchase executed) | **PENDING** (`0` legitimate sales observed yet) | **Instrumentation PASS / Delivery PENDING LEGITIMATE SALE** |
 
 ### False-Negative Elimination & Diagnostic Conclusion
 - **Consent / Ad-Blocker / Privacy Check:** No cookie banner, ad blocker, or extension suppressed analytics. `googletagmanager.com/gtag/js?id=G-WQDDD9FCFY` returned `HTTP 200`, `/g/collect` returned `HTTP 204` (`server: Golfe2`), and live page views for `CutFlow Pro (Desktop Edition)` and `Gumroad` appeared in **GA4 Realtime**.
-- **`postData` Batching Check:** Although the Antigravity webview network API does not expose raw `POST` request bodies, **GA4's server-side Realtime report and 28-day Events report (`Oct 30 – Nov 26, 2026`, `1,205` events, `186` users) both confirm `0` `view_item` and `0` `add_to_cart` events received by Google Analytics.** (Note: The `begin_checkout` event observed in GA4 — `10` in 28-day Events and `1` in Realtime — originates from the currently deployed live `getapexlocal.com/cutflow-pro` CTA click handler, NOT from Gumroad.)
+- **`postData` Batching Check:** Although the Antigravity webview network API does not expose raw `POST` request bodies, **GA4's server-side Realtime report and 28-day Events report (`Oct 30 â€“ Nov 26, 2026`, `1,205` events, `186` users) both confirm `0` `view_item` and `0` `add_to_cart` events received by Google Analytics.** (Note: The `begin_checkout` event observed in GA4 â€” `10` in 28-day Events and `1` in Realtime â€” originates from the currently deployed live `getapexlocal.com/cutflow-pro` CTA click handler, NOT from Gumroad.)
 - **Classification:** **Reproducible Gumroad native GA4 integration issue.** Gumroad's live storefront and checkout runtime currently emit only `page_view` to merchant GA4 Measurement IDs (`G-WQDDD9FCFY`), omitting the documented `view_item` and `add_to_cart` events. Per Section 6.6, no duplicate custom event scripts were installed to conceal this upstream behavior.
 
-### Draft Gumroad Technical Support Report (UNSENT — Requires Owner Approval Before Sending)
+### Draft Gumroad Technical Support Report (UNSENT â€” Requires Owner Approval Before Sending)
 
 - **Gumroad Account:** Apex Local Labs (`apexlocallabs`)
 - **Product ID:** `txxkel` (`CutFlow Pro (Desktop Edition)`)
 - **Measurement ID:** `G-WQDDD9FCFY`
-- **Test Time:** `2026-11-27 18:54–18:57 CST` (`2026-11-28 00:54–00:57 UTC`)
+- **Test Time:** `2026-11-27 18:54â€“18:57 CST` (`2026-11-28 00:54â€“00:57 UTC`)
 - **Actual Pages Tested:** `https://apexlocallabs.gumroad.com/l/cutflow-pro` and `https://gumroad.com/checkout?product=txxkel&quantity=1`
 - **Expected Events (per Gumroad Third-Party Analytics docs):** `view_item` on product page view; `add_to_cart` on `"I want this!"` click
 - **Actual Observed Events:** Only `page_view` (`en=page_view`, `_s=1`) observed for `tid=G-WQDDD9FCFY` on both product page load and checkout load; `0` `view_item` and `0` `add_to_cart` events observed in live network requests, GA4 Realtime, and GA4 28-day Events report
@@ -485,8 +485,8 @@ Only two genuine post-closeout actions remain:
 
 ## F. Purchase Tracking
 
-- **Native Purchase Instrumentation:** **PASS** — Gumroad Third-Party Analytics is enabled for `G-WQDDD9FCFY`, free-sale purchase event toggle is enabled, `0` custom snippets exist, and `0` duplicate Google tag loaders exist.
-- **Actual Purchase Delivery:** **PENDING LEGITIMATE SALE** — No fake transaction ID, synthetic revenue, or self-purchase was generated. Gumroad sales records remain authoritative.
+- **Native Purchase Instrumentation:** **PASS** â€” Gumroad Third-Party Analytics is enabled for `G-WQDDD9FCFY`, free-sale purchase event toggle is enabled, `0` custom snippets exist, and `0` duplicate Google tag loaders exist.
+- **Actual Purchase Delivery:** **PENDING LEGITIMATE SALE** â€” No fake transaction ID, synthetic revenue, or self-purchase was generated. Gumroad sales records remain authoritative.
 
 ---
 
@@ -499,10 +499,10 @@ Only two genuine post-closeout actions remain:
 
 ## H. QA & Regression Tests
 
-- **Finance Regression Suite (`node scripts/test_finance.js`):** **PASS** — `16/16` financial & Whatnot US fee regression test groups passed (exit code `0`).
-- **JavaScript Syntax Checks (`node --check`):** **PASS** — `6/6` JS files in `docs/` passed (`docs/site-config.js`, `docs/sw.js`, `docs/_worker.js`, `docs/assets/js/flex-calculator.js`, `docs/assets/js/marketplace-fees.js`, `docs/assets/js/pallet-ui.js`, all exit code `0`).
+- **Finance Regression Suite (`node scripts/test_finance.js`):** **PASS** â€” `16/16` financial & Whatnot US fee regression test groups passed (exit code `0`).
+- **JavaScript Syntax Checks (`node --check`):** **PASS** â€” `6/6` JS files in `docs/` passed (`docs/site-config.js`, `docs/sw.js`, `docs/_worker.js`, `docs/assets/js/flex-calculator.js`, `docs/assets/js/marketplace-fees.js`, `docs/assets/js/pallet-ui.js`, all exit code `0`).
 - **Package Scripts / Broader Regression:** No `package.json` exists in this static repository. `git diff --check` passed (exit code `0`); `0` application source changes were required.
-- **Desktop (`1440×900`) & Mobile (`390×844`) QA:** Previously verified PASS (`0` broken images, `0` desktop console errors, `0` mobile horizontal overflow, correct `$49` pricing and `600×600` thumbnail); live checkout transition re-verified cleanly in this run and cart verified empty (`"You haven't added anything...yet!"`, `0` items) with zero payment submitted.
+- **Desktop (`1440Ã—900`) & Mobile (`390Ã—844`) QA:** Previously verified PASS (`0` broken images, `0` desktop console errors, `0` mobile horizontal overflow, correct `$49` pricing and `600Ã—600` thumbnail); live checkout transition re-verified cleanly in this run and cart verified empty (`"You haven't added anything...yet!"`, `0` items) with zero payment submitted.
 - **Sanitized Evidence Retained:**
   - `reports/gumroad-cutflow-2026-11-27/31-ga4-realtime-final.png` (new sanitized GA4 Realtime overview screenshot)
   - All prior sanitized screenshots (`03`, `04`, `05`, `06`, `10`) preserved untouched.
@@ -511,24 +511,24 @@ Only two genuine post-closeout actions remain:
 
 ## I. Unresolved Evidence-Backed Blockers
 
-1. **GA4 Cross-Domain Configuration (`Configure your domains`) — External Google Auth Boundary (Owner Action Required, ~2 min):**
+1. **GA4 Cross-Domain Configuration (`Configure your domains`) â€” External Google Auth Boundary (Owner Action Required, ~2 min):**
    - `tagmanager.google.com/lite/` returns `HTTP 401` inside the isolated webview, and no desktop Chrome automation tool is connected to this session.
-   - Until saved in normal desktop Chrome for `getapexlocal.com`, `apexlocallabs.gumroad.com`, and `gumroad.com`, Hop 1 (`getapexlocal.com/cutflow-pro` → `apexlocallabs.gumroad.com/l/cutflow-pro`) will not append `_gl=` and client IDs will mismatch across Hop 1.
-2. **Gumroad Native `view_item` and `add_to_cart` Events Not Emitted — Upstream Gumroad Runtime Issue:**
+   - Until saved in normal desktop Chrome for `getapexlocal.com`, `apexlocallabs.gumroad.com`, and `gumroad.com`, Hop 1 (`getapexlocal.com/cutflow-pro` â†’ `apexlocallabs.gumroad.com/l/cutflow-pro`) will not append `_gl=` and client IDs will mismatch across Hop 1.
+2. **Gumroad Native `view_item` and `add_to_cart` Events Not Emitted â€” Upstream Gumroad Runtime Issue:**
    - Confirmed absent in both live network requests and GA4 server-side Realtime / 28-day Events reports despite valid `G-WQDDD9FCFY` native configuration and active `page_view` delivery. Ready-to-send support report prepared above (awaiting owner approval).
-3. **Live `purchase` Event Delivery — Pending First Legitimate Sale:**
+3. **Live `purchase` Event Delivery â€” Pending First Legitimate Sale:**
    - Native instrumentation is verified; actual `purchase` event delivery awaits the first genuine customer transaction (tracked via `FIRST_SALE_MONITORING_CHECKLIST.md`).
 
 ---
 
 ## J. Operational Readiness
 
-- **Website / Product Readiness:** **READY FOR ORDINARY CUSTOMERS (`PASS`).** CutFlow Pro (`txxkel`, `$49`) is published with verified `600×600` thumbnail, `1280×720` cover, accurate offline Windows copy, `$179` 6-tool bundle (`nvaeer`) intact, `7/7` affiliates at `50%`, clean desktop/mobile rendering, clean checkout transition, and `16/16` finance + `6/6` JS regression tests passing.
+- **Website / Product Readiness:** **READY FOR ORDINARY CUSTOMERS (`PASS`).** CutFlow Pro (`txxkel`, `$49`) is published with verified `600Ã—600` thumbnail, `1280Ã—720` cover, accurate offline Windows copy, `$179` 6-tool bundle (`nvaeer`) intact, `7/7` affiliates at `50%`, clean desktop/mobile rendering, clean checkout transition, and `16/16` finance + `6/6` JS regression tests passing.
 - **Analytics Attribution Readiness:** **PARTIAL / PENDING OWNER GA4 SAVE & FIRST SALE.** Single-loader `G-WQDDD9FCFY` tag and `page_view` tracking are live across all three customer-facing domains (`getapexlocal.com`, `apexlocallabs.gumroad.com`, `gumroad.com`) with `0` duplicates and native purchase tracking enabled, but full cross-domain attribution requires saving the 3 hostnames in GA4 Admin from normal desktop Chrome, `view_item`/`add_to_cart` are not emitted by Gumroad's current runtime, and `purchase` delivery awaits the first legitimate sale.
 
 ---
 
-## Final Acceptance Matrix (Expanded — 40 Workstreams)
+## Final Acceptance Matrix (Expanded â€” 40 Workstreams)
 
 | Workstream | Status |
 |---|---|
@@ -571,4 +571,181 @@ Only two genuine post-closeout actions remain:
 | Evidence collection | PASS |
 | Execution report | PASS |
 | Final commit | PASS |
+| Clean working tree | PASS |
+
+
+---
+
+# FINAL FIRST-PARTY ECOMMERCE IMPLEMENTATION AND GUMROAD SUPPORT CLOSEOUT
+
+**Execution Date:** November 27, 2026 (19:17â€“19:56 CST)
+**Scope:** First-party GA4 recommended ecommerce tracking (`view_item` and `begin_checkout`) implemented in the overhauled single-loader analytics runtime (`docs/site-config.js`), behavioral automated regression suite (`scripts/test_analytics.js`), live desktop (`1440Ã—900`) & mobile (`390Ã—844`) QA and `g/collect` payload verification, clean owner manual handoff for GA4 cross-domain configuration (`GA4_CROSS_DOMAIN_OWNER_ACTION.md`), unsent Gumroad technical support escalation draft (`GUMROAD_ANALYTICS_SUPPORT_DRAFT.md`), native purchase readiness update, and final verified Git commit.
+**Commercial & Platform Integrity:** Zero changes to Gumroad pricing (`$49`), bundle (`nvaeer`, `$179`), affiliate settings (`7/7` at `50%`), thumbnails (`600Ã—600`), gallery (`1280Ã—720`), or published delivery files. Zero fabricated `add_to_cart` or `purchase` events, zero duplicate Google tags, zero consent bypasses, zero credential/cookie extraction, zero unsent external tickets, and zero pushes or deployments.
+
+---
+
+## A. Repository
+
+- **Repository Root:** `C:/Users/Shawn/.gemini/antigravity/scratch/getapexlocal-overhaul`
+- **Branch:** `overhaul/2026-11-27-complete-repair`
+- **Starting Commit:** `b244fdc708bd8fd3aebc7e5d9d225221987722ad` (`docs: finalize CutFlow GA4 and Gumroad analytics closeout`; prior commits `1e2f93b`, `b1ed7bd`, `c40aeef`, `4e58d04` preserved in git ancestry)
+- **Starting Working-Tree Status:** Clean (`git status --short` empty, `git diff --check` clean)
+- **Files Modified / Added:**
+  - `docs/site-config.js` (implemented first-party GA4 ecommerce `view_item` and strengthened `begin_checkout` with verified `items` payload, single-bind & per-page dedup guards, consent-respecting checks, and resilient `try/catch` initialization)
+  - `scripts/test_analytics.js` (new 11-test behavioral regression suite executing the real `docs/site-config.js` in a DOM/window sandbox)
+  - `reports/gumroad-cutflow-2026-11-27/GA4_CROSS_DOMAIN_OWNER_ACTION.md` (new 2-minute owner manual action handoff for GA4 cross-domain rules)
+  - `reports/gumroad-cutflow-2026-11-27/GUMROAD_ANALYTICS_SUPPORT_DRAFT.md` (new sanitized, ready-to-send Gumroad technical support request â€” **UNSENT**, awaiting owner authorization)
+  - `reports/gumroad-cutflow-2026-11-27/FIRST_SALE_MONITORING_CHECKLIST.md` (updated with explicit separation of native purchase instrumentation vs. actual sale delivery and first-party funnel context)
+  - `reports/gumroad-cutflow-2026-11-27/34-first-party-desktop-ecommerce-qa.png` (new sanitized `1440Ã—900` desktop QA screenshot)
+  - `reports/gumroad-cutflow-2026-11-27/38-mobile-ecommerce-event-qa.png` (new sanitized `390Ã—844` mobile QA screenshot)
+  - `reports/gumroad-cutflow-2026-11-27/EXECUTION_REPORT.md` (updated in place, preserving all historical sections)
+- **Final Commit:** Recorded on `overhaul/2026-11-27-complete-repair` (`feat: complete CutFlow first-party ecommerce tracking`; not pushed, not deployed)
+- **Final Working-Tree Status:** Clean after commit
+
+---
+
+## B. First-Party Ecommerce Tracking
+
+### Baseline Audit (`docs/site-config.js` + `docs/cutflow-pro.html`)
+- **Existing GA4 Integration Reused:** Single centralized `initGA4()` in `docs/site-config.js` loading `https://www.googletagmanager.com/gtag/js?id=G-WQDDD9FCFY` once (`window.__apexGa4Initialized` guard + DOM `<script>` check, `send_page_view: true`, `anonymize_ip: true`). Zero inline `gtag.js` tags in `docs/cutflow-pro.html` or any other `docs/*.html`.
+- **Measurement ID:** `G-WQDDD9FCFY` (unchanged).
+- **Baseline Gap Identified:** Prior to this execution, `docs/site-config.js` emitted only custom events (`view_product_page`, `purchase_button_click`, `bundle_button_click`) and did **not** emit GA4's recommended ecommerce `view_item` or `begin_checkout` events with an `items` array and verified Gumroad product ID `txxkel`. (Earlier GA4 `begin_checkout` observations came from the legacy pre-overhaul root `cutflow-pro.html`, which lacked an `items` array and `item_id: "txxkel"`.)
+
+### Implemented First-Party Funnel (`page_view` â†’ `view_item` â†’ `begin_checkout`)
+- **`view_item` Result:** **PASS.** Implemented in `docs/site-config.js` via `buildEcommercePayload("cutflow")` on `/cutflow-pro` (and normalized `/cutflow-pro.html`), firing once per genuine page load after DOM ready through the existing `window.gtag` pipeline.
+- **`begin_checkout` Result:** **PASS.** Implemented in the single delegated click listener (`window.__apexTrackingBound` guard) when a visitor clicks `Buy CutFlow Pro â€” $49 Once â†’` (`a[data-product="cutflow"]`) or the bundle CTA (`a[data-product="bundle"]`), while preserving `purchase_button_click` / `bundle_button_click` for backward compatibility and QA parity. Navigation is never blocked or delayed, even if `gtag` throws or network analytics are blocked.
+- **Verified CutFlow Pro Ecommerce Payload (`view_item` & `begin_checkout`):**
+  ```json
+  {
+    "currency": "USD",
+    "value": 49,
+    "items": [
+      {
+        "item_id": "txxkel",
+        "item_name": "CutFlow Pro",
+        "price": 49,
+        "quantity": 1
+      }
+    ]
+  }
+  ```
+- **Live Network Observation (`http://127.0.0.1:8789/cutflow-pro`):**
+  - Single `GET https://www.googletagmanager.com/gtag/js?id=G-WQDDD9FCFY` (`HTTP 200`).
+  - Desktop (`1440Ã—900`) initial load: `_s=1` `POST /g/collect?...&tid=G-WQDDD9FCFY&en=page_view` (`HTTP 204`) and `_s=2` `POST /g/collect?...&tid=G-WQDDD9FCFY&cu=USD&dl=http%3A%2F%2F127.0.0.1%2Fcutflow-pro` (`HTTP 204`, GA4 batched `view_item` + `view_product_page` payload).
+  - Desktop CTA click (`Buy CutFlow Pro â€” $49 Once â†’`): `_s=3` `POST /g/collect?...&tid=G-WQDDD9FCFY&cu=USD&seg=1&dl=http%3A%2F%2F127.0.0.1%2Fcutflow-pro` (`HTTP 204`, GA4 batched `begin_checkout` + `purchase_button_click` payload), followed by `_s=4` Enhanced Measurement outbound `en=click` to `https://apexlocallabs.gumroad.com/l/cutflow-pro`.
+  - Mobile (`390Ã—844`) fresh load: `_s=1` `en=page_view` (`HTTP 204`) and `_s=2` `cu=USD` `view_item` batch (`HTTP 204`).
+  - *(Note: The Antigravity webview `networkRequests()` API does not expose raw `POST` request bodies, so individual batched `POST` lines were verified deterministically via `scripts/test_analytics.js` exercising the exact `docs/site-config.js` runtime, while live browser `g/collect` `HTTP 204` delivery with `tid=G-WQDDD9FCFY` and `cu=USD` confirmed end-to-end transmission. A follow-up GA4 Realtime browser check hit an upstream `RESOURCE_EXHAUSTED` (429) subagent quota error; prior verified Realtime evidence remains at `31-ga4-realtime-final.png`.)*
+- **Consent Handling:** **PASS.** `isAnalyticsAllowed()` respects both Google's standard `window["ga-disable-G-WQDDD9FCFY"] === true` opt-out flag and GA4 Consent Mode `analytics_storage: "denied"` entries in `window.dataLayer`; when denied, zero `gtag.js` scripts are injected and zero custom events are sent. No new consent banner or policy override was introduced.
+- **Duplicate-Event Verification:** **PASS.** `window.__apexGa4Initialized`, `window.__apexTrackingBound`, and `window.__apexViewItemFired[path]` prevent duplicate `gtag.js` loading, duplicate `view_item` on repeated initialization/DOMContentLoaded, and duplicate `begin_checkout` listeners, while fresh page loads legitimately emit a fresh `view_item`.
+- **No Fabricated Events:** **PASS.** Zero `add_to_cart` and zero `purchase` events are emitted by `docs/site-config.js`.
+
+---
+
+## C. Gumroad Native Diagnostics (Distinct from First-Party Tracking)
+
+First-party website events (`page_view` â†’ `view_item` â†’ `begin_checkout`) do **not** substitute for or conceal Gumroad's native platform events (`view_item` â†’ `add_to_cart` â†’ `purchase`).
+
+| Event (Gumroad Platform) | Documented Behavior | Native Configuration | Network Observation (`G-WQDDD9FCFY`) | GA4 Realtime Observation | 28-Day Events Report Observation | Final Status |
+| :--- | :--- | :--- | :--- | :--- | :--- | :--- |
+| `page_view` | Fires on storefront & checkout pages | Enabled (`G-WQDDD9FCFY`, `0` snippets, `0` dupes) | **OBSERVED** (`HTTP 204` on `apexlocallabs.gumroad.com/l/cutflow-pro` re-confirmed in this run; `gumroad.com/checkout` confirmed prior) | **OBSERVED** (`CutFlow Pro (Desktop Edition)` & `Gumroad` in `31-ga4-realtime-final.png`) | **OBSERVED** (`461` `page_view` events across `1,205` total) | **PASS** |
+| `view_item` | Fires on Gumroad product page load | Enabled (native GA4 toggle) | **NOT OBSERVED** (`0` requests on `apexlocallabs.gumroad.com/l/cutflow-pro` re-confirmed in this run) | **NOT OBSERVED** (`0`) | **NOT OBSERVED** (`0`) | **FAIL (Upstream Gumroad issue)** |
+| `add_to_cart` | Fires on `"I want this!"` click | Enabled (native GA4 toggle) | **NOT OBSERVED** (`0` requests in prior end-to-end checkout run; not fabricated first-party) | **NOT OBSERVED** (`0`) | **NOT OBSERVED** (`0`) | **FAIL (Upstream Gumroad issue)** |
+| `purchase` | Fires on completed purchase | Enabled (`G-WQDDD9FCFY` + `$0` free-sale toggle enabled, `0` custom snippets) | **NOT TESTED** (no real/fake payment submitted) | **PENDING** (`0` legitimate sales yet) | **PENDING** (`0` legitimate sales yet) | **Instrumentation PASS / Delivery PENDING LEGITIMATE SALE** |
+
+---
+
+## D. Cross-Domain Configuration
+
+- **Required Customer-Facing Hostnames:** `getapexlocal.com`, `apexlocallabs.gumroad.com`, `gumroad.com` (explicitly excluding `gumroad-analytics.com`).
+- **Owner Save Completed:** **NO (BLOCKED)** â€” No approved authenticated desktop Chrome automation channel is attached, and `tagmanager.google.com/lite/` remains blocked by Google's `HTTP 401` auth boundary inside the isolated webview (`10-ga4-cross-domain-iframe-blocked.png`).
+- **Rules Persisted:** **BLOCKED** (awaiting 2-minute owner save).
+- **Owner Manual Action Handoff:** Created at `reports/gumroad-cutflow-2026-11-27/GA4_CROSS_DOMAIN_OWNER_ACTION.md`.
+- **Linker (`_gl`) & Session Continuity (Preserved Accurate State):**
+  - **Hop 1 (`getapexlocal.com/cutflow-pro` â†’ `apexlocallabs.gumroad.com/l/cutflow-pro`):** **FAIL** (`_gl=` absent until owner saves GA4 cross-domain rules).
+  - **Hop 2 (`apexlocallabs.gumroad.com/l/cutflow-pro` â†’ `gumroad.com/checkout`):** **PARTIAL** (Gumroad appends `_gl=` with `_ga` and `_ga_6LJN6D94N6`; `_ga_WQDDD9FCFY` awaits owner GA4 rule save).
+  - **Session Continuity:** **PARTIAL** (same-domain `getapexlocal.com` matches and Gumroad storefrontâ†’checkout matches; cross-domain Hop 1 awaits GA4 Admin save).
+
+---
+
+## E. Gumroad Support Escalation
+
+- **Exact Reproduction & Evidence:** Documented cleanly with account `apexlocallabs`, product `txxkel` (`CutFlow Pro`), measurement ID `G-WQDDD9FCFY`, `0` custom snippets, `0` duplicate tag loaders, active `page_view` `HTTP 204` delivery, `0` `view_item` and `0` `add_to_cart` across live network, GA4 Realtime, and GA4 28-day Events reports, plus explicit distinction from first-party `begin_checkout`. All customer data, cookies, tokens, and raw `cid`/`sid` identifiers removed.
+- **Draft Location:** `reports/gumroad-cutflow-2026-11-27/GUMROAD_ANALYTICS_SUPPORT_DRAFT.md`
+- **Owner Authorization to Send:** **NOT YET AUTHORIZED â€” UNSENT.** Ready for owner review; no ticket or email was submitted automatically.
+
+---
+
+## F. First-Sale Readiness
+
+- **Checklist Location:** `reports/gumroad-cutflow-2026-11-27/FIRST_SALE_MONITORING_CHECKLIST.md`
+- **Native Purchase Instrumentation State:** **PASS** (Gumroad GA4 enabled for `G-WQDDD9FCFY`, free-sale toggle enabled, `0` custom receipt snippets, `0` duplicate loaders).
+- **Actual Sale Delivery Status:** **PENDING LEGITIMATE SALE** (zero fake purchases or synthetic events created; Gumroad sales records remain authoritative).
+
+---
+
+## G. Tests & Evidence
+
+### Automated Regression Suites
+- **First-Party Analytics Regression Suite (`node scripts/test_analytics.js`):** **PASS â€” 11/11 tests passed** (exit code `0`) covering `view_item` parameters, single-fire deduplication, non-product page exclusion, `begin_checkout` parameters & deduplication, bundle vs. affiliate handling, error-resilient CTA navigation when `gtag` throws, denied consent (`ga-disable` & Consent Mode `analytics_storage: denied`), single `gtag.js` loader, zero fabricated `add_to_cart`, and zero fabricated `purchase`.
+- **Finance Regression Suite (`node scripts/test_finance.js`):** **PASS â€” 16/16 test groups passed** (exit code `0`).
+- **JavaScript Syntax Checks (`node --check`):** **PASS â€” 7/7 files passed** (all `6/6` JS files in `docs/` + `scripts/test_analytics.js`, all exit code `0`).
+
+### Browser QA & Sanitized Evidence (`reports/gumroad-cutflow-2026-11-27/`)
+- **Desktop QA (`1440Ã—900`):** **PASS** â€” `34-first-party-desktop-ecommerce-qa.png` (`CutFlow Pro`, `$49`, Buy CTA visible, `0` broken images, `0` console errors, `0` horizontal overflow, `1` `gtag/js` load, `g/collect` `HTTP 204` for `page_view`, `view_item`, and `begin_checkout`, clean CTA navigation to `https://apexlocallabs.gumroad.com/l/cutflow-pro`).
+- **Mobile QA (`390Ã—844`):** **PASS** â€” `38-mobile-ecommerce-event-qa.png` (`0` horizontal overflow `375.2 <= 390`, `0` broken images, `0` console errors, `$49` & Buy CTA visible, `g/collect` `HTTP 204` for `page_view` and `view_item`).
+- **Preserved Prior Evidence:** `03-gumroad-thumbnail-editor-verified.png`, `04-product-public-desktop-preview.png`, `05-product-public-mobile-preview.png`, `06-checkout-transition-sanitized.png`, `10-ga4-cross-domain-iframe-blocked.png`, `31-ga4-realtime-final.png`.
+
+---
+
+## H. Remaining Blockers (Owner Actions Only)
+
+1. **GA4 Cross-Domain Rules (Owner Desktop Browser, ~2 min):** Follow `reports/gumroad-cutflow-2026-11-27/GA4_CROSS_DOMAIN_OWNER_ACTION.md` to save `getapexlocal.com`, `apexlocallabs.gumroad.com`, and `gumroad.com` in GA4 Admin and verify `_gl=` on Hop 1.
+2. **Gumroad Support Ticket (Owner Review & Send):** Review and, if approved, send `reports/gumroad-cutflow-2026-11-27/GUMROAD_ANALYTICS_SUPPORT_DRAFT.md` to Gumroad Support regarding missing native `view_item` and `add_to_cart` events.
+3. **Production Deployment (When Ready):** Deploy the `overhaul/2026-11-27-complete-repair` `docs/` build to `getapexlocal.com` so the new first-party `view_item` and `begin_checkout` (`items: [{ item_id: "txxkel" }]`) implementation goes live in production.
+4. **First Legitimate Sale Verification:** Follow `reports/gumroad-cutflow-2026-11-27/FIRST_SALE_MONITORING_CHECKLIST.md` after the first genuine customer purchases CutFlow Pro.
+
+---
+
+## Final Acceptance Matrix (First-Party Ecommerce & Gumroad Closeout)
+
+| Workstream | Result |
+|---|---|
+| Repository checkpoint | PASS |
+| Starting commit verified | PASS |
+| Existing report reviewed | PASS |
+| First-party analytics baseline | PASS |
+| Existing GA4 loader reused | PASS |
+| First-party `view_item` implementation | PASS |
+| `view_item` network observation | PASS |
+| Correct product item ID | PASS |
+| Correct product name | PASS |
+| Correct price and currency | PASS |
+| Correct item quantity | PASS |
+| `view_item` duplication audit | PASS |
+| Consent implementation | PASS |
+| `begin_checkout` preserved | PASS |
+| `begin_checkout` parameters | PASS |
+| `begin_checkout` duplication audit | PASS |
+| Checkout CTA navigation | PASS |
+| Fabricated `add_to_cart` avoided | PASS |
+| Gumroad native `view_item` | FAIL |
+| Gumroad native `add_to_cart` | FAIL |
+| Native purchase configuration | PASS |
+| Actual purchase event | PENDING LEGITIMATE SALE |
+| Support request drafted | PASS |
+| Support request sent | ONLY WITH OWNER AUTHORIZATION (UNSENT) |
+| GA4 cross-domain rules | BLOCKED |
+| `_gl` Hop 1 | FAIL |
+| `_gl` Hop 2 | PARTIAL |
+| Session continuity | PARTIAL |
+| Desktop QA | PASS |
+| Mobile QA | PASS |
+| First-sale checklist | PASS |
+| Finance regression | PASS |
+| Analytics regression tests | PASS |
+| JavaScript syntax tests | PASS |
+| Security and privacy | PASS |
+| Evidence collection | PASS |
+| Execution report | PASS |
+| Final Git commit | PASS |
 | Clean working tree | PASS |

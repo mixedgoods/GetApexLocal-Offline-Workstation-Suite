@@ -1,0 +1,337 @@
+"use strict";
+const assert = require("assert");
+const fs = require("fs");
+const path = require("path");
+const vm = require("vm");
+
+const SITE_CONFIG_PATH = path.resolve(__dirname, "..", "docs", "site-config.js");
+const SITE_CONFIG_SRC = fs.readFileSync(SITE_CONFIG_PATH, "utf8");
+
+let passed = 0;
+function test(name, fn) {
+  fn();
+  passed++;
+  console.log("  PASS:", name);
+}
+
+/**
+ * Create a lightweight browser-like sandbox that runs the real docs/site-config.js
+ * and captures script injections, dataLayer/gtag calls, and DOM click behavior.
+ */
+function createSandbox(options) {
+  const opts = options || {};
+  const pathname = opts.pathname || "/cutflow-pro";
+  const headChildren = [];
+  const docListeners = {};
+  const anchors = opts.anchors || [
+    {
+      tagName: "A",
+      attrs: {
+        "data-product": "cutflow",
+        href: "https://apexlocallabs.gumroad.com/l/cutflow-pro",
+        target: "_blank",
+        rel: "noopener"
+      },
+      href: "https://apexlocallabs.gumroad.com/l/cutflow-pro",
+      textContent: "Buy CutFlow Pro — $49 Once →"
+    }
+  ];
+
+  // Normalize mock anchors with DOM methods
+  const normalizedAnchors = anchors.map((a) => {
+    const node = {
+      tagName: "A",
+      attrs: Object.assign({}, a.attrs),
+      href: a.href || (a.attrs && a.attrs.href) || "",
+      textContent: a.textContent || "",
+      getAttribute(k) {
+        return Object.prototype.hasOwnProperty.call(this.attrs, k) ? this.attrs[k] : null;
+      },
+      setAttribute(k, v) {
+        this.attrs[k] = String(v);
+        if (k === "href") this.href = String(v);
+      },
+      closest(sel) {
+        return sel === "a" ? this : null;
+      }
+    };
+    return node;
+  });
+
+  if (opts.preExistingGtagScript) {
+    headChildren.push({
+      tagName: "SCRIPT",
+      src: "https://www.googletagmanager.com/gtag/js?id=G-WQDDD9FCFY"
+    });
+  }
+
+  const document = {
+    readyState: opts.readyState || "complete",
+    head: {
+      appendChild(el) {
+        headChildren.push(el);
+        return el;
+      }
+    },
+    body: {
+      style: {},
+      appendChild() {}
+    },
+    createElement(tag) {
+      return {
+        tagName: String(tag).toUpperCase(),
+        async: false,
+        src: "",
+        style: {},
+        attrs: {},
+        setAttribute(k, v) { this.attrs[k] = String(v); },
+        addEventListener() {}
+      };
+    },
+    querySelector(sel) {
+      if (sel.indexOf("googletagmanager.com/gtag/js") !== -1) {
+        return headChildren.find((c) => c.src && c.src.indexOf("googletagmanager.com/gtag/js") !== -1) || null;
+      }
+      return null;
+    },
+    querySelectorAll(sel) {
+      if (sel === "a[data-product]") {
+        return normalizedAnchors.filter((a) => a.getAttribute("data-product") !== null);
+      }
+      return [];
+    },
+    getElementById() {
+      return null;
+    },
+    addEventListener(type, fn) {
+      docListeners[type] = docListeners[type] || [];
+      docListeners[type].push(fn);
+    }
+  };
+
+  const windowObj = {
+    location: { pathname: pathname, search: "", hash: "" },
+    document: document,
+    dataLayer: Array.isArray(opts.initialDataLayer) ? opts.initialDataLayer.slice() : []
+  };
+
+  if (opts.gaDisable) {
+    windowObj["ga-disable-G-WQDDD9FCFY"] = true;
+  }
+  if (typeof opts.customGtag === "function") {
+    windowObj.gtag = opts.customGtag;
+  }
+
+  windowObj.window = windowObj;
+  windowObj.self = windowObj;
+
+  const context = vm.createContext(windowObj);
+  vm.runInContext(SITE_CONFIG_SRC, context, { filename: "docs/site-config.js" });
+
+  function getEvents() {
+    return (windowObj.dataLayer || [])
+      .map((entry) => Array.from(entry))
+      .filter((arr) => arr[0] === "event")
+      .map((arr) => ({ name: arr[1], params: JSON.parse(JSON.stringify(arr[2] || {})) }));
+  }
+
+  function clickAnchor(anchorIndex) {
+    const anchor = normalizedAnchors[anchorIndex || 0];
+    let defaultPrevented = false;
+    const ev = {
+      target: anchor,
+      defaultPrevented: false,
+      preventDefault() {
+        defaultPrevented = true;
+        this.defaultPrevented = true;
+      }
+    };
+    const listeners = docListeners.click || [];
+    for (const fn of listeners) {
+      fn(ev);
+    }
+    return { anchor, defaultPrevented };
+  }
+
+  function triggerDOMContentLoaded() {
+    const listeners = docListeners.DOMContentLoaded || [];
+    for (const fn of listeners) {
+      fn();
+    }
+  }
+
+  function rerunScript() {
+    vm.runInContext(SITE_CONFIG_SRC, context, { filename: "docs/site-config.js" });
+  }
+
+  return {
+    window: windowObj,
+    document,
+    headChildren,
+    anchors: normalizedAnchors,
+    getEvents,
+    clickAnchor,
+    triggerDOMContentLoaded,
+    rerunScript
+  };
+}
+
+console.log("=== Apex Local Labs First-Party GA4 Ecommerce Analytics Test Suite ===");
+
+test("1. view_item fires on /cutflow-pro with exact GA4 ecommerce parameters", () => {
+  const sb = createSandbox({ pathname: "/cutflow-pro" });
+  const viewItems = sb.getEvents().filter((e) => e.name === "view_item");
+  assert.strictEqual(viewItems.length, 1, "Expected exactly 1 view_item event");
+  const p = viewItems[0].params;
+  assert.strictEqual(p.currency, "USD");
+  assert.strictEqual(p.value, 49);
+  assert.ok(Array.isArray(p.items) && p.items.length === 1, "Expected 1 item in items array");
+  assert.deepStrictEqual(p.items[0], {
+    item_id: "txxkel",
+    item_name: "CutFlow Pro",
+    price: 49,
+    quantity: 1
+  });
+});
+
+test("2. view_item fires once per genuine page view (no duplicates on re-init or DOMContentLoaded)", () => {
+  const sb = createSandbox({ pathname: "/cutflow-pro.html", readyState: "loading" });
+  assert.strictEqual(sb.getEvents().filter((e) => e.name === "view_item").length, 0);
+  sb.triggerDOMContentLoaded();
+  sb.triggerDOMContentLoaded();
+  sb.rerunScript();
+  const viewItems = sb.getEvents().filter((e) => e.name === "view_item");
+  assert.strictEqual(viewItems.length, 1, "Expected exactly 1 view_item even after duplicate triggers");
+
+  // A fresh page load (new window) legitimately fires a fresh view_item
+  const sbFresh = createSandbox({ pathname: "/cutflow-pro" });
+  assert.strictEqual(sbFresh.getEvents().filter((e) => e.name === "view_item").length, 1);
+});
+
+test("3. view_item does NOT fire on non-product pages such as homepage /", () => {
+  const sb = createSandbox({ pathname: "/" });
+  const viewItems = sb.getEvents().filter((e) => e.name === "view_item");
+  assert.strictEqual(viewItems.length, 0);
+});
+
+test("4. begin_checkout fires once on CutFlow Pro CTA click with exact item payload", () => {
+  const sb = createSandbox({ pathname: "/cutflow-pro" });
+  const result = sb.clickAnchor(0);
+  assert.strictEqual(result.defaultPrevented, false, "CTA navigation must not be prevented");
+  assert.strictEqual(result.anchor.href, "https://apexlocallabs.gumroad.com/l/cutflow-pro");
+
+  const checkouts = sb.getEvents().filter((e) => e.name === "begin_checkout");
+  assert.strictEqual(checkouts.length, 1, "Expected exactly 1 begin_checkout event");
+  const p = checkouts[0].params;
+  assert.strictEqual(p.currency, "USD");
+  assert.strictEqual(p.value, 49);
+  assert.deepStrictEqual(p.items, [
+    {
+      item_id: "txxkel",
+      item_name: "CutFlow Pro",
+      price: 49,
+      quantity: 1
+    }
+  ]);
+});
+
+test("5. begin_checkout is NOT duplicated when script re-executes", () => {
+  const sb = createSandbox({ pathname: "/cutflow-pro" });
+  sb.rerunScript();
+  sb.clickAnchor(0);
+  const checkouts = sb.getEvents().filter((e) => e.name === "begin_checkout");
+  assert.strictEqual(checkouts.length, 1, "Expected 1 begin_checkout without duplicate click listeners");
+});
+
+test("6. Bundle CTA emits begin_checkout with bundle item; affiliate link does NOT emit begin_checkout", () => {
+  const sb = createSandbox({
+    pathname: "/cutflow-pro",
+    anchors: [
+      {
+        attrs: { "data-product": "bundle", href: "https://apexlocallabs.gumroad.com/l/apex-pro-bundle" },
+        textContent: "Or Get All 6 Tools ($179)"
+      },
+      {
+        attrs: { "data-product": "affiliate", href: "https://apexlocallabs.gumroad.com/affiliates" },
+        textContent: "Affiliates"
+      }
+    ]
+  });
+  sb.clickAnchor(0);
+  sb.clickAnchor(1);
+
+  const checkouts = sb.getEvents().filter((e) => e.name === "begin_checkout");
+  assert.strictEqual(checkouts.length, 1);
+  assert.strictEqual(checkouts[0].params.value, 179);
+  assert.strictEqual(checkouts[0].params.currency, "USD");
+  assert.strictEqual(checkouts[0].params.items[0].item_id, "nvaeer");
+  assert.strictEqual(checkouts[0].params.items[0].quantity, 1);
+
+  const affiliates = sb.getEvents().filter((e) => e.name === "affiliate_referral_click");
+  assert.strictEqual(affiliates.length, 1);
+});
+
+test("7. Navigation works cleanly when analytics/gtag throws an error", () => {
+  const sb = createSandbox({
+    pathname: "/cutflow-pro",
+    customGtag() {
+      throw new Error("Simulated blocked analytics transport");
+    }
+  });
+  let threw = false;
+  let clickResult = null;
+  try {
+    clickResult = sb.clickAnchor(0);
+  } catch (e) {
+    threw = true;
+  }
+  assert.strictEqual(threw, false, "Analytics failure must never throw during CTA click");
+  assert.strictEqual(clickResult.defaultPrevented, false);
+  assert.strictEqual(clickResult.anchor.href, "https://apexlocallabs.gumroad.com/l/cutflow-pro");
+});
+
+test("8. Denied analytics consent (ga-disable flag & Consent Mode denied) is strictly respected", () => {
+  // Case A: Google standard ga-disable flag
+  const sbDisabled = createSandbox({ pathname: "/cutflow-pro", gaDisable: true });
+  sbDisabled.clickAnchor(0);
+  assert.strictEqual(sbDisabled.headChildren.length, 0, "No gtag.js script should load when ga-disable is true");
+  assert.strictEqual(sbDisabled.getEvents().length, 0, "No events should fire when ga-disable is true");
+
+  // Case B: GA4 Consent Mode analytics_storage: denied
+  const sbDenied = createSandbox({
+    pathname: "/cutflow-pro",
+    initialDataLayer: [["consent", "default", { analytics_storage: "denied" }]]
+  });
+  sbDenied.clickAnchor(0);
+  assert.strictEqual(sbDenied.headChildren.length, 0, "No gtag.js script should load when consent is denied");
+  assert.strictEqual(sbDenied.getEvents().length, 0, "No events should fire when analytics_storage is denied");
+});
+
+test("9. Single Google tag loader — zero duplicate gtag.js scripts", () => {
+  const sb = createSandbox({ pathname: "/cutflow-pro" });
+  sb.rerunScript();
+  const gtagScripts = sb.headChildren.filter((s) => s.src && s.src.indexOf("googletagmanager.com/gtag/js") !== -1);
+  assert.strictEqual(gtagScripts.length, 1);
+  assert.strictEqual(gtagScripts[0].src, "https://www.googletagmanager.com/gtag/js?id=G-WQDDD9FCFY");
+
+  // If a gtag.js tag already exists in <head>, do not inject a second one
+  const sbPre = createSandbox({ pathname: "/cutflow-pro", preExistingGtagScript: true });
+  const preScripts = sbPre.headChildren.filter((s) => s.src && s.src.indexOf("googletagmanager.com/gtag/js") !== -1);
+  assert.strictEqual(preScripts.length, 1);
+});
+
+test("10. No add_to_cart event is ever fabricated by first-party site", () => {
+  const sb = createSandbox({ pathname: "/cutflow-pro" });
+  sb.clickAnchor(0);
+  const addToCarts = sb.getEvents().filter((e) => e.name === "add_to_cart");
+  assert.strictEqual(addToCarts.length, 0, "First-party site must never fabricate add_to_cart");
+});
+
+test("11. No purchase event ever fires without a legitimate Gumroad purchase", () => {
+  const sb = createSandbox({ pathname: "/cutflow-pro" });
+  sb.clickAnchor(0);
+  const purchases = sb.getEvents().filter((e) => e.name === "purchase");
+  assert.strictEqual(purchases.length, 0, "First-party site must never fabricate purchase");
+});
+
+console.log(`\nALL ${passed} ANALYTICS REGRESSION TESTS PASSED.`);
