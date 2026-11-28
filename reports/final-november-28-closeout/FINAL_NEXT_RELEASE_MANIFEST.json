@@ -1,0 +1,71 @@
+{
+  "generated_at_local": "2026-11-28T12:41:47.797991-06:00",
+  "readiness_classification": "READY FOR OWNER DEPLOYMENT APPROVAL",
+  "current_production": {
+    "deployment_id": "192e31c4-24ab-4562-bb73-ab56b877bcb1",
+    "pages_url": "https://192e31c4.getapexlocal.pages.dev",
+    "domain": "https://getapexlocal.com",
+    "project": "getapexlocal",
+    "account_id": "9840f253689c06964ded96c068445e05",
+    "branch": "main",
+    "verified_source_commit": "4db67271d2ca98a40499bb809361500fe83a766a",
+    "rollback_deployment_id": "5285d90b-f778-4710-b3b7-2859d04adba7"
+  },
+  "release_candidate": {
+    "branch": "overhaul/2026-11-27-complete-repair",
+    "pre_closeout_head": "4516016902c762209875dc88af274bbc6e13933a",
+    "publishing_directory": "docs/",
+    "build_command": "Static docs/ directory (no bundler build required)",
+    "build_result": "PASS (all static assets, routes, JSON-LD, sitemap XML, ZIP integrity verified)",
+    "docs_files_changed_since_deployed_commit": [
+      {
+        "path": "docs/site-config.js",
+        "change_type": "modified",
+        "bytes": 17013,
+        "sha256": "745708ecdc10f8d4ffbbf247869027b97eecc16953edbd6ee3a27cafd65c2a94",
+        "summary": "Adds all 5 remaining verified Gumroad permalink IDs (mvotk, qmmcoba, qlony, usbok, lukbvy) alongside nvaeer and txxkel for complete 7-product GA4 ecommerce tracking."
+      },
+      {
+        "path": "docs/compare/index.html",
+        "change_type": "modified",
+        "bytes": 103026,
+        "sha256": "b8a5ea7005b3af50b31f89233ada131bf67714b12eeece048b704d649bd08586",
+        "summary": "Adds visible-on-focus skip-link (<a class='skip-link' href='#main-content'>) and id='main-content' landmark."
+      },
+      {
+        "path": "docs/assets/media/Apex_Local_Labs_Affiliate_Media_Kit.zip",
+        "change_type": "modified",
+        "bytes": 19610284,
+        "sha256": "c15a6d09399c63a4fda89310e438f224312fcab026c7eb8c95a2ffa2641d2e2d",
+        "summary": "Rebuilt Gumroad-only Affiliate Media Kit ZIP (39/39 unique entries, 0 Whop refs, clean logo filename, FTC disclosure, Windows 10/11 & AgencyPixel internet notes). NOTE: Purge Cloudflare immutable cache on deploy."
+      }
+    ],
+    "file_change_counts_in_docs": {
+      "new": 0,
+      "modified": 3,
+      "deleted": 0
+    }
+  },
+  "test_suite_results": {
+    "analytics_regression": "PASS (17/17)",
+    "finance_regression": "PASS (16/16)",
+    "js_syntax": "PASS (8/8)",
+    "git_diff_check": "PASS (0 errors)",
+    "sitemap_live_200": "PASS (92/92)",
+    "jsonld_valid": "PASS (83/83)",
+    "gumroad_public_catalog": "PASS (7/7 HTTP 200)",
+    "affiliate_zip_integrity": "PASS (39/39 entries, testzip=None)",
+    "local_assets_and_links": "PASS (0 missing, 0 case mismatches)",
+    "browser_qa_desktop_mobile": "PASS (0 console errors, 0 broken assets, 0px mobile overflow)"
+  },
+  "separate_owner_decisions_not_bundled_in_this_candidate": [
+    "60 comparison pages (300 legacy Whop CTAs + 64 missing skip links) \u2014 fully audited in COMPARE_CTA_MIGRATION_AUDIT.md; awaiting owner approval before mass-updating generated pSEO HTML.",
+    "HSTS header (Strict-Transport-Security: max-age=31536000) \u2014 isolated and tested 15/15 PASS in review/cutflow-hsts worktree; awaiting owner merge/deploy approval."
+  ],
+  "blocked_by_external_account_access": [
+    "GA4 Admin cross-domain rules save (G-WQDDD9FCFY / stream 16323207084) + subsequent Hop 1/Hop 2 _gl verification.",
+    "Google Search Console indexing verification (sc-domain:getapexlocal.com).",
+    "First legitimate Gumroad sale purchase-event verification (PENDING LEGITIMATE SALE)."
+  ],
+  "deployment_restrictions": "NO PRODUCTION DEPLOYMENT PERFORMED. Publishing to Cloudflare Pages and pushing to GitHub both require explicit owner authorization."
+}

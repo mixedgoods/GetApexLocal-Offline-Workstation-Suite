@@ -1,0 +1,56 @@
+{
+  "timestamp_local": "2026-11-28T12:37:03.581456-06:00",
+  "sitemap_url_count": 92,
+  "sitemap_unique_urls": 92,
+  "sitemap_live_200_count": 92,
+  "sitemap_non_200": [],
+  "sitemap_redirected": [],
+  "robots_txt_has_sitemap": true,
+  "html_pages_audited": 97,
+  "missing_titles": [
+    "googlec63f7e8032408675.html"
+  ],
+  "missing_descriptions": [
+    "googlec63f7e8032408675.html"
+  ],
+  "missing_canonicals": [
+    "googlec63f7e8032408675.html"
+  ],
+  "noindex_pages": [
+    "404.html"
+  ],
+  "duplicate_titles": {
+    "Free Browser Calculators & Reseller Utilities | Apex Local Labs": [
+      "free-tools.html",
+      "free.html"
+    ]
+  },
+  "duplicate_descriptions": {
+    "Free client-side calculators for liquidation pallet max-bid & ROI, Whatnot US tiered seller fees, eBay vs. Whatnot comparisons, silence time estimation, and instant CSV/phone cleaning.": [
+      "free-tools.html",
+      "free.html"
+    ]
+  },
+  "duplicate_canonicals": {
+    "https://getapexlocal.com/free": [
+      "free-tools.html",
+      "free.html"
+    ]
+  },
+  "jsonld": {
+    "total_blocks": 83,
+    "valid_blocks": 83,
+    "invalid_blocks": [],
+    "types": {
+      "WebApplication": 6
+    },
+    "aggregate_or_review_ratings_found": []
+  },
+  "compare_seo_summary": {
+    "compare_file_count": 65,
+    "min_word_count": 475,
+    "max_word_count": 2799,
+    "avg_word_count": 585.8,
+    "duplicate_compare_titles": {}
+  }
+}

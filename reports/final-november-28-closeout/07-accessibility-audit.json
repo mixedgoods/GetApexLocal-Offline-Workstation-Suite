@@ -1,0 +1,1639 @@
+{
+  "timestamp_local": "2026-11-28T12:37:03.581456-06:00",
+  "method": "Full static DOM/HTML + CSS audit across all 97 published HTML pages (plus live browser keyboard/focus verification on representative routes). Not a formal WCAG 2.1 AA certification.",
+  "css_checks": {
+    "has_skip_link_styles": true,
+    "has_focus_visible": true,
+    "has_reduced_motion": true
+  },
+  "total_pages_audited": 97,
+  "pages_with_skip_link": 21,
+  "pages_missing_skip_link": [
+    "docs/b-stock-manifest-guide.html",
+    "docs/clean-large-csv-guide.html",
+    "docs/compare/agencypixel-vs-builtwith.html",
+    "docs/compare/agencypixel-vs-hunter.html",
+    "docs/compare/agencypixel-vs-similartech.html",
+    "docs/compare/agencypixel-vs-wappalyzer.html",
+    "docs/compare/b-stock-auction-max-bid-modeler.html",
+    "docs/compare/b-stock-manifest-analyzer.html",
+    "docs/compare/b2b-pixel-detector-for-cold-outreach.html",
+    "docs/compare/builtwith-clay-alternative.html",
+    "docs/compare/builtwith-offline-alternative.html",
+    "docs/compare/bulk-email-deduplication-for-instantly.html",
+    "docs/compare/bulk-email-deduplication-for-smartlead.html",
+    "docs/compare/bulk-phone-number-e164-normalizer.html",
+    "docs/compare/bulq-manifest-salvage-evaluator.html",
+    "docs/compare/capcut-pro-offline-alternative.html",
+    "docs/compare/clay-offline-alternative.html",
+    "docs/compare/clipbounty-vs-capcut.html",
+    "docs/compare/clipbounty-vs-klap.html",
+    "docs/compare/clipbounty-vs-opus-clip.html",
+    "docs/compare/clipbounty-vs-vidyo-ai.html",
+    "docs/compare/crosslist-offline-alternative.html",
+    "docs/compare/csv-lead-cleaning-for-gohighlevel.html",
+    "docs/compare/cutflow-pro-vs-capcut-pro.html",
+    "docs/compare/cutflow-pro-vs-descript.html",
+    "docs/compare/cutflow-pro-vs-recut.html",
+    "docs/compare/cutflow-pro-vs-timebolt.html",
+    "docs/compare/datascrubber-vs-clay.html",
+    "docs/compare/datascrubber-vs-neverbounce.html",
+    "docs/compare/datascrubber-vs-openrefine.html",
+    "docs/compare/datascrubber-vs-zerobounce.html",
+    "docs/compare/davinci-resolve-silence-cut-xml-generator.html",
+    "docs/compare/descript-offline-alternative.html",
+    "docs/compare/ebay-batch-csv-upload-for-liquidators.html",
+    "docs/compare/facebook-pixel-scanner-for-lead-gen.html",
+    "docs/compare/hunter-io-offline-alternative.html",
+    "docs/compare/klap-offline-alternative.html",
+    "docs/compare/liquidation-pallet-bidding-calculator.html",
+    "docs/compare/list-perfectly-offline-alternative.html",
+    "docs/compare/munch-offline-alternative.html",
+    "docs/compare/neverbounce-offline-alternative.html",
+    "docs/compare/offline-jump-cut-editor-for-course-creators.html",
+    "docs/compare/offline-silence-remover-for-podcasters.html",
+    "docs/compare/openrefine-offline-alternative.html",
+    "docs/compare/opus-clip-alternative.html",
+    "docs/compare/opus-clip-offline-alternative.html",
+    "docs/compare/palletprofit-vs-bstock-calculator.html",
+    "docs/compare/palletprofit-vs-excel-manifest-calc.html",
+    "docs/compare/premiere-pro-jump-cut-xml-export.html",
+    "docs/compare/recut-offline-alternative.html",
+    "docs/compare/salvage-manifest-profit-margin-calculator.html",
+    "docs/compare/shopify-store-detector-for-ecom-agencies.html",
+    "docs/compare/showbuilder-pro-vs-list-perfectly.html",
+    "docs/compare/showbuilder-pro-vs-vendoo.html",
+    "docs/compare/similartech-offline-alternative.html",
+    "docs/compare/split-screen-shorts-for-streamers.html",
+    "docs/compare/tiktok-reaction-split-screen-generator.html",
+    "docs/compare/timebolt-alternative.html",
+    "docs/compare/timebolt-offline-alternative.html",
+    "docs/compare/twitch-clip-to-vertical-short-converter.html",
+    "docs/compare/vendoo-offline-alternative.html",
+    "docs/compare/vidyo-ai-offline-alternative.html",
+    "docs/compare/vizard-offline-alternative.html",
+    "docs/compare/wappalyzer-offline-alternative.html",
+    "docs/compare/whatnot-bulk-csv-inventory-builder.html",
+    "docs/compare/zerobounce-offline-alternative.html",
+    "docs/compare-silence-removers.html",
+    "docs/embed/clip-calc.html",
+    "docs/embed/pallet-calc.html",
+    "docs/free-phone-email-formatter.html",
+    "docs/free-video-silence-estimator.html",
+    "docs/googlec63f7e8032408675.html",
+    "docs/tools/clipper-saas-comparison/index.html",
+    "docs/tools/csv-bounce-estimator/index.html",
+    "docs/tools/pixel-loss-estimator/index.html",
+    "docs/tools/silence-retention-calculator/index.html"
+  ],
+  "pages_missing_main_landmark": [
+    "docs/embed/clip-calc.html",
+    "docs/googlec63f7e8032408675.html"
+  ],
+  "issue_type_counts": {
+    "heading_skips": 4,
+    "missing_skip_link": 76,
+    "missing_main_landmark": 2,
+    "missing_html_lang": 1,
+    "missing_title": 1,
+    "missing_h1": 1,
+    "unlabeled_inputs": 4
+  },
+  "pages": [
+    {
+      "page": "docs/404.html",
+      "html_lang": "en",
+      "has_skip_link": true,
+      "main_content_id_count": 1,
+      "has_main_landmark": true,
+      "h1_count": 1,
+      "heading_skips": [
+        "h1->h3"
+      ],
+      "missing_img_alt": 0,
+      "unlabeled_buttons": 0,
+      "unlabeled_inputs": 0,
+      "duplicate_ids": [],
+      "issues": [
+        "heading_skips:1"
+      ]
+    },
+    {
+      "page": "docs/about.html",
+      "html_lang": "en",
+      "has_skip_link": true,
+      "main_content_id_count": 1,
+      "has_main_landmark": true,
+      "h1_count": 1,
+      "heading_skips": [],
+      "missing_img_alt": 0,
+      "unlabeled_buttons": 0,
+      "unlabeled_inputs": 0,
+      "duplicate_ids": [],
+      "issues": []
+    },
+    {
+      "page": "docs/agencypixel-hunter.html",
+      "html_lang": "en",
+      "has_skip_link": true,
+      "main_content_id_count": 1,
+      "has_main_landmark": true,
+      "h1_count": 1,
+      "heading_skips": [],
+      "missing_img_alt": 0,
+      "unlabeled_buttons": 0,
+      "unlabeled_inputs": 0,
+      "duplicate_ids": [],
+      "issues": []
+    },
+    {
+      "page": "docs/b-stock-manifest-guide.html",
+      "html_lang": "en",
+      "has_skip_link": false,
+      "main_content_id_count": 0,
+      "has_main_landmark": true,
+      "h1_count": 1,
+      "heading_skips": [],
+      "missing_img_alt": 0,
+      "unlabeled_buttons": 0,
+      "unlabeled_inputs": 0,
+      "duplicate_ids": [],
+      "issues": [
+        "missing_skip_link"
+      ]
+    },
+    {
+      "page": "docs/clean-large-csv-guide.html",
+      "html_lang": "en",
+      "has_skip_link": false,
+      "main_content_id_count": 0,
+      "has_main_landmark": true,
+      "h1_count": 1,
+      "heading_skips": [],
+      "missing_img_alt": 0,
+      "unlabeled_buttons": 0,
+      "unlabeled_inputs": 0,
+      "duplicate_ids": [],
+      "issues": [
+        "missing_skip_link"
+      ]
+    },
+    {
+      "page": "docs/clipbounty-studio.html",
+      "html_lang": "en",
+      "has_skip_link": true,
+      "main_content_id_count": 1,
+      "has_main_landmark": true,
+      "h1_count": 1,
+      "heading_skips": [],
+      "missing_img_alt": 0,
+      "unlabeled_buttons": 0,
+      "unlabeled_inputs": 0,
+      "duplicate_ids": [],
+      "issues": []
+    },
+    {
+      "page": "docs/compare/agencypixel-vs-builtwith.html",
+      "html_lang": "en",
+      "has_skip_link": false,
+      "main_content_id_count": 0,
+      "has_main_landmark": true,
+      "h1_count": 1,
+      "heading_skips": [],
+      "missing_img_alt": 0,
+      "unlabeled_buttons": 0,
+      "unlabeled_inputs": 0,
+      "duplicate_ids": [],
+      "issues": [
+        "missing_skip_link"
+      ]
+    },
+    {
+      "page": "docs/compare/agencypixel-vs-hunter.html",
+      "html_lang": "en",
+      "has_skip_link": false,
+      "main_content_id_count": 0,
+      "has_main_landmark": true,
+      "h1_count": 1,
+      "heading_skips": [],
+      "missing_img_alt": 0,
+      "unlabeled_buttons": 0,
+      "unlabeled_inputs": 0,
+      "duplicate_ids": [],
+      "issues": [
+        "missing_skip_link"
+      ]
+    },
+    {
+      "page": "docs/compare/agencypixel-vs-similartech.html",
+      "html_lang": "en",
+      "has_skip_link": false,
+      "main_content_id_count": 0,
+      "has_main_landmark": true,
+      "h1_count": 1,
+      "heading_skips": [],
+      "missing_img_alt": 0,
+      "unlabeled_buttons": 0,
+      "unlabeled_inputs": 0,
+      "duplicate_ids": [],
+      "issues": [
+        "missing_skip_link"
+      ]
+    },
+    {
+      "page": "docs/compare/agencypixel-vs-wappalyzer.html",
+      "html_lang": "en",
+      "has_skip_link": false,
+      "main_content_id_count": 0,
+      "has_main_landmark": true,
+      "h1_count": 1,
+      "heading_skips": [],
+      "missing_img_alt": 0,
+      "unlabeled_buttons": 0,
+      "unlabeled_inputs": 0,
+      "duplicate_ids": [],
+      "issues": [
+        "missing_skip_link"
+      ]
+    },
+    {
+      "page": "docs/compare/b-stock-auction-max-bid-modeler.html",
+      "html_lang": "en",
+      "has_skip_link": false,
+      "main_content_id_count": 0,
+      "has_main_landmark": true,
+      "h1_count": 1,
+      "heading_skips": [],
+      "missing_img_alt": 0,
+      "unlabeled_buttons": 0,
+      "unlabeled_inputs": 0,
+      "duplicate_ids": [],
+      "issues": [
+        "missing_skip_link"
+      ]
+    },
+    {
+      "page": "docs/compare/b-stock-manifest-analyzer.html",
+      "html_lang": "en",
+      "has_skip_link": false,
+      "main_content_id_count": 0,
+      "has_main_landmark": true,
+      "h1_count": 1,
+      "heading_skips": [],
+      "missing_img_alt": 0,
+      "unlabeled_buttons": 0,
+      "unlabeled_inputs": 0,
+      "duplicate_ids": [],
+      "issues": [
+        "missing_skip_link"
+      ]
+    },
+    {
+      "page": "docs/compare/b2b-pixel-detector-for-cold-outreach.html",
+      "html_lang": "en",
+      "has_skip_link": false,
+      "main_content_id_count": 0,
+      "has_main_landmark": true,
+      "h1_count": 1,
+      "heading_skips": [],
+      "missing_img_alt": 0,
+      "unlabeled_buttons": 0,
+      "unlabeled_inputs": 0,
+      "duplicate_ids": [],
+      "issues": [
+        "missing_skip_link"
+      ]
+    },
+    {
+      "page": "docs/compare/builtwith-clay-alternative.html",
+      "html_lang": "en",
+      "has_skip_link": false,
+      "main_content_id_count": 0,
+      "has_main_landmark": true,
+      "h1_count": 1,
+      "heading_skips": [],
+      "missing_img_alt": 0,
+      "unlabeled_buttons": 0,
+      "unlabeled_inputs": 0,
+      "duplicate_ids": [],
+      "issues": [
+        "missing_skip_link"
+      ]
+    },
+    {
+      "page": "docs/compare/builtwith-offline-alternative.html",
+      "html_lang": "en",
+      "has_skip_link": false,
+      "main_content_id_count": 0,
+      "has_main_landmark": true,
+      "h1_count": 1,
+      "heading_skips": [],
+      "missing_img_alt": 0,
+      "unlabeled_buttons": 0,
+      "unlabeled_inputs": 0,
+      "duplicate_ids": [],
+      "issues": [
+        "missing_skip_link"
+      ]
+    },
+    {
+      "page": "docs/compare/bulk-email-deduplication-for-instantly.html",
+      "html_lang": "en",
+      "has_skip_link": false,
+      "main_content_id_count": 0,
+      "has_main_landmark": true,
+      "h1_count": 1,
+      "heading_skips": [],
+      "missing_img_alt": 0,
+      "unlabeled_buttons": 0,
+      "unlabeled_inputs": 0,
+      "duplicate_ids": [],
+      "issues": [
+        "missing_skip_link"
+      ]
+    },
+    {
+      "page": "docs/compare/bulk-email-deduplication-for-smartlead.html",
+      "html_lang": "en",
+      "has_skip_link": false,
+      "main_content_id_count": 0,
+      "has_main_landmark": true,
+      "h1_count": 1,
+      "heading_skips": [],
+      "missing_img_alt": 0,
+      "unlabeled_buttons": 0,
+      "unlabeled_inputs": 0,
+      "duplicate_ids": [],
+      "issues": [
+        "missing_skip_link"
+      ]
+    },
+    {
+      "page": "docs/compare/bulk-phone-number-e164-normalizer.html",
+      "html_lang": "en",
+      "has_skip_link": false,
+      "main_content_id_count": 0,
+      "has_main_landmark": true,
+      "h1_count": 1,
+      "heading_skips": [],
+      "missing_img_alt": 0,
+      "unlabeled_buttons": 0,
+      "unlabeled_inputs": 0,
+      "duplicate_ids": [],
+      "issues": [
+        "missing_skip_link"
+      ]
+    },
+    {
+      "page": "docs/compare/bulq-manifest-salvage-evaluator.html",
+      "html_lang": "en",
+      "has_skip_link": false,
+      "main_content_id_count": 0,
+      "has_main_landmark": true,
+      "h1_count": 1,
+      "heading_skips": [],
+      "missing_img_alt": 0,
+      "unlabeled_buttons": 0,
+      "unlabeled_inputs": 0,
+      "duplicate_ids": [],
+      "issues": [
+        "missing_skip_link"
+      ]
+    },
+    {
+      "page": "docs/compare/capcut-pro-offline-alternative.html",
+      "html_lang": "en",
+      "has_skip_link": false,
+      "main_content_id_count": 0,
+      "has_main_landmark": true,
+      "h1_count": 1,
+      "heading_skips": [],
+      "missing_img_alt": 0,
+      "unlabeled_buttons": 0,
+      "unlabeled_inputs": 0,
+      "duplicate_ids": [],
+      "issues": [
+        "missing_skip_link"
+      ]
+    },
+    {
+      "page": "docs/compare/clay-offline-alternative.html",
+      "html_lang": "en",
+      "has_skip_link": false,
+      "main_content_id_count": 0,
+      "has_main_landmark": true,
+      "h1_count": 1,
+      "heading_skips": [],
+      "missing_img_alt": 0,
+      "unlabeled_buttons": 0,
+      "unlabeled_inputs": 0,
+      "duplicate_ids": [],
+      "issues": [
+        "missing_skip_link"
+      ]
+    },
+    {
+      "page": "docs/compare/clipbounty-vs-capcut.html",
+      "html_lang": "en",
+      "has_skip_link": false,
+      "main_content_id_count": 0,
+      "has_main_landmark": true,
+      "h1_count": 1,
+      "heading_skips": [],
+      "missing_img_alt": 0,
+      "unlabeled_buttons": 0,
+      "unlabeled_inputs": 0,
+      "duplicate_ids": [],
+      "issues": [
+        "missing_skip_link"
+      ]
+    },
+    {
+      "page": "docs/compare/clipbounty-vs-klap.html",
+      "html_lang": "en",
+      "has_skip_link": false,
+      "main_content_id_count": 0,
+      "has_main_landmark": true,
+      "h1_count": 1,
+      "heading_skips": [],
+      "missing_img_alt": 0,
+      "unlabeled_buttons": 0,
+      "unlabeled_inputs": 0,
+      "duplicate_ids": [],
+      "issues": [
+        "missing_skip_link"
+      ]
+    },
+    {
+      "page": "docs/compare/clipbounty-vs-opus-clip.html",
+      "html_lang": "en",
+      "has_skip_link": false,
+      "main_content_id_count": 0,
+      "has_main_landmark": true,
+      "h1_count": 1,
+      "heading_skips": [],
+      "missing_img_alt": 0,
+      "unlabeled_buttons": 0,
+      "unlabeled_inputs": 0,
+      "duplicate_ids": [],
+      "issues": [
+        "missing_skip_link"
+      ]
+    },
+    {
+      "page": "docs/compare/clipbounty-vs-vidyo-ai.html",
+      "html_lang": "en",
+      "has_skip_link": false,
+      "main_content_id_count": 0,
+      "has_main_landmark": true,
+      "h1_count": 1,
+      "heading_skips": [],
+      "missing_img_alt": 0,
+      "unlabeled_buttons": 0,
+      "unlabeled_inputs": 0,
+      "duplicate_ids": [],
+      "issues": [
+        "missing_skip_link"
+      ]
+    },
+    {
+      "page": "docs/compare/crosslist-offline-alternative.html",
+      "html_lang": "en",
+      "has_skip_link": false,
+      "main_content_id_count": 0,
+      "has_main_landmark": true,
+      "h1_count": 1,
+      "heading_skips": [],
+      "missing_img_alt": 0,
+      "unlabeled_buttons": 0,
+      "unlabeled_inputs": 0,
+      "duplicate_ids": [],
+      "issues": [
+        "missing_skip_link"
+      ]
+    },
+    {
+      "page": "docs/compare/csv-lead-cleaning-for-gohighlevel.html",
+      "html_lang": "en",
+      "has_skip_link": false,
+      "main_content_id_count": 0,
+      "has_main_landmark": true,
+      "h1_count": 1,
+      "heading_skips": [],
+      "missing_img_alt": 0,
+      "unlabeled_buttons": 0,
+      "unlabeled_inputs": 0,
+      "duplicate_ids": [],
+      "issues": [
+        "missing_skip_link"
+      ]
+    },
+    {
+      "page": "docs/compare/cutflow-pro-vs-capcut-pro.html",
+      "html_lang": "en",
+      "has_skip_link": false,
+      "main_content_id_count": 0,
+      "has_main_landmark": true,
+      "h1_count": 1,
+      "heading_skips": [],
+      "missing_img_alt": 0,
+      "unlabeled_buttons": 0,
+      "unlabeled_inputs": 0,
+      "duplicate_ids": [],
+      "issues": [
+        "missing_skip_link"
+      ]
+    },
+    {
+      "page": "docs/compare/cutflow-pro-vs-descript.html",
+      "html_lang": "en",
+      "has_skip_link": false,
+      "main_content_id_count": 0,
+      "has_main_landmark": true,
+      "h1_count": 1,
+      "heading_skips": [],
+      "missing_img_alt": 0,
+      "unlabeled_buttons": 0,
+      "unlabeled_inputs": 0,
+      "duplicate_ids": [],
+      "issues": [
+        "missing_skip_link"
+      ]
+    },
+    {
+      "page": "docs/compare/cutflow-pro-vs-recut.html",
+      "html_lang": "en",
+      "has_skip_link": false,
+      "main_content_id_count": 0,
+      "has_main_landmark": true,
+      "h1_count": 1,
+      "heading_skips": [],
+      "missing_img_alt": 0,
+      "unlabeled_buttons": 0,
+      "unlabeled_inputs": 0,
+      "duplicate_ids": [],
+      "issues": [
+        "missing_skip_link"
+      ]
+    },
+    {
+      "page": "docs/compare/cutflow-pro-vs-timebolt.html",
+      "html_lang": "en",
+      "has_skip_link": false,
+      "main_content_id_count": 0,
+      "has_main_landmark": true,
+      "h1_count": 1,
+      "heading_skips": [],
+      "missing_img_alt": 0,
+      "unlabeled_buttons": 0,
+      "unlabeled_inputs": 0,
+      "duplicate_ids": [],
+      "issues": [
+        "missing_skip_link"
+      ]
+    },
+    {
+      "page": "docs/compare/datascrubber-vs-clay.html",
+      "html_lang": "en",
+      "has_skip_link": false,
+      "main_content_id_count": 0,
+      "has_main_landmark": true,
+      "h1_count": 1,
+      "heading_skips": [],
+      "missing_img_alt": 0,
+      "unlabeled_buttons": 0,
+      "unlabeled_inputs": 0,
+      "duplicate_ids": [],
+      "issues": [
+        "missing_skip_link"
+      ]
+    },
+    {
+      "page": "docs/compare/datascrubber-vs-neverbounce.html",
+      "html_lang": "en",
+      "has_skip_link": false,
+      "main_content_id_count": 0,
+      "has_main_landmark": true,
+      "h1_count": 1,
+      "heading_skips": [],
+      "missing_img_alt": 0,
+      "unlabeled_buttons": 0,
+      "unlabeled_inputs": 0,
+      "duplicate_ids": [],
+      "issues": [
+        "missing_skip_link"
+      ]
+    },
+    {
+      "page": "docs/compare/datascrubber-vs-openrefine.html",
+      "html_lang": "en",
+      "has_skip_link": false,
+      "main_content_id_count": 0,
+      "has_main_landmark": true,
+      "h1_count": 1,
+      "heading_skips": [],
+      "missing_img_alt": 0,
+      "unlabeled_buttons": 0,
+      "unlabeled_inputs": 0,
+      "duplicate_ids": [],
+      "issues": [
+        "missing_skip_link"
+      ]
+    },
+    {
+      "page": "docs/compare/datascrubber-vs-zerobounce.html",
+      "html_lang": "en",
+      "has_skip_link": false,
+      "main_content_id_count": 0,
+      "has_main_landmark": true,
+      "h1_count": 1,
+      "heading_skips": [],
+      "missing_img_alt": 0,
+      "unlabeled_buttons": 0,
+      "unlabeled_inputs": 0,
+      "duplicate_ids": [],
+      "issues": [
+        "missing_skip_link"
+      ]
+    },
+    {
+      "page": "docs/compare/davinci-resolve-silence-cut-xml-generator.html",
+      "html_lang": "en",
+      "has_skip_link": false,
+      "main_content_id_count": 0,
+      "has_main_landmark": true,
+      "h1_count": 1,
+      "heading_skips": [],
+      "missing_img_alt": 0,
+      "unlabeled_buttons": 0,
+      "unlabeled_inputs": 0,
+      "duplicate_ids": [],
+      "issues": [
+        "missing_skip_link"
+      ]
+    },
+    {
+      "page": "docs/compare/descript-offline-alternative.html",
+      "html_lang": "en",
+      "has_skip_link": false,
+      "main_content_id_count": 0,
+      "has_main_landmark": true,
+      "h1_count": 1,
+      "heading_skips": [],
+      "missing_img_alt": 0,
+      "unlabeled_buttons": 0,
+      "unlabeled_inputs": 0,
+      "duplicate_ids": [],
+      "issues": [
+        "missing_skip_link"
+      ]
+    },
+    {
+      "page": "docs/compare/ebay-batch-csv-upload-for-liquidators.html",
+      "html_lang": "en",
+      "has_skip_link": false,
+      "main_content_id_count": 0,
+      "has_main_landmark": true,
+      "h1_count": 1,
+      "heading_skips": [],
+      "missing_img_alt": 0,
+      "unlabeled_buttons": 0,
+      "unlabeled_inputs": 0,
+      "duplicate_ids": [],
+      "issues": [
+        "missing_skip_link"
+      ]
+    },
+    {
+      "page": "docs/compare/facebook-pixel-scanner-for-lead-gen.html",
+      "html_lang": "en",
+      "has_skip_link": false,
+      "main_content_id_count": 0,
+      "has_main_landmark": true,
+      "h1_count": 1,
+      "heading_skips": [],
+      "missing_img_alt": 0,
+      "unlabeled_buttons": 0,
+      "unlabeled_inputs": 0,
+      "duplicate_ids": [],
+      "issues": [
+        "missing_skip_link"
+      ]
+    },
+    {
+      "page": "docs/compare/hunter-io-offline-alternative.html",
+      "html_lang": "en",
+      "has_skip_link": false,
+      "main_content_id_count": 0,
+      "has_main_landmark": true,
+      "h1_count": 1,
+      "heading_skips": [],
+      "missing_img_alt": 0,
+      "unlabeled_buttons": 0,
+      "unlabeled_inputs": 0,
+      "duplicate_ids": [],
+      "issues": [
+        "missing_skip_link"
+      ]
+    },
+    {
+      "page": "docs/compare/index.html",
+      "html_lang": "en",
+      "has_skip_link": true,
+      "main_content_id_count": 1,
+      "has_main_landmark": true,
+      "h1_count": 1,
+      "heading_skips": [],
+      "missing_img_alt": 0,
+      "unlabeled_buttons": 0,
+      "unlabeled_inputs": 0,
+      "duplicate_ids": [],
+      "issues": []
+    },
+    {
+      "page": "docs/compare/klap-offline-alternative.html",
+      "html_lang": "en",
+      "has_skip_link": false,
+      "main_content_id_count": 0,
+      "has_main_landmark": true,
+      "h1_count": 1,
+      "heading_skips": [],
+      "missing_img_alt": 0,
+      "unlabeled_buttons": 0,
+      "unlabeled_inputs": 0,
+      "duplicate_ids": [],
+      "issues": [
+        "missing_skip_link"
+      ]
+    },
+    {
+      "page": "docs/compare/liquidation-pallet-bidding-calculator.html",
+      "html_lang": "en",
+      "has_skip_link": false,
+      "main_content_id_count": 0,
+      "has_main_landmark": true,
+      "h1_count": 1,
+      "heading_skips": [],
+      "missing_img_alt": 0,
+      "unlabeled_buttons": 0,
+      "unlabeled_inputs": 0,
+      "duplicate_ids": [],
+      "issues": [
+        "missing_skip_link"
+      ]
+    },
+    {
+      "page": "docs/compare/list-perfectly-offline-alternative.html",
+      "html_lang": "en",
+      "has_skip_link": false,
+      "main_content_id_count": 0,
+      "has_main_landmark": true,
+      "h1_count": 1,
+      "heading_skips": [],
+      "missing_img_alt": 0,
+      "unlabeled_buttons": 0,
+      "unlabeled_inputs": 0,
+      "duplicate_ids": [],
+      "issues": [
+        "missing_skip_link"
+      ]
+    },
+    {
+      "page": "docs/compare/munch-offline-alternative.html",
+      "html_lang": "en",
+      "has_skip_link": false,
+      "main_content_id_count": 0,
+      "has_main_landmark": true,
+      "h1_count": 1,
+      "heading_skips": [],
+      "missing_img_alt": 0,
+      "unlabeled_buttons": 0,
+      "unlabeled_inputs": 0,
+      "duplicate_ids": [],
+      "issues": [
+        "missing_skip_link"
+      ]
+    },
+    {
+      "page": "docs/compare/neverbounce-offline-alternative.html",
+      "html_lang": "en",
+      "has_skip_link": false,
+      "main_content_id_count": 0,
+      "has_main_landmark": true,
+      "h1_count": 1,
+      "heading_skips": [],
+      "missing_img_alt": 0,
+      "unlabeled_buttons": 0,
+      "unlabeled_inputs": 0,
+      "duplicate_ids": [],
+      "issues": [
+        "missing_skip_link"
+      ]
+    },
+    {
+      "page": "docs/compare/offline-jump-cut-editor-for-course-creators.html",
+      "html_lang": "en",
+      "has_skip_link": false,
+      "main_content_id_count": 0,
+      "has_main_landmark": true,
+      "h1_count": 1,
+      "heading_skips": [],
+      "missing_img_alt": 0,
+      "unlabeled_buttons": 0,
+      "unlabeled_inputs": 0,
+      "duplicate_ids": [],
+      "issues": [
+        "missing_skip_link"
+      ]
+    },
+    {
+      "page": "docs/compare/offline-silence-remover-for-podcasters.html",
+      "html_lang": "en",
+      "has_skip_link": false,
+      "main_content_id_count": 0,
+      "has_main_landmark": true,
+      "h1_count": 1,
+      "heading_skips": [],
+      "missing_img_alt": 0,
+      "unlabeled_buttons": 0,
+      "unlabeled_inputs": 0,
+      "duplicate_ids": [],
+      "issues": [
+        "missing_skip_link"
+      ]
+    },
+    {
+      "page": "docs/compare/openrefine-offline-alternative.html",
+      "html_lang": "en",
+      "has_skip_link": false,
+      "main_content_id_count": 0,
+      "has_main_landmark": true,
+      "h1_count": 1,
+      "heading_skips": [],
+      "missing_img_alt": 0,
+      "unlabeled_buttons": 0,
+      "unlabeled_inputs": 0,
+      "duplicate_ids": [],
+      "issues": [
+        "missing_skip_link"
+      ]
+    },
+    {
+      "page": "docs/compare/opus-clip-alternative.html",
+      "html_lang": "en",
+      "has_skip_link": false,
+      "main_content_id_count": 0,
+      "has_main_landmark": true,
+      "h1_count": 1,
+      "heading_skips": [],
+      "missing_img_alt": 0,
+      "unlabeled_buttons": 0,
+      "unlabeled_inputs": 0,
+      "duplicate_ids": [],
+      "issues": [
+        "missing_skip_link"
+      ]
+    },
+    {
+      "page": "docs/compare/opus-clip-offline-alternative.html",
+      "html_lang": "en",
+      "has_skip_link": false,
+      "main_content_id_count": 0,
+      "has_main_landmark": true,
+      "h1_count": 1,
+      "heading_skips": [],
+      "missing_img_alt": 0,
+      "unlabeled_buttons": 0,
+      "unlabeled_inputs": 0,
+      "duplicate_ids": [],
+      "issues": [
+        "missing_skip_link"
+      ]
+    },
+    {
+      "page": "docs/compare/palletprofit-vs-bstock-calculator.html",
+      "html_lang": "en",
+      "has_skip_link": false,
+      "main_content_id_count": 0,
+      "has_main_landmark": true,
+      "h1_count": 1,
+      "heading_skips": [],
+      "missing_img_alt": 0,
+      "unlabeled_buttons": 0,
+      "unlabeled_inputs": 0,
+      "duplicate_ids": [],
+      "issues": [
+        "missing_skip_link"
+      ]
+    },
+    {
+      "page": "docs/compare/palletprofit-vs-excel-manifest-calc.html",
+      "html_lang": "en",
+      "has_skip_link": false,
+      "main_content_id_count": 0,
+      "has_main_landmark": true,
+      "h1_count": 1,
+      "heading_skips": [],
+      "missing_img_alt": 0,
+      "unlabeled_buttons": 0,
+      "unlabeled_inputs": 0,
+      "duplicate_ids": [],
+      "issues": [
+        "missing_skip_link"
+      ]
+    },
+    {
+      "page": "docs/compare/premiere-pro-jump-cut-xml-export.html",
+      "html_lang": "en",
+      "has_skip_link": false,
+      "main_content_id_count": 0,
+      "has_main_landmark": true,
+      "h1_count": 1,
+      "heading_skips": [],
+      "missing_img_alt": 0,
+      "unlabeled_buttons": 0,
+      "unlabeled_inputs": 0,
+      "duplicate_ids": [],
+      "issues": [
+        "missing_skip_link"
+      ]
+    },
+    {
+      "page": "docs/compare/recut-offline-alternative.html",
+      "html_lang": "en",
+      "has_skip_link": false,
+      "main_content_id_count": 0,
+      "has_main_landmark": true,
+      "h1_count": 1,
+      "heading_skips": [],
+      "missing_img_alt": 0,
+      "unlabeled_buttons": 0,
+      "unlabeled_inputs": 0,
+      "duplicate_ids": [],
+      "issues": [
+        "missing_skip_link"
+      ]
+    },
+    {
+      "page": "docs/compare/salvage-manifest-profit-margin-calculator.html",
+      "html_lang": "en",
+      "has_skip_link": false,
+      "main_content_id_count": 0,
+      "has_main_landmark": true,
+      "h1_count": 1,
+      "heading_skips": [],
+      "missing_img_alt": 0,
+      "unlabeled_buttons": 0,
+      "unlabeled_inputs": 0,
+      "duplicate_ids": [],
+      "issues": [
+        "missing_skip_link"
+      ]
+    },
+    {
+      "page": "docs/compare/shopify-store-detector-for-ecom-agencies.html",
+      "html_lang": "en",
+      "has_skip_link": false,
+      "main_content_id_count": 0,
+      "has_main_landmark": true,
+      "h1_count": 1,
+      "heading_skips": [],
+      "missing_img_alt": 0,
+      "unlabeled_buttons": 0,
+      "unlabeled_inputs": 0,
+      "duplicate_ids": [],
+      "issues": [
+        "missing_skip_link"
+      ]
+    },
+    {
+      "page": "docs/compare/showbuilder-pro-vs-list-perfectly.html",
+      "html_lang": "en",
+      "has_skip_link": false,
+      "main_content_id_count": 0,
+      "has_main_landmark": true,
+      "h1_count": 1,
+      "heading_skips": [],
+      "missing_img_alt": 0,
+      "unlabeled_buttons": 0,
+      "unlabeled_inputs": 0,
+      "duplicate_ids": [],
+      "issues": [
+        "missing_skip_link"
+      ]
+    },
+    {
+      "page": "docs/compare/showbuilder-pro-vs-vendoo.html",
+      "html_lang": "en",
+      "has_skip_link": false,
+      "main_content_id_count": 0,
+      "has_main_landmark": true,
+      "h1_count": 1,
+      "heading_skips": [],
+      "missing_img_alt": 0,
+      "unlabeled_buttons": 0,
+      "unlabeled_inputs": 0,
+      "duplicate_ids": [],
+      "issues": [
+        "missing_skip_link"
+      ]
+    },
+    {
+      "page": "docs/compare/similartech-offline-alternative.html",
+      "html_lang": "en",
+      "has_skip_link": false,
+      "main_content_id_count": 0,
+      "has_main_landmark": true,
+      "h1_count": 1,
+      "heading_skips": [],
+      "missing_img_alt": 0,
+      "unlabeled_buttons": 0,
+      "unlabeled_inputs": 0,
+      "duplicate_ids": [],
+      "issues": [
+        "missing_skip_link"
+      ]
+    },
+    {
+      "page": "docs/compare/split-screen-shorts-for-streamers.html",
+      "html_lang": "en",
+      "has_skip_link": false,
+      "main_content_id_count": 0,
+      "has_main_landmark": true,
+      "h1_count": 1,
+      "heading_skips": [],
+      "missing_img_alt": 0,
+      "unlabeled_buttons": 0,
+      "unlabeled_inputs": 0,
+      "duplicate_ids": [],
+      "issues": [
+        "missing_skip_link"
+      ]
+    },
+    {
+      "page": "docs/compare/tiktok-reaction-split-screen-generator.html",
+      "html_lang": "en",
+      "has_skip_link": false,
+      "main_content_id_count": 0,
+      "has_main_landmark": true,
+      "h1_count": 1,
+      "heading_skips": [],
+      "missing_img_alt": 0,
+      "unlabeled_buttons": 0,
+      "unlabeled_inputs": 0,
+      "duplicate_ids": [],
+      "issues": [
+        "missing_skip_link"
+      ]
+    },
+    {
+      "page": "docs/compare/timebolt-alternative.html",
+      "html_lang": "en",
+      "has_skip_link": false,
+      "main_content_id_count": 0,
+      "has_main_landmark": true,
+      "h1_count": 1,
+      "heading_skips": [],
+      "missing_img_alt": 0,
+      "unlabeled_buttons": 0,
+      "unlabeled_inputs": 0,
+      "duplicate_ids": [],
+      "issues": [
+        "missing_skip_link"
+      ]
+    },
+    {
+      "page": "docs/compare/timebolt-offline-alternative.html",
+      "html_lang": "en",
+      "has_skip_link": false,
+      "main_content_id_count": 0,
+      "has_main_landmark": true,
+      "h1_count": 1,
+      "heading_skips": [],
+      "missing_img_alt": 0,
+      "unlabeled_buttons": 0,
+      "unlabeled_inputs": 0,
+      "duplicate_ids": [],
+      "issues": [
+        "missing_skip_link"
+      ]
+    },
+    {
+      "page": "docs/compare/twitch-clip-to-vertical-short-converter.html",
+      "html_lang": "en",
+      "has_skip_link": false,
+      "main_content_id_count": 0,
+      "has_main_landmark": true,
+      "h1_count": 1,
+      "heading_skips": [],
+      "missing_img_alt": 0,
+      "unlabeled_buttons": 0,
+      "unlabeled_inputs": 0,
+      "duplicate_ids": [],
+      "issues": [
+        "missing_skip_link"
+      ]
+    },
+    {
+      "page": "docs/compare/vendoo-offline-alternative.html",
+      "html_lang": "en",
+      "has_skip_link": false,
+      "main_content_id_count": 0,
+      "has_main_landmark": true,
+      "h1_count": 1,
+      "heading_skips": [],
+      "missing_img_alt": 0,
+      "unlabeled_buttons": 0,
+      "unlabeled_inputs": 0,
+      "duplicate_ids": [],
+      "issues": [
+        "missing_skip_link"
+      ]
+    },
+    {
+      "page": "docs/compare/vidyo-ai-offline-alternative.html",
+      "html_lang": "en",
+      "has_skip_link": false,
+      "main_content_id_count": 0,
+      "has_main_landmark": true,
+      "h1_count": 1,
+      "heading_skips": [],
+      "missing_img_alt": 0,
+      "unlabeled_buttons": 0,
+      "unlabeled_inputs": 0,
+      "duplicate_ids": [],
+      "issues": [
+        "missing_skip_link"
+      ]
+    },
+    {
+      "page": "docs/compare/vizard-offline-alternative.html",
+      "html_lang": "en",
+      "has_skip_link": false,
+      "main_content_id_count": 0,
+      "has_main_landmark": true,
+      "h1_count": 1,
+      "heading_skips": [],
+      "missing_img_alt": 0,
+      "unlabeled_buttons": 0,
+      "unlabeled_inputs": 0,
+      "duplicate_ids": [],
+      "issues": [
+        "missing_skip_link"
+      ]
+    },
+    {
+      "page": "docs/compare/wappalyzer-offline-alternative.html",
+      "html_lang": "en",
+      "has_skip_link": false,
+      "main_content_id_count": 0,
+      "has_main_landmark": true,
+      "h1_count": 1,
+      "heading_skips": [],
+      "missing_img_alt": 0,
+      "unlabeled_buttons": 0,
+      "unlabeled_inputs": 0,
+      "duplicate_ids": [],
+      "issues": [
+        "missing_skip_link"
+      ]
+    },
+    {
+      "page": "docs/compare/whatnot-bulk-csv-inventory-builder.html",
+      "html_lang": "en",
+      "has_skip_link": false,
+      "main_content_id_count": 0,
+      "has_main_landmark": true,
+      "h1_count": 1,
+      "heading_skips": [],
+      "missing_img_alt": 0,
+      "unlabeled_buttons": 0,
+      "unlabeled_inputs": 0,
+      "duplicate_ids": [],
+      "issues": [
+        "missing_skip_link"
+      ]
+    },
+    {
+      "page": "docs/compare/zerobounce-offline-alternative.html",
+      "html_lang": "en",
+      "has_skip_link": false,
+      "main_content_id_count": 0,
+      "has_main_landmark": true,
+      "h1_count": 1,
+      "heading_skips": [],
+      "missing_img_alt": 0,
+      "unlabeled_buttons": 0,
+      "unlabeled_inputs": 0,
+      "duplicate_ids": [],
+      "issues": [
+        "missing_skip_link"
+      ]
+    },
+    {
+      "page": "docs/compare-silence-removers.html",
+      "html_lang": "en",
+      "has_skip_link": false,
+      "main_content_id_count": 0,
+      "has_main_landmark": true,
+      "h1_count": 1,
+      "heading_skips": [],
+      "missing_img_alt": 0,
+      "unlabeled_buttons": 0,
+      "unlabeled_inputs": 0,
+      "duplicate_ids": [],
+      "issues": [
+        "missing_skip_link"
+      ]
+    },
+    {
+      "page": "docs/contact.html",
+      "html_lang": "en",
+      "has_skip_link": true,
+      "main_content_id_count": 1,
+      "has_main_landmark": true,
+      "h1_count": 1,
+      "heading_skips": [],
+      "missing_img_alt": 0,
+      "unlabeled_buttons": 0,
+      "unlabeled_inputs": 0,
+      "duplicate_ids": [],
+      "issues": []
+    },
+    {
+      "page": "docs/cutflow-pro.html",
+      "html_lang": "en",
+      "has_skip_link": true,
+      "main_content_id_count": 1,
+      "has_main_landmark": true,
+      "h1_count": 1,
+      "heading_skips": [],
+      "missing_img_alt": 0,
+      "unlabeled_buttons": 0,
+      "unlabeled_inputs": 0,
+      "duplicate_ids": [],
+      "issues": []
+    },
+    {
+      "page": "docs/datascrubber-pro.html",
+      "html_lang": "en",
+      "has_skip_link": true,
+      "main_content_id_count": 1,
+      "has_main_landmark": true,
+      "h1_count": 1,
+      "heading_skips": [],
+      "missing_img_alt": 0,
+      "unlabeled_buttons": 0,
+      "unlabeled_inputs": 0,
+      "duplicate_ids": [],
+      "issues": []
+    },
+    {
+      "page": "docs/ebay-whatnot-fee-calculator.html",
+      "html_lang": "en",
+      "has_skip_link": true,
+      "main_content_id_count": 1,
+      "has_main_landmark": true,
+      "h1_count": 1,
+      "heading_skips": [],
+      "missing_img_alt": 0,
+      "unlabeled_buttons": 0,
+      "unlabeled_inputs": 0,
+      "duplicate_ids": [],
+      "issues": []
+    },
+    {
+      "page": "docs/embed/clip-calc.html",
+      "html_lang": "en",
+      "has_skip_link": false,
+      "main_content_id_count": 0,
+      "has_main_landmark": false,
+      "h1_count": 1,
+      "heading_skips": [],
+      "missing_img_alt": 0,
+      "unlabeled_buttons": 0,
+      "unlabeled_inputs": 0,
+      "duplicate_ids": [],
+      "issues": [
+        "missing_skip_link",
+        "missing_main_landmark"
+      ]
+    },
+    {
+      "page": "docs/embed/pallet-calc.html",
+      "html_lang": "en",
+      "has_skip_link": false,
+      "main_content_id_count": 1,
+      "has_main_landmark": true,
+      "h1_count": 1,
+      "heading_skips": [],
+      "missing_img_alt": 0,
+      "unlabeled_buttons": 0,
+      "unlabeled_inputs": 0,
+      "duplicate_ids": [],
+      "issues": [
+        "missing_skip_link"
+      ]
+    },
+    {
+      "page": "docs/free-phone-email-formatter.html",
+      "html_lang": "en",
+      "has_skip_link": false,
+      "main_content_id_count": 0,
+      "has_main_landmark": true,
+      "h1_count": 1,
+      "heading_skips": [],
+      "missing_img_alt": 0,
+      "unlabeled_buttons": 0,
+      "unlabeled_inputs": 0,
+      "duplicate_ids": [],
+      "issues": [
+        "missing_skip_link"
+      ]
+    },
+    {
+      "page": "docs/free-tools.html",
+      "html_lang": "en",
+      "has_skip_link": true,
+      "main_content_id_count": 1,
+      "has_main_landmark": true,
+      "h1_count": 1,
+      "heading_skips": [
+        "h1->h3"
+      ],
+      "missing_img_alt": 0,
+      "unlabeled_buttons": 0,
+      "unlabeled_inputs": 0,
+      "duplicate_ids": [],
+      "issues": [
+        "heading_skips:1"
+      ]
+    },
+    {
+      "page": "docs/free-video-silence-estimator.html",
+      "html_lang": "en",
+      "has_skip_link": false,
+      "main_content_id_count": 0,
+      "has_main_landmark": true,
+      "h1_count": 1,
+      "heading_skips": [],
+      "missing_img_alt": 0,
+      "unlabeled_buttons": 0,
+      "unlabeled_inputs": 0,
+      "duplicate_ids": [],
+      "issues": [
+        "missing_skip_link"
+      ]
+    },
+    {
+      "page": "docs/free.html",
+      "html_lang": "en",
+      "has_skip_link": true,
+      "main_content_id_count": 1,
+      "has_main_landmark": true,
+      "h1_count": 1,
+      "heading_skips": [
+        "h1->h3"
+      ],
+      "missing_img_alt": 0,
+      "unlabeled_buttons": 0,
+      "unlabeled_inputs": 0,
+      "duplicate_ids": [],
+      "issues": [
+        "heading_skips:1"
+      ]
+    },
+    {
+      "page": "docs/googlec63f7e8032408675.html",
+      "html_lang": null,
+      "has_skip_link": false,
+      "main_content_id_count": 0,
+      "has_main_landmark": false,
+      "h1_count": 0,
+      "heading_skips": [],
+      "missing_img_alt": 0,
+      "unlabeled_buttons": 0,
+      "unlabeled_inputs": 0,
+      "duplicate_ids": [],
+      "issues": [
+        "missing_html_lang",
+        "missing_title",
+        "missing_skip_link",
+        "missing_main_landmark",
+        "missing_h1"
+      ]
+    },
+    {
+      "page": "docs/index.html",
+      "html_lang": "en",
+      "has_skip_link": true,
+      "main_content_id_count": 1,
+      "has_main_landmark": true,
+      "h1_count": 1,
+      "heading_skips": [
+        "h1->h3"
+      ],
+      "missing_img_alt": 0,
+      "unlabeled_buttons": 0,
+      "unlabeled_inputs": 0,
+      "duplicate_ids": [],
+      "issues": [
+        "heading_skips:1"
+      ]
+    },
+    {
+      "page": "docs/palletprofit-pro.html",
+      "html_lang": "en",
+      "has_skip_link": true,
+      "main_content_id_count": 1,
+      "has_main_landmark": true,
+      "h1_count": 1,
+      "heading_skips": [],
+      "missing_img_alt": 0,
+      "unlabeled_buttons": 0,
+      "unlabeled_inputs": 0,
+      "duplicate_ids": [],
+      "issues": []
+    },
+    {
+      "page": "docs/partners.html",
+      "html_lang": "en",
+      "has_skip_link": true,
+      "main_content_id_count": 1,
+      "has_main_landmark": true,
+      "h1_count": 1,
+      "heading_skips": [],
+      "missing_img_alt": 0,
+      "unlabeled_buttons": 0,
+      "unlabeled_inputs": 0,
+      "duplicate_ids": [],
+      "issues": []
+    },
+    {
+      "page": "docs/privacy-policy.html",
+      "html_lang": "en",
+      "has_skip_link": true,
+      "main_content_id_count": 1,
+      "has_main_landmark": true,
+      "h1_count": 1,
+      "heading_skips": [],
+      "missing_img_alt": 0,
+      "unlabeled_buttons": 0,
+      "unlabeled_inputs": 0,
+      "duplicate_ids": [],
+      "issues": []
+    },
+    {
+      "page": "docs/showbuilder-pro.html",
+      "html_lang": "en",
+      "has_skip_link": true,
+      "main_content_id_count": 1,
+      "has_main_landmark": true,
+      "h1_count": 1,
+      "heading_skips": [],
+      "missing_img_alt": 0,
+      "unlabeled_buttons": 0,
+      "unlabeled_inputs": 0,
+      "duplicate_ids": [],
+      "issues": []
+    },
+    {
+      "page": "docs/support.html",
+      "html_lang": "en",
+      "has_skip_link": true,
+      "main_content_id_count": 1,
+      "has_main_landmark": true,
+      "h1_count": 1,
+      "heading_skips": [],
+      "missing_img_alt": 0,
+      "unlabeled_buttons": 0,
+      "unlabeled_inputs": 0,
+      "duplicate_ids": [],
+      "issues": []
+    },
+    {
+      "page": "docs/terms.html",
+      "html_lang": "en",
+      "has_skip_link": true,
+      "main_content_id_count": 1,
+      "has_main_landmark": true,
+      "h1_count": 1,
+      "heading_skips": [],
+      "missing_img_alt": 0,
+      "unlabeled_buttons": 0,
+      "unlabeled_inputs": 0,
+      "duplicate_ids": [],
+      "issues": []
+    },
+    {
+      "page": "docs/tools/clipper-saas-comparison/index.html",
+      "html_lang": "en",
+      "has_skip_link": false,
+      "main_content_id_count": 0,
+      "has_main_landmark": true,
+      "h1_count": 1,
+      "heading_skips": [],
+      "missing_img_alt": 0,
+      "unlabeled_buttons": 0,
+      "unlabeled_inputs": 5,
+      "duplicate_ids": [],
+      "issues": [
+        "missing_skip_link",
+        "unlabeled_inputs:5"
+      ]
+    },
+    {
+      "page": "docs/tools/csv-bounce-estimator/index.html",
+      "html_lang": "en",
+      "has_skip_link": false,
+      "main_content_id_count": 0,
+      "has_main_landmark": true,
+      "h1_count": 1,
+      "heading_skips": [],
+      "missing_img_alt": 0,
+      "unlabeled_buttons": 0,
+      "unlabeled_inputs": 5,
+      "duplicate_ids": [],
+      "issues": [
+        "missing_skip_link",
+        "unlabeled_inputs:5"
+      ]
+    },
+    {
+      "page": "docs/tools/pallet-bid-calculator/index.html",
+      "html_lang": "en",
+      "has_skip_link": true,
+      "main_content_id_count": 1,
+      "has_main_landmark": true,
+      "h1_count": 1,
+      "heading_skips": [],
+      "missing_img_alt": 0,
+      "unlabeled_buttons": 0,
+      "unlabeled_inputs": 0,
+      "duplicate_ids": [],
+      "issues": []
+    },
+    {
+      "page": "docs/tools/pixel-loss-estimator/index.html",
+      "html_lang": "en",
+      "has_skip_link": false,
+      "main_content_id_count": 0,
+      "has_main_landmark": true,
+      "h1_count": 1,
+      "heading_skips": [],
+      "missing_img_alt": 0,
+      "unlabeled_buttons": 0,
+      "unlabeled_inputs": 5,
+      "duplicate_ids": [],
+      "issues": [
+        "missing_skip_link",
+        "unlabeled_inputs:5"
+      ]
+    },
+    {
+      "page": "docs/tools/silence-retention-calculator/index.html",
+      "html_lang": "en",
+      "has_skip_link": false,
+      "main_content_id_count": 0,
+      "has_main_landmark": true,
+      "h1_count": 1,
+      "heading_skips": [],
+      "missing_img_alt": 0,
+      "unlabeled_buttons": 0,
+      "unlabeled_inputs": 5,
+      "duplicate_ids": [],
+      "issues": [
+        "missing_skip_link",
+        "unlabeled_inputs:5"
+      ]
+    },
+    {
+      "page": "docs/tools/whatnot-fee-calculator/index.html",
+      "html_lang": "en",
+      "has_skip_link": true,
+      "main_content_id_count": 1,
+      "has_main_landmark": true,
+      "h1_count": 1,
+      "heading_skips": [],
+      "missing_img_alt": 0,
+      "unlabeled_buttons": 0,
+      "unlabeled_inputs": 0,
+      "duplicate_ids": [],
+      "issues": []
+    },
+    {
+      "page": "docs/updates.html",
+      "html_lang": "en",
+      "has_skip_link": true,
+      "main_content_id_count": 1,
+      "has_main_landmark": true,
+      "h1_count": 1,
+      "heading_skips": [],
+      "missing_img_alt": 0,
+      "unlabeled_buttons": 0,
+      "unlabeled_inputs": 0,
+      "duplicate_ids": [],
+      "issues": []
+    }
+  ]
+}

@@ -1,0 +1,75 @@
+{
+  "timestamp_local": "2026-11-28T12:37:03.581456-06:00",
+  "live_security_headers": {
+    "x_frame_options": "SAMEORIGIN",
+    "x_content_type_options": "nosniff",
+    "referrer_policy": "strict-origin-when-cross-origin",
+    "permissions_policy": "camera=(), microphone=(), geolocation=()",
+    "content_security_policy": null,
+    "strict_transport_security": null
+  },
+  "hsts_assessment": {
+    "currently_present_live": false,
+    "recommended_safe_value": "Strict-Transport-Security: max-age=31536000",
+    "include_subdomains_recommended": false,
+    "preload_recommended": false,
+    "reason": "Apex (getapexlocal.com) and www (www.getapexlocal.com) both have valid TLS 1.3 certificates. Omitting includeSubDomains and preload avoids accidental lockout of any future or delegated subdomains while enforcing HTTPS on the apex domain. Isolated candidate already tested in review/cutflow-hsts worktree; NOT deployed or merged.",
+    "isolated_review_worktree_present": true
+  },
+  "sensitive_probes": {
+    "/.git/HEAD": {
+      "status": 404,
+      "cache_control": "no-store",
+      "content_type": "text/html; charset=utf-8"
+    },
+    "/.env": {
+      "status": 404,
+      "cache_control": "no-store",
+      "content_type": "text/html; charset=utf-8"
+    },
+    "/_headers": {
+      "status": 404,
+      "cache_control": "no-store",
+      "content_type": "text/html; charset=utf-8"
+    },
+    "/_redirects": {
+      "status": 404,
+      "cache_control": "no-store",
+      "content_type": "text/html; charset=utf-8"
+    },
+    "/_worker.js": {
+      "status": 404,
+      "cache_control": "no-store",
+      "content_type": "text/html; charset=utf-8"
+    },
+    "/backup.zip": {
+      "status": 404,
+      "cache_control": "no-store",
+      "content_type": "text/html; charset=utf-8"
+    },
+    "/wp-admin": {
+      "status": 404,
+      "cache_control": "no-store",
+      "content_type": "text/html; charset=utf-8"
+    },
+    "/nonexistent-closeout-probe-404": {
+      "status": 404,
+      "cache_control": "no-store",
+      "content_type": "text/html; charset=utf-8"
+    }
+  },
+  "docs_public_scan": {
+    "secret_hits": [],
+    "sourcemaps": [],
+    "env_files": [],
+    "mixed_content_hits": [],
+    "external_script_origins": {
+      "cdn.tailwindcss.com": 65
+    }
+  },
+  "dependencies": {
+    "root_package_json": false,
+    "npm_package_json": true,
+    "note": "Static site in docs/ has zero runtime npm dependencies; no root package.json or node_modules."
+  }
+}

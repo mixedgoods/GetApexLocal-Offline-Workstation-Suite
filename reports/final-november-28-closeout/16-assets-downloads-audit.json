@@ -1,0 +1,45 @@
+{
+  "timestamp_local": "2026-11-28T12:37:03.581456-06:00",
+  "total_docs_files": 166,
+  "unique_local_references": 105,
+  "missing_local_references": [],
+  "case_mismatch_references": [],
+  "downloads_directory_files": [
+    {
+      "file": "docs/downloads/AgencyPixel-Hunter-Pro-Setup-2.4.0.exe",
+      "bytes": 1902592,
+      "sha256": "9f461399f52650d24318c06b1a0d1d9e969e0a7308cce1fe65f176fa48111a01"
+    },
+    {
+      "file": "docs/downloads/ClipBounty-Pro-Setup-1.0.0-x64.exe",
+      "bytes": 3209728,
+      "sha256": "042ea67c050a5b2491e0d5500c00b3131b2a8a856af7ae01f34232852a65ae8c"
+    },
+    {
+      "file": "docs/downloads/CutFlow-Pro-Setup-1.0.0-x64.exe",
+      "bytes": 1222656,
+      "sha256": "057575d4e6033f3e38c2309eb5770ea328b636c4d3f3e88e8d45e80f865a4228"
+    },
+    {
+      "file": "docs/downloads/DataScrubber-Pro-Setup-1.0.0-x64.exe",
+      "bytes": 1311744,
+      "sha256": "458053a109503a5f0ecd148eeaa785c910928967b24023eb7e5fa733fea8328a"
+    },
+    {
+      "file": "docs/downloads/PalletProfit-Pro-Setup-1.1.1-x64.exe",
+      "bytes": 1313280,
+      "sha256": "632af8a31461b7d116fb4b6b649bb9ce08badd53f3171bf1d9c3d24efd80e501"
+    },
+    {
+      "file": "docs/downloads/ShowBuilder-Pro-Setup-1.0.0-x64.exe",
+      "bytes": 1134080,
+      "sha256": "810e9e63b5de18740989d4e37fac855ec2c211051953e22b10e8abbbb8db458c"
+    }
+  ],
+  "affiliate_zip": {
+    "path": "docs/assets/media/Apex_Local_Labs_Affiliate_Media_Kit.zip",
+    "bytes": 19610284,
+    "sha256": "c15a6d09399c63a4fda89310e438f224312fcab026c7eb8c95a2ffa2641d2e2d",
+    "integrity_valid": true
+  }
+}

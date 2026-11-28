@@ -1,0 +1,57 @@
+{
+  "timestamp_local": "2026-11-28T12:40:01.859428-06:00",
+  "creator_dashboard_state": "SIGNED_OUT (read-only public product pages verified 7/7 HTTP 200; no authentication bypass attempted)",
+  "support_draft_path": "reports/gumroad-cutflow-2026-11-27/GUMROAD_ANALYTICS_SUPPORT_DRAFT.md",
+  "support_draft_status": "READY FOR OWNER REVIEW \u2014 UNSENT (sanitized, zero PII/secrets, zero unsupported claims)",
+  "first_sale_status": "PENDING LEGITIMATE SALE (0 real sales, $0.00 revenue, 0 fabricated purchases)",
+  "events": [
+    {
+      "event": "page_view",
+      "source": "First-party (getapexlocal.com) & Gumroad native",
+      "expected": true,
+      "observed": true,
+      "status": "PASS",
+      "evidence": "HTTP 204 to g/collect (G-WQDDD9FCFY) on both first-party site and Gumroad product/checkout pages; 0 duplicate loaders."
+    },
+    {
+      "event": "view_item",
+      "source": "First-party (getapexlocal.com)",
+      "expected": true,
+      "observed": true,
+      "status": "PASS",
+      "evidence": "Verified in local 17/17 analytics regression suite and live deployment 192e31c4."
+    },
+    {
+      "event": "view_item",
+      "source": "Gumroad native (apexlocallabs.gumroad.com)",
+      "expected": true,
+      "observed": false,
+      "status": "BLOCKED (upstream Gumroad runtime gap)",
+      "evidence": "0 view_item requests emitted in repeated live tests; documented in unsent GUMROAD_ANALYTICS_SUPPORT_DRAFT.md."
+    },
+    {
+      "event": "add_to_cart",
+      "source": "Gumroad native",
+      "expected": true,
+      "observed": false,
+      "status": "BLOCKED (upstream Gumroad runtime gap)",
+      "evidence": "0 add_to_cart requests emitted on 'I want this!' click; never fabricated on first-party site."
+    },
+    {
+      "event": "begin_checkout",
+      "source": "First-party (getapexlocal.com)",
+      "expected": true,
+      "observed": true,
+      "status": "PASS",
+      "evidence": "Verified on real Gumroad CTA click for all 6 products + bundle in 17/17 regression suite and live 192e31c4."
+    },
+    {
+      "event": "purchase",
+      "source": "Gumroad native (completed sale)",
+      "expected": true,
+      "observed": false,
+      "status": "PENDING LEGITIMATE SALE",
+      "evidence": "Native instrumentation verified configured (G-WQDDD9FCFY, free-sale toggle enabled, 0 custom snippets); awaiting first real customer order."
+    }
+  ]
+}

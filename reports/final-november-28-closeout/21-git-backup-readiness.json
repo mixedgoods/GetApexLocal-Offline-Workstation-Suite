@@ -1,0 +1,29 @@
+{
+  "timestamp_local": "2026-11-28T12:37:03.581456-06:00",
+  "branch": "overhaul/2026-11-27-complete-repair",
+  "head": "4516016902c762209875dc88af274bbc6e13933a",
+  "remote_url": "https://github.com/mixedgoods/GetApexLocal-Offline-Workstation-Suite.git",
+  "remote_branches": [
+    "main"
+  ],
+  "feature_branch_exists_on_origin": false,
+  "divergence_vs_origin_main": "0\t70",
+  "divergence_vs_local_main": "0\t21",
+  "unique_files_in_origin_main_to_head": 768,
+  "suspicious_filenames_in_history": [],
+  "docs_secret_pattern_hits": [],
+  "large_files_over_5mb": [
+    {
+      "file": "docs/assets/media/Apex_Local_Labs_Affiliate_Media_Kit.zip",
+      "bytes": 19610284
+    }
+  ],
+  "worktrees": [
+    "C:/Users/Shawn/.gemini/antigravity/scratch/getapexlocal-overhaul             4516016 [overhaul/2026-11-27-complete-repair]",
+    "C:/Users/Shawn/.gemini/antigravity/scratch/getapexlocal-overhaul-review-hsts 2c5753a [review/cutflow-hsts]"
+  ],
+  "push_technically_ready": true,
+  "push_authorized": false,
+  "push_performed": false,
+  "safe_command_when_authorized": "git push -u origin overhaul/2026-11-27-complete-repair"
+}

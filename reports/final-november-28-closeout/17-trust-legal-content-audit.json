@@ -1,0 +1,61 @@
+{
+  "timestamp_local": "2026-11-28T12:37:03.581456-06:00",
+  "pages": {
+    "privacy-policy.html": {
+      "title": "Privacy Policy | Apex Local Labs",
+      "canonical": "https://getapexlocal.com/privacy-policy",
+      "mentions_apex_local_labs": true,
+      "mentions_support_email": true,
+      "mentions_whop": false,
+      "mentions_30_day_refund": true,
+      "mentions_gumroad": true
+    },
+    "terms.html": {
+      "title": "Terms of Service, License & 30-Day Refund Policy | Apex Local Labs",
+      "canonical": "https://getapexlocal.com/terms",
+      "mentions_apex_local_labs": true,
+      "mentions_support_email": true,
+      "mentions_whop": false,
+      "mentions_30_day_refund": true,
+      "mentions_gumroad": true
+    },
+    "contact.html": {
+      "title": "Contact Support & Licensing Inquiries | Apex Local Labs",
+      "canonical": "https://getapexlocal.com/contact",
+      "mentions_apex_local_labs": true,
+      "mentions_support_email": true,
+      "mentions_whop": false,
+      "mentions_30_day_refund": true,
+      "mentions_gumroad": true
+    },
+    "support.html": {
+      "title": "Support, Installation & First-Use Onboarding Guide | Apex Local Labs",
+      "canonical": "https://getapexlocal.com/support",
+      "mentions_apex_local_labs": true,
+      "mentions_support_email": true,
+      "mentions_whop": false,
+      "mentions_30_day_refund": true,
+      "mentions_gumroad": true
+    },
+    "about.html": {
+      "title": "About Apex Local Labs \u2014 Independent Windows Software Studio",
+      "canonical": "https://getapexlocal.com/about",
+      "mentions_apex_local_labs": true,
+      "mentions_support_email": true,
+      "mentions_whop": false,
+      "mentions_30_day_refund": true,
+      "mentions_gumroad": true
+    },
+    "partners.html": {
+      "title": "Affiliate Partner Program (50% Commission via Gumroad) | Apex Local Labs",
+      "canonical": "https://getapexlocal.com/partners",
+      "mentions_apex_local_labs": true,
+      "mentions_support_email": true,
+      "mentions_whop": false,
+      "mentions_30_day_refund": true,
+      "mentions_gumroad": true
+    }
+  },
+  "material_contradictions_found": [],
+  "note": "No legal terms, refund policy, or commercial wording modified."
+}

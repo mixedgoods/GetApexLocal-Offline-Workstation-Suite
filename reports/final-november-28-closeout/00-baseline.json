@@ -1,0 +1,51 @@
+{
+  "timestamp_local": "2026-11-28T12:37:03.581456-06:00",
+  "timestamp_utc": "2026-11-28T18:37:03.583294+00:00",
+  "repository": "C:\\Users\\Shawn\\.gemini\\antigravity\\scratch\\getapexlocal-overhaul",
+  "branch": "overhaul/2026-11-27-complete-repair",
+  "head": "4516016902c762209875dc88af274bbc6e13933a",
+  "expected_prior_head": "4516016902c762209875dc88af274bbc6e13933a",
+  "head_matches_expected": true,
+  "working_tree_status": [
+    "## overhaul/2026-11-27-complete-repair",
+    " M reports/gumroad-cutflow-2026-11-27/EXECUTION_REPORT.md",
+    " M reports/gumroad-cutflow-2026-11-27/FIRST_SALE_MONITORING_CHECKLIST.md",
+    " M reports/gumroad-cutflow-2026-11-27/GA4_CROSS_DOMAIN_OWNER_ACTION.md",
+    " M reports/gumroad-cutflow-2026-11-27/GUMROAD_ANALYTICS_SUPPORT_DRAFT.md"
+  ],
+  "worktrees": [
+    "C:/Users/Shawn/.gemini/antigravity/scratch/getapexlocal-overhaul             4516016 [overhaul/2026-11-27-complete-repair]",
+    "C:/Users/Shawn/.gemini/antigravity/scratch/getapexlocal-overhaul-review-hsts 2c5753a [review/cutflow-hsts]"
+  ],
+  "remotes": [
+    "origin\thttps://github.com/mixedgoods/GetApexLocal-Offline-Workstation-Suite.git (fetch)",
+    "origin\thttps://github.com/mixedgoods/GetApexLocal-Offline-Workstation-Suite.git (push)"
+  ],
+  "divergence_vs_origin_main": "0\t70",
+  "divergence_vs_local_main": "0\t21",
+  "production_reference": {
+    "deployment_id": "192e31c4-24ab-4562-bb73-ab56b877bcb1",
+    "pages_url": "https://192e31c4.getapexlocal.pages.dev",
+    "domain": "https://getapexlocal.com",
+    "project": "getapexlocal",
+    "account_id": "9840f253689c06964ded96c068445e05",
+    "branch": "main",
+    "publishing_directory": "docs/",
+    "rollback_deployment_id": "5285d90b-f778-4710-b3b7-2859d04adba7",
+    "deployed_source_commit": "4db67271d2ca98a40499bb809361500fe83a766a"
+  },
+  "docs_changes_since_deployed_commit": [
+    "M\tdocs/assets/media/Apex_Local_Labs_Affiliate_Media_Kit.zip",
+    "M\tdocs/compare/index.html",
+    "M\tdocs/site-config.js"
+  ],
+  "docs_html_count": 97,
+  "release_restrictions": [
+    "NO production deployment to Cloudflare Pages",
+    "NO Git push, force-push, merge to main, or history rewrite",
+    "NO Gumroad commercial/pricing/affiliate changes or test purchases",
+    "GUMROAD_ANALYTICS_SUPPORT_DRAFT.md must remain UNSENT",
+    "NO external emails, tickets, or partner communications",
+    "NO credential/cookie extraction or KBLimit Search Console data"
+  ]
+}

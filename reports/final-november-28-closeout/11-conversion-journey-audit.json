@@ -1,0 +1,58 @@
+{
+  "timestamp_local": "2026-11-28T12:41:47.797991-06:00",
+  "viewports_tested": [
+    "1440x900 (desktop)",
+    "390x844 (mobile)"
+  ],
+  "journeys": [
+    {
+      "id": "A",
+      "journey": "Homepage -> CutFlow Pro",
+      "status": "PASS",
+      "detail": "HTTP 200, 0 console errors, 7/7 homepage images + 1/1 CutFlow Pro image visible."
+    },
+    {
+      "id": "B",
+      "journey": "Homepage -> PalletProfit Pro",
+      "status": "PASS",
+      "detail": "HTTP 200, 0 console errors, 1/1 image visible."
+    },
+    {
+      "id": "C",
+      "journey": "Homepage -> Bundle (#toolkit)",
+      "status": "PASS",
+      "detail": "Bundle CTA present in nav/page ($179) mapped cleanly to nvaeer / apex-pro-bundle."
+    },
+    {
+      "id": "D",
+      "journey": "Product Page -> Gumroad (CutFlow Pro)",
+      "status": "PASS (with GA4 _gl gap)",
+      "detail": "Primary CTA opens https://apexlocallabs.gumroad.com/l/cutflow-pro ($49) cleanly; no purchase submitted. _gl absent until owner saves GA4 cross-domain rules."
+    },
+    {
+      "id": "E",
+      "journey": "Product Page -> Catalog & Footer Nav",
+      "status": "PASS",
+      "detail": "0 broken internal links across all 97 HTML files."
+    },
+    {
+      "id": "F",
+      "journey": "Mobile Navigation (390x844)",
+      "status": "PASS",
+      "detail": "Menu button toggles aria-expanded false->true->false and reveals/hides all 7 nav links on / and /cutflow-pro with 0px horizontal overflow."
+    },
+    {
+      "id": "G",
+      "journey": "Partner Page & Affiliate Media Kit",
+      "status": "PASS (local ZIP awaits deploy)",
+      "detail": "https://getapexlocal.com/partners HTTP 200, 0 console errors; links to Gumroad affiliates and downloadable ZIP (live still serves old ZIP until next authorized deploy)."
+    },
+    {
+      "id": "H",
+      "journey": "Comparison Index & Comparison Page",
+      "status": "PARTIAL",
+      "detail": "/compare/ and /compare/cutflow-pro-vs-descript load HTTP 200 with 0 console errors, but 60 programmatic comparison pages still route product CTAs to legacy https://apex-local-labs.whop.site pending owner migration approval."
+    }
+  ],
+  "overall_status": "PARTIAL (core commercial funnel PASS; comparison-page legacy Whop CTAs and GA4 cross-domain _gl pending owner actions)"
+}

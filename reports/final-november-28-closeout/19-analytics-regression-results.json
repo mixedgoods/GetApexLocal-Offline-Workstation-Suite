@@ -1,0 +1,9 @@
+{
+  "timestamp_local": "2026-11-28T12:40:01.859428-06:00",
+  "command": "node scripts/test_analytics.js",
+  "exit_code": 0,
+  "passed": 17,
+  "total": 17,
+  "status": "PASS",
+  "isolated_from_production_ga4": true
+}

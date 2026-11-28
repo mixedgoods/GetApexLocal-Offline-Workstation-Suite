@@ -1,0 +1,433 @@
+{
+  "timestamp_local": "2026-11-28T12:37:03.581456-06:00",
+  "production_deployment_reference": {
+    "deployment_id": "192e31c4-24ab-4562-bb73-ab56b877bcb1",
+    "pages_url": "https://192e31c4.getapexlocal.pages.dev",
+    "domain": "https://getapexlocal.com",
+    "project": "getapexlocal",
+    "account_id": "9840f253689c06964ded96c068445e05",
+    "branch": "main",
+    "publishing_directory": "docs/",
+    "rollback_deployment_id": "5285d90b-f778-4710-b3b7-2859d04adba7",
+    "deployed_source_commit": "4db67271d2ca98a40499bb809361500fe83a766a"
+  },
+  "tls_apex": {
+    "hostname": "getapexlocal.com",
+    "tls_version": "TLSv1.3",
+    "cipher": [
+      "TLS_AES_256_GCM_SHA384",
+      "TLSv1.3",
+      256
+    ],
+    "subject": {
+      "commonName": "getapexlocal.com"
+    },
+    "issuer": {
+      "countryName": "US",
+      "organizationName": "Google Trust Services",
+      "commonName": "WE1"
+    },
+    "notBefore": "Nov  7 17:16:40 2026 GMT",
+    "notAfter": "Feb  5 18:16:38 2027 GMT",
+    "san": [
+      "getapexlocal.com"
+    ]
+  },
+  "tls_www": {
+    "hostname": "www.getapexlocal.com",
+    "tls_version": "TLSv1.3",
+    "cipher": [
+      "TLS_AES_256_GCM_SHA384",
+      "TLSv1.3",
+      256
+    ],
+    "subject": {
+      "commonName": "www.getapexlocal.com"
+    },
+    "issuer": {
+      "countryName": "US",
+      "organizationName": "Google Trust Services",
+      "commonName": "WE1"
+    },
+    "notBefore": "Nov  7 17:19:37 2026 GMT",
+    "notAfter": "Feb  5 18:19:35 2027 GMT",
+    "san": [
+      "www.getapexlocal.com"
+    ]
+  },
+  "pages_dev_snapshot": {
+    "url": "https://192e31c4.getapexlocal.pages.dev/",
+    "status": 200,
+    "bytes": 61568,
+    "sha256": "62f7f74e4c8cf349590c9e633ab5d11745dc3e53f7797172eb6152a869b2de71",
+    "matches_live_apex_index": false
+  },
+  "redirect_checks": {
+    "www_to_apex": {
+      "url": "https://www.getapexlocal.com/",
+      "status": 301,
+      "location": "https://getapexlocal.com/",
+      "hsts": null,
+      "error": null
+    },
+    "www_path_to_apex": {
+      "url": "https://www.getapexlocal.com/cutflow-pro?ref=test",
+      "status": 301,
+      "location": "https://getapexlocal.com/cutflow-pro?ref=test",
+      "hsts": null,
+      "error": null
+    },
+    "http_to_https": {
+      "url": "http://getapexlocal.com/",
+      "status": 301,
+      "location": "https://getapexlocal.com/",
+      "hsts": null,
+      "error": null
+    },
+    "free_tools_301": {
+      "url": "https://getapexlocal.com/free-tools",
+      "status": 301,
+      "location": "https://getapexlocal.com/free",
+      "hsts": null,
+      "error": null
+    },
+    "pseo_301": {
+      "url": "https://getapexlocal.com/pseo/cutflow-pro-vs-descript",
+      "status": 301,
+      "location": "https://getapexlocal.com/compare/cutflow-pro-vs-descript",
+      "hsts": null,
+      "error": null
+    },
+    "vanity_cutflow_302": {
+      "url": "https://getapexlocal.com/cutflow",
+      "status": 302,
+      "location": "https://apexlocallabs.gumroad.com/l/cutflow-pro",
+      "hsts": null,
+      "error": null
+    },
+    "vanity_bundle_302": {
+      "url": "https://getapexlocal.com/bundle",
+      "status": 302,
+      "location": "https://apexlocallabs.gumroad.com/l/apex-pro-bundle",
+      "hsts": null,
+      "error": null
+    }
+  },
+  "live_homepage_headers": {
+    "date": "Sat, 28 Nov 2026 18:37:06 GMT",
+    "content-type": "text/html; charset=utf-8",
+    "transfer-encoding": "chunked",
+    "connection": "close",
+    "x-frame-options": "SAMEORIGIN",
+    "report-to": "{\"group\":\"cf-nel\",\"max_age\":604800,\"endpoints\":[{\"url\":\"https://a.nel.cloudflare.com/report/v4?s=oQ8L1SX9Bdh0HV4xDBkeI1TAJwEkHeRIWVrL43pYwRco81%2B7sEUI6Ar1uI6d64KYrtVq0FIYdSF%2F2DVitcr%2BWSIJAnikiVD0N5uxMbwKQ3VBp%2BhG17eC3qjYehIEvYmBD2GYmtYskgrBrDD0cwBk\"}]}",
+    "nel": "{\"report_to\":\"cf-nel\",\"success_fraction\":0.0,\"max_age\":604800}",
+    "access-control-allow-origin": "*",
+    "cache-control": "public, max-age=0, must-revalidate",
+    "x-content-type-options": "nosniff",
+    "permissions-policy": "camera=(), microphone=(), geolocation=()",
+    "referrer-policy": "strict-origin-when-cross-origin",
+    "server-timing": "cfEdge;dur=20,cfOrigin;dur=42",
+    "server": "cloudflare",
+    "cf-cache-status": "DYNAMIC",
+    "cf-ray": "a61b7b6069c268c2-DFW",
+    "alt-svc": "h3=\":443\"; ma=86400"
+  },
+  "file_parity": [
+    {
+      "local_file": "docs/index.html",
+      "live_url": "https://getapexlocal.com/",
+      "http_status": 200,
+      "final_url": "https://getapexlocal.com/",
+      "local_bytes": 61568,
+      "live_bytes": 62840,
+      "local_sha256": "62f7f74e4c8cf349590c9e633ab5d11745dc3e53f7797172eb6152a869b2de71",
+      "live_sha256": "e916ecfb1322e02aa0112e09d81316d2a0cc128a49e5609c3dc56c08ed13adfc",
+      "comparison": "DIFFERENT",
+      "expected_difference": false,
+      "live_missing_local_update": false,
+      "cache_control": "public, max-age=0, must-revalidate",
+      "content_type": "text/html; charset=utf-8"
+    },
+    {
+      "local_file": "docs/site-config.js",
+      "live_url": "https://getapexlocal.com/site-config.js",
+      "http_status": 200,
+      "final_url": "https://getapexlocal.com/site-config.js",
+      "local_bytes": 17013,
+      "live_bytes": 16880,
+      "local_sha256": "745708ecdc10f8d4ffbbf247869027b97eecc16953edbd6ee3a27cafd65c2a94",
+      "live_sha256": "15453e2566d21fbdb2ef51615e248ab23f731358abf1a393bbefb93144c9886e",
+      "comparison": "DIFFERENT",
+      "expected_difference": true,
+      "live_missing_local_update": true,
+      "cache_control": "public, max-age=14400",
+      "content_type": "application/javascript; charset=utf-8"
+    },
+    {
+      "local_file": "docs/sitemap.xml",
+      "live_url": "https://getapexlocal.com/sitemap.xml",
+      "http_status": 200,
+      "final_url": "https://getapexlocal.com/sitemap.xml",
+      "local_bytes": 18076,
+      "live_bytes": 18076,
+      "local_sha256": "2b278701407f8895fbbb02de9c75b3054363bae40f786d4afc2b3348478c13e0",
+      "live_sha256": "2b278701407f8895fbbb02de9c75b3054363bae40f786d4afc2b3348478c13e0",
+      "comparison": "MATCH",
+      "expected_difference": false,
+      "live_missing_local_update": false,
+      "cache_control": "public, max-age=0, must-revalidate",
+      "content_type": "application/xml; charset=utf-8"
+    },
+    {
+      "local_file": "docs/robots.txt",
+      "live_url": "https://getapexlocal.com/robots.txt",
+      "http_status": 200,
+      "final_url": "https://getapexlocal.com/robots.txt",
+      "local_bytes": 477,
+      "live_bytes": 477,
+      "local_sha256": "8036eef38b359da682cd8b9afe5967565dac26ea5be0ab2587d44a54ed6127c3",
+      "live_sha256": "8036eef38b359da682cd8b9afe5967565dac26ea5be0ab2587d44a54ed6127c3",
+      "comparison": "MATCH",
+      "expected_difference": false,
+      "live_missing_local_update": false,
+      "cache_control": "public, max-age=14400, must-revalidate",
+      "content_type": "text/plain; charset=utf-8"
+    },
+    {
+      "local_file": "docs/assets/unified.css",
+      "live_url": "https://getapexlocal.com/assets/unified.css",
+      "http_status": 200,
+      "final_url": "https://getapexlocal.com/assets/unified.css",
+      "local_bytes": 19194,
+      "live_bytes": 19194,
+      "local_sha256": "c9c99eabf732ae98a2bb9dbc8f2d26d8800f221824c77e36b1e6facb694a1a4d",
+      "live_sha256": "c9c99eabf732ae98a2bb9dbc8f2d26d8800f221824c77e36b1e6facb694a1a4d",
+      "comparison": "MATCH",
+      "expected_difference": false,
+      "live_missing_local_update": false,
+      "cache_control": "public, max-age=14400",
+      "content_type": "text/css; charset=utf-8"
+    },
+    {
+      "local_file": "docs/cutflow-pro.html",
+      "live_url": "https://getapexlocal.com/cutflow-pro",
+      "http_status": 200,
+      "final_url": "https://getapexlocal.com/cutflow-pro",
+      "local_bytes": 26603,
+      "live_bytes": 27640,
+      "local_sha256": "cff205c661fdebc83301b7c414e909c4a3ddae62e3ffcaa35a953ffa462301fe",
+      "live_sha256": "e2b95dba7a97e3228deca887989ffbfa377188d9639a4c688d9f92a930865651",
+      "comparison": "DIFFERENT",
+      "expected_difference": false,
+      "live_missing_local_update": false,
+      "cache_control": "public, max-age=0, must-revalidate",
+      "content_type": "text/html; charset=utf-8"
+    },
+    {
+      "local_file": "docs/clipbounty-studio.html",
+      "live_url": "https://getapexlocal.com/clipbounty-studio",
+      "http_status": 200,
+      "final_url": "https://getapexlocal.com/clipbounty-studio",
+      "local_bytes": 26360,
+      "live_bytes": 27397,
+      "local_sha256": "8477363fa108c998cd6f509f099245c58a27fae56222fdc4f8f642669fb02a10",
+      "live_sha256": "0d0a1c8506a4d915772ab13e11a5800528ca6400b5f998fbe6502ef492472945",
+      "comparison": "DIFFERENT",
+      "expected_difference": false,
+      "live_missing_local_update": false,
+      "cache_control": "public, max-age=0, must-revalidate",
+      "content_type": "text/html; charset=utf-8"
+    },
+    {
+      "local_file": "docs/palletprofit-pro.html",
+      "live_url": "https://getapexlocal.com/palletprofit-pro",
+      "http_status": 200,
+      "final_url": "https://getapexlocal.com/palletprofit-pro",
+      "local_bytes": 26912,
+      "live_bytes": 27949,
+      "local_sha256": "5ede9750d3b5e83f6ca802f58d6bd223c43215a7f0581bae21c83535d536052a",
+      "live_sha256": "667eb77766a52c61242fd6a252063e483418fa9771ca8f2ed893b3b8c027eb7a",
+      "comparison": "DIFFERENT",
+      "expected_difference": false,
+      "live_missing_local_update": false,
+      "cache_control": "public, max-age=0, must-revalidate",
+      "content_type": "text/html; charset=utf-8"
+    },
+    {
+      "local_file": "docs/showbuilder-pro.html",
+      "live_url": "https://getapexlocal.com/showbuilder-pro",
+      "http_status": 200,
+      "final_url": "https://getapexlocal.com/showbuilder-pro",
+      "local_bytes": 27197,
+      "live_bytes": 28234,
+      "local_sha256": "fa2986d0277f02201424da60dbf197e26b78fb1f02041ee77948ee7a45ce97e7",
+      "live_sha256": "a109572985ad8bfa0ca45d8ed12347104848a066c6488a6f150118057bca9f0f",
+      "comparison": "DIFFERENT",
+      "expected_difference": false,
+      "live_missing_local_update": false,
+      "cache_control": "public, max-age=0, must-revalidate",
+      "content_type": "text/html; charset=utf-8"
+    },
+    {
+      "local_file": "docs/datascrubber-pro.html",
+      "live_url": "https://getapexlocal.com/datascrubber-pro",
+      "http_status": 200,
+      "final_url": "https://getapexlocal.com/datascrubber-pro",
+      "local_bytes": 27019,
+      "live_bytes": 28056,
+      "local_sha256": "d5ed381219bb39f847d46038c0f78f2be3da3efaa4a2f8d24e8fbaa8325e0213",
+      "live_sha256": "ff368ff9110c5f5efb1b5ce1a724e5485d2966ed5fb86125b3bbb6365fe32e6f",
+      "comparison": "DIFFERENT",
+      "expected_difference": false,
+      "live_missing_local_update": false,
+      "cache_control": "public, max-age=0, must-revalidate",
+      "content_type": "text/html; charset=utf-8"
+    },
+    {
+      "local_file": "docs/agencypixel-hunter.html",
+      "live_url": "https://getapexlocal.com/agencypixel-hunter",
+      "http_status": 200,
+      "final_url": "https://getapexlocal.com/agencypixel-hunter",
+      "local_bytes": 27935,
+      "live_bytes": 28972,
+      "local_sha256": "48044dc7ff58f6729a0e0f69c969b15168d740ea1b809cf4d1d27be849dcf0c8",
+      "live_sha256": "a709f8c0765b0397cdf40bfd43caee90d64d95071ec0b60134eb0172702fc16b",
+      "comparison": "DIFFERENT",
+      "expected_difference": false,
+      "live_missing_local_update": false,
+      "cache_control": "public, max-age=0, must-revalidate",
+      "content_type": "text/html; charset=utf-8"
+    },
+    {
+      "local_file": "docs/partners.html",
+      "live_url": "https://getapexlocal.com/partners",
+      "http_status": 200,
+      "final_url": "https://getapexlocal.com/partners",
+      "local_bytes": 10212,
+      "live_bytes": 10832,
+      "local_sha256": "c1bc7e9cba8dcf8f584d778bcc7ca0ad74fd228ed4eba6d25b1eba9ab46bb55e",
+      "live_sha256": "86dc47b65fabe8cfc56b127572c601e69a4374e2b0beda33c3baef9f3a227e26",
+      "comparison": "DIFFERENT",
+      "expected_difference": false,
+      "live_missing_local_update": false,
+      "cache_control": "public, max-age=0, must-revalidate",
+      "content_type": "text/html; charset=utf-8"
+    },
+    {
+      "local_file": "docs/compare/index.html",
+      "live_url": "https://getapexlocal.com/compare/",
+      "http_status": 200,
+      "final_url": "https://getapexlocal.com/compare/",
+      "local_bytes": 103026,
+      "live_bytes": 103305,
+      "local_sha256": "b8a5ea7005b3af50b31f89233ada131bf67714b12eeece048b704d649bd08586",
+      "live_sha256": "adf9e9334e7313998a853c3b7483f9657337a990e12c21aa82cd1b1a219df0e4",
+      "comparison": "DIFFERENT",
+      "expected_difference": true,
+      "live_missing_local_update": true,
+      "cache_control": "public, max-age=0, must-revalidate",
+      "content_type": "text/html; charset=utf-8"
+    },
+    {
+      "local_file": "docs/compare/cutflow-pro-vs-descript.html",
+      "live_url": "https://getapexlocal.com/compare/cutflow-pro-vs-descript",
+      "http_status": 200,
+      "final_url": "https://getapexlocal.com/compare/cutflow-pro-vs-descript",
+      "local_bytes": 21956,
+      "live_bytes": 22323,
+      "local_sha256": "7a13ecae55e3d95e27665ea269d02b812a8a39a6393224897f1141bfd6bd8e20",
+      "live_sha256": "6408241022628e4051a2a0b1305309d6b2966c346dc8f05c12380137e71a8e34",
+      "comparison": "DIFFERENT",
+      "expected_difference": false,
+      "live_missing_local_update": false,
+      "cache_control": "public, max-age=0, must-revalidate",
+      "content_type": "text/html; charset=utf-8"
+    },
+    {
+      "local_file": "docs/assets/media/Apex_Local_Labs_Affiliate_Media_Kit.zip",
+      "live_url": "https://getapexlocal.com/assets/media/Apex_Local_Labs_Affiliate_Media_Kit.zip",
+      "http_status": 200,
+      "final_url": "https://getapexlocal.com/assets/media/Apex_Local_Labs_Affiliate_Media_Kit.zip",
+      "local_bytes": 19610284,
+      "live_bytes": 19609838,
+      "local_sha256": "c15a6d09399c63a4fda89310e438f224312fcab026c7eb8c95a2ffa2641d2e2d",
+      "live_sha256": "229baf1e0fe3b7614974bc718ef05642e3f5460cda06e53bab18cf5c8432f4a3",
+      "comparison": "DIFFERENT",
+      "expected_difference": true,
+      "live_missing_local_update": true,
+      "cache_control": "public, max-age=31536000, immutable",
+      "content_type": "application/zip"
+    },
+    {
+      "local_file": "docs/_headers",
+      "live_url": "https://getapexlocal.com/_headers",
+      "http_status": 404,
+      "final_url": "https://getapexlocal.com/_headers",
+      "local_bytes": 1347,
+      "live_bytes": 0,
+      "local_sha256": "7370056ae3b7134209218a85d66559208f14b8333db93af35edf6caf333512b0",
+      "live_sha256": null,
+      "comparison": "NOT_COMPARABLE",
+      "expected_difference": false,
+      "live_missing_local_update": false,
+      "note": "Cloudflare Pages config/worker file intentionally not served publicly (expected HTTP 404)."
+    },
+    {
+      "local_file": "docs/_redirects",
+      "live_url": "https://getapexlocal.com/_redirects",
+      "http_status": 404,
+      "final_url": "https://getapexlocal.com/_redirects",
+      "local_bytes": 1064,
+      "live_bytes": 0,
+      "local_sha256": "f553bc831262c3db4b6bc77a7c40a535a56023592fa23386bfcf833e724a774f",
+      "live_sha256": null,
+      "comparison": "NOT_COMPARABLE",
+      "expected_difference": false,
+      "live_missing_local_update": false,
+      "note": "Cloudflare Pages config/worker file intentionally not served publicly (expected HTTP 404)."
+    },
+    {
+      "local_file": "docs/_worker.js",
+      "live_url": "https://getapexlocal.com/_worker.js",
+      "http_status": 404,
+      "final_url": "https://getapexlocal.com/_worker.js",
+      "local_bytes": 5459,
+      "live_bytes": 0,
+      "local_sha256": "4c69f88dc8314319a69cd40cce0d90d484b72b496135a54de953e336dd03d37e",
+      "live_sha256": null,
+      "comparison": "NOT_COMPARABLE",
+      "expected_difference": false,
+      "live_missing_local_update": false,
+      "note": "Cloudflare Pages config/worker file intentionally not served publicly (expected HTTP 404)."
+    }
+  ],
+  "summary": {
+    "matches": 3,
+    "differences": 12,
+    "expected_post_deploy_differences": [
+      "docs/site-config.js",
+      "docs/compare/index.html",
+      "docs/assets/media/Apex_Local_Labs_Affiliate_Media_Kit.zip"
+    ],
+    "unexpected_differences": [
+      "docs/index.html",
+      "docs/cutflow-pro.html",
+      "docs/clipbounty-studio.html",
+      "docs/palletprofit-pro.html",
+      "docs/showbuilder-pro.html",
+      "docs/datascrubber-pro.html",
+      "docs/agencypixel-hunter.html",
+      "docs/partners.html",
+      "docs/compare/cutflow-pro-vs-descript.html"
+    ]
+  },
+  "cloudflare_proxy_html_transform": {
+    "verified": true,
+    "explanation": "Live custom domain getapexlocal.com HTML responses include Cloudflare proxy email obfuscation (__cf_email__ / email-decode.min.js) and Cloudflare Web Analytics beacon (cloudflareinsights), causing byte-length/SHA-256 deltas vs raw docs/*.html. Direct origin snapshot https://192e31c4.getapexlocal.pages.dev/ matches docs/index.html byte-for-byte (61,568 bytes, SHA-256 62f7f74e4c8cf349590c9e633ab5d11745dc3e53f7797172eb6152a869b2de71).",
+    "true_post_deploy_source_differences": [
+      "docs/site-config.js",
+      "docs/compare/index.html",
+      "docs/assets/media/Apex_Local_Labs_Affiliate_Media_Kit.zip"
+    ]
+  }
+}

@@ -1,0 +1,48 @@
+{
+  "timestamp_local": "2026-11-28T12:40:01.859428-06:00",
+  "checks": [
+    {
+      "name": "Analytics Regression Suite",
+      "command": "node scripts/test_analytics.js",
+      "result": "PASS",
+      "detail": "17/17 passed (exit 0)"
+    },
+    {
+      "name": "Finance & Whatnot Fee Regression Suite",
+      "command": "node scripts/test_finance.js",
+      "result": "PASS",
+      "detail": "16/16 test groups passed (exit 0)"
+    },
+    {
+      "name": "JavaScript Syntax Validation",
+      "command": "node --check (8 JS files)",
+      "result": "PASS",
+      "detail": "8/8 files syntax OK (exit 0)"
+    },
+    {
+      "name": "Git Whitespace & Conflict Check",
+      "command": "git diff --check",
+      "result": "PASS",
+      "detail": "0 errors (exit 0)"
+    },
+    {
+      "name": "Sitemap XML Validation",
+      "command": "xml.etree.ElementTree.parse(docs/sitemap.xml)",
+      "result": "PASS",
+      "detail": "92/92 unique URLs valid XML"
+    },
+    {
+      "name": "JSON-LD Validation",
+      "command": "json.loads across 97 HTML files",
+      "result": "PASS",
+      "detail": "83/83 valid JSON-LD blocks"
+    },
+    {
+      "name": "Affiliate Media Kit ZIP Integrity",
+      "command": "zipfile.ZipFile.testzip()",
+      "result": "PASS",
+      "detail": "None (39/39 unique entries valid)"
+    }
+  ],
+  "overall_status": "PASS"
+}

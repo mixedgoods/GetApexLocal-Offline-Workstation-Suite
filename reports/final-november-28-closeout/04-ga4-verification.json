@@ -1,0 +1,30 @@
+{
+  "timestamp_local": "2026-11-28T12:40:01.859428-06:00",
+  "measurement_id": "G-WQDDD9FCFY",
+  "property_id": "p563870384",
+  "web_stream_id": "16323207084",
+  "expected_cross_domain_hostnames": [
+    "getapexlocal.com",
+    "apexlocallabs.gumroad.com",
+    "gumroad.com"
+  ],
+  "excluded_hostname": "gumroad-analytics.com",
+  "local_implementation": "PASS (single loader, 17/17 analytics regression tests pass, consent & ga-disable respected, zero fake add_to_cart/purchase)",
+  "classifications": {
+    "A_ga4_configuration_saved": "BLOCKED (requires owner login in normal desktop Chrome; isolated webview blocked by Google HTTP 401 / OP_TIMEOUT auth boundary)",
+    "B_linker_parameter_generated": "BLOCKED on Hop 1 (getapexlocal.com -> apexlocallabs.gumroad.com) until A is saved; PARTIAL on Hop 2 (Gumroad's own container G-6LJN6D94N6 appends _gl, while _ga_WQDDD9FCFY is absent until A is saved)",
+    "C_linker_survives_navigation": "BLOCKED (depends on A and B)",
+    "D_destination_analytics_integration_present": "PASS (Gumroad native GA4 G-WQDDD9FCFY loads once and emits page_view HTTP 204)",
+    "E_session_continuity_verified": "BLOCKED (awaits Hop 1 + Hop 2 verification after owner saves GA4 cross-domain rules)",
+    "F_ga4_reporting_ui_confirms_activity": "PARTIAL (historical verified Nov 28 UI totals: 1,490 events / 198 users over 28d; page_view 589, begin_checkout 18, view_item 4 QA, add_to_cart 0, purchase 0, revenue $0; fresh UI re-read blocked by auth boundary)"
+  },
+  "collector_note": "HTTP 204 from g/collect is reported strictly as collector acceptance, never as GA4 reporting UI confirmation or completed purchase attribution.",
+  "live_hop1_browser_test": {
+    "timestamp_local": "2026-11-28T12:41:47.797991-06:00",
+    "source_url": "https://getapexlocal.com/cutflow-pro",
+    "destination_url": "https://apexlocallabs.gumroad.com/l/cutflow-pro",
+    "gl_parameter_present": false,
+    "separate_cross_domain_client_id_observed": true,
+    "note": "Fresh live browser navigation confirmed no ?_gl= parameter is appended on Hop 1 and Gumroad generates a separate GA4 client ID (raw IDs redacted per privacy rules), directly confirming that GA4 Admin cross-domain rules have not yet been saved."
+  }
+}

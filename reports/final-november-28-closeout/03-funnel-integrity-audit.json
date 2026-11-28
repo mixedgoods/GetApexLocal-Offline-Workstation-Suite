@@ -1,0 +1,31 @@
+{
+  "timestamp_local": "2026-11-28T12:37:03.581456-06:00",
+  "ga4_measurement_id": "G-WQDDD9FCFY",
+  "site_config_protections": {
+    "__apexGa4Initialized": true,
+    "__apexTrackingBound": true,
+    "__apexViewItemFired": true,
+    "ga_disable_check": true,
+    "consent_mode_check": true,
+    "no_fake_purchase": true,
+    "no_fake_add_to_cart": true,
+    "null_safe_buildEcommercePayload": true
+  },
+  "html_pages_checked": 97,
+  "inline_gtag_pages": [],
+  "missing_site_config_pages": [
+    "googlec63f7e8032408675.html"
+  ],
+  "ga4_ids_in_html": [],
+  "pages_mentioning_whop": 61,
+  "pages_mentioning_whop_non_compare": [
+    "embed/clip-calc.html"
+  ],
+  "status": "PASS",
+  "site_pages_checked": 96,
+  "verification_token_files_excluded": [
+    "googlec63f7e8032408675.html"
+  ],
+  "missing_site_config_site_pages": [],
+  "embed_whop_note": "docs/embed/clip-calc.html is a legitimate Whop Content Rewards clipping payout calculator for ClipBounty Studio users, not a legacy Whop checkout CTA."
+}

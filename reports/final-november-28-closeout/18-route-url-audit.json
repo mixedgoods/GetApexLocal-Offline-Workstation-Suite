@@ -1,0 +1,797 @@
+{
+  "timestamp_local": "2026-11-28T12:37:03.581456-06:00",
+  "sitemap_urls_checked": 92,
+  "sitemap_http_200": 92,
+  "sitemap_failures": [],
+  "redirect_probes": {
+    "www_to_apex": {
+      "url": "https://www.getapexlocal.com/",
+      "status": 301,
+      "location": "https://getapexlocal.com/",
+      "hsts": null,
+      "error": null
+    },
+    "www_path_to_apex": {
+      "url": "https://www.getapexlocal.com/cutflow-pro?ref=test",
+      "status": 301,
+      "location": "https://getapexlocal.com/cutflow-pro?ref=test",
+      "hsts": null,
+      "error": null
+    },
+    "http_to_https": {
+      "url": "http://getapexlocal.com/",
+      "status": 301,
+      "location": "https://getapexlocal.com/",
+      "hsts": null,
+      "error": null
+    },
+    "free_tools_301": {
+      "url": "https://getapexlocal.com/free-tools",
+      "status": 301,
+      "location": "https://getapexlocal.com/free",
+      "hsts": null,
+      "error": null
+    },
+    "pseo_301": {
+      "url": "https://getapexlocal.com/pseo/cutflow-pro-vs-descript",
+      "status": 301,
+      "location": "https://getapexlocal.com/compare/cutflow-pro-vs-descript",
+      "hsts": null,
+      "error": null
+    },
+    "vanity_cutflow_302": {
+      "url": "https://getapexlocal.com/cutflow",
+      "status": 302,
+      "location": "https://apexlocallabs.gumroad.com/l/cutflow-pro",
+      "hsts": null,
+      "error": null
+    },
+    "vanity_bundle_302": {
+      "url": "https://getapexlocal.com/bundle",
+      "status": 302,
+      "location": "https://apexlocallabs.gumroad.com/l/apex-pro-bundle",
+      "hsts": null,
+      "error": null
+    }
+  },
+  "missing_internal_links_or_assets": [],
+  "case_mismatch_references": [],
+  "all_sitemap_results": [
+    {
+      "loc": "https://getapexlocal.com/",
+      "lastmod": "2026-11-27",
+      "status": 200,
+      "final_url": "https://getapexlocal.com/",
+      "redirected": false,
+      "error": null
+    },
+    {
+      "loc": "https://getapexlocal.com/about",
+      "lastmod": "2026-11-27",
+      "status": 200,
+      "final_url": "https://getapexlocal.com/about",
+      "redirected": false,
+      "error": null
+    },
+    {
+      "loc": "https://getapexlocal.com/agencypixel-hunter",
+      "lastmod": "2026-11-27",
+      "status": 200,
+      "final_url": "https://getapexlocal.com/agencypixel-hunter",
+      "redirected": false,
+      "error": null
+    },
+    {
+      "loc": "https://getapexlocal.com/b-stock-manifest-guide",
+      "lastmod": "2026-11-27",
+      "status": 200,
+      "final_url": "https://getapexlocal.com/b-stock-manifest-guide",
+      "redirected": false,
+      "error": null
+    },
+    {
+      "loc": "https://getapexlocal.com/clean-large-csv-guide",
+      "lastmod": "2026-11-27",
+      "status": 200,
+      "final_url": "https://getapexlocal.com/clean-large-csv-guide",
+      "redirected": false,
+      "error": null
+    },
+    {
+      "loc": "https://getapexlocal.com/clipbounty-studio",
+      "lastmod": "2026-11-27",
+      "status": 200,
+      "final_url": "https://getapexlocal.com/clipbounty-studio",
+      "redirected": false,
+      "error": null
+    },
+    {
+      "loc": "https://getapexlocal.com/compare-silence-removers",
+      "lastmod": "2026-11-27",
+      "status": 200,
+      "final_url": "https://getapexlocal.com/compare-silence-removers",
+      "redirected": false,
+      "error": null
+    },
+    {
+      "loc": "https://getapexlocal.com/compare/",
+      "lastmod": "2026-11-27",
+      "status": 200,
+      "final_url": "https://getapexlocal.com/compare/",
+      "redirected": false,
+      "error": null
+    },
+    {
+      "loc": "https://getapexlocal.com/compare/agencypixel-vs-builtwith",
+      "lastmod": "2026-11-27",
+      "status": 200,
+      "final_url": "https://getapexlocal.com/compare/agencypixel-vs-builtwith",
+      "redirected": false,
+      "error": null
+    },
+    {
+      "loc": "https://getapexlocal.com/compare/agencypixel-vs-hunter",
+      "lastmod": "2026-11-27",
+      "status": 200,
+      "final_url": "https://getapexlocal.com/compare/agencypixel-vs-hunter",
+      "redirected": false,
+      "error": null
+    },
+    {
+      "loc": "https://getapexlocal.com/compare/agencypixel-vs-similartech",
+      "lastmod": "2026-11-27",
+      "status": 200,
+      "final_url": "https://getapexlocal.com/compare/agencypixel-vs-similartech",
+      "redirected": false,
+      "error": null
+    },
+    {
+      "loc": "https://getapexlocal.com/compare/agencypixel-vs-wappalyzer",
+      "lastmod": "2026-11-27",
+      "status": 200,
+      "final_url": "https://getapexlocal.com/compare/agencypixel-vs-wappalyzer",
+      "redirected": false,
+      "error": null
+    },
+    {
+      "loc": "https://getapexlocal.com/compare/b-stock-auction-max-bid-modeler",
+      "lastmod": "2026-11-27",
+      "status": 200,
+      "final_url": "https://getapexlocal.com/compare/b-stock-auction-max-bid-modeler",
+      "redirected": false,
+      "error": null
+    },
+    {
+      "loc": "https://getapexlocal.com/compare/b-stock-manifest-analyzer",
+      "lastmod": "2026-11-27",
+      "status": 200,
+      "final_url": "https://getapexlocal.com/compare/b-stock-manifest-analyzer",
+      "redirected": false,
+      "error": null
+    },
+    {
+      "loc": "https://getapexlocal.com/compare/b2b-pixel-detector-for-cold-outreach",
+      "lastmod": "2026-11-27",
+      "status": 200,
+      "final_url": "https://getapexlocal.com/compare/b2b-pixel-detector-for-cold-outreach",
+      "redirected": false,
+      "error": null
+    },
+    {
+      "loc": "https://getapexlocal.com/compare/builtwith-clay-alternative",
+      "lastmod": "2026-11-27",
+      "status": 200,
+      "final_url": "https://getapexlocal.com/compare/builtwith-clay-alternative",
+      "redirected": false,
+      "error": null
+    },
+    {
+      "loc": "https://getapexlocal.com/compare/builtwith-offline-alternative",
+      "lastmod": "2026-11-27",
+      "status": 200,
+      "final_url": "https://getapexlocal.com/compare/builtwith-offline-alternative",
+      "redirected": false,
+      "error": null
+    },
+    {
+      "loc": "https://getapexlocal.com/compare/bulk-email-deduplication-for-instantly",
+      "lastmod": "2026-11-27",
+      "status": 200,
+      "final_url": "https://getapexlocal.com/compare/bulk-email-deduplication-for-instantly",
+      "redirected": false,
+      "error": null
+    },
+    {
+      "loc": "https://getapexlocal.com/compare/bulk-email-deduplication-for-smartlead",
+      "lastmod": "2026-11-27",
+      "status": 200,
+      "final_url": "https://getapexlocal.com/compare/bulk-email-deduplication-for-smartlead",
+      "redirected": false,
+      "error": null
+    },
+    {
+      "loc": "https://getapexlocal.com/compare/bulk-phone-number-e164-normalizer",
+      "lastmod": "2026-11-27",
+      "status": 200,
+      "final_url": "https://getapexlocal.com/compare/bulk-phone-number-e164-normalizer",
+      "redirected": false,
+      "error": null
+    },
+    {
+      "loc": "https://getapexlocal.com/compare/bulq-manifest-salvage-evaluator",
+      "lastmod": "2026-11-27",
+      "status": 200,
+      "final_url": "https://getapexlocal.com/compare/bulq-manifest-salvage-evaluator",
+      "redirected": false,
+      "error": null
+    },
+    {
+      "loc": "https://getapexlocal.com/compare/capcut-pro-offline-alternative",
+      "lastmod": "2026-11-27",
+      "status": 200,
+      "final_url": "https://getapexlocal.com/compare/capcut-pro-offline-alternative",
+      "redirected": false,
+      "error": null
+    },
+    {
+      "loc": "https://getapexlocal.com/compare/clay-offline-alternative",
+      "lastmod": "2026-11-27",
+      "status": 200,
+      "final_url": "https://getapexlocal.com/compare/clay-offline-alternative",
+      "redirected": false,
+      "error": null
+    },
+    {
+      "loc": "https://getapexlocal.com/compare/clipbounty-vs-capcut",
+      "lastmod": "2026-11-27",
+      "status": 200,
+      "final_url": "https://getapexlocal.com/compare/clipbounty-vs-capcut",
+      "redirected": false,
+      "error": null
+    },
+    {
+      "loc": "https://getapexlocal.com/compare/clipbounty-vs-klap",
+      "lastmod": "2026-11-27",
+      "status": 200,
+      "final_url": "https://getapexlocal.com/compare/clipbounty-vs-klap",
+      "redirected": false,
+      "error": null
+    },
+    {
+      "loc": "https://getapexlocal.com/compare/clipbounty-vs-opus-clip",
+      "lastmod": "2026-11-27",
+      "status": 200,
+      "final_url": "https://getapexlocal.com/compare/clipbounty-vs-opus-clip",
+      "redirected": false,
+      "error": null
+    },
+    {
+      "loc": "https://getapexlocal.com/compare/clipbounty-vs-vidyo-ai",
+      "lastmod": "2026-11-27",
+      "status": 200,
+      "final_url": "https://getapexlocal.com/compare/clipbounty-vs-vidyo-ai",
+      "redirected": false,
+      "error": null
+    },
+    {
+      "loc": "https://getapexlocal.com/compare/crosslist-offline-alternative",
+      "lastmod": "2026-11-27",
+      "status": 200,
+      "final_url": "https://getapexlocal.com/compare/crosslist-offline-alternative",
+      "redirected": false,
+      "error": null
+    },
+    {
+      "loc": "https://getapexlocal.com/compare/csv-lead-cleaning-for-gohighlevel",
+      "lastmod": "2026-11-27",
+      "status": 200,
+      "final_url": "https://getapexlocal.com/compare/csv-lead-cleaning-for-gohighlevel",
+      "redirected": false,
+      "error": null
+    },
+    {
+      "loc": "https://getapexlocal.com/compare/cutflow-pro-vs-capcut-pro",
+      "lastmod": "2026-11-27",
+      "status": 200,
+      "final_url": "https://getapexlocal.com/compare/cutflow-pro-vs-capcut-pro",
+      "redirected": false,
+      "error": null
+    },
+    {
+      "loc": "https://getapexlocal.com/compare/cutflow-pro-vs-descript",
+      "lastmod": "2026-11-27",
+      "status": 200,
+      "final_url": "https://getapexlocal.com/compare/cutflow-pro-vs-descript",
+      "redirected": false,
+      "error": null
+    },
+    {
+      "loc": "https://getapexlocal.com/compare/cutflow-pro-vs-recut",
+      "lastmod": "2026-11-27",
+      "status": 200,
+      "final_url": "https://getapexlocal.com/compare/cutflow-pro-vs-recut",
+      "redirected": false,
+      "error": null
+    },
+    {
+      "loc": "https://getapexlocal.com/compare/cutflow-pro-vs-timebolt",
+      "lastmod": "2026-11-27",
+      "status": 200,
+      "final_url": "https://getapexlocal.com/compare/cutflow-pro-vs-timebolt",
+      "redirected": false,
+      "error": null
+    },
+    {
+      "loc": "https://getapexlocal.com/compare/datascrubber-vs-clay",
+      "lastmod": "2026-11-27",
+      "status": 200,
+      "final_url": "https://getapexlocal.com/compare/datascrubber-vs-clay",
+      "redirected": false,
+      "error": null
+    },
+    {
+      "loc": "https://getapexlocal.com/compare/datascrubber-vs-neverbounce",
+      "lastmod": "2026-11-27",
+      "status": 200,
+      "final_url": "https://getapexlocal.com/compare/datascrubber-vs-neverbounce",
+      "redirected": false,
+      "error": null
+    },
+    {
+      "loc": "https://getapexlocal.com/compare/datascrubber-vs-openrefine",
+      "lastmod": "2026-11-27",
+      "status": 200,
+      "final_url": "https://getapexlocal.com/compare/datascrubber-vs-openrefine",
+      "redirected": false,
+      "error": null
+    },
+    {
+      "loc": "https://getapexlocal.com/compare/datascrubber-vs-zerobounce",
+      "lastmod": "2026-11-27",
+      "status": 200,
+      "final_url": "https://getapexlocal.com/compare/datascrubber-vs-zerobounce",
+      "redirected": false,
+      "error": null
+    },
+    {
+      "loc": "https://getapexlocal.com/compare/davinci-resolve-silence-cut-xml-generator",
+      "lastmod": "2026-11-27",
+      "status": 200,
+      "final_url": "https://getapexlocal.com/compare/davinci-resolve-silence-cut-xml-generator",
+      "redirected": false,
+      "error": null
+    },
+    {
+      "loc": "https://getapexlocal.com/compare/descript-offline-alternative",
+      "lastmod": "2026-11-27",
+      "status": 200,
+      "final_url": "https://getapexlocal.com/compare/descript-offline-alternative",
+      "redirected": false,
+      "error": null
+    },
+    {
+      "loc": "https://getapexlocal.com/compare/ebay-batch-csv-upload-for-liquidators",
+      "lastmod": "2026-11-27",
+      "status": 200,
+      "final_url": "https://getapexlocal.com/compare/ebay-batch-csv-upload-for-liquidators",
+      "redirected": false,
+      "error": null
+    },
+    {
+      "loc": "https://getapexlocal.com/compare/facebook-pixel-scanner-for-lead-gen",
+      "lastmod": "2026-11-27",
+      "status": 200,
+      "final_url": "https://getapexlocal.com/compare/facebook-pixel-scanner-for-lead-gen",
+      "redirected": false,
+      "error": null
+    },
+    {
+      "loc": "https://getapexlocal.com/compare/hunter-io-offline-alternative",
+      "lastmod": "2026-11-27",
+      "status": 200,
+      "final_url": "https://getapexlocal.com/compare/hunter-io-offline-alternative",
+      "redirected": false,
+      "error": null
+    },
+    {
+      "loc": "https://getapexlocal.com/compare/klap-offline-alternative",
+      "lastmod": "2026-11-27",
+      "status": 200,
+      "final_url": "https://getapexlocal.com/compare/klap-offline-alternative",
+      "redirected": false,
+      "error": null
+    },
+    {
+      "loc": "https://getapexlocal.com/compare/liquidation-pallet-bidding-calculator",
+      "lastmod": "2026-11-27",
+      "status": 200,
+      "final_url": "https://getapexlocal.com/compare/liquidation-pallet-bidding-calculator",
+      "redirected": false,
+      "error": null
+    },
+    {
+      "loc": "https://getapexlocal.com/compare/list-perfectly-offline-alternative",
+      "lastmod": "2026-11-27",
+      "status": 200,
+      "final_url": "https://getapexlocal.com/compare/list-perfectly-offline-alternative",
+      "redirected": false,
+      "error": null
+    },
+    {
+      "loc": "https://getapexlocal.com/compare/munch-offline-alternative",
+      "lastmod": "2026-11-27",
+      "status": 200,
+      "final_url": "https://getapexlocal.com/compare/munch-offline-alternative",
+      "redirected": false,
+      "error": null
+    },
+    {
+      "loc": "https://getapexlocal.com/compare/neverbounce-offline-alternative",
+      "lastmod": "2026-11-27",
+      "status": 200,
+      "final_url": "https://getapexlocal.com/compare/neverbounce-offline-alternative",
+      "redirected": false,
+      "error": null
+    },
+    {
+      "loc": "https://getapexlocal.com/compare/offline-jump-cut-editor-for-course-creators",
+      "lastmod": "2026-11-27",
+      "status": 200,
+      "final_url": "https://getapexlocal.com/compare/offline-jump-cut-editor-for-course-creators",
+      "redirected": false,
+      "error": null
+    },
+    {
+      "loc": "https://getapexlocal.com/compare/offline-silence-remover-for-podcasters",
+      "lastmod": "2026-11-27",
+      "status": 200,
+      "final_url": "https://getapexlocal.com/compare/offline-silence-remover-for-podcasters",
+      "redirected": false,
+      "error": null
+    },
+    {
+      "loc": "https://getapexlocal.com/compare/openrefine-offline-alternative",
+      "lastmod": "2026-11-27",
+      "status": 200,
+      "final_url": "https://getapexlocal.com/compare/openrefine-offline-alternative",
+      "redirected": false,
+      "error": null
+    },
+    {
+      "loc": "https://getapexlocal.com/compare/opus-clip-alternative",
+      "lastmod": "2026-11-27",
+      "status": 200,
+      "final_url": "https://getapexlocal.com/compare/opus-clip-alternative",
+      "redirected": false,
+      "error": null
+    },
+    {
+      "loc": "https://getapexlocal.com/compare/opus-clip-offline-alternative",
+      "lastmod": "2026-11-27",
+      "status": 200,
+      "final_url": "https://getapexlocal.com/compare/opus-clip-offline-alternative",
+      "redirected": false,
+      "error": null
+    },
+    {
+      "loc": "https://getapexlocal.com/compare/palletprofit-vs-bstock-calculator",
+      "lastmod": "2026-11-27",
+      "status": 200,
+      "final_url": "https://getapexlocal.com/compare/palletprofit-vs-bstock-calculator",
+      "redirected": false,
+      "error": null
+    },
+    {
+      "loc": "https://getapexlocal.com/compare/palletprofit-vs-excel-manifest-calc",
+      "lastmod": "2026-11-27",
+      "status": 200,
+      "final_url": "https://getapexlocal.com/compare/palletprofit-vs-excel-manifest-calc",
+      "redirected": false,
+      "error": null
+    },
+    {
+      "loc": "https://getapexlocal.com/compare/premiere-pro-jump-cut-xml-export",
+      "lastmod": "2026-11-27",
+      "status": 200,
+      "final_url": "https://getapexlocal.com/compare/premiere-pro-jump-cut-xml-export",
+      "redirected": false,
+      "error": null
+    },
+    {
+      "loc": "https://getapexlocal.com/compare/recut-offline-alternative",
+      "lastmod": "2026-11-27",
+      "status": 200,
+      "final_url": "https://getapexlocal.com/compare/recut-offline-alternative",
+      "redirected": false,
+      "error": null
+    },
+    {
+      "loc": "https://getapexlocal.com/compare/salvage-manifest-profit-margin-calculator",
+      "lastmod": "2026-11-27",
+      "status": 200,
+      "final_url": "https://getapexlocal.com/compare/salvage-manifest-profit-margin-calculator",
+      "redirected": false,
+      "error": null
+    },
+    {
+      "loc": "https://getapexlocal.com/compare/shopify-store-detector-for-ecom-agencies",
+      "lastmod": "2026-11-27",
+      "status": 200,
+      "final_url": "https://getapexlocal.com/compare/shopify-store-detector-for-ecom-agencies",
+      "redirected": false,
+      "error": null
+    },
+    {
+      "loc": "https://getapexlocal.com/compare/showbuilder-pro-vs-list-perfectly",
+      "lastmod": "2026-11-27",
+      "status": 200,
+      "final_url": "https://getapexlocal.com/compare/showbuilder-pro-vs-list-perfectly",
+      "redirected": false,
+      "error": null
+    },
+    {
+      "loc": "https://getapexlocal.com/compare/showbuilder-pro-vs-vendoo",
+      "lastmod": "2026-11-27",
+      "status": 200,
+      "final_url": "https://getapexlocal.com/compare/showbuilder-pro-vs-vendoo",
+      "redirected": false,
+      "error": null
+    },
+    {
+      "loc": "https://getapexlocal.com/compare/similartech-offline-alternative",
+      "lastmod": "2026-11-27",
+      "status": 200,
+      "final_url": "https://getapexlocal.com/compare/similartech-offline-alternative",
+      "redirected": false,
+      "error": null
+    },
+    {
+      "loc": "https://getapexlocal.com/compare/split-screen-shorts-for-streamers",
+      "lastmod": "2026-11-27",
+      "status": 200,
+      "final_url": "https://getapexlocal.com/compare/split-screen-shorts-for-streamers",
+      "redirected": false,
+      "error": null
+    },
+    {
+      "loc": "https://getapexlocal.com/compare/tiktok-reaction-split-screen-generator",
+      "lastmod": "2026-11-27",
+      "status": 200,
+      "final_url": "https://getapexlocal.com/compare/tiktok-reaction-split-screen-generator",
+      "redirected": false,
+      "error": null
+    },
+    {
+      "loc": "https://getapexlocal.com/compare/timebolt-alternative",
+      "lastmod": "2026-11-27",
+      "status": 200,
+      "final_url": "https://getapexlocal.com/compare/timebolt-alternative",
+      "redirected": false,
+      "error": null
+    },
+    {
+      "loc": "https://getapexlocal.com/compare/timebolt-offline-alternative",
+      "lastmod": "2026-11-27",
+      "status": 200,
+      "final_url": "https://getapexlocal.com/compare/timebolt-offline-alternative",
+      "redirected": false,
+      "error": null
+    },
+    {
+      "loc": "https://getapexlocal.com/compare/twitch-clip-to-vertical-short-converter",
+      "lastmod": "2026-11-27",
+      "status": 200,
+      "final_url": "https://getapexlocal.com/compare/twitch-clip-to-vertical-short-converter",
+      "redirected": false,
+      "error": null
+    },
+    {
+      "loc": "https://getapexlocal.com/compare/vendoo-offline-alternative",
+      "lastmod": "2026-11-27",
+      "status": 200,
+      "final_url": "https://getapexlocal.com/compare/vendoo-offline-alternative",
+      "redirected": false,
+      "error": null
+    },
+    {
+      "loc": "https://getapexlocal.com/compare/vidyo-ai-offline-alternative",
+      "lastmod": "2026-11-27",
+      "status": 200,
+      "final_url": "https://getapexlocal.com/compare/vidyo-ai-offline-alternative",
+      "redirected": false,
+      "error": null
+    },
+    {
+      "loc": "https://getapexlocal.com/compare/vizard-offline-alternative",
+      "lastmod": "2026-11-27",
+      "status": 200,
+      "final_url": "https://getapexlocal.com/compare/vizard-offline-alternative",
+      "redirected": false,
+      "error": null
+    },
+    {
+      "loc": "https://getapexlocal.com/compare/wappalyzer-offline-alternative",
+      "lastmod": "2026-11-27",
+      "status": 200,
+      "final_url": "https://getapexlocal.com/compare/wappalyzer-offline-alternative",
+      "redirected": false,
+      "error": null
+    },
+    {
+      "loc": "https://getapexlocal.com/compare/whatnot-bulk-csv-inventory-builder",
+      "lastmod": "2026-11-27",
+      "status": 200,
+      "final_url": "https://getapexlocal.com/compare/whatnot-bulk-csv-inventory-builder",
+      "redirected": false,
+      "error": null
+    },
+    {
+      "loc": "https://getapexlocal.com/compare/zerobounce-offline-alternative",
+      "lastmod": "2026-11-27",
+      "status": 200,
+      "final_url": "https://getapexlocal.com/compare/zerobounce-offline-alternative",
+      "redirected": false,
+      "error": null
+    },
+    {
+      "loc": "https://getapexlocal.com/contact",
+      "lastmod": "2026-11-27",
+      "status": 200,
+      "final_url": "https://getapexlocal.com/contact",
+      "redirected": false,
+      "error": null
+    },
+    {
+      "loc": "https://getapexlocal.com/cutflow-pro",
+      "lastmod": "2026-11-27",
+      "status": 200,
+      "final_url": "https://getapexlocal.com/cutflow-pro",
+      "redirected": false,
+      "error": null
+    },
+    {
+      "loc": "https://getapexlocal.com/datascrubber-pro",
+      "lastmod": "2026-11-27",
+      "status": 200,
+      "final_url": "https://getapexlocal.com/datascrubber-pro",
+      "redirected": false,
+      "error": null
+    },
+    {
+      "loc": "https://getapexlocal.com/ebay-whatnot-fee-calculator",
+      "lastmod": "2026-11-27",
+      "status": 200,
+      "final_url": "https://getapexlocal.com/ebay-whatnot-fee-calculator",
+      "redirected": false,
+      "error": null
+    },
+    {
+      "loc": "https://getapexlocal.com/free",
+      "lastmod": "2026-11-27",
+      "status": 200,
+      "final_url": "https://getapexlocal.com/free",
+      "redirected": false,
+      "error": null
+    },
+    {
+      "loc": "https://getapexlocal.com/free-phone-email-formatter",
+      "lastmod": "2026-11-27",
+      "status": 200,
+      "final_url": "https://getapexlocal.com/free-phone-email-formatter",
+      "redirected": false,
+      "error": null
+    },
+    {
+      "loc": "https://getapexlocal.com/free-video-silence-estimator",
+      "lastmod": "2026-11-27",
+      "status": 200,
+      "final_url": "https://getapexlocal.com/free-video-silence-estimator",
+      "redirected": false,
+      "error": null
+    },
+    {
+      "loc": "https://getapexlocal.com/palletprofit-pro",
+      "lastmod": "2026-11-27",
+      "status": 200,
+      "final_url": "https://getapexlocal.com/palletprofit-pro",
+      "redirected": false,
+      "error": null
+    },
+    {
+      "loc": "https://getapexlocal.com/partners",
+      "lastmod": "2026-11-27",
+      "status": 200,
+      "final_url": "https://getapexlocal.com/partners",
+      "redirected": false,
+      "error": null
+    },
+    {
+      "loc": "https://getapexlocal.com/privacy-policy",
+      "lastmod": "2026-11-27",
+      "status": 200,
+      "final_url": "https://getapexlocal.com/privacy-policy",
+      "redirected": false,
+      "error": null
+    },
+    {
+      "loc": "https://getapexlocal.com/showbuilder-pro",
+      "lastmod": "2026-11-27",
+      "status": 200,
+      "final_url": "https://getapexlocal.com/showbuilder-pro",
+      "redirected": false,
+      "error": null
+    },
+    {
+      "loc": "https://getapexlocal.com/support",
+      "lastmod": "2026-11-27",
+      "status": 200,
+      "final_url": "https://getapexlocal.com/support",
+      "redirected": false,
+      "error": null
+    },
+    {
+      "loc": "https://getapexlocal.com/terms",
+      "lastmod": "2026-11-27",
+      "status": 200,
+      "final_url": "https://getapexlocal.com/terms",
+      "redirected": false,
+      "error": null
+    },
+    {
+      "loc": "https://getapexlocal.com/tools/clipper-saas-comparison/",
+      "lastmod": "2026-11-27",
+      "status": 200,
+      "final_url": "https://getapexlocal.com/tools/clipper-saas-comparison/",
+      "redirected": false,
+      "error": null
+    },
+    {
+      "loc": "https://getapexlocal.com/tools/csv-bounce-estimator/",
+      "lastmod": "2026-11-27",
+      "status": 200,
+      "final_url": "https://getapexlocal.com/tools/csv-bounce-estimator/",
+      "redirected": false,
+      "error": null
+    },
+    {
+      "loc": "https://getapexlocal.com/tools/pallet-bid-calculator/",
+      "lastmod": "2026-11-27",
+      "status": 200,
+      "final_url": "https://getapexlocal.com/tools/pallet-bid-calculator/",
+      "redirected": false,
+      "error": null
+    },
+    {
+      "loc": "https://getapexlocal.com/tools/pixel-loss-estimator/",
+      "lastmod": "2026-11-27",
+      "status": 200,
+      "final_url": "https://getapexlocal.com/tools/pixel-loss-estimator/",
+      "redirected": false,
+      "error": null
+    },
+    {
+      "loc": "https://getapexlocal.com/tools/silence-retention-calculator/",
+      "lastmod": "2026-11-27",
+      "status": 200,
+      "final_url": "https://getapexlocal.com/tools/silence-retention-calculator/",
+      "redirected": false,
+      "error": null
+    },
+    {
+      "loc": "https://getapexlocal.com/tools/whatnot-fee-calculator/",
+      "lastmod": "2026-11-27",
+      "status": 200,
+      "final_url": "https://getapexlocal.com/tools/whatnot-fee-calculator/",
+      "redirected": false,
+      "error": null
+    },
+    {
+      "loc": "https://getapexlocal.com/updates",
+      "lastmod": "2026-11-27",
+      "status": 200,
+      "final_url": "https://getapexlocal.com/updates",
+      "redirected": false,
+      "error": null
+    }
+  ]
+}

@@ -1867,3 +1867,45 @@ Audited all 6 products + All-6 Toolkit against live Gumroad public product pages
 | Evidence | PASS |
 | Final Git commit | PASS |
 | Clean working tree | PASS |
+
+
+---
+
+## November 28, 2026 — Final Consolidated Business-Activation Closeout (`12:14–12:22 CST` / `18:14–18:22 UTC`)
+
+- **Git & Production Baseline (Unchanged):**
+  - Primary repo (`overhaul/2026-11-27-complete-repair`): HEAD `2c5753aba2bef52bbffa75bec044d72fe4bfb397` (existing dirty working tree untouched).
+  - Active Cloudflare Pages production deployment: `192e31c4-24ab-4562-bb73-ab56b877bcb1` (deployed source `4db67271d2ca98a40499bb809361500fe83a766a`; rollback reference `5285d90b-f778-4710-b3b7-2859d04adba7`). Zero production deployments performed.
+  - Read-only HTTP checks (`12:15 CST`): `https://getapexlocal.com/` HTTP `200`, `https://getapexlocal.com/cutflow-pro` HTTP `200`, `https://apexlocallabs.gumroad.com/l/cutflow-pro` HTTP `200`. Live `getapexlocal.com` confirmed HSTS `[ABSENT]` while retaining `X-Frame-Options: SAMEORIGIN`, `X-Content-Type-Options: nosniff`, `Referrer-Policy: strict-origin-when-cross-origin`, and `Permissions-Policy`.
+- **Isolated Local HSTS Correction Prepared & Tested (NOT Deployed / NOT Merged / NOT Pushed):**
+  - Created isolated review worktree `C:\Users\Shawn\.gemini\antigravity\scratch\getapexlocal-overhaul-review-hsts` on branch `review/cutflow-hsts` (from `2c5753a`) to avoid disturbing the dirty primary working tree.
+  - Added `Strict-Transport-Security: max-age=31536000` (without `includeSubDomains`) to `docs/_headers` and `docs/_worker.js` for all HTTPS asset/document/worker responses and all HTTPS 301/302 redirect responses (`www` -> apex, `/pseo/*`, `PERMANENT_REDIRECTS`, `VANITY_REDIRECTS`), leaving plain HTTP compliant with RFC 6797 and preserving all existing headers, `/embed/*` CSP, cache policies, routing, and GA4 config.
+  - Added `scripts/test_worker_hsts.mjs` (`15/15 PASS`), verified `node --check docs/_worker.js` (PASS), `scripts/test_analytics.js` (`15/15 PASS`), `scripts/test_finance.js` (`16/16 PASS`), and `git diff --check` (0 errors). Left local/uncommitted in the isolated review worktree for owner release review.
+- **GA4 Cross-Domain & Gumroad Audit Status:**
+  - **GA4 (`563870384` / `G-WQDDD9FCFY` / Stream `16323207084`):** Embedded webview not retried per rules; remains **BLOCKED** pending owner save in normal desktop Chrome (`getapexlocal.com`, `apexlocallabs.gumroad.com`, `gumroad.com`; exclude `gumroad-analytics.com`) and subsequent `_gl` verification. Historical verified totals preserved (`7d`: 69 active users / 703 events / 312 views / 0 key events; `28d Oct 31–Nov 27`: 1,490 events / 198 users / `page_view` 589 / `begin_checkout` 18 / `view_item` 4 QA / `add_to_cart` 0 / `purchase` 0 / revenue `$0`).
+  - **Gumroad Creator Dashboard (`https://gumroad.com/login?next=%2Fproducts`):** Confirmed **signed out** (`12:20 CST`, login page left open). Public product page verified HTTP `200`. Package size discrepancy preserved for owner dashboard check: `docs/cutflow-pro.html` / `scripts/site_data.py` explicitly list the Windows installer `CutFlow-Pro-Setup-1.0.0-x64.exe` as `1.17 MB` (with instructions to extract from ZIP), whereas the Gumroad public page lists the ZIP bundle as `4.3 MB`. No copy or package modified.
+  - **Support Draft & First-Sale Safeguards:** `GUMROAD_ANALYTICS_SUPPORT_DRAFT.md` remains **UNSENT**; `FIRST_SALE_MONITORING_CHECKLIST.md` remains **PENDING LEGITIMATE SALE** (`0` sales, `$0` revenue, zero fabricated purchases).
+
+
+---
+
+## NOVEMBER 28, 2026 — FINAL MASTER COMPLETION, QUALITY & RELEASE-READINESS CLOSEOUT (`12:33–12:43 CST`)
+
+- **Evidence Directory:** `reports/final-november-28-closeout/` (`00-baseline` through `21-git-backup-readiness`, plus `FINAL_NEXT_RELEASE_MANIFEST.json/.md`)
+- **Centralized Owner Handoff:** `FINAL_OWNER_ACTION_CHECKLIST.md` | `PRODUCTION_RELEASE_VERIFICATION_CHECKLIST.md` | `COMPARE_CTA_MIGRATION_AUDIT.md`
+- **Repository Baseline:** Branch `overhaul/2026-11-27-complete-repair`, starting `HEAD` `4516016902c762209875dc88af274bbc6e13933a` (4 prior `12:14–12:22 CST` documentation edits and isolated `review/cutflow-hsts` worktree preserved intact).
+- **Production Deployment & Parity:** Active Cloudflare Pages deployment `192e31c4-24ab-4562-bb73-ab56b877bcb1` (`4db67271`, rollback `5285d90b-f778-4710-b3b7-2859d04adba7`) verified live (`TLS 1.3`, `www` -> apex `301`, `http` -> `https` `301`). Direct Pages origin `https://192e31c4.getapexlocal.pages.dev/` matches local `docs/index.html` byte-for-byte (`61,568` B), while apex `getapexlocal.com` HTML reflects expected Cloudflare proxy email obfuscation + Web Analytics beacon. Exactly **3 `docs/` files** are ahead of live production: `docs/site-config.js` (`7/7` Gumroad IDs), `docs/compare/index.html` (skip-link), and `docs/assets/media/Apex_Local_Labs_Affiliate_Media_Kit.zip` (rebuilt Gumroad-only ZIP). **Zero production deployments performed.**
+- **Product Catalog & Gumroad Public Pages:** **PASS (`7/7`)** — all 6 products (`$39`–`$59`) + All-6 Toolkit (`$179`, `nvaeer`) verified live `HTTP 200` with matching product IDs and prices. Zero commercial/pricing changes; zero test purchases.
+- **Analytics & Cross-Domain Verification:**
+  - Local single-loader GA4 (`G-WQDDD9FCFY`) & funnel integrity: **PASS** (`96/96` site pages load `/site-config.js`, `0` inline `gtag.js`, `17/17` analytics regression tests PASS).
+  - Live Hop-1 browser test (`getapexlocal.com/cutflow-pro` -> `apexlocallabs.gumroad.com/l/cutflow-pro`): **`_gl=` CONFIRMED ABSENT** and separate GA4 client IDs observed across domains (redacted), empirically confirming GA4 Admin cross-domain rules (`getapexlocal.com`, `apexlocallabs.gumroad.com`, `gumroad.com`) remain **BLOCKED** pending owner save in normal desktop Chrome.
+  - Gumroad native events: `page_view` PASS (`HTTP 204`); `view_item` & `add_to_cart` NOT OBSERVED (upstream Gumroad runtime gap; `GUMROAD_ANALYTICS_SUPPORT_DRAFT.md` kept **UNSENT**); `purchase` **PENDING LEGITIMATE SALE** (`0` sales, `$0.00`).
+- **Comparison Page Legacy Whop CTA Audit (`COMPARE_CTA_MIGRATION_AUDIT.md`):** Audited all `65` files in `docs/compare/`: `60` pages contain `300` legacy `https://apex-local-labs.whop.site` links (`100%` classified `OWN_PRODUCT_CTA`, mapped unambiguously to the 6 Gumroad products), `205` `CURRENT_GUMROAD_CTA`, `225` `COMPETITOR_REFERENCE` (must remain external), `0` ambiguous. Left unmodified pending owner approval per prior pSEO rewrite boundary.
+- **Affiliate Media Kit (`10-affiliate-audit.md`):** Local ZIP **PASS** (`19,610,284` B, SHA-256 `c15a6d09399c63a4fda89310e438f224312fcab026c7eb8c95a2ffa2641d2e2d`, `39/39` unique entries, `testzip() == None`, `0` Whop refs, `0` executables, clean logo, FTC disclosure, Windows 10/11 & AgencyPixel internet notes). Live production still serves old ZIP (`19,609,838` B, SHA-256 `229baf1e...`); purge Cloudflare immutable cache upon future authorized deploy.
+- **Accessibility, SEO, Security & Performance:**
+  - Accessibility (`97` HTML files): `0` missing `alt`, `0` unlabeled buttons, `0` zoom blocks, `0` duplicate IDs; all `21` core pages have skip-links (`Tab` focus verified live on `/`); `64` individual comparison pages + `11` secondary guide/tool/embed pages lack skip-links (documented in `07-accessibility-audit.md`).
+  - Technical SEO: `92/92` live sitemap URLs `HTTP 200`, `83/83` valid JSON-LD (`0` fabricated ratings), valid `robots.txt`. Search Console (`sc-domain:getapexlocal.com`) remains **BLOCKED** pending owner login in normal desktop Chrome (`KBLimit` excluded).
+  - Security & Edge: `0` secret hits, `0` `.env`/`.map` files, `0` mixed content, `8/8` sensitive probes (`/.git/HEAD`, `/.env`, `/_headers`, `/_redirects`, `/_worker.js`, etc.) return `HTTP 404` / `no-store`. Live HSTS remains absent; safe `max-age=31536000` (without `includeSubDomains`/`preload`) prepared in isolated `review/cutflow-hsts` worktree (not deployed).
+  - Browser QA & Performance: Live desktop (`1440x900`) & mobile (`390x844`) checks across `/`, `/cutflow-pro`, `/palletprofit-pro`, `/partners`, `/compare/`, `/compare/cutflow-pro-vs-descript` returned `0` console errors, `0` broken assets, `0px` mobile overflow, working mobile menu toggle. Lighthouse CLI not installed (`NOT TESTED` — zero fabricated scores).
+- **Test Suites & Git Backup Readiness:** `test_analytics.js` (`17/17 PASS`), `test_finance.js` (`16/16 PASS`), `node --check` (`8/8 OK`), `git diff --check` (`0` errors). Remote push technically ready (`0` suspicious files, `0` secrets) and **NOT PUSHED** pending owner authorization.
+- **Release Readiness Classification:** **`READY FOR OWNER DEPLOYMENT APPROVAL`** (for the 3 verified `docs/` updates; no unauthorized deploy or push performed).

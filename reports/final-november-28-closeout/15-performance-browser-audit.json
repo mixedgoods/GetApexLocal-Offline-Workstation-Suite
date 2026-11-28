@@ -1,0 +1,98 @@
+{
+  "timestamp_local": "2026-11-28T12:41:47.797991-06:00",
+  "lighthouse_cli_available": false,
+  "lighthouse_scores": "NOT_TESTED (Lighthouse CLI is not installed; no synthetic scores fabricated)",
+  "browser_qa_routes": [
+    {
+      "route": "https://getapexlocal.com/",
+      "viewport": "1440x900",
+      "http": 200,
+      "console_errors": 0,
+      "broken_site_assets": 0,
+      "images": "7/7 visible",
+      "skip_link_tab_focus": true
+    },
+    {
+      "route": "https://getapexlocal.com/cutflow-pro",
+      "viewport": "1440x900",
+      "http": 200,
+      "console_errors": 0,
+      "broken_site_assets": 0,
+      "images": "1/1 visible"
+    },
+    {
+      "route": "https://getapexlocal.com/palletprofit-pro",
+      "viewport": "1440x900",
+      "http": 200,
+      "console_errors": 0,
+      "broken_site_assets": 0,
+      "images": "1/1 visible"
+    },
+    {
+      "route": "https://getapexlocal.com/partners",
+      "viewport": "1440x900",
+      "http": 200,
+      "console_errors": 0,
+      "broken_site_assets": 0,
+      "images": "0 img tags"
+    },
+    {
+      "route": "https://getapexlocal.com/compare/",
+      "viewport": "1440x900",
+      "http": 200,
+      "console_errors": 0,
+      "broken_site_assets": 0,
+      "images": "1/1 visible"
+    },
+    {
+      "route": "https://getapexlocal.com/compare/cutflow-pro-vs-descript",
+      "viewport": "1440x900",
+      "http": 200,
+      "console_errors": 0,
+      "broken_site_assets": 0,
+      "images": "0 img tags"
+    },
+    {
+      "route": "https://getapexlocal.com/",
+      "viewport": "390x844",
+      "http": 200,
+      "console_errors": 0,
+      "broken_site_assets": 0,
+      "images": "7/7 visible",
+      "horizontal_overflow": false,
+      "mobile_menu_toggle": true
+    },
+    {
+      "route": "https://getapexlocal.com/cutflow-pro",
+      "viewport": "390x844",
+      "http": 200,
+      "console_errors": 0,
+      "broken_site_assets": 0,
+      "images": "1/1 visible",
+      "horizontal_overflow": false,
+      "mobile_menu_toggle": true
+    }
+  ],
+  "verified_key_asset_sizes": {
+    "/assets/unified.css": {
+      "bytes": 19194,
+      "cache_control": "public, max-age=14400"
+    },
+    "/site-config.js (live)": {
+      "bytes": 16880,
+      "cache_control": "public, max-age=14400"
+    },
+    "/site-config.js (local candidate)": {
+      "bytes": 17013
+    },
+    "/assets/media/cutflow-ui.webp": {
+      "bytes": 77612,
+      "cache_control": "public, max-age=31536000, immutable"
+    },
+    "/assets/media/cutflow-ui-demo.mp4": {
+      "bytes": 200599,
+      "cache_control": "public, max-age=31536000, immutable"
+    }
+  },
+  "overall_status": "PARTIAL (Live desktop & mobile browser QA PASS across all tested routes with 0 console errors, 0 broken assets, 0 horizontal overflow; Lighthouse CLI lab metrics NOT TESTED because CLI is not installed)"
+}

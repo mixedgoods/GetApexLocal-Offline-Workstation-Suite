@@ -1,0 +1,36 @@
+{
+  "timestamp_local": "2026-11-28T12:37:03.581456-06:00",
+  "local_zip": {
+    "path": "docs/assets/media/Apex_Local_Labs_Affiliate_Media_Kit.zip",
+    "bytes": 19610284,
+    "sha256": "c15a6d09399c63a4fda89310e438f224312fcab026c7eb8c95a2ffa2641d2e2d",
+    "testzip_result": null,
+    "integrity_valid": true,
+    "entry_count": 39,
+    "unique_entry_count": 39,
+    "duplicate_entries": [],
+    "executables": [],
+    "logo_entries": [
+      "03_Product_Covers_And_UI_Screenshots_PNG/ApexLocalLabs_Logo_Square.png"
+    ],
+    "whop_references": [],
+    "unsupported_3k_claims": [],
+    "has_ftc_disclosure": true,
+    "has_windows_10_11_notes": true,
+    "has_agencypixel_internet_note": true
+  },
+  "production_zip_comparison": {
+    "live_url": "https://getapexlocal.com/assets/media/Apex_Local_Labs_Affiliate_Media_Kit.zip",
+    "live_status": 200,
+    "live_bytes": 19609838,
+    "live_sha256": "229baf1e0fe3b7614974bc718ef05642e3f5460cda06e53bab18cf5c8432f4a3",
+    "matches_local": false,
+    "note": "Production deployment 192e31c4 still serves the pre-cleanup ZIP (229baf1e...); rebuilt local ZIP (c15a6d09...) requires future authorized deployment."
+  },
+  "partners_page_checks": {
+    "links_to_media_kit_zip": true,
+    "links_to_gumroad_affiliates": true,
+    "mentions_whop": false,
+    "mentions_50_percent": true
+  }
+}
