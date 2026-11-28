@@ -334,4 +334,76 @@ test("11. No purchase event ever fires without a legitimate Gumroad purchase", (
   assert.strictEqual(purchases.length, 0, "First-party site must never fabricate purchase");
 });
 
+test("12. GA4 initialization configures G-WQDDD9FCFY with send_page_view: true and anonymize_ip: true once", () => {
+  const sb = createSandbox({ pathname: "/cutflow-pro" });
+  sb.rerunScript();
+  assert.strictEqual(sb.window.__apexGa4Initialized, true);
+  assert.strictEqual(sb.window.__apexTrackingBound, true);
+  const configs = (sb.window.dataLayer || [])
+    .map((entry) => Array.from(entry))
+    .filter((arr) => arr[0] === "config");
+  assert.strictEqual(configs.length, 1, "Expected exactly 1 gtag config call");
+  assert.strictEqual(configs[0][1], "G-WQDDD9FCFY");
+  assert.strictEqual(configs[0][2].send_page_view, true);
+  assert.strictEqual(configs[0][2].anonymize_ip, true);
+});
+
+test("13. Ecommerce value, price, and quantity are strict numeric types on view_item and begin_checkout", () => {
+  const sb = createSandbox({ pathname: "/cutflow-pro" });
+  sb.clickAnchor(0);
+  const viewItem = sb.getEvents().find((e) => e.name === "view_item");
+  const checkout = sb.getEvents().find((e) => e.name === "begin_checkout");
+  assert.ok(viewItem && checkout, "Expected both view_item and begin_checkout");
+  for (const ev of [viewItem, checkout]) {
+    assert.strictEqual(typeof ev.params.value, "number");
+    assert.strictEqual(typeof ev.params.items[0].price, "number");
+    assert.strictEqual(typeof ev.params.items[0].quantity, "number");
+    assert.strictEqual(ev.params.value, 49);
+    assert.strictEqual(ev.params.items[0].price, 49);
+    assert.strictEqual(ev.params.items[0].quantity, 1);
+  }
+});
+
+test("14. Consent Mode update to analytics_storage: denied halts subsequent events without blocking navigation", () => {
+  const sb = createSandbox({ pathname: "/cutflow-pro" });
+  assert.strictEqual(sb.getEvents().filter((e) => e.name === "view_item").length, 1);
+  sb.window.dataLayer.push(["consent", "update", { analytics_storage: "denied" }]);
+  const clickResult = sb.clickAnchor(0);
+  assert.strictEqual(clickResult.defaultPrevented, false, "Navigation must still succeed when consent is revoked");
+  assert.strictEqual(sb.getEvents().filter((e) => e.name === "begin_checkout").length, 0, "No begin_checkout after consent revoked");
+});
+
+test("15. Strict CutFlow Pro vs Bundle separation preserves legacy click events without cross-contamination", () => {
+  const sb = createSandbox({
+    pathname: "/cutflow-pro",
+    anchors: [
+      {
+        attrs: { "data-product": "cutflow", href: "https://apexlocallabs.gumroad.com/l/cutflow-pro" },
+        textContent: "Buy CutFlow Pro — $49 Once →"
+      },
+      {
+        attrs: { "data-product": "bundle", href: "https://apexlocallabs.gumroad.com/l/apex-pro-bundle" },
+        textContent: "Or Get All 6 Tools ($179)"
+      }
+    ]
+  });
+
+  sb.clickAnchor(0);
+  const afterCutflow = sb.getEvents();
+  assert.strictEqual(afterCutflow.filter((e) => e.name === "purchase_button_click").length, 1);
+  assert.strictEqual(afterCutflow.filter((e) => e.name === "bundle_button_click").length, 0);
+
+  sb.clickAnchor(1);
+  const afterBundle = sb.getEvents();
+  const checkouts = afterBundle.filter((e) => e.name === "begin_checkout");
+  assert.strictEqual(checkouts.length, 2);
+  assert.strictEqual(checkouts[0].params.value, 49);
+  assert.strictEqual(checkouts[0].params.items[0].item_id, "txxkel");
+  assert.strictEqual(checkouts[1].params.value, 179);
+  assert.strictEqual(checkouts[1].params.items[0].item_id, "nvaeer");
+  assert.strictEqual(checkouts[1].params.items[0].item_name, "Complete 6-Product Windows Toolkit");
+  assert.strictEqual(afterBundle.filter((e) => e.name === "bundle_button_click").length, 1);
+  assert.strictEqual(afterBundle.filter((e) => e.name === "purchase_button_click").length, 1);
+});
+
 console.log(`\nALL ${passed} ANALYTICS REGRESSION TESTS PASSED.`);

@@ -6,9 +6,20 @@
 **GA4 Web Data Stream:** `GetApexLocal` (`16323207084`)
 **Expected Measurement ID:** `G-WQDDD9FCFY`
 **Instrumentation Mode:** Gumroad Native Third-Party Analytics (`0` custom snippets, `0` duplicate `gtag.js` loaders)
-**First-Party Website Funnel:** `page_view` â†’ `view_item` (`txxkel`, `CutFlow Pro`, `49 USD`) â†’ `begin_checkout` (`txxkel`, `CutFlow Pro`, `49 USD`) via `docs/site-config.js`
+**First-Party Website Funnel:** `page_view` → `view_item` (`txxkel`, `CutFlow Pro`, `49 USD`) → `begin_checkout` (`txxkel`, `CutFlow Pro`, `49 USD`) via `docs/site-config.js`
 **Native Purchase Instrumentation Status:** **PASS** (Gumroad GA4 enabled, `G-WQDDD9FCFY` verified, `$0` free-sale toggle enabled, `0` custom receipt snippets, `0` duplicate loaders)
 **Actual Purchase-Event Delivery Status:** **PENDING LEGITIMATE SALE** (no self-purchase or synthetic event generated)
+
+### Event Attribution & Platform Distinction
+
+| Event | Source / Platform | Status |
+| :--- | :--- | :--- |
+| First-party `view_item` | `getapexlocal.com/cutflow-pro` (`docs/site-config.js`) | **IMPLEMENTED & VERIFIED IN `docs/` ARTIFACT** (not yet deployed to live production) |
+| First-party `begin_checkout` | `getapexlocal.com/cutflow-pro` (`docs/site-config.js`) | **IMPLEMENTED & VERIFIED IN `docs/` ARTIFACT** (not yet deployed to live production) |
+| Gumroad native `view_item` | `apexlocallabs.gumroad.com/l/cutflow-pro` | **NOT OBSERVED** (upstream Gumroad runtime gap; unsent support draft ready) |
+| Gumroad native `add_to_cart` | `apexlocallabs.gumroad.com/l/cutflow-pro` → `gumroad.com/checkout` | **NOT OBSERVED** (upstream Gumroad runtime gap; never fabricated first-party) |
+| Native `purchase` instrumentation | Gumroad Third-Party Analytics (`G-WQDDD9FCFY`) | **PASS (CONFIGURED)** (`0` custom snippets, `0` duplicate loaders) |
+| Actual `purchase`-event delivery | Gumroad completed order → GA4 `G-WQDDD9FCFY` | **PENDING LEGITIMATE SALE** (verify with checklist below after first real order) |
 
 > **Policy:** Gumroad's own sales records are authoritative for revenue and order accounting. Do **not** purchase the product yourself, send fabricated `purchase` requests, invent transaction IDs, create dummy revenue in GA4, or ask a customer to purchase solely for analytics testing. Do **not** record customer PII (names, emails, physical addresses, IP addresses, client IDs, session IDs, payment details, full order IDs, or tokens) in this repository.
 
