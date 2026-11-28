@@ -1667,3 +1667,203 @@ Executed controlled GET sweep (concurrency `4`) across all `92` URLs in live `ht
 | Evidence | PASS |
 | Final commit | PASS |
 | Clean working tree | PASS |
+
+
+---
+
+## November 28, 2026 — Master Consolidated Verification Update (`11:44–12:00 CST` / `17:44–18:00 UTC`)
+
+A full independent production verification pass was completed with **zero redeployments, zero production mutations, and rollback reference preserved intact**:
+
+- **Live Cloudflare Deployment & Git Ancestry (Verified Live via `wrangler` & `git`):**
+  - Active Production Deployment: **`192e31c4-24ab-4562-bb73-ab56b877bcb1`** (`getapexlocal`, branch `main`, source commit **`4db67271d2ca98a40499bb809361500fe83a766a`**).
+  - Preserved Rollback Reference: **`5285d90b-f778-4710-b3b7-2859d04adba7`** (`main`, source `5030518`) — untouched.
+  - Ancestry verified: candidate commit `359de1721bfe1dffbb25608fe9eedb9783806d50` is an ancestor of deployed commit `4db67271` (`git merge-base --is-ancestor` exit `0`), which is an ancestor of current branch `HEAD` `2c5753aba2bef52bbffa75bec044d72fe4bfb397` (`overhaul/2026-11-27-complete-repair`).
+- **Live Production Artifact & `/site-config.js` Verification (`11:45–11:47 CST`):**
+  - `https://getapexlocal.com/` → HTTP `200`; `https://getapexlocal.com/cutflow-pro` → HTTP `200`; `/cutflow-pro/` → HTTP `308` → `/cutflow-pro`; `http://getapexlocal.com/` → HTTP `301` → `https://getapexlocal.com/`; `https://www.getapexlocal.com/` → HTTP `301` → `https://getapexlocal.com/`.
+  - Live `https://getapexlocal.com/site-config.js` (`16,880` B) matches local `docs/site-config.js` **byte-for-byte** (`SHA-256: 15453E2566D21FBDB2EF51615E248AB23F731358ABF1A393BBEFB93144C9886E`).
+  - Live `/cutflow-pro` confirms `$49` CutFlow Pro, `$179` All-6 Toolkit, and `0` inline duplicate `gtag.js` loaders.
+- **Regression Suites & Artifact Counts (Re-Verified `11:45 CST`):**
+  - `node scripts/test_analytics.js`: **`15/15 PASS`**
+  - `node scripts/test_finance.js`: **`16/16 PASS`**
+  - JS syntax (`node --check`): **`8/8 OK`** (`site-config.js`, `sw.js`, `_worker.js`, `flex-calculator.js`, `marketplace-fees.js`, `pallet-ui.js`, `test_analytics.js`, `test_finance.js`)
+  - `git diff --check`: **`PASS`** (exit `0`)
+  - Deployable `docs/` counts: **`97` HTML files**, **`166` total files**, **`0` localhost references**.
+- **HSTS Discrepancy Root Cause Confirmed (No Unapproved Deploy):**
+  - Live `/`, `/cutflow-pro`, `/cutflow-pro/`, `http://getapexlocal.com/`, and `https://www.getapexlocal.com/` all emit `X-Frame-Options: SAMEORIGIN`, `X-Content-Type-Options: nosniff`, `Referrer-Policy: strict-origin-when-cross-origin`, and `Permissions-Policy: camera=(), microphone=(), geolocation=()`, while **`Strict-Transport-Security` is absent site-wide**.
+  - **Root Cause:** Neither `docs/_headers` nor `docs/_worker.js` (Cloudflare Pages Advanced Mode, lines `80–92`) sets `Strict-Transport-Security`, and Cloudflare Zone SSL/TLS HSTS edge injection is not active on `getapexlocal.com`.
+  - **Minimal Safe Correction (Pending Release Review):** Add `headers.set("Strict-Transport-Security", "max-age=31536000; includeSubDomains");` inside `docs/_worker.js` (or enable HSTS in Cloudflare SSL/TLS → Edge Certificates after confirming all subdomains serve HTTPS). Not deployed without owner approval.
+- **GA4 & Cross-Domain Attribution:**
+  - Controlled GA4 webview inspection (`analytics.google.com`) timed out (`OP_TIMEOUT`) on `Loading...` after redirecting to `#/a165308318p563870384/reports/intelligenthome`. Prior verified GA4 totals are preserved (`69` active users / `703` events / `312` views 7d; `1,490` events / `198` users 28d; `page_view: 589`, `begin_checkout: 18`, `view_item: 4` [Nov 27 preview QA], `add_to_cart: 0`, `purchase: 0`, `$0.00` revenue; prior Realtime `page_view: 8`, `view_item: 2`, `begin_checkout: 1`).
+  - Cross-domain setup (`getapexlocal.com`, `apexlocallabs.gumroad.com`, `gumroad.com`; excluding `gumroad-analytics.com`) remains **BLOCKED** pending owner save in normal desktop Chrome (`tagmanager.google.com/lite/` iframe auth boundary).
+- **Gumroad & First-Sale Status:**
+  - Creator dashboard (`https://gumroad.com/products`) confirmed signed out (`https://gumroad.com/login?next=%2Fproducts`, login page left open).
+  - Public product page `https://apexlocallabs.gumroad.com/l/cutflow-pro` verified live HTTP `200`, `"CutFlow Pro (Desktop Edition)"`, `$49`, `"Includes: 1 file · ZIP · 4.3 MB"` (note for future approved editorial copy review: live `/cutflow-pro` specs table references `CutFlow-Pro-Setup-1.0.0-x64.exe` `1.17 MB`, whereas Gumroad delivers a `4.3 MB` ZIP package).
+  - `GUMROAD_ANALYTICS_SUPPORT_DRAFT.md` remains ready and unsent pending owner approval.
+  - First-sale status remains **`PENDING LEGITIMATE SALE`** (`$0.00` revenue, `0` fabricated purchases).
+
+
+---
+
+## NOVEMBER 28 — FINAL ANALYTICS, AFFILIATE AND GIT BACKUP COMPLETION (`12:02–12:16 CST`)
+
+### A. Repository State
+- **Repository:** `C:/Users/Shawn/.gemini/antigravity/scratch/getapexlocal-overhaul`
+- **Branch:** `overhaul/2026-11-27-complete-repair`
+- **Starting `HEAD`:** `2c5753aba2bef52bbffa75bec044d72fe4bfb397` (`chore: complete November 28 post-launch stabilization`)
+- **Ancestry Verified:** Original repair `4e58d042` -> Release readiness `4db67271` (live deployed source) -> `2c5753ab`. All four prior `11:44–12:00 CST` verification edits in `reports/gumroad-cutflow-2026-11-27/` were preserved intact.
+
+### B. Production Deployment
+- **Cloudflare Project:** `getapexlocal` (Account `9840f253689c06964ded96c068445e05`)
+- **Active Production Deployment:** `192e31c4-24ab-4562-bb73-ab56b877bcb1` (`Production`, branch `main`, source `4db6727`, status Active, no unexpected later deployments).
+- **Custom Domains:** `getapexlocal.pages.dev`, `getapexlocal.com`, `www.getapexlocal.com` (`www` -> apex HTTP `301`).
+- **Live Health Snapshot:** TLS `1.3` (`Google Trust Services`, valid through `Feb 5 2027 GMT`); HTTP `200` on `/`, `/cutflow-pro`, `/clipbounty-studio`, `/palletprofit-pro`, `/showbuilder-pro`, `/datascrubber-pro`, `/agencypixel-hunter`, `/partners`, `/site-config.js`, `/robots.txt`, `/sitemap.xml`, `/assets/unified.css`, `/assets/media/cutflow-ui.webp`, `/assets/media/cutflow-ui-demo.mp4`, and `/assets/media/Apex_Local_Labs_Affiliate_Media_Kit.zip`. Zero redeployments performed; rollback reference `5285d90b-f778-4710-b3b7-2859d04adba7` preserved untouched.
+
+### C. GA4 Domain Rules
+- **Property / Stream / Measurement ID:** `GetApexLocal` / `16323207084` / `G-WQDDD9FCFY`
+- **Required Hostnames:** `getapexlocal.com`, `apexlocallabs.gumroad.com`, `gumroad.com` (exclude `gumroad-analytics.com`).
+- **Status:** **BLOCKED** — no authenticated desktop Chrome control channel is attached; isolated webview remains blocked by Google's `HTTP 401` / `OP_TIMEOUT` auth boundary. Owner handoff updated at `reports/gumroad-cutflow-2026-11-27/GA4_CROSS_DOMAIN_OWNER_ACTION.md`.
+
+### D. Actual `_gl` Tests
+- **Hop 1 (`getapexlocal.com/cutflow-pro` -> `apexlocallabs.gumroad.com/l/cutflow-pro`):** **BLOCKED** (no `_gl=` appended until owner saves GA4 cross-domain rules).
+- **Hop 2 (`apexlocallabs.gumroad.com/l/cutflow-pro` -> `gumroad.com/checkout`):** **PARTIAL** — live browser test (`12:05 CST`) observed `https://gumroad.com/checkout?product=txxkel&quantity=1&_gl=1*...*_ga*...*_ga_6LJN6D94N6*...`. Gumroad's own container (`G-6LJN6D94N6`) appends `_gl`, while `_ga_WQDDD9FCFY*` is absent pending owner GA4 domain-rule save.
+- **Session Continuity:** **PARTIAL** (awaits Hop 1 + Hop 2 `_ga_WQDDD9FCFY` verification after owner saves GA4 rules).
+
+### E. Search Console
+- **Target Property:** `sc-domain:getapexlocal.com`
+- **Status:** **BLOCKED** (no authenticated desktop Chrome channel attached; isolated webview previously redirected to `KBLimit` property — KBLimit data excluded).
+- **Owner Checklist Created:** `reports/gumroad-cutflow-2026-11-28/SEARCH_CONSOLE_OWNER_CHECKLIST.md` (`92` live sitemap URLs, `0` broken targets).
+
+### F. Six-Product Ecommerce Tracking
+Audited all 6 products + All-6 Toolkit against live Gumroad public product pages (`HTTP 200` on 7/7) and updated `docs/site-config.js` with all 5 previously missing verified live Gumroad `permalink` IDs (no guessed IDs; production `192e31c4` untouched until next authorized deploy):
+
+| Product Key | Product Name | Verified Gumroad `permalink` (`item_id`) | Verified Live Price | Landing Page | Gumroad CTA |
+| :--- | :--- | :--- | ---: | :--- | :--- |
+| `bundle` | Complete 6-Product Windows Toolkit | `nvaeer` | `$179` | `/#toolkit` | `https://apexlocallabs.gumroad.com/l/apex-pro-bundle` |
+| `cutflow` | CutFlow Pro | `txxkel` | `$49` | `/cutflow-pro` | `https://apexlocallabs.gumroad.com/l/cutflow-pro` |
+| `clipbounty` | ClipBounty Studio | `mvotk` | `$49` | `/clipbounty-studio` | `https://apexlocallabs.gumroad.com/l/clipbounty-studio` |
+| `palletprofit` | PalletProfit Pro | `qmmcoba` | `$39` | `/palletprofit-pro` | `https://apexlocallabs.gumroad.com/l/palletprofit-pro` |
+| `showbuilder` | ShowBuilder Pro | `qlony` | `$49` | `/showbuilder-pro` | `https://apexlocallabs.gumroad.com/l/showbuilder-pro` |
+| `datascrubber` | DataScrubber Pro | `usbok` | `$39` | `/datascrubber-pro` | `https://apexlocallabs.gumroad.com/l/datascrubber-pro` |
+| `agencypixel` | AgencyPixel Hunter Pro | `lukbvy` | `$59` | `/agencypixel-hunter` | `https://apexlocallabs.gumroad.com/l/agencypixel-hunter-pro` |
+
+- Expanded `scripts/test_analytics.js` to **17/17 PASS**, asserting distinct `view_item` and `begin_checkout` payloads across all 6 products, strict bundle separation, zero duplicate fires, and safe `null` return for unknown/missing keys.
+
+### G. Gumroad Native Events
+- Live inspection (`12:05 CST`) on `https://apexlocallabs.gumroad.com/l/cutflow-pro` (`$49`, `1 file · ZIP · 4.3 MB`) and real `"I want this!"` click to `https://gumroad.com/checkout?product=txxkel&quantity=1`:
+  - `page_view` (`tid=G-WQDDD9FCFY`): **PASS** (`HTTP 204` on both product page and checkout).
+  - `view_item`: **NOT OBSERVED** (`0` requests).
+  - `add_to_cart`: **NOT OBSERVED** (`0` requests).
+  - Purchase instrumentation: **PASS** (verified prior authenticated check; `0` custom snippets, `0` duplicate loaders).
+  - Actual purchase event: **PENDING LEGITIMATE SALE** (test cart item removed; confirmed `0` items remaining; no payment submitted).
+
+### H. Gumroad Support Issue
+- `reports/gumroad-cutflow-2026-11-27/GUMROAD_ANALYTICS_SUPPORT_DRAFT.md` updated with `12:05 CST` reproduction evidence and kept **UNSENT** pending owner authorization.
+
+### I. Affiliate Media-Kit Investigation & Correction
+- Audited `docs/partners.html`, `reports/AFFILIATE_CONFIGURATION_FINAL_VERIFICATION.md` (`7/7` products enabled at `50%` on Gumroad), and all `39` entries in `docs/assets/media/Apex_Local_Labs_Affiliate_Media_Kit.zip`.
+- Confirmed Gumroad (`https://apexlocallabs.gumroad.com/affiliates`) is the sole active approved affiliate program on `docs/partners.html`.
+- Visual inspection confirmed `ApexLocalLabs_Whop_Logo_Square.png` is a clean Apex Local Labs square brand mark (no Whop branding), while `AFFILIATE_SWIPE_GUIDE.txt` referenced `Gumroad / Whop` and included an unverified `$3k/mo` income claim in Hook 2 that conflicted with `docs/partners.html` Partner Guidelines.
+- **Rebuilt ZIP in repository (live production `192e31c4` untouched; requires future authorized deploy to publish):**
+  - Renamed `03_Product_Covers_And_UI_Screenshots_PNG/ApexLocalLabs_Whop_Logo_Square.png` -> `03_Product_Covers_And_UI_Screenshots_PNG/ApexLocalLabs_Logo_Square.png` (exact PNG preserved).
+  - Updated `04_Affiliate_Guide_And_Viral_Hooks/AFFILIATE_SWIPE_GUIDE.txt` to Gumroad-only workflow, verified 50% gross commission breakdown (`$19.50`–`$89.50` before Gumroad processing fees), honest capability-based hooks, FTC disclosure reminder, Windows 10/11 64-bit scope, and AgencyPixel internet note.
+  - **Change Manifest:**
+    - Old ZIP: `19,609,838` bytes | SHA-256 `229baf1e0fe3b7614974bc718ef05642e3f5460cda06e53bab18cf5c8432f4a3` | `39` entries
+    - New ZIP: `19,610,284` bytes | SHA-256 `c15a6d09399c63a4fda89310e438f224312fcab026c7eb8c95a2ffa2641d2e2d` | `39` unique entries (`zipfile.testzip() == None`, `0` Whop hits, `0` unsafe executables).
+
+### J. Skip-Link & Accessibility Improvement
+- Live Chromium Tab test (`12:06 CST`) confirmed `https://getapexlocal.com/` and `https://getapexlocal.com/cutflow-pro` **already** have `<a class="skip-link" href="#main-content">Skip to main content</a>` as the first focusable element, visibly highlighted at top-left, targeting `id="main-content"` (`count = 1`). All 6 product pages and `docs/partners.html` also have it.
+- Audited all `97` HTML files in `docs/` and added `<a class="skip-link" href="#main-content">Skip to main content</a>` + `id="main-content"` to `docs/compare/index.html` (the primary-nav Comparisons hub, previously missing it).
+- Confirmed mobile (`390x844`) zero horizontal overflow on `/` and `/cutflow-pro` (`reports/gumroad-cutflow-2026-11-28/live-homepage-mobile-2026-11-28.png`).
+
+### K. Performance
+- **Status:** **PARTIAL** — Lighthouse CLI is not installed and sandboxed `webview_browser` does not support `page.evaluate` for Performance API (`LCP`/`CLS`/`INP`), so no synthetic scores were fabricated.
+- **Verified Live Asset Sizes & Cache Headers:**
+  - `/assets/unified.css`: `19,194` B, `HTTP 200`, `Cache-Control: public, max-age=14400`
+  - `/site-config.js`: `16,880` B, `HTTP 200`, `Cache-Control: public, max-age=14400`
+  - `/assets/media/cutflow-ui.webp`: `77,612` B, `HTTP 200`, `Cache-Control: public, max-age=31536000, immutable` (`HIT`)
+  - `/assets/media/cutflow-ui-demo.mp4`: `200,599` B, `HTTP 200`, `Cache-Control: public, max-age=31536000, immutable` (`HIT`)
+
+### L. Full Customer Funnel
+- **Verified First-Party Funnel (`getapexlocal.com`):** `page_view` -> `view_item` -> `begin_checkout` (all 6 products + bundle verified cleanly separated; `0` fabricated `add_to_cart`/`purchase`).
+- **Verified Gumroad Native Funnel:** `page_view` (observed) -> `view_item` (missing upstream) -> `add_to_cart` (missing upstream) -> `purchase` (instrumented, pending legitimate sale).
+- **Genuine Funnel Friction Identified (Future Separate Decision):** `60` programmatic comparison pages under `docs/compare/*.html` still link CTAs to `https://apex-local-labs.whop.site` instead of Gumroad, bypassing Gumroad checkout and `docs/site-config.js` `begin_checkout` tracking. Left untouched here to avoid mass-rewriting generated pSEO pages without separate owner approval.
+
+### M. Product & Package Status
+- All 6 individual products (`$39`–`$59`) and All-6 Toolkit (`$179`) verified live HTTP `200` on Gumroad with exact pricing parity and `50%` affiliate commission preserved. Zero pricing, commission, or refund-term changes made.
+
+### N. Git Remote & Backup Status
+- **Remote:** `origin` -> `https://github.com/mixedgoods/GetApexLocal-Offline-Workstation-Suite.git`
+- **Divergence (pre-commit):** `0` behind / `69` ahead of `origin/main` (`fd6c76ac`), `0` behind / `20` ahead of local `main` (`5030518`); merge-base `fd6c76acfea421a186b18602a3002430273e038d`.
+- **Remote Branch Exists:** No (`overhaul/2026-11-27-complete-repair` does not exist on `origin` yet; clean new-branch push).
+- **History & Secret Audit (`766` unique files in `origin/main..HEAD`):** `0` suspicious filenames (`.env`, keys, cookies, credentials, browser profiles), `0` high-confidence secret pattern hits. Only file `>5 MB` is `docs/assets/media/Apex_Local_Labs_Affiliate_Media_Kit.zip` (~19.6 MB, under GitHub's 50 MB/100 MB thresholds).
+- **Push Readiness:** **PASS (NOT PUSHED — AWAITING OWNER AUTHORIZATION)**
+- **Exact Safe Command:** `git push -u origin overhaul/2026-11-27-complete-repair`
+
+### O. Security & Privacy
+- Verified `docs/_headers`, `docs/_worker.js`, `docs/site-config.js`: TLS 1.3, `X-Content-Type-Options: nosniff`, `X-Frame-Options: SAMEORIGIN` (`ALLOWALL` scoped only to `/embed/*`), `Referrer-Policy: strict-origin-when-cross-origin`, `Permissions-Policy: camera=(), microphone=(), geolocation=()`.
+- `Strict-Transport-Security` remains absent at edge/worker (documented for future authorized deploy; not deployed without approval). Zero credentials, tokens, cookies, client/session IDs, or customer PII in repository or reports.
+
+### P. Test Results
+- `node scripts/test_analytics.js`: **17/17 PASS** (exit `0`)
+- `node scripts/test_finance.js`: **16/16 PASS** (exit `0`)
+- `node --check` (8 JS files): **8/8 OK** (exit `0`)
+- `git diff --check`: **PASS** (exit `0`)
+- Affiliate Media Kit ZIP validation (`zipfile.testzip()`): **PASS** (`None`, `39/39` unique entries)
+
+### Q. Outstanding Owner Actions
+1. **GA4 Cross-Domain Rules (Normal Desktop Chrome):** Save `getapexlocal.com`, `apexlocallabs.gumroad.com`, `gumroad.com` (exclude `gumroad-analytics.com`) on `GetApexLocal` stream `16323207084` (`G-WQDDD9FCFY`) and verify `_gl=` persistence across Hop 1 & Hop 2 (`GA4_CROSS_DOMAIN_OWNER_ACTION.md`).
+2. **Google Search Console (`sc-domain:getapexlocal.com`):** Sign in via normal desktop Chrome and complete `reports/gumroad-cutflow-2026-11-28/SEARCH_CONSOLE_OWNER_CHECKLIST.md` (do not use `KBLimit` data).
+3. **GitHub Backup Push (Owner Authorization Required):** Run `git push -u origin overhaul/2026-11-27-complete-repair` to back up all commits safely to GitHub.
+4. **Optional Future Production Deploy (Owner Authorization Required):** Deploy updated `docs/site-config.js` (complete 6-product Gumroad IDs), `docs/compare/index.html` (skip-link), and rebuilt `docs/assets/media/Apex_Local_Labs_Affiliate_Media_Kit.zip` (Gumroad-only guide & clean logo filename) when ready; optionally enable HSTS and migrate the 60 `docs/compare/*.html` Whop CTAs to Gumroad in a separate authorized release.
+5. **Gumroad Support Escalation (Owner Decision):** Review and optionally send `reports/gumroad-cutflow-2026-11-27/GUMROAD_ANALYTICS_SUPPORT_DRAFT.md` (currently **UNSENT**).
+6. **First Legitimate Sale Verification:** Complete the blank record in `reports/gumroad-cutflow-2026-11-27/FIRST_SALE_MONITORING_CHECKLIST.md` after the first genuine customer order.
+
+### R. Final Acceptance Matrix
+
+| Workstream | Result |
+|---|---|
+| Repository recovery | PASS |
+| Current HEAD | PASS |
+| Working-tree state | PASS |
+| Active production deployment | PASS |
+| Full production health | PASS |
+| Critical URL checks | PASS |
+| Asset integrity | PASS |
+| GA4 single loader | PASS |
+| First-party page_view | PASS |
+| First-party view_item | PASS |
+| First-party begin_checkout | PASS |
+| Six-product event mapping | PASS |
+| Bundle event separation | PASS |
+| Ecommerce parameter accuracy | PASS |
+| Consent compliance | PASS |
+| Analytics regression | PASS |
+| Finance regression | PASS |
+| JavaScript syntax | PASS |
+| GA4 Realtime | PASS |
+| Cross-domain configuration | BLOCKED |
+| _gl Hop 1 | BLOCKED |
+| _gl Hop 2 | PARTIAL |
+| Session continuity | PARTIAL |
+| Search Console | BLOCKED |
+| Gumroad page_view | PASS |
+| Gumroad view_item | BLOCKED |
+| Gumroad add_to_cart | BLOCKED |
+| Purchase instrumentation | PASS |
+| Actual purchase event | PENDING LEGITIMATE SALE |
+| Affiliate media kit | PASS |
+| Affiliate landing page | PASS |
+| Commercial settings | PASS |
+| Conversion journey | PARTIAL |
+| Accessibility | PASS |
+| Performance | PARTIAL |
+| Security and privacy | PASS |
+| ZIP integrity | PASS |
+| Product presentation | PASS |
+| Git remote audit | PASS |
+| Git push readiness | PASS |
+| Documentation | PASS |
+| Evidence | PASS |
+| Final Git commit | PASS |
+| Clean working tree | PASS |

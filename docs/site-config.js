@@ -59,6 +59,7 @@ window.GETAPEXLOCAL_CONFIG = {
     },
     clipbounty: {
       id: "clipbounty",
+      gumroadId: "mvotk",
       name: "ClipBounty Studio",
       version: "v1.0",
       price: 49,
@@ -69,6 +70,7 @@ window.GETAPEXLOCAL_CONFIG = {
     },
     palletprofit: {
       id: "palletprofit",
+      gumroadId: "qmmcoba",
       name: "PalletProfit Pro",
       version: "v1.1.1",
       price: 39,
@@ -79,6 +81,7 @@ window.GETAPEXLOCAL_CONFIG = {
     },
     showbuilder: {
       id: "showbuilder",
+      gumroadId: "qlony",
       name: "ShowBuilder Pro",
       version: "v1.0",
       price: 49,
@@ -89,6 +92,7 @@ window.GETAPEXLOCAL_CONFIG = {
     },
     datascrubber: {
       id: "datascrubber",
+      gumroadId: "usbok",
       name: "DataScrubber Pro",
       version: "v1.0",
       price: 39,
@@ -99,6 +103,7 @@ window.GETAPEXLOCAL_CONFIG = {
     },
     agencypixel: {
       id: "agencypixel",
+      gumroadId: "lukbvy",
       name: "AgencyPixel Hunter Pro",
       version: "v2.4.0",
       price: 59,

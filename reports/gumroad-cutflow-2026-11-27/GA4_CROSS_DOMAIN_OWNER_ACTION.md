@@ -58,3 +58,12 @@ Allow ~1â€“2 minutes after saving for Google's tag configuration to propaga
    - Open **GA4 â†’ Reports â†’ Realtime** and confirm the active session across `getapexlocal.com`, `apexlocallabs.gumroad.com`, and `gumroad.com` is attributed without splitting into a new referral session from `getapexlocal.com`.
 4. **Update Status:**
    - Once saved and verified, update `GA4 cross-domain rules`, `_gl Hop 1`, `_gl Hop 2`, and `Session continuity` in `reports/gumroad-cutflow-2026-11-27/EXECUTION_REPORT.md`.
+
+
+---
+
+## November 28, 2026 Status Re-Verification (`11:44–12:00 CST`)
+
+- **Status:** Remains **BLOCKED** pending owner save in normal desktop Chrome (`getapexlocal.com`, `apexlocallabs.gumroad.com`, `gumroad.com`; exclude `gumroad-analytics.com`).
+- **Live Site Verification:** Production deployment `192e31c4-24ab-4562-bb73-ab56b877bcb1` (`4db67271`) and `/site-config.js` (`SHA-256: 15453E2566D21FBDB2EF51615E248AB23F731358ABF1A393BBEFB93144C9886E`) confirmed live; GA4 webview timed out (`OP_TIMEOUT` on `Loading...`), confirming normal desktop Chrome remains the required path to save and verify `_gl=` persistence.
+- **Live Hop 2 `_gl` Technical Confirmation (`12:05 CST`):** Clicking `"I want this!"` on `https://apexlocallabs.gumroad.com/l/cutflow-pro` navigated to `https://gumroad.com/checkout?product=txxkel&quantity=1&_gl=1*...*_ga*...*_ga_6LJN6D94N6*...` — confirming Gumroad's own container (`G-6LJN6D94N6`) appends `_gl` on Hop 2, while `_ga_WQDDD9FCFY*` is absent because `GetApexLocal` (`16323207084`) domain rules are not yet saved in GA4 Admin. No authenticated desktop Chrome control channel is attached; status remains **BLOCKED**.

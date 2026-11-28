@@ -406,4 +406,50 @@ test("15. Strict CutFlow Pro vs Bundle separation preserves legacy click events 
   assert.strictEqual(afterBundle.filter((e) => e.name === "purchase_button_click").length, 1);
 });
 
+test("16. All six products emit distinct view_item and begin_checkout payloads with verified Gumroad IDs", () => {
+  const expectedProducts = [
+    { key: "cutflow", path: "/cutflow-pro", gumroadId: "txxkel", name: "CutFlow Pro", price: 49, url: "https://apexlocallabs.gumroad.com/l/cutflow-pro" },
+    { key: "clipbounty", path: "/clipbounty-studio", gumroadId: "mvotk", name: "ClipBounty Studio", price: 49, url: "https://apexlocallabs.gumroad.com/l/clipbounty-studio" },
+    { key: "palletprofit", path: "/palletprofit-pro", gumroadId: "qmmcoba", name: "PalletProfit Pro", price: 39, url: "https://apexlocallabs.gumroad.com/l/palletprofit-pro" },
+    { key: "showbuilder", path: "/showbuilder-pro", gumroadId: "qlony", name: "ShowBuilder Pro", price: 49, url: "https://apexlocallabs.gumroad.com/l/showbuilder-pro" },
+    { key: "datascrubber", path: "/datascrubber-pro", gumroadId: "usbok", name: "DataScrubber Pro", price: 39, url: "https://apexlocallabs.gumroad.com/l/datascrubber-pro" },
+    { key: "agencypixel", path: "/agencypixel-hunter", gumroadId: "lukbvy", name: "AgencyPixel Hunter Pro", price: 59, url: "https://apexlocallabs.gumroad.com/l/agencypixel-hunter-pro" }
+  ];
+
+  for (const prod of expectedProducts) {
+    const sb = createSandbox({
+      pathname: prod.path,
+      anchors: [
+        {
+          attrs: { "data-product": prod.key, href: prod.url },
+          textContent: `Buy ${prod.name}`
+        }
+      ]
+    });
+    const viewItems = sb.getEvents().filter((e) => e.name === "view_item");
+    assert.strictEqual(viewItems.length, 1, `Expected 1 view_item for ${prod.key}`);
+    assert.deepStrictEqual(viewItems[0].params, {
+      currency: "USD",
+      value: prod.price,
+      items: [{ item_id: prod.gumroadId, item_name: prod.name, price: prod.price, quantity: 1 }]
+    });
+
+    sb.clickAnchor(0);
+    const checkouts = sb.getEvents().filter((e) => e.name === "begin_checkout");
+    assert.strictEqual(checkouts.length, 1, `Expected 1 begin_checkout for ${prod.key}`);
+    assert.deepStrictEqual(checkouts[0].params, {
+      currency: "USD",
+      value: prod.price,
+      items: [{ item_id: prod.gumroadId, item_name: prod.name, price: prod.price, quantity: 1 }]
+    });
+  }
+});
+
+test("17. buildEcommercePayload safely returns null for unknown or incomplete product keys", () => {
+  const sb = createSandbox({ pathname: "/" });
+  assert.strictEqual(sb.window.ApexAnalytics.buildEcommercePayload("nonexistent"), null);
+  assert.strictEqual(sb.window.ApexAnalytics.buildEcommercePayload(""), null);
+  assert.strictEqual(sb.window.ApexAnalytics.buildEcommercePayload(null), null);
+});
+
 console.log(`\nALL ${passed} ANALYTICS REGRESSION TESTS PASSED.`);

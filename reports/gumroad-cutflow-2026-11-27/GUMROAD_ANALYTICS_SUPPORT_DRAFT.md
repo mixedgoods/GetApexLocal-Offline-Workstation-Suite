@@ -74,3 +74,13 @@ Thank you for your help,
 **Apex Local Labs**
 `https://apexlocallabs.gumroad.com`
 `support@getapexlocal.com`
+
+
+---
+
+## November 28, 2026 Status Re-Verification (`11:44–12:00 CST`)
+
+- **Draft Status:** Remains **READY FOR OWNER REVIEW — UNSENT** (do not submit without owner approval).
+- **Live Check:** Public product page `https://apexlocallabs.gumroad.com/l/cutflow-pro` confirmed live HTTP `200` (`$49`, `1 file · ZIP · 4.3 MB`); Gumroad creator dashboard (`https://gumroad.com/login?next=%2Fproducts`) is signed out and left open for owner verification prior to sending.
+- **Note on Updated 28-Day GA4 Totals:** Before sending, the owner may optionally update the 28-day baseline figures in item 1 from the Nov 27 snapshot (`461` `page_view` / `1,205` total events / `186` users) to the Nov 28 verified snapshot (`589` `page_view` / `1,490` total events / `198` users; `view_item: 4` from first-party preview QA, `add_to_cart: 0`, `purchase: 0`).
+- **Fresh Live Network Reproduction (`2026-11-28 12:05 CST`):** Independently re-tested `https://apexlocallabs.gumroad.com/l/cutflow-pro` and clicking `"I want this!"` → `https://gumroad.com/checkout?product=txxkel&quantity=1` (cart item subsequently removed and confirmed empty). `POST https://www.google-analytics.com/g/collect?v=2&tid=G-WQDDD9FCFY&...` returned `HTTP 204` with `en=page_view` only on both pages; `0` `view_item` and `0` `add_to_cart` events were emitted. Draft remains **UNSENT**.

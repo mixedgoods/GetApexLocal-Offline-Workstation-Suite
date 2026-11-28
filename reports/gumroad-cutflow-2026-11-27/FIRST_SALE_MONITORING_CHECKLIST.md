@@ -93,3 +93,13 @@
 | **Duplicate events** | `UNKNOWN` *(update to `YES` or `NO`)* |
 | **Evidence filename** | `TBD (sanitized screenshot, no PII)` |
 | **Final result** | `PENDING LEGITIMATE SALE` |
+
+
+---
+
+## November 28, 2026 Re-Verification Note (`11:44–12:00 CST`)
+
+- **Live Deployment Confirmed:** `192e31c4-24ab-4562-bb73-ab56b877bcb1` (`4db67271`), live `/site-config.js` exact SHA-256 match (`15453E2566D21FBDB2EF51615E248AB23F731358ABF1A393BBEFB93144C9886E`), `test_analytics.js` `15/15 PASS`.
+- **Gumroad Public Product Page:** `https://apexlocallabs.gumroad.com/l/cutflow-pro` verified live HTTP `200` at `$49` (`1 file · ZIP · 4.3 MB`); Gumroad creator dashboard signed out (login page left open).
+- **GA4 & First-Sale Status:** Controlled GA4 webview check timed out (`OP_TIMEOUT` on `Loading...`); prior verified totals preserved (`purchase: 0`, revenue `$0.00`). Reusable First-Sale Monitoring Record above remains intentionally blank (`PENDING LEGITIMATE SALE`) with zero fabricated transactions.
+- **Final Closeout Recheck (`12:14 CST`):** `docs/site-config.js` updated in repo with live-verified Gumroad product IDs for all 6 products + bundle (`test_analytics.js`: `17/17 PASS`; production `192e31c4` untouched). Live Gumroad cart test (`12:05 CST`) confirmed `page_view` only (`0` `view_item`, `0` `add_to_cart`), test item removed (`0` items remaining), no payment submitted.
