@@ -392,7 +392,26 @@ window.GETAPEXLOCAL_CONFIG = {
   };
 
   // Global accessible UI Screenshot Lightbox
+  var lightboxReturnFocusEl = null;
+
+  function getLightboxFocusable(modal) {
+    if (!modal) return [];
+    var nodes = modal.querySelectorAll('button:not([disabled]), a[href], [tabindex]:not([tabindex="-1"])');
+    var visible = [];
+    for (var i = 0; i < nodes.length; i++) {
+      var el = nodes[i];
+      if (el.style && el.style.display === "none") continue;
+      if (el.offsetParent !== null || el.getClientRects().length > 0) {
+        visible.push(el);
+      }
+    }
+    return visible;
+  }
+
   window.openUiLightbox = function (src, title, subtitle, caption, buyUrl, buyLabel) {
+    if (document.activeElement && document.activeElement !== document.body) {
+      lightboxReturnFocusEl = document.activeElement;
+    }
     var modal = document.getElementById("apex-ui-lightbox");
     if (!modal) {
       modal = document.createElement("div");
@@ -401,6 +420,9 @@ window.GETAPEXLOCAL_CONFIG = {
       modal.setAttribute("role", "dialog");
       modal.setAttribute("aria-modal", "true");
       modal.setAttribute("aria-labelledby", "apex-lb-title");
+      modal.setAttribute("aria-describedby", "apex-lb-cap");
+      modal.setAttribute("aria-hidden", "true");
+      modal.setAttribute("tabindex", "-1");
       modal.innerHTML =
         '<div class="u-lightbox-dialog">' +
           '<div class="u-lightbox-head">' +
@@ -430,20 +452,64 @@ window.GETAPEXLOCAL_CONFIG = {
       buyBtn.textContent = buyLabel || "View on Gumroad";
       buyBtn.style.display = "inline-flex";
     } else {
+      buyBtn.removeAttribute("href");
       buyBtn.style.display = "none";
     }
     modal.classList.add("open");
+    modal.setAttribute("aria-hidden", "false");
     document.body.style.overflow = "hidden";
+    var closeBtn = modal.querySelector(".u-lightbox-close");
+    if (closeBtn && typeof closeBtn.focus === "function") {
+      closeBtn.focus();
+    } else if (typeof modal.focus === "function") {
+      modal.focus();
+    }
     trackDemoPlay((title || "").toLowerCase().split(" ")[0], "screenshot_lightbox");
   };
 
   window.closeUiLightbox = function () {
     var modal = document.getElementById("apex-ui-lightbox");
-    if (modal) modal.classList.remove("open");
+    var wasOpen = Boolean(modal && modal.classList.contains("open"));
+    if (modal) {
+      modal.classList.remove("open");
+      modal.setAttribute("aria-hidden", "true");
+    }
     document.body.style.overflow = "";
+    if (wasOpen && lightboxReturnFocusEl && typeof lightboxReturnFocusEl.focus === "function") {
+      try {
+        lightboxReturnFocusEl.focus();
+      } catch (e) {
+        // Ignore if trigger node was detached
+      }
+    }
+    lightboxReturnFocusEl = null;
   };
 
   document.addEventListener("keydown", function (e) {
+    var modal = document.getElementById("apex-ui-lightbox");
+    var isLightboxOpen = Boolean(modal && modal.classList.contains("open"));
+    if (e.key === "Tab" && isLightboxOpen) {
+      var focusable = getLightboxFocusable(modal);
+      if (focusable.length === 0) {
+        e.preventDefault();
+        modal.focus();
+        return;
+      }
+      var first = focusable[0];
+      var last = focusable[focusable.length - 1];
+      if (e.shiftKey) {
+        if (document.activeElement === first || !modal.contains(document.activeElement)) {
+          e.preventDefault();
+          last.focus();
+        }
+      } else {
+        if (document.activeElement === last || !modal.contains(document.activeElement)) {
+          e.preventDefault();
+          first.focus();
+        }
+      }
+      return;
+    }
     if (e.key === "Escape") {
       window.closeUiLightbox();
       var openNavs = document.querySelectorAll(".u-nav-links.open, .nav-links.open");
