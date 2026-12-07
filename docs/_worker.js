@@ -16,16 +16,16 @@ const PERMANENT_REDIRECTS = {
 };
 
 const VANITY_REDIRECTS = {
-  "/bundle": "https://apexlocallabs.gumroad.com/l/apex-pro-bundle",
-  "/cutflow": "https://apexlocallabs.gumroad.com/l/cutflow-pro",
-  "/pallet": "https://apexlocallabs.gumroad.com/l/palletprofit-pro",
-  "/palletprofit": "https://apexlocallabs.gumroad.com/l/palletprofit-pro",
-  "/scrubber": "https://apexlocallabs.gumroad.com/l/datascrubber-pro",
-  "/datascrubber": "https://apexlocallabs.gumroad.com/l/datascrubber-pro",
-  "/clipbounty": "https://apexlocallabs.gumroad.com/l/clipbounty-studio",
-  "/pixel": "https://apexlocallabs.gumroad.com/l/agencypixel-hunter-pro",
-  "/agencypixel": "https://apexlocallabs.gumroad.com/l/agencypixel-hunter-pro",
-  "/showbuilder": "https://apexlocallabs.gumroad.com/l/showbuilder-pro",
+  "/bundle": "https://apexlocallabs.gumroad.com/l/apex-pro-bundle?wanted=true",
+  "/cutflow": "https://apexlocallabs.gumroad.com/l/cutflow-pro?wanted=true",
+  "/pallet": "https://apexlocallabs.gumroad.com/l/palletprofit-pro?wanted=true",
+  "/palletprofit": "https://apexlocallabs.gumroad.com/l/palletprofit-pro?wanted=true",
+  "/scrubber": "https://apexlocallabs.gumroad.com/l/datascrubber-pro?wanted=true",
+  "/datascrubber": "https://apexlocallabs.gumroad.com/l/datascrubber-pro?wanted=true",
+  "/clipbounty": "https://apexlocallabs.gumroad.com/l/clipbounty-studio?wanted=true",
+  "/pixel": "https://apexlocallabs.gumroad.com/l/agencypixel-hunter-pro?wanted=true",
+  "/agencypixel": "https://apexlocallabs.gumroad.com/l/agencypixel-hunter-pro?wanted=true",
+  "/showbuilder": "https://apexlocallabs.gumroad.com/l/showbuilder-pro?wanted=true",
 };
 
 const TEXT_PLAIN_PATHS = new Set([

@@ -8,7 +8,7 @@
  *    = $284 individual total | Complete 6-Tool Toolkit = $179 (Save $105)
  *
  *  To run the $149 Complete Toolkit experiment:
- *    1. Update https://apexlocallabs.gumroad.com/l/apex-pro-bundle to $149
+ *    1. Update https://apexlocallabs.gumroad.com/l/apex-pro-bundle?wanted=true to $149
  *    2. Change products.bundle.price below from 179 to 149
  *    3. Run `python scripts/sync_pricing.py` to update all static HTML & JSON-LD
  * ============================================================================
@@ -42,7 +42,7 @@ window.GETAPEXLOCAL_CONFIG = {
       version: "2026 Suite",
       price: 179,
       savings: 105,
-      gumroadUrl: "https://apexlocallabs.gumroad.com/l/apex-pro-bundle",
+      gumroadUrl: "https://apexlocallabs.gumroad.com/l/apex-pro-bundle?wanted=true",
       pageUrl: "/#toolkit",
       audience: "all"
     },
@@ -52,7 +52,7 @@ window.GETAPEXLOCAL_CONFIG = {
       name: "CutFlow Pro",
       version: "v1.0",
       price: 49,
-      gumroadUrl: "https://apexlocallabs.gumroad.com/l/cutflow-pro",
+      gumroadUrl: "https://apexlocallabs.gumroad.com/l/cutflow-pro?wanted=true",
       pageUrl: "/cutflow-pro",
       audience: "video",
       networkMode: "100% Offline"
@@ -63,7 +63,7 @@ window.GETAPEXLOCAL_CONFIG = {
       name: "ClipBounty Studio",
       version: "v1.0",
       price: 49,
-      gumroadUrl: "https://apexlocallabs.gumroad.com/l/clipbounty-studio",
+      gumroadUrl: "https://apexlocallabs.gumroad.com/l/clipbounty-studio?wanted=true",
       pageUrl: "/clipbounty-studio",
       audience: "video",
       networkMode: "Offline Core (Optional BYO AI API)"
@@ -74,7 +74,7 @@ window.GETAPEXLOCAL_CONFIG = {
       name: "PalletProfit Pro",
       version: "v1.1.1",
       price: 39,
-      gumroadUrl: "https://apexlocallabs.gumroad.com/l/palletprofit-pro",
+      gumroadUrl: "https://apexlocallabs.gumroad.com/l/palletprofit-pro?wanted=true",
       pageUrl: "/palletprofit-pro",
       audience: "reselling",
       networkMode: "Offline Core (Optional Sheet URL Fetch)"
@@ -85,7 +85,7 @@ window.GETAPEXLOCAL_CONFIG = {
       name: "ShowBuilder Pro",
       version: "v1.0",
       price: 49,
-      gumroadUrl: "https://apexlocallabs.gumroad.com/l/showbuilder-pro",
+      gumroadUrl: "https://apexlocallabs.gumroad.com/l/showbuilder-pro?wanted=true",
       pageUrl: "/showbuilder-pro",
       audience: "reselling",
       networkMode: "Offline Core (Optional UPC Lookup)"
@@ -96,7 +96,7 @@ window.GETAPEXLOCAL_CONFIG = {
       name: "DataScrubber Pro",
       version: "v1.0",
       price: 39,
-      gumroadUrl: "https://apexlocallabs.gumroad.com/l/datascrubber-pro",
+      gumroadUrl: "https://apexlocallabs.gumroad.com/l/datascrubber-pro?wanted=true",
       pageUrl: "/datascrubber-pro",
       audience: "data-agency",
       networkMode: "100% Offline"
@@ -107,7 +107,7 @@ window.GETAPEXLOCAL_CONFIG = {
       name: "AgencyPixel Hunter Pro",
       version: "v2.4.0",
       price: 59,
-      gumroadUrl: "https://apexlocallabs.gumroad.com/l/agencypixel-hunter-pro",
+      gumroadUrl: "https://apexlocallabs.gumroad.com/l/agencypixel-hunter-pro?wanted=true",
       pageUrl: "/agencypixel-hunter",
       audience: "data-agency",
       networkMode: "Local App — Internet Required to Scan URLs"

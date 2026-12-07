@@ -60,7 +60,7 @@ Price: $49.00 one-time commercial license (Windows 10/11 64-bit).</Char_Desc_200
   <Web_Info>
     <Application_URLs>
       <Application_Info_URL>https://getapexlocal.com/cutflow-pro</Application_Info_URL>
-      <Application_Order_URL>https://apexlocallabs.gumroad.com/l/cutflow-pro</Application_Order_URL>
+      <Application_Order_URL>https://apexlocallabs.gumroad.com/l/cutflow-pro?wanted=true</Application_Order_URL>
       <Application_Screenshot_URL>https://getapexlocal.com/assets/media/cutflow-ui.webp</Application_Screenshot_URL>
       <Application_XML_File_URL>https://getapexlocal.com/pad/cutflow-pro.xml</Application_XML_File_URL>
     </Application_URLs>
