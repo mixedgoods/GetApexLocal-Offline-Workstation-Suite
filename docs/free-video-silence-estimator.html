@@ -458,6 +458,7 @@
 <button aria-expanded="false" aria-label="Toggle Menu" class="mobile-menu-btn" onclick="toggleMobileNav(this)" type="button">☰ Menu</button>
 <nav class="nav-links">
 <a class="nav-link" href="/">All Tools</a>
+<a class="nav-link" href="/free">Free Tools</a>
 <a class="nav-link" href="/cutflow-pro">CutFlow Pro ($49)</a>
 <a class="nav-link" href="/compare-silence-removers">TimeBolt vs CutFlow</a>
 <a class="nav-link" href="/partners" style="color:var(--gold);">💸 50% Affiliate</a>
@@ -472,6 +473,11 @@
 <p style="color:var(--muted);font-size:1.08rem;">Customize your dB threshold and minimum pause duration below to generate an FFmpeg filter command—or skip complex terminal commands and audio desync bugs with <strong>CutFlow Pro ($49)</strong>.</p>
 </section>
 <section class="tool-box">
+<div style="display:flex;flex-wrap:wrap;gap:8px;margin-bottom:16px;">
+<button type="button" onclick="loadSilencePreset(-35, 0.4, 0.08)" style="background:#1e293b;color:#e2e8f0;border:1px solid #334155;padding:7px 12px;border-radius:6px;font-size:0.84rem;font-weight:700;cursor:pointer;">Preset: YouTube Talking Head (-35 dB)</button>
+<button type="button" onclick="loadSilencePreset(-40, 0.5, 0.10)" style="background:#1e293b;color:#e2e8f0;border:1px solid #334155;padding:7px 12px;border-radius:6px;font-size:0.84rem;font-weight:700;cursor:pointer;">Preset: Quiet Podcast Mic (-40 dB)</button>
+<button type="button" onclick="loadSilencePreset(-28, 0.35, 0.06)" style="background:#1e293b;color:#e2e8f0;border:1px solid #334155;padding:7px 12px;border-radius:6px;font-size:0.84rem;font-weight:700;cursor:pointer;">Preset: Noisy Room (-28 dB)</button>
+</div>
 <div class="grid-3">
 <div>
 <label for="db">Silence Threshold (dB)</label>
@@ -488,7 +494,13 @@
 </div>
 <label>Generated FFmpeg Silence-Detect Command:</label>
 <pre id="cmdOut">ffmpeg -i input.mp4 -af "silenceremove=stop_periods=-1:stop_duration=0.4:stop_threshold=-35dB:leave_silence=0.08,loudnorm=I=-14:TP=-1.5:LRA=11" output_clean.mp4</pre>
+<div style="display:flex;flex-wrap:wrap;align-items:center;gap:10px;margin-top:14px;">
+<button type="button" onclick="copyFfmpegCmd()" style="background:var(--blue);color:#082f49;border:none;padding:9px 16px;border-radius:6px;font-size:0.88rem;font-weight:800;cursor:pointer;">Copy FFmpeg Command</button>
+<button type="button" onclick="downloadBatScript()" style="background:#1e293b;color:#fff;border:1px solid #334155;padding:9px 16px;border-radius:6px;font-size:0.88rem;font-weight:700;cursor:pointer;">Download .bat Script</button>
+<span id="cmdStatus" style="font-size:0.86rem;color:var(--green);"></span>
+</div>
 <p style="color:#fca5a5;margin-top:12px;font-size:0.92rem;">⚠️ <strong>Note on Raw FFmpeg `silenceremove`:</strong> Running `-af silenceremove` alone on an MP4 only trims the audio track, causing your video and audio to go out of sync unless you slice both stream timestamps frame-by-frame.</p>
+<p style="margin-top:10px;margin-bottom:0;font-size:0.86rem;color:var(--muted);">Related tools: <a href="/tools/silence-retention-calculator/" style="color:var(--blue);">Silence &amp; Retention Time Calculator</a> • <a href="/compare-silence-removers" style="color:var(--blue);">Silence Removers Guide</a> • <a href="/clipbounty-studio" style="color:var(--blue);">ClipBounty Studio ($49)</a> • <a href="/free" style="color:var(--blue);">All Free Browser Tools</a></p>
 </section>
 <section class="cta-upsell">
 <div style="flex:1;min-width:260px;">
@@ -513,6 +525,33 @@ function genCmd() {
     const pad = document.getElementById('pad').value || 0.08;
     document.getElementById('cmdOut').innerText =
         'ffmpeg -i input.mp4 -af "silenceremove=stop_periods=-1:stop_duration=' + dur + ':stop_threshold=' + db + 'dB:leave_silence=' + pad + ',loudnorm=I=-14:TP=-1.5:LRA=11" output_clean.mp4';
+}
+function loadSilencePreset(db, dur, pad) {
+    document.getElementById('db').value = db;
+    document.getElementById('dur').value = dur;
+    document.getElementById('pad').value = pad;
+    genCmd();
+    document.getElementById('cmdStatus').textContent = 'Preset loaded';
+}
+function copyFfmpegCmd() {
+    const txt = document.getElementById('cmdOut').innerText;
+    if (txt && navigator.clipboard) {
+        navigator.clipboard.writeText(txt);
+        document.getElementById('cmdStatus').textContent = 'Copied to clipboard!';
+    }
+}
+function downloadBatScript() {
+    const cmd = document.getElementById('cmdOut').innerText;
+    const content = '@echo off\r\n' + cmd + '\r\npause\r\n';
+    const blob = new Blob([content], { type: 'text/plain;charset=utf-8;' });
+    const url = URL.createObjectURL(blob);
+    const a = document.createElement('a');
+    a.href = url;
+    a.download = 'cut-silence-ffmpeg.bat';
+    document.body.appendChild(a);
+    a.click();
+    document.body.removeChild(a);
+    URL.revokeObjectURL(url);
 }
 </script>
 <script>

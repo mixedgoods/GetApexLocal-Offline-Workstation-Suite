@@ -456,6 +456,7 @@
 <button aria-expanded="false" aria-label="Toggle Menu" class="mobile-menu-btn" onclick="toggleMobileNav(this)" type="button">☰ Menu</button>
 <nav class="nav-links">
 <a class="nav-link" href="/">All Tools</a>
+<a class="nav-link" href="/free">Free Tools</a>
 <a class="nav-link" href="/datascrubber-pro">DataScrubber Pro ($39)</a>
 <a class="nav-link" href="/clean-large-csv-guide">CSV Cleaning Guide</a>
 <a class="nav-link" href="/partners" style="color:var(--gold);">💸 50% Affiliate</a>
@@ -470,6 +471,11 @@
 <p style="color:var(--muted);font-size:1.08rem;">Paste up to 25 messy lead rows below to standardize US phone numbers and deduplicate emails instantly—or grab <strong>DataScrubber Pro ($39)</strong> to clean 50,000+ row CSV files in 2 seconds offline.</p>
 </section>
 <section class="tool-box">
+<div style="display:flex;flex-wrap:wrap;gap:8px;margin-bottom:14px;">
+<button type="button" onclick="loadFormatterPreset('leads')" style="background:#1e293b;color:#e2e8f0;border:1px solid #334155;padding:7px 12px;border-radius:6px;font-size:0.84rem;font-weight:700;cursor:pointer;">Preset: B2B Lead CSV</button>
+<button type="button" onclick="loadFormatterPreset('phones')" style="background:#1e293b;color:#e2e8f0;border:1px solid #334155;padding:7px 12px;border-radius:6px;font-size:0.84rem;font-weight:700;cursor:pointer;">Preset: Messy US Phones</button>
+<button type="button" onclick="clearFormatter()" style="background:#1e293b;color:#94a3b8;border:1px solid #334155;padding:7px 12px;border-radius:6px;font-size:0.84rem;font-weight:700;cursor:pointer;">Clear</button>
+</div>
 <div class="grid-2">
 <div>
 <label for="inBox" style="display:block;margin-bottom:6px;font-weight:700;color:var(--muted);">Raw Messy Phones &amp; Emails (Max 25 Preview):</label>
@@ -483,6 +489,12 @@ mike@omega.org, 1 (888) 444-9876, Omega—Inc</textarea>
 <textarea id="outBox" readonly="" style="border-color:var(--green);color:#a7f3d0;"></textarea>
 </div>
 </div>
+<div style="display:flex;flex-wrap:wrap;align-items:center;gap:10px;margin-top:14px;">
+<button type="button" onclick="copyFormatted()" style="background:var(--blue);color:#082f49;border:none;padding:9px 16px;border-radius:6px;font-size:0.88rem;font-weight:800;cursor:pointer;">Copy Clean Output</button>
+<button type="button" onclick="downloadFormattedCsv()" style="background:#1e293b;color:#fff;border:1px solid #334155;padding:9px 16px;border-radius:6px;font-size:0.88rem;font-weight:700;cursor:pointer;">Download Clean CSV</button>
+<span id="fmtStats" style="font-size:0.86rem;color:var(--muted);"></span>
+</div>
+<p style="margin-top:14px;margin-bottom:0;font-size:0.86rem;color:var(--muted);">Related free tools: <a href="/free#csv-tool" style="color:var(--blue);">1,000-Row Browser Deduplicator</a> • <a href="/tools/csv-bounce-estimator/" style="color:var(--blue);">CSV Bounce Savings Estimator</a> • <a href="/clean-large-csv-guide" style="color:var(--blue);">50k+ CSV Cleaning Guide</a></p>
 </section>
 <section class="cta-upsell">
 <div style="flex:1;min-width:260px;">
@@ -501,23 +513,82 @@ mike@omega.org, 1 (888) 444-9876, Omega—Inc</textarea>
 <p style="margin-top:10px;font-size:0.82rem;color:#9590a8;">Company &amp; Legal: <a href="/about" style="color:#00f0ff;text-decoration:none;font-weight:700;">About GetApexLocal.com</a> • <a href="/contact" style="color:#00f0ff;text-decoration:none;font-weight:700;">Contact Support</a> • <a href="/privacy-policy" style="color:#00f0ff;text-decoration:none;font-weight:700;">Privacy Policy</a> • <a href="/terms" style="color:#00f0ff;text-decoration:none;font-weight:700;">Terms &amp; Refund Policy</a> • <a href="/llms.txt" style="color:#00f0ff;text-decoration:none;font-weight:700;">AI / LLM Index</a></p></div>
 </footer>
 <script>
+function splitCsvLine(line) {
+    const cells = [];
+    let cur = '';
+    let inQuotes = false;
+    for (let i = 0; i < line.length; i++) {
+        const ch = line[i];
+        if (ch === '"') {
+            if (inQuotes && line[i + 1] === '"') { cur += '"'; i++; }
+            else { inQuotes = !inQuotes; }
+        } else if (ch === ',' && !inQuotes) {
+            cells.push(cur.trim());
+            cur = '';
+        } else {
+            cur += ch;
+        }
+    }
+    cells.push(cur.trim());
+    return cells;
+}
 function formatList() {
     const lines = document.getElementById('inBox').value.split(/\r?\n/).filter(l => l.trim().length > 0).slice(0, 25);
     const seen = new Set();
     const out = [];
+    let dupes = 0;
     lines.forEach(l => {
-        let s = l.replace(/e/g, 'e').replace(/—/g, '-').replace(/[™©®Ã]/g, '');
+        let s = l.replace(/[\u200B-\u200D\uFEFF]/g, '').replace(/—/g, '-').replace(/[™©®Ã]/g, '');
         const em = s.match(/[a-zA-Z0-9._%+-]+@[a-zA-Z0-9.-]+\.[a-zA-Z]{2,}/);
         if (em) {
             const k = em[0].toLowerCase();
-            if (seen.has(k)) return;
+            if (seen.has(k)) { dupes++; return; }
             seen.add(k);
             s = s.replace(em[0], k);
         }
-        s = s.replace(/(?:\+?1[-.\s]?)?\(?(\d{3})\)?[-.\s]?(\d{3})[-.\s]?(\d{4})/g, '($1) $2-$3');
-        out.push(s.split(',').map(c => c.trim()).join(', '));
+        const cells = splitCsvLine(s).map(c => {
+            const formatted = c.replace(/(?:\+?1[-.\s]?)?\(?(\d{3})\)?[-.\s]?(\d{3})[-.\s]?(\d{4})/g, '($1) $2-$3').trim();
+            return formatted.includes(',') ? '"' + formatted.replace(/"/g, '""') + '"' : formatted;
+        });
+        out.push(cells.join(', '));
     });
     document.getElementById('outBox').value = out.join('\n');
+    const st = document.getElementById('fmtStats');
+    if (st) st.textContent = out.length + ' clean line(s) • ' + dupes + ' duplicate email(s) removed';
+}
+function loadFormatterPreset(kind) {
+    const inBox = document.getElementById('inBox');
+    if (kind === 'phones') {
+        inBox.value = '5552345678, Main Line\n+1-800-555-0199, Support Desk\n1 (888) 444.9876, Sales\n(312) 555 0144, Chicago Office';
+    } else {
+        inBox.value = 'JOHN@ACME.COM, +1-555.234.5678, "Acme, Inc."\nsarah@growth.io, 8005550199, Growth LLC™\njohn@acme.com, (555) 234-5678, Duplicate Row\nmike@omega.org, 1 (888) 444-9876, Omega—Inc';
+    }
+    formatList();
+}
+function clearFormatter() {
+    document.getElementById('inBox').value = '';
+    formatList();
+}
+function copyFormatted() {
+    const out = document.getElementById('outBox');
+    if (out && out.value && navigator.clipboard) {
+        navigator.clipboard.writeText(out.value);
+        const st = document.getElementById('fmtStats');
+        if (st) st.textContent += ' (Copied!)';
+    }
+}
+function downloadFormattedCsv() {
+    const out = document.getElementById('outBox');
+    if (!out || !out.value) return;
+    const blob = new Blob([out.value + '\n'], { type: 'text/csv;charset=utf-8;' });
+    const url = URL.createObjectURL(blob);
+    const a = document.createElement('a');
+    a.href = url;
+    a.download = 'formatted-phones-emails.csv';
+    document.body.appendChild(a);
+    a.click();
+    document.body.removeChild(a);
+    URL.revokeObjectURL(url);
 }
 formatList();
 </script>
