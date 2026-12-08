@@ -218,7 +218,7 @@ test("4. begin_checkout fires once on CutFlow Pro CTA click with exact item payl
   const sb = createSandbox({ pathname: "/cutflow-pro" });
   const result = sb.clickAnchor(0);
   assert.strictEqual(result.defaultPrevented, false, "CTA navigation must not be prevented");
-  assert.strictEqual(result.anchor.href, "https://apexlocallabs.gumroad.com/l/cutflow-pro");
+  assert.strictEqual(result.anchor.href, "https://apexlocallabs.gumroad.com/l/cutflow-pro?wanted=true");
 
   const checkouts = sb.getEvents().filter((e) => e.name === "begin_checkout");
   assert.strictEqual(checkouts.length, 1, "Expected exactly 1 begin_checkout event");
@@ -287,7 +287,7 @@ test("7. Navigation works cleanly when analytics/gtag throws an error", () => {
   }
   assert.strictEqual(threw, false, "Analytics failure must never throw during CTA click");
   assert.strictEqual(clickResult.defaultPrevented, false);
-  assert.strictEqual(clickResult.anchor.href, "https://apexlocallabs.gumroad.com/l/cutflow-pro");
+  assert.strictEqual(clickResult.anchor.href, "https://apexlocallabs.gumroad.com/l/cutflow-pro?wanted=true");
 });
 
 test("8. Denied analytics consent (ga-disable flag & Consent Mode denied) is strictly respected", () => {
