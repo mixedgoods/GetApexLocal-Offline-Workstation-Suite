@@ -12,6 +12,7 @@ from site_data import (
 )
 
 DOCS = Path(__file__).resolve().parent.parent / "docs"
+PROTECTED_CUSTOM_SLUGS = {"palletprofit-pro"}
 
 def render_product_card(p):
     feats = "".join(f"<li>{escape(f)}</li>" for f in p["what_it_does"][:4])
@@ -476,6 +477,9 @@ document.addEventListener('DOMContentLoaded', function() {{
 
 
 def build_product_page(p):
+    if p["slug"] in PROTECTED_CUSTOM_SLUGS:
+        print(f"Skipping docs/{p['slug']}.html (protected custom-managed flagship page)")
+        return
     canonical_path = f"/{p['slug']}"
     jsonld = [
         {
