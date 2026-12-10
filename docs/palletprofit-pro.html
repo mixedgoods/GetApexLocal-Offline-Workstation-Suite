@@ -3,8 +3,8 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>PalletProfit Pro (v1.1.1) — $39 One-Time Windows License | Apex Local Labs</title>
-  <meta name="description" content="PalletProfit Pro ($39 one-time for Windows 10/11). Auto-detect columns, scrub broken rows, classify item conditions, and model net proceeds, freight, fees, and maximum bid on B-Stock, BULQ, and Amazon return manifests.">
+  <title>PalletProfit Pro: Liquidation Max-Bid Software ($39)</title>
+  <meta name="description" content="Clean B-Stock and BULQ CSV manifests on Windows, then model freight, fees, and buyer&#x27;s premium to find your max bid. $39 one-time.">
   <meta name="author" content="Apex Local Labs">
   <meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1">
   <meta name="theme-color" content="#080d17">
@@ -14,17 +14,55 @@
   <link rel="canonical" href="https://getapexlocal.com/palletprofit-pro">
   <link rel="alternate" type="application/rss+xml" title="Apex Local Labs RSS Feed" href="https://getapexlocal.com/rss.xml">
   <link rel="alternate" type="text/plain" href="/llms.txt" title="AI &amp; LLM Context">
-  <meta property="og:title" content="PalletProfit Pro (v1.1.1) — $39 One-Time Windows License | Apex Local Labs">
-  <meta property="og:description" content="PalletProfit Pro ($39 one-time for Windows 10/11). Auto-detect columns, scrub broken rows, classify item conditions, and model net proceeds, freight, fees, and maximum bid on B-Stock, BULQ, and Amazon return manifests.">
+  <link rel="preload" as="image" href="/assets/media/palletprofit-hero-worked-example.webp" type="image/webp" fetchpriority="high">
+  <meta property="og:title" content="PalletProfit Pro: Liquidation Max-Bid Software ($39)">
+  <meta property="og:description" content="Clean B-Stock and BULQ CSV manifests on Windows, then model freight, fees, and buyer&#x27;s premium to find your max bid. $39 one-time.">
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://getapexlocal.com/palletprofit-pro">
-  <meta property="og:image" content="https://getapexlocal.com/og-banner.svg">
+  <meta property="og:image" content="https://getapexlocal.com/assets/media/palletprofit-hero-worked-example.png">
+  <meta property="og:image:width" content="1024">
+  <meta property="og:image:height" content="768">
+  <meta property="og:image:alt" content="PalletProfit Pro worked example showing a $383.64 maximum bid for a $5,000 MSRP liquidation pallet at a 100% ROI target.">
   <meta property="og:site_name" content="Apex Local Labs">
   <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:title" content="PalletProfit Pro (v1.1.1) — $39 One-Time Windows License | Apex Local Labs">
-  <meta name="twitter:description" content="PalletProfit Pro ($39 one-time for Windows 10/11). Auto-detect columns, scrub broken rows, classify item conditions, and model net proceeds, freight, fees, and maximum bid on B-Stock, BULQ, and Amazon return manifests.">
-  <meta name="twitter:image" content="https://getapexlocal.com/og-banner.svg">
+  <meta name="twitter:title" content="PalletProfit Pro: Liquidation Max-Bid Software ($39)">
+  <meta name="twitter:description" content="Clean B-Stock and BULQ CSV manifests on Windows, then model freight, fees, and buyer&#x27;s premium to find your max bid. $39 one-time.">
+  <meta name="twitter:image" content="https://getapexlocal.com/assets/media/palletprofit-hero-worked-example.png">
+  <meta name="twitter:image:alt" content="PalletProfit Pro worked example showing a $383.64 maximum bid for a $5,000 MSRP liquidation pallet at a 100% ROI target.">
   <link rel="stylesheet" href="/assets/unified.css">
+  <style>
+    .pp-compat{background:#1c1606;border-bottom:1px solid rgba(245,158,11,0.45);}
+    .pp-compat p{margin:0 auto;max-width:var(--max-width);padding:10px 20px;color:#fde68a;font-size:0.92rem;font-weight:600;line-height:1.45;}
+    .pp-hero{padding-top:28px;padding-bottom:44px;}
+    .pp-hero-grid{align-items:center;gap:32px;}
+    .pp-price{display:flex;flex-wrap:wrap;align-items:baseline;gap:6px 14px;margin:18px 0 12px;}
+    .pp-price-amount{font-size:1.6rem;font-weight:800;color:#ffffff;}
+    .pp-refund{font-size:0.88rem;color:var(--text-secondary);flex:1 1 220px;}
+    .pp-trust{margin:10px 0 14px;padding:10px 12px;border-left:3px solid var(--amber);background:rgba(245,158,11,0.08);border-radius:0 var(--radius-sm) var(--radius-sm) 0;font-size:0.88rem;color:var(--text-secondary);}
+    .pp-trust a{text-decoration:underline;}
+    .pp-tertiary{display:inline-block;margin-top:12px;font-weight:700;text-decoration:underline;}
+    .pp-micro{font-size:0.86rem;color:var(--text-muted);margin:8px 0 0;}
+    .pp-figure{margin:0;}
+    .pp-figure img{display:block;width:100%;height:auto;border-radius:var(--radius);}
+    .pp-figure figcaption{margin-top:8px;font-size:0.86rem;color:var(--text-secondary);}
+    .pp-label{display:inline-block;margin-bottom:14px;padding:4px 10px;border:1px solid var(--border-strong);border-radius:999px;font-size:0.82rem;font-weight:700;color:#fde68a;}
+    .pp-results{display:grid;gap:14px;}
+    .pp-result{padding:16px;border:1px solid var(--border);border-radius:var(--radius);background:var(--bg-elevated);}
+    .pp-result-value{display:block;font-size:1.9rem;font-weight:800;color:var(--emerald-text);line-height:1.2;}
+    .pp-page code{overflow-wrap:anywhere;word-break:break-word;}
+    .pp-page .u-table{min-width:0;width:100%;}
+    .pp-page .u-table th{white-space:normal;}
+    .pp-page .u-table .num{white-space:normal;}
+    @media (max-width:600px){
+      .pp-page .u-table th,.pp-page .u-table td{padding:10px 10px;font-size:0.86rem;}
+      .pp-specs-table,.pp-specs-table tbody,.pp-specs-table tr,.pp-specs-table th,.pp-specs-table td{display:block;width:100%;}
+      .pp-specs-table th{border-bottom:none;padding-bottom:4px;}
+      .pp-specs-table td{padding-top:2px;padding-bottom:12px;}
+    }
+    .pp-hash{display:block;padding:10px 12px;background:var(--bg-input);border:1px solid var(--border);border-radius:var(--radius-sm);font-size:0.82rem;word-break:break-all;}
+    .pp-qa h2{font-size:1.35rem;}
+    .pp-qa .u-card{margin-bottom:18px;}
+  </style>
   <script defer src="/site-config.js"></script>
   <script type="application/ld+json">
 {
@@ -36,7 +74,7 @@
         {
           "@type": "ListItem",
           "position": 1,
-          "name": "Apex Local Labs",
+          "name": "Home",
           "item": "https://getapexlocal.com/"
         },
         {
@@ -49,26 +87,33 @@
     },
     {
       "@type": "SoftwareApplication",
-      "name": "PalletProfit Pro (v1.1.1)",
-      "operatingSystem": "Windows 10, Windows 11 (64-bit)",
+      "name": "PalletProfit Pro",
       "applicationCategory": "BusinessApplication",
-      "softwareVersion": "v1.1.1",
-      "description": "Auto-detect columns, scrub broken rows, classify item conditions, and model net proceeds, freight, fees, and maximum bid on B-Stock, BULQ, and Amazon return manifests.",
-      "screenshot": "https://getapexlocal.com/assets/media/palletprofit-ui.webp",
+      "operatingSystem": "Windows 10, Windows 11 (64-bit)",
+      "description": "Windows desktop utility that cleans B-Stock, BULQ, and Amazon return CSV manifests and models net proceeds, marketplace fees, freight, buyer's premium, and a target-ROI maximum bid.",
       "url": "https://getapexlocal.com/palletprofit-pro",
+      "screenshot": "https://getapexlocal.com/assets/media/palletprofit-ui.webp",
       "featureList": [
-        "Auto-detects common manifest columns (title, quantity, MSRP/unit retail, condition, SKU/UPC) across diverse liquidator CSV formats.",
-        "Cleans messy formatting, strips broken characters, and classifies item conditions so salvage/damaged units do not inflate projected revenue.",
-        "Calculates expected net proceeds, marketplace fees, freight impact, and target-ROI maximum bid ceilings.",
-        "Exports clean, scrubbed CSV spreadsheets ready for records or downstream inventory prep in ShowBuilder Pro.",
-        "Optionally fetches a public Google Sheets or Google Drive CSV link if you paste a manifest URL instead of opening a local CSV."
+        "Auto-detects common manifest columns (title, quantity, MSRP/unit retail, condition, SKU/UPC) in liquidation CSV files",
+        "Scrubs broken rows and messy formatting",
+        "Classifies item conditions so salvage and damaged units do not inflate projected revenue",
+        "Models net proceeds, marketplace fees, freight, and buyer's premium",
+        "Calculates a target-ROI maximum bid",
+        "Exports a scrubbed CSV",
+        "Local CSV parsing with zero telemetry"
       ],
+      "publisher": {
+        "@type": "Organization",
+        "@id": "https://getapexlocal.com/#organization",
+        "name": "Apex Local Labs",
+        "url": "https://getapexlocal.com"
+      },
       "offers": {
         "@type": "Offer",
         "price": "39.00",
         "priceCurrency": "USD",
         "availability": "https://schema.org/InStock",
-        "url": "https://apexlocallabs.gumroad.com/l/palletprofit-pro?wanted=true"
+        "url": "https://getapexlocal.com/palletprofit-pro"
       }
     },
     {
@@ -76,10 +121,10 @@
       "mainEntity": [
         {
           "@type": "Question",
-          "name": "How is PalletProfit Pro different from BStalker or PalletIQ?",
+          "name": "How is PalletProfit Pro different from monthly pallet apps?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "BStalker ($9.99\u2013$49/mo) aggregates live auction feeds across marketplaces, and cloud AI manifest tools charge recurring fees per search. PalletProfit Pro ($39 one-time) is a local Windows CSV manifest cleaner and bid modeler with unlimited manifest runs."
+            "text": "Monthly pallet apps aggregate live auction feeds across marketplaces, and cloud AI manifest tools charge recurring fees per search. PalletProfit Pro ($39 one-time) is a local Windows CSV manifest cleaner and bid modeler with unlimited manifest runs."
           }
         },
         {
@@ -87,7 +132,7 @@
           "name": "Does it account for Whatnot's updated tiered fees?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Yes\u2014our companion free calculators on GetApexLocal.com and our reseller workflow model Whatnot's US category commissions (8% standard, 4% Coins & Money, plus rolling 4-week volume tiers) and separate 2.9% + $0.30 payment processing."
+            "text": "Yes—our companion free calculators on GetApexLocal.com and our reseller workflow model Whatnot's US category commissions (8% standard, 4% Coins & Money, plus rolling 4-week volume tiers) and separate 2.9% + $0.30 payment processing."
           }
         },
         {
@@ -110,9 +155,9 @@
     }
   ]
 }
-</script>
-  
-</head><body>
+  </script>
+</head>
+<body>
 <a class="skip-link" href="#main-content">Skip to main content</a>
 <header class="u-header">
   <div class="u-header-inner">
@@ -132,144 +177,220 @@
     </nav>
   </div>
 </header>
-<main id="main-content">
-  <section class="u-section" style="padding-top:36px;padding-bottom:44px;">
+<main id="main-content" class="pp-page">
+  <div class="pp-compat" role="note">
+    <p>System requirement: Windows 10 or 11, 64-bit. Mac and Linux are not supported.</p>
+  </div>
+
+  <section class="u-section pp-hero" aria-labelledby="pp-h1">
     <div class="u-container">
       <nav class="u-breadcrumb" aria-label="Breadcrumb">
         <a href="/">Home</a> <span aria-hidden="true">/</span>
-        <a href="/#audience-reselling">Reselling &amp; Liquidation</a> <span aria-hidden="true">/</span>
         <span aria-current="page">PalletProfit Pro</span>
       </nav>
-      <div class="u-grid-2" style="align-items:center;gap:32px;">
+      <div class="u-grid-2 pp-hero-grid">
         <div>
-          <div style="display:flex;gap:8px;flex-wrap:wrap;margin-bottom:12px;">
-            <span class="u-badge-subtle">Reselling &amp; Liquidation • v1.1.1</span>
-            <span class="u-badge-offline">Offline Core • Optional Sheet URL</span>
-          </div>
-          <h1>PalletProfit Pro</h1>
-          <p class="lead">Liquidation manifest CSV cleaner and maximum safe bid analyzer for Windows resellers.</p>
-          <p>Auto-detect columns, scrub broken rows, classify item conditions, and model net proceeds, freight, fees, and maximum bid on B-Stock, BULQ, and Amazon return manifests.</p>
-          <div class="u-btn-row" style="margin-top:20px;">
-            <a class="u-btn u-btn-primary" data-product="palletprofit" href="https://apexlocallabs.gumroad.com/l/palletprofit-pro?wanted=true" target="_blank" rel="noopener">Buy PalletProfit Pro — $39 Once &rarr;</a>
-            <a class="u-btn u-btn-secondary" data-product="bundle" href="https://apexlocallabs.gumroad.com/l/apex-pro-bundle?wanted=true" target="_blank" rel="noopener">Or Get All 6 Tools ($179)</a>
-          </div>
-          <p class="muted" style="font-size:0.85rem;margin-top:14px;margin-bottom:0;">
-            Windows 10/11 (64-bit) • Instant Gumroad delivery • 30-Day Technical Compatibility Refund Policy
+          <span class="u-badge-subtle" style="display:inline-block;margin-bottom:12px;">PalletProfit Pro v1.1.1 &bull; Windows desktop app</span>
+          <h1 id="pp-h1">Know your max bid before the auction closes.</h1>
+          <p class="lead">PalletProfit Pro cleans messy B-Stock, BULQ, and Amazon return CSV manifests on your PC, then models freight, buyer&#x27;s premium, and marketplace fees to find your bid ceiling. In our worked example, a $5,000 MSRP pallet works out to a $383.64 max bid at a 100% ROI target.</p>
+          <p class="pp-price">
+            <span class="pp-price-amount">$39 one-time</span>
+            <span class="pp-refund">30-day technical compatibility policy. If a covered defect can&#x27;t be resolved, you get a full refund through Gumroad.</span>
           </p>
+          <a class="u-btn u-btn-primary" data-product="palletprofit" href="https://apexlocallabs.gumroad.com/l/palletprofit-pro?wanted=true" target="_blank" rel="noopener">Get PalletProfit Pro — $39 once</a>
+          <p class="pp-trust" id="smartscreen-notice">Windows may show an &#x27;Unknown Publisher&#x27; SmartScreen prompt because these installers are unsigned. <a href="#verify-installer">Verify the SHA-256 hash below</a> before running the file.</p>
+          <a class="u-btn u-btn-secondary" href="/tools/pallet-bid-calculator/">Try the free bid calculator</a>
+          <br>
+          <a class="pp-tertiary" data-product="bundle" href="https://apexlocallabs.gumroad.com/l/apex-pro-bundle?wanted=true" target="_blank" rel="noopener">Or get all 6 tools for $179</a>
+          <p class="pp-micro">One-time payment. No subscription. No per-row credits.</p>
         </div>
+        <figure class="pp-figure">
+          <picture>
+            <source srcset="/assets/media/palletprofit-hero-worked-example.webp" type="image/webp">
+            <img src="/assets/media/palletprofit-hero-worked-example.png" alt="PalletProfit Pro worked example showing a $383.64 maximum bid for a $5,000 MSRP liquidation pallet at a 100% ROI target." width="1024" height="768" fetchpriority="high" loading="eager" decoding="sync">
+          </picture>
+          <figcaption>Worked example: $383.64 max bid at a 100% ROI target.</figcaption>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <!-- WORKED EXAMPLE -->
+  <section id="worked-example" class="u-section u-section-alt" aria-labelledby="pp-worked">
+    <div class="u-container">
+      <div class="u-section-head">
+        <h2 id="pp-worked">What Should You Actually Bid on a $5,000 Pallet?</h2>
+      </div>
+      <span class="pp-label">Worked example — not a customer result.</span>
+      <div class="u-grid-2" style="align-items:start;">
+        <div class="u-table-wrap">
+          <table class="u-table">
+            <caption class="muted" style="text-align:left;padding:10px 14px;caption-side:top;">Assumptions entered for this worked example</caption>
+            <tbody>
+              <tr><th scope="row">Pallet MSRP (retail list value)</th><td class="num">$5,000.00</td></tr>
+              <tr><th scope="row">Resale recovery</th><td class="num">35% ($1,750.00)</td></tr>
+              <tr><th scope="row">Damage loss</th><td class="num">10% (−$175.00)</td></tr>
+              <tr><th scope="row">Unsold inventory</th><td class="num">5% (−$78.75)</td></tr>
+              <tr><th scope="row">eBay commission</th><td class="num">13.25% (−$198.25)</td></tr>
+              <tr><th scope="row">eBay per-order fee</th><td class="num">35 orders at $0.40/order (−$14.00)</td></tr>
+              <tr><th scope="row">Freight</th><td class="num">$220.00</td></tr>
+              <tr><th scope="row">Auction buyer&#x27;s premium</th><td class="num">10% of bid</td></tr>
+              <tr><th scope="row">Target ROI</th><td class="num">100%</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <div class="pp-results">
+          <div class="pp-result">
+            <span class="muted">Net proceeds</span>
+            <span class="pp-result-value">$1,284.00</span>
+            <span style="font-size:0.9rem;color:var(--text-secondary);">$1,750.00 − $175.00 − $78.75 − $198.25 − $14.00</span>
+          </div>
+          <div class="pp-result">
+            <span class="muted">Max bid at a 100% ROI target</span>
+            <span class="pp-result-value">$383.64</span>
+            <span style="font-size:0.9rem;color:var(--text-secondary);">$383.64 bid + $38.36 buyer&#x27;s premium + $220.00 freight = $642.00 total capital for $642.00 profit.</span>
+          </div>
+          <p style="font-size:0.9rem;margin:0;">MSRP is not recoverable revenue—it is the liquidator&#x27;s retail list value. Results depend on the assumptions you enter; always verify actual freight quotes, buyer&#x27;s premiums, and condition grades.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- BENEFITS -->
+  <section class="u-section" aria-labelledby="pp-benefits">
+    <div class="u-container">
+      <div class="u-section-head">
+        <h2 id="pp-benefits">What Changes When You Bid With PalletProfit Pro</h2>
+      </div>
+      <div class="u-grid-3">
+        <div class="u-card">
+          <h3>Your supplier lists stay on your PC</h3>
+          <p style="margin:0;">Local CSV parsing with no server upload and zero telemetry.</p>
+        </div>
+        <div class="u-card">
+          <h3>Salvage and damaged lines stop inflating your numbers</h3>
+          <p style="margin:0;">Broken rows are cleaned and conditions classified before revenue is projected.</p>
+        </div>
+        <div class="u-card">
+          <h3>One bid ceiling you can defend</h3>
+          <p style="margin:0;">Freight, buyer&#x27;s premium, and marketplace fees netted against your target ROI.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- QUESTION-STYLE SECTIONS -->
+  <div class="u-section u-section-alt pp-qa">
+    <div class="u-container-narrow">
+      <section class="u-card" aria-labelledby="q-calc">
+        <h2 id="q-calc">How do you calculate the max bid on a liquidation pallet?</h2>
+        <p>PalletProfit Pro calculates expected net proceeds, marketplace fees, freight impact, and a target-ROI maximum bid ceiling from the recovery and loss assumptions you enter. In the worked example above, net proceeds of $1,284.00 at a 100% ROI target allow $642.00 of total capital; after $220 freight and a 10% buyer&#x27;s premium, that leaves a $383.64 maximum bid.</p>
+        <ol style="padding-left:20px;margin:0;color:var(--text-secondary);">
+          <li style="margin-bottom:8px;">Open a local liquidation manifest .csv (or paste a public Google Sheets/Drive CSV link).</li>
+          <li style="margin-bottom:8px;">Check auto-detected columns, condition classification, and recovery/fee/freight assumptions.</li>
+          <li style="margin-bottom:8px;">Inspect your estimated net proceeds and maximum bid ceiling before placing your auction bid.</li>
+          <li>Export the scrubbed CSV to your local PalletProfit_Exports folder.</li>
+        </ol>
+        <p style="margin:14px 0 0;">Want to test the math first? Use the <a href="/tools/pallet-bid-calculator/">free Pallet Max-Bid Calculator</a> or read the <a href="/b-stock-manifest-guide">B-Stock Manifest Guide</a>.</p>
+      </section>
+
+      <section class="u-card" aria-labelledby="q-clean">
+        <h2 id="q-clean">What does a manifest cleaner fix before you bid?</h2>
+        <p>Raw liquidation manifests arrive with inconsistent column headers, currency symbols, zero-value salvage lines, and inflated retail MSRPs. PalletProfit Pro:</p>
+        <ul class="u-list" style="margin-bottom:0;">
+          <li>Auto-detects common manifest columns (title, quantity, MSRP/unit retail, condition, SKU/UPC) across diverse liquidator CSV formats.</li>
+          <li>Cleans messy formatting, strips broken characters, and classifies item conditions so salvage/damaged units do not inflate projected revenue.</li>
+          <li>Exports clean, scrubbed CSV spreadsheets (*_SCRUBBED_*.csv) ready for records or downstream inventory prep in <a href="/showbuilder-pro">ShowBuilder Pro</a>.</li>
+        </ul>
+      </section>
+
+      <section class="u-card" aria-labelledby="q-freight">
+        <h2 id="q-freight">Does the max bid include freight and buyer&#x27;s premium?</h2>
+        <p style="margin:0;">Yes. Overlooking freight, buyer&#x27;s premium, damage loss, or marketplace fees leads to costly overbidding, so the bid ceiling nets all of them against your target ROI. In the worked example, the $383.64 bid plus a $38.36 buyer&#x27;s premium and $220 freight equals $642.00 total capital. Always verify actual freight quotes and buyer&#x27;s premiums with the liquidator before bidding.</p>
+      </section>
+
+      <section class="u-card" aria-labelledby="q-sources">
+        <h2 id="q-sources">Which liquidators&#x27; manifests does it read?</h2>
+        <p style="margin:0;">PalletProfit Pro is built for B-Stock, BULQ, and Amazon return CSV manifests. Because column auto-detection works on common headers across liquidator CSV formats, buyers on Liquidation.com, Direct Liquidation, and local bin-store auctions can use it when those manifests are saved as .csv with recognizable columns—check the detected columns before relying on the numbers. If a liquidator provides only .xlsx or PDF, export or save it as .csv first.</p>
+      </section>
+
+      <section class="u-card" aria-labelledby="q-offline" style="margin-bottom:0;">
+        <h2 id="q-offline">Does it work offline on Windows?</h2>
+        <p style="margin:0;">Yes, for local files. Local CSV manifest parsing and calculations run offline on your Windows 10 or 11 (64-bit) PC with zero telemetry, and manifests are never uploaded to a server. Internet access is used ONLY if you explicitly paste a public Google Sheets or Google Drive CSV link to download a manifest.</p>
+      </section>
+    </div>
+  </div>
+
+  <!-- REAL INTERFACE + DEMO -->
+  <section id="demo" class="u-section" aria-labelledby="pp-demo">
+    <div class="u-container">
+      <div class="u-section-head">
+        <span class="u-eyebrow">Software Walkthrough</span>
+        <h2 id="pp-demo">See the Real PalletProfit Pro Interface</h2>
+        <p>Actual Windows desktop screenshot and a short screen capture of the real workflow.</p>
+      </div>
+      <div class="u-grid-2" style="align-items:start;">
         <div class="u-card" style="padding:14px;">
           <div class="u-card-media" style="margin-bottom:10px;" role="button" tabindex="0"
                onclick="openUiLightbox('/assets/media/palletprofit-ui.webp', 'PalletProfit Pro', 'v1.1.1', 'Liquidation manifest CSV cleaner and maximum safe bid analyzer for Windows resellers.', 'https://apexlocallabs.gumroad.com/l/palletprofit-pro?wanted=true', 'Buy PalletProfit Pro ($39)')"
                onkeydown="if(event.key==='Enter'||event.key===' '){event.preventDefault();this.click();}">
-            <img src="/assets/media/palletprofit-ui.webp" alt="PalletProfit Pro Windows desktop interface analyzing liquidation pallet CSV manifests and safe auction bids" width="960" height="640" fetchpriority="high" decoding="async">
+            <img src="/assets/media/palletprofit-ui.webp" alt="PalletProfit Pro Windows desktop interface analyzing liquidation pallet CSV manifests and safe auction bids" width="960" height="640" loading="lazy" decoding="async">
             <span class="u-zoom-hint">Click to inspect full UI</span>
           </div>
           <p class="muted" style="font-size:0.83rem;margin:0;padding:0 4px;">Actual Windows desktop screenshot of PalletProfit Pro v1.1.1.</p>
         </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- WHO IT IS FOR + PROBLEM SOLVED -->
-  <section class="u-section u-section-alt">
-    <div class="u-container">
-      <div class="u-grid-2">
-        <div class="u-card">
-          <h2>Who PalletProfit Pro Is For</h2>
-          <ul class="u-list"><li>Liquidation pallet buyers bidding on B-Stock, Liquidation.com, BULQ, Direct Liquidation, and local bin-store auctions.</li><li>eBay, Whatnot, and Flea Market resellers tired of rebuilding broken Excel formulas for every auction lot.</li><li>Resellers who want supplier manifests and margin math kept private on their own PC.</li></ul>
-        </div>
-        <div class="u-card">
-          <h2>The Problem It Solves</h2>
-          <p>Raw liquidation manifests arrive with inconsistent column headers, currency symbols, zero-value salvage lines, and inflated retail MSRPs. Overlooking freight, buyer&#x27;s premium, damage loss, or marketplace fees leads to costly overbidding.</p>
-          <h3 style="margin-top:18px;">Worked Example: $5,000 MSRP Return Pallet (eBay US Standard)</h3>
-          <p style="margin-bottom:0;font-size:0.93rem;">At 35% resale recovery ($1,750 gross potential), 10% damage loss (-$175), 5% unsold inventory (-$78.75), eBay 13.25% commission (-$198.25) + 35 orders × $0.40 (-$14.00), Net Proceeds equal $1,284.00. With $220 freight and a 10% auction buyer&#x27;s premium, the estimated maximum bid for a 100% ROI target is $383.64 (investing $383.64 bid + $38.36 buyer&#x27;s premium + $220 freight = $642.00 total capital for $642.00 profit).</p>
+        <div class="u-video-shell">
+          <video controls preload="metadata" playsinline poster="/assets/media/palletprofit-ui.webp" data-product="palletprofit">
+            <source src="/assets/media/palletprofit-ui-demo.mp4" type="video/mp4">
+            Your browser does not support HTML5 video playback.
+          </video>
         </div>
       </div>
     </div>
   </section>
 
-  <!-- WHAT IT ACTUALLY DOES + HOW IT WORKS -->
-  <section class="u-section">
-    <div class="u-container">
-      <div class="u-grid-2">
-        <div class="u-card">
-          <h2>What PalletProfit Pro Actually Does</h2>
-          <ul class="u-list"><li>Auto-detects common manifest columns (title, quantity, MSRP/unit retail, condition, SKU/UPC) across diverse liquidator CSV formats.</li><li>Cleans messy formatting, strips broken characters, and classifies item conditions so salvage/damaged units do not inflate projected revenue.</li><li>Calculates expected net proceeds, marketplace fees, freight impact, and target-ROI maximum bid ceilings.</li><li>Exports clean, scrubbed CSV spreadsheets ready for records or downstream inventory prep in ShowBuilder Pro.</li><li>Optionally fetches a public Google Sheets or Google Drive CSV link if you paste a manifest URL instead of opening a local CSV.</li></ul>
-        </div>
-        <div class="u-card">
-          <h2>How It Works (Step-by-Step)</h2>
-          <ol style="padding-left:20px;margin:0;"><li style='margin-bottom:10px;color:var(--text-secondary);'>Open a local liquidation manifest .csv (or paste a public Google Sheets/Drive CSV link).</li><li style='margin-bottom:10px;color:var(--text-secondary);'>Review auto-detected columns, condition classification, and recovery/fee/freight assumptions.</li><li style='margin-bottom:10px;color:var(--text-secondary);'>Inspect your estimated net proceeds and maximum bid ceiling before placing your auction bid.</li><li style='margin-bottom:10px;color:var(--text-secondary);'>Export the scrubbed CSV to your local PalletProfit_Exports folder.</li></ol>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- REAL VIDEO DEMONSTRATION -->
-  <section id="demo" class="u-section u-section-alt">
-    <div class="u-container-narrow">
-      <div class="u-section-head">
-        <span class="u-eyebrow">Software Walkthrough</span>
-        <h2>PalletProfit Pro Demonstration Video</h2>
-        <p>Short screen capture showing the real desktop interface and workflow on Windows.</p>
-      </div>
-      <div class="u-video-shell">
-        <video controls preload="metadata" playsinline poster="/assets/media/palletprofit-ui.webp" data-product="palletprofit">
-          <source src="/assets/media/palletprofit-ui-demo.mp4" type="video/mp4">
-          Your browser does not support HTML5 video playback.
-        </video>
-      </div>
-    </div>
-  </section>
-
-  <!-- TECHNICAL SPECS, FORMATS, REQUIREMENTS & KNOWN LIMITATIONS -->
-  <section class="u-section">
+  <!-- SPECS + KNOWN LIMITATIONS -->
+  <section class="u-section u-section-alt" aria-labelledby="pp-specs">
     <div class="u-container">
       <div class="u-section-head">
         <span class="u-eyebrow">Technical Specifications</span>
-        <h2>Formats, System Requirements, Privacy &amp; Honest Limitations</h2>
+        <h2 id="pp-specs">Formats, System Requirements, Privacy &amp; Honest Limitations</h2>
       </div>
       <div class="u-table-wrap" style="margin-bottom:24px;">
-        <table class="u-table" aria-label="PalletProfit Pro technical specifications">
+        <table class="u-table pp-specs-table" aria-label="PalletProfit Pro technical specifications">
           <tbody>
-            <tr><th style="width:240px;">Supported Input Formats</th><td>Local .csv manifest files (plus optional public Google Sheets / Google Drive CSV URLs).</td></tr>
-            <tr><th>Supported Output Formats</th><td>Scrubbed &amp; analyzed .csv manifest exports (*_SCRUBBED_*.csv) plus on-screen financial summary.</td></tr>
-            <tr><th>Hardware &amp; OS Requirements</th><td>Windows 10 or Windows 11 (64-bit), 4 GB+ RAM, local CSV manifest files.</td></tr>
-            <tr><th>Privacy &amp; Networking Behavior</th><td>Local CSV manifest parsing and calculations run 100% offline with zero telemetry. Internet access is used ONLY if you explicitly paste a Google Sheets or Google Drive URL to download a manifest.</td></tr>
-            <tr><th>Windows Installer &amp; SHA-256</th><td><code>PalletProfit-Pro-Setup-1.1.1-x64.exe</code> (1.25 MB)<br><code style="font-size:0.78rem;word-break:break-all;">SHA-256: 632af8a31461b7d116fb4b6b649bb9ce08badd53f3171bf1d9c3d24efd80e501</code></td></tr>
-            <tr><th>Commercial License Terms</th><td>Perpetual commercial license covering the individual purchaser or purchasing business across multiple 64-bit Windows 10 and Windows 11 PCs owned or controlled by that same licensee. License rights are non-transferable and do not permit redistribution, reselling, sublicensing, or sharing installers with unrelated individuals, businesses, or third parties. See full <a href="/terms">Terms &amp; License</a>.</td></tr>
-            <tr><th>Update Policy</th><td>Includes free minor updates and bug fixes for your purchased major version via Gumroad download library. See <a href="/updates">Release Notes</a>.</td></tr>
-            <tr><th>Price &amp; Bundle Option</th><td><strong>$39 one-time</strong> individually, or included in the <a href="/#toolkit">Complete 6-Product Toolkit ($179 — Save $105)</a>.</td></tr>
-            <tr><th>Refund Policy</th><td>Every license is covered by our 30-day technical compatibility refund policy. Within 30 calendar days of purchase, if a utility fails to install, launch, or run its documented features on a supported 64-bit Windows 10 or Windows 11 PC, email support@getapexlocal.com with your Gumroad receipt and error details so our support team has an opportunity to resolve the technical issue. If a covered compatibility defect cannot be resolved under the policy, we issue a full 100% refund through Gumroad.</td></tr>
-            <tr><th>Support Pathway</th><td>Email <a data-contact-email href="mailto:support@getapexlocal.com">support@getapexlocal.com</a> or visit our <a href="/support">Support &amp; Installation Guide</a>.</td></tr>
+            <tr><th scope="row">Supported Input Formats</th><td>Local .csv manifest files (plus optional public Google Sheets / Google Drive CSV URLs). Not .xlsx or PDF.</td></tr>
+            <tr><th scope="row">Supported Output Formats</th><td>Scrubbed &amp; analyzed .csv manifest exports (*_SCRUBBED_*.csv) plus on-screen financial summary.</td></tr>
+            <tr><th scope="row">Hardware &amp; OS Requirements</th><td>Windows 10 or Windows 11 (64-bit), 4 GB+ RAM, local CSV manifest files. Mac and Linux are not supported.</td></tr>
+            <tr><th scope="row">Privacy &amp; Networking Behavior</th><td>Local CSV manifest parsing and calculations run offline with zero telemetry. Internet access is used ONLY if you explicitly paste a Google Sheets or Google Drive URL to download a manifest.</td></tr>
+            <tr><th scope="row">Windows Installer</th><td><code>PalletProfit-Pro-Setup-1.1.1-x64.exe</code> (1.25 MB) — unsigned; <a href="#verify-installer">verify the SHA-256 hash</a> before running.</td></tr>
+            <tr><th scope="row">Commercial License Terms</th><td>Perpetual commercial license covering the individual purchaser or purchasing business across multiple 64-bit Windows 10 and Windows 11 PCs owned or controlled by that same licensee. License rights are non-transferable and do not permit redistribution, reselling, sublicensing, or sharing installers with unrelated individuals, businesses, or third parties. See full <a href="/terms">Terms &amp; License</a>.</td></tr>
+            <tr><th scope="row">Update Policy</th><td>Includes free minor updates and bug fixes for your purchased major version via Gumroad download library. See <a href="/updates">Release Notes</a>.</td></tr>
+            <tr><th scope="row">Price &amp; Bundle Option</th><td><strong>$39 one-time</strong> individually, or included in the <a href="/#toolkit">Complete 6-Product Toolkit ($179 — Save $105)</a>. No subscription, no per-row credits, no free trial.</td></tr>
+            <tr><th scope="row">Refund Policy</th><td>Every license is covered by our 30-day technical compatibility refund policy. Within 30 calendar days of purchase, if a utility fails to install, launch, or run its documented features on a supported 64-bit Windows 10 or Windows 11 PC, email support@getapexlocal.com with your Gumroad receipt and error details so our support team has an opportunity to resolve the technical issue. If a covered compatibility defect cannot be resolved under the policy, we issue a full 100% refund through Gumroad.</td></tr>
+            <tr><th scope="row">Support Pathway</th><td>Email <a data-contact-email href="mailto:support@getapexlocal.com">support@getapexlocal.com</a> or visit our <a href="/support">Support &amp; Installation Guide</a>.</td></tr>
           </tbody>
         </table>
       </div>
-
-      <div class="u-grid-2">
-        <div class="u-card" style="border-color:rgba(245,158,11,0.35);">
-          <h3>Known Limitations (Read Before Buying)</h3>
-          <ul class="u-list u-list-warn" style="margin-bottom:0;"><li>Works on CSV manifests (if a liquidator provides only .xlsx or PDF, export/save as .csv first).</li><li>Does not connect to live Amazon Keepa/eBay Terapeak sold-comp APIs—projected revenue depends on the recovery and loss assumptions you enter.</li><li>Auction calculators provide estimates based on your assumptions; always verify actual freight quotes, buyer&#x27;s premiums, and condition grades.</li><li>Windows 10/11 64-bit only.</li></ul>
-        </div>
-        <div class="u-card">
-          <h3>Installation &amp; Verification</h3>
-          <ol style="padding-left:20px;margin:0 0 12px;color:var(--text-secondary);font-size:0.93rem;">
-            <li style="margin-bottom:8px;">Complete your one-time checkout on Gumroad to receive an instant download link and email receipt.</li>
-            <li style="margin-bottom:8px;">Extract the downloaded ZIP package first if packaged inside a ZIP, open PowerShell in that folder, and verify the SHA-256 hash: <code>Get-FileHash -Path ".\PalletProfit-Pro-Setup-1.1.1-x64.exe" -Algorithm SHA256</code>. Do not run the installer if the hash does not match.</li>
-            <li style="margin-bottom:8px;">Run <code>PalletProfit-Pro-Setup-1.1.1-x64.exe</code> on 64-bit Windows 10 or Windows 11.</li>
-            <li>Need help? Follow our step-by-step <a href="/support">Installation &amp; Troubleshooting Hub</a> or email <a data-contact-email href="mailto:support@getapexlocal.com">support@getapexlocal.com</a>.</li>
-          </ol>
-          <p class="muted" style="font-size:0.83rem;margin:0;">Note: As an independent studio without an EV certificate, Windows SmartScreen may show an "Unknown Publisher" notice. Never disable Windows Defender or security software—verify the full SHA-256 checksum or scan the binary independently before proceeding.</p>
-        </div>
+      <div class="u-card" style="border-color:rgba(245,158,11,0.35);">
+        <h3>Known Limitations (Read Before Buying)</h3>
+        <ul class="u-list u-list-warn" style="margin-bottom:0;">
+          <li>Works on CSV manifests (if a liquidator provides only .xlsx or PDF, export/save as .csv first).</li>
+          <li>Does not connect to live Amazon Keepa/eBay Terapeak sold-comp APIs—projected revenue depends on the recovery and loss assumptions you enter.</li>
+          <li>Does not place bids for you—there is no auto-bidding.</li>
+          <li>Auction calculators provide estimates based on your assumptions; always verify actual freight quotes, buyer&#x27;s premiums, and condition grades. No profit is guaranteed.</li>
+          <li>Windows 10/11 64-bit only.</li>
+        </ul>
       </div>
     </div>
   </section>
 
   <!-- PURCHASE BOX -->
-  <section class="u-section u-section-alt">
+  <section class="u-section" aria-labelledby="pp-buy">
     <div class="u-container-narrow">
       <div class="u-card" style="border-color:rgba(56,189,248,0.4);text-align:center;padding:32px;">
-        <span class="u-eyebrow">One-Time Commercial License</span>
-        <h2>Get PalletProfit Pro for $39</h2>
+        <span class="u-eyebrow" style="align-self:center;">One-Time Commercial License</span>
+        <h2 id="pp-buy">Get PalletProfit Pro for $39</h2>
         <p style="max-width:620px;margin:0 auto 20px;">Pay once via Gumroad. Instant Windows download, zero recurring fees, and backed by our 30-Day Technical Compatibility Refund Policy.</p>
         <div class="u-btn-row" style="justify-content:center;">
           <a class="u-btn u-btn-primary" data-product="palletprofit" href="https://apexlocallabs.gumroad.com/l/palletprofit-pro?wanted=true" target="_blank" rel="noopener">Buy PalletProfit Pro ($39) &rarr;</a>
@@ -280,21 +401,45 @@
   </section>
 
   <!-- FAQ -->
-  <section id="faq" class="u-section">
+  <section id="faq" class="u-section u-section-alt" aria-labelledby="pp-faq">
     <div class="u-container-narrow">
       <div class="u-section-head">
         <span class="u-eyebrow">Product FAQ</span>
-        <h2>Frequently Asked Questions About PalletProfit Pro</h2>
+        <h2 id="pp-faq">Frequently Asked Questions About PalletProfit Pro</h2>
       </div>
-      <div class="u-faq-list"><details class="u-faq-item"><summary>How is PalletProfit Pro different from BStalker or PalletIQ?</summary><div class="u-faq-body">BStalker ($9.99–$49/mo) aggregates live auction feeds across marketplaces, and cloud AI manifest tools charge recurring fees per search. PalletProfit Pro ($39 one-time) is a local Windows CSV manifest cleaner and bid modeler with unlimited manifest runs.</div></details><details class="u-faq-item"><summary>Does it account for Whatnot&#x27;s updated tiered fees?</summary><div class="u-faq-body">Yes—our companion free calculators on GetApexLocal.com and our reseller workflow model Whatnot&#x27;s US category commissions (8% standard, 4% Coins &amp; Money, plus rolling 4-week volume tiers) and separate 2.9% + $0.30 payment processing.</div></details><details class="u-faq-item"><summary>Can I open Excel .xlsx files directly?</summary><div class="u-faq-body">PalletProfit Pro reads standard .csv files. If your liquidator provides an .xlsx file, save it as CSV (UTF-8) in Excel or Google Sheets before opening.</div></details><details class="u-faq-item"><summary>Will my supplier manifests ever be uploaded to a cloud server?</summary><div class="u-faq-body">No. All local CSV processing happens exclusively inside your Windows PC.</div></details></div>
+      <div class="u-faq-list">
+        <details class="u-faq-item"><summary>How is PalletProfit Pro different from monthly pallet apps?</summary><div class="u-faq-body">Monthly pallet apps aggregate live auction feeds across marketplaces, and cloud AI manifest tools charge recurring fees per search. PalletProfit Pro ($39 one-time) is a local Windows CSV manifest cleaner and bid modeler with unlimited manifest runs.</div></details>
+        <details class="u-faq-item"><summary>Does it account for Whatnot's updated tiered fees?</summary><div class="u-faq-body">Yes—our companion free calculators on GetApexLocal.com and our reseller workflow model Whatnot's US category commissions (8% standard, 4% Coins &amp; Money, plus rolling 4-week volume tiers) and separate 2.9% + $0.30 payment processing.</div></details>
+        <details class="u-faq-item"><summary>Can I open Excel .xlsx files directly?</summary><div class="u-faq-body">PalletProfit Pro reads standard .csv files. If your liquidator provides an .xlsx file, save it as CSV (UTF-8) in Excel or Google Sheets before opening.</div></details>
+        <details class="u-faq-item"><summary>Will my supplier manifests ever be uploaded to a cloud server?</summary><div class="u-faq-body">No. All local CSV processing happens exclusively inside your Windows PC.</div></details>
+      </div>
+    </div>
+  </section>
+
+  <!-- SHA-256 + INSTALL VERIFICATION (moved below FAQ) -->
+  <section id="verify-installer" class="u-section" aria-labelledby="pp-verify" style="scroll-margin-top:88px;">
+    <div class="u-container-narrow">
+      <div class="u-card">
+        <h2 id="pp-verify">Installation &amp; SHA-256 Verification</h2>
+        <p style="margin-bottom:8px;"><code>PalletProfit-Pro-Setup-1.1.1-x64.exe</code> (1.25 MB)</p>
+        <code class="pp-hash">SHA-256: 632af8a31461b7d116fb4b6b649bb9ce08badd53f3171bf1d9c3d24efd80e501</code>
+        <ol style="padding-left:20px;margin:16px 0 12px;color:var(--text-secondary);font-size:0.93rem;">
+          <li style="margin-bottom:8px;">Complete your one-time checkout on Gumroad to receive an instant download link and email receipt.</li>
+          <li style="margin-bottom:8px;">Extract the downloaded ZIP package first if packaged inside a ZIP, open PowerShell in that folder, and verify the SHA-256 hash: <code>Get-FileHash -Path ".\PalletProfit-Pro-Setup-1.1.1-x64.exe" -Algorithm SHA256</code>. Do not run the installer if the hash does not match.</li>
+          <li style="margin-bottom:8px;">Run <code>PalletProfit-Pro-Setup-1.1.1-x64.exe</code> on 64-bit Windows 10 or Windows 11.</li>
+          <li>Need help? Follow our step-by-step <a href="/support">Installation &amp; Troubleshooting Hub</a> or email <a data-contact-email href="mailto:support@getapexlocal.com">support@getapexlocal.com</a>.</li>
+        </ol>
+        <p class="muted" style="font-size:0.83rem;margin:0;">Note: As an independent studio without an EV certificate, Windows SmartScreen may show an "Unknown Publisher" notice. Never disable Windows Defender or security software—verify the full SHA-256 checksum or scan the binary independently before proceeding.</p>
+      </div>
     </div>
   </section>
 
   <!-- COMPLEMENTARY TOOLS -->
-  <section class="u-section u-section-alt">
+  <section class="u-section u-section-alt" aria-labelledby="pp-pair">
     <div class="u-container">
       <div class="u-section-head">
-        <h2>Pair PalletProfit Pro With Other Apex Local Labs Utilities</h2>
+        <h2 id="pp-pair">Pair PalletProfit Pro With Other Apex Local Labs Utilities</h2>
+        <p>Also free: <a href="/free">All Free Browser Tools</a> and the <a href="/ebay-whatnot-fee-calculator">Whatnot &amp; eBay Fee Calculator</a>.</p>
       </div>
       <div class="u-grid-3"><div class="u-card">
   <span class="u-badge-offline" style="align-self:flex-start;margin-bottom:8px;">Offline Core • Optional UPC Lookup</span>
