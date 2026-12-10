@@ -2,7 +2,7 @@
   "manifest_version": 3,
   "name": "Pallet Max-Bid Calculator by Apex Local Labs",
   "version": "1.0.0",
-  "description": "Offline liquidation pallet max-bid, freight, buyer's premium, marketplace fee, and ROI calculator for B-Stock, BULQ, eBay, and Whatnot resellers.",
+  "description": "Offline liquidation pallet max-bid, freight, buyer's premium, marketplace fee, and ROI calculator for eBay and Whatnot sellers.",
   "permissions": [],
   "host_permissions": [],
   "icons": {
