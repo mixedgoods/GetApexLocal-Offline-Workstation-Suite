@@ -20,7 +20,7 @@ from collections import Counter, defaultdict
 from html.parser import HTMLParser
 from playwright.sync_api import sync_playwright
 
-REPO = Path(r"C:\Users\Shawn\Desktop\profiles\3rd\home\.gemini\antigravity\scratch\getapexlocal-overhaul")
+REPO = Path(__file__).resolve().parent.parent
 DOCS = REPO / "docs"
 SCREENSHOT_DIR = REPO / "reports" / "final-release-screenshots"
 SCREENSHOT_DIR.mkdir(parents=True, exist_ok=True)
