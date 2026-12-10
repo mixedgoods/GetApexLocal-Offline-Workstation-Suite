@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Pallet Max-Bid Calculator by Apex Local Labs</title>
+  <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+  <div class="ext-shell">
+    <header class="ext-header">
+      <div class="ext-brand">
+        <span class="ext-logo" aria-hidden="true">A</span>
+        <div>
+          <h1>Pallet Max-Bid Calculator</h1>
+          <p class="ext-sub">Apex Local Labs • Offline US Fee Model</p>
+        </div>
+      </div>
+      <button type="button" id="btn_reset" class="ext-reset" title="Restore default example values">Reset</button>
+    </header>
+
+    <div class="ext-kpis" aria-live="polite">
+      <div class="ext-kpi ext-kpi-accent">
+        <span class="ext-kpi-label">Max Safe Bid</span>
+        <strong class="ext-kpi-val warn" id="out_maxbid">$0.00</strong>
+        <span class="ext-kpi-note" id="out_maxbid_note">Target ROI ceiling</span>
+      </div>
+      <div class="ext-kpi">
+        <span class="ext-kpi-label">Net Proceeds</span>
+        <strong class="ext-kpi-val" id="out_net">$0.00</strong>
+        <span class="ext-kpi-note" id="out_fees_note">After fees &amp; ship</span>
+      </div>
+      <div class="ext-kpi">
+        <span class="ext-kpi-label">Est. Profit</span>
+        <strong class="ext-kpi-val pos" id="out_profit">$0.00</strong>
+        <span class="ext-kpi-note" id="out_capital_note">At planned bid</span>
+      </div>
+      <div class="ext-kpi">
+        <span class="ext-kpi-label">ROI / Margin</span>
+        <strong class="ext-kpi-val" id="out_roi">0.0%</strong>
+        <span class="ext-kpi-note" id="out_margin">Margin: 0.0%</span>
+      </div>
+    </div>
+
+    <div id="err_box" class="ext-error" role="alert" hidden></div>
+
+    <nav class="ext-tabs" role="tablist" aria-label="Calculator views">
+      <button type="button" class="ext-tab active" id="tab_inputs" role="tab" aria-selected="true" aria-controls="panel_inputs">Inputs</button>
+      <button type="button" class="ext-tab" id="tab_breakdown" role="tab" aria-selected="false" aria-controls="panel_breakdown">Line-Item Breakdown</button>
+    </nav>
+
+    <section id="panel_inputs" class="ext-panel" role="tabpanel" aria-labelledby="tab_inputs">
+      <div class="ext-grid">
+        <div class="ext-field">
+          <label for="inp_msrp">Manifest MSRP ($)</label>
+          <input id="inp_msrp" type="number" min="0" step="50" value="5000">
+        </div>
+        <div class="ext-field">
+          <label for="inp_recov">Resale Recovery (%)</label>
+          <input id="inp_recov" type="number" min="0" max="200" step="1" value="35">
+        </div>
+        <div class="ext-field">
+          <label for="inp_damage">Damage / Salvage (%)</label>
+          <input id="inp_damage" type="number" min="0" max="100" step="1" value="10">
+        </div>
+        <div class="ext-field">
+          <label for="inp_unsold">Unsold Allowance (%)</label>
+          <input id="inp_unsold" type="number" min="0" max="100" step="1" value="5">
+        </div>
+
+        <div class="ext-field ext-span-2">
+          <label for="inp_channel">Selling Marketplace (US)</label>
+          <select id="inp_channel">
+            <option value="ebay">eBay US Standard (13.25% + $0.40/order)</option>
+            <option value="whatnot">Whatnot US (Tiered Category + 2.9% + $0.30)</option>
+            <option value="poshmark">Poshmark US (20% on $15+)</option>
+            <option value="mercari">Mercari US (10% flat)</option>
+            <option value="custom">Custom Fee Rates</option>
+          </select>
+        </div>
+
+        <div class="ext-field ext-span-2" id="wrap_wn_cat" hidden>
+          <label for="inp_wn_cat">Whatnot US Category</label>
+          <select id="inp_wn_cat"></select>
+        </div>
+        <div class="ext-field ext-span-2" id="wrap_wn_tier" hidden>
+          <label for="inp_wn_tier">Whatnot 4-Week Sales Tier</label>
+          <select id="inp_wn_tier"></select>
+        </div>
+        <div class="ext-field" id="wrap_custom_comm" hidden>
+          <label for="inp_custom_comm">Custom Comm. (%)</label>
+          <input id="inp_custom_comm" type="number" min="0" max="100" step="0.25" value="10">
+        </div>
+        <div class="ext-field" id="wrap_custom_proc" hidden>
+          <label for="inp_custom_proc">Custom Proc. (%)</label>
+          <input id="inp_custom_proc" type="number" min="0" max="100" step="0.1" value="2.9">
+        </div>
+
+        <div class="ext-field">
+          <label for="inp_orders">Est. Orders (#)</label>
+          <input id="inp_orders" type="number" min="0" step="1" value="35">
+        </div>
+        <div class="ext-field">
+          <label for="inp_seller_ship">Seller Outbound Ship ($)</label>
+          <input id="inp_seller_ship" type="number" min="0" step="5" value="0">
+        </div>
+        <div class="ext-field">
+          <label for="inp_freight">Inbound Freight ($)</label>
+          <input id="inp_freight" type="number" min="0" step="10" value="220">
+        </div>
+        <div class="ext-field">
+          <label for="inp_bp">Buyer&#x27;s Premium (%)</label>
+          <input id="inp_bp" type="number" min="0" max="100" step="1" value="10">
+        </div>
+        <div class="ext-field">
+          <label for="inp_other_acq">Other Acq. / Prep ($)</label>
+          <input id="inp_other_acq" type="number" min="0" step="5" value="0">
+        </div>
+        <div class="ext-field">
+          <label for="inp_bid">Planned Bid ($)</label>
+          <input id="inp_bid" type="number" min="0" step="10" value="400">
+        </div>
+        <div class="ext-field ext-span-2">
+          <label for="inp_target_roi">Target ROI (%)</label>
+          <input id="inp_target_roi" type="number" min="0" max="1000" step="5" value="100">
+        </div>
+      </div>
+    </section>
+
+    <section id="panel_breakdown" class="ext-panel" role="tabpanel" aria-labelledby="tab_breakdown" hidden>
+      <table class="ext-table" aria-label="Pallet calculation line-item breakdown">
+        <thead>
+          <tr>
+            <th>Line Item</th>
+            <th class="num">Amount</th>
+          </tr>
+        </thead>
+        <tbody id="out_breakdown"></tbody>
+      </table>
+      <p class="ext-formula">
+        Max Bid = (Net Proceeds / (1 + Target ROI) &minus; Other Acq) / (1 + Buyer&#x27;s Premium). Inputs stay locally in browser storage on your device.
+      </p>
+    </section>
+
+    <footer class="ext-footer">
+      <a class="ext-cta" href="https://getapexlocal.com/palletprofit-pro?utm_source=browser_extension&amp;utm_medium=popup&amp;utm_campaign=pallet_bid_calc" target="_blank" rel="noopener noreferrer">
+        Need to clean full CSV manifests and classify item conditions? Get PalletProfit Pro ($39 once, Windows) &rarr;
+      </a>
+      <div class="ext-footer-meta">
+        <span>Zero permissions • Runs offline</span>
+        <a href="https://getapexlocal.com/privacy-policy" target="_blank" rel="noopener noreferrer">Privacy Policy</a>
+      </div>
+    </footer>
+  </div>
+  <script src="popup.js"></script>
+</body>
+</html>

@@ -12,7 +12,7 @@ from site_data import (
 )
 
 DOCS = Path(__file__).resolve().parent.parent / "docs"
-PROTECTED_CUSTOM_SLUGS = {"palletprofit-pro"}
+PROTECTED_CUSTOM_SLUGS = {"palletprofit-pro", "showbuilder-pro"}
 
 def render_product_card(p):
     feats = "".join(f"<li>{escape(f)}</li>" for f in p["what_it_does"][:4])

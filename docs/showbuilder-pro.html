@@ -3,8 +3,8 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>ShowBuilder Pro (v1.0) — $49 One-Time Windows License | Apex Local Labs</title>
-  <meta name="description" content="ShowBuilder Pro ($49 one-time for Windows 10/11). Scan physical item barcodes or import cleaned manifest CSVs to build properly formatted Whatnot Seller Hub and eBay bulk-upload CSV spreadsheets without manual row typing.">
+  <title>ShowBuilder Pro: Whatnot &amp; eBay CSV Builder, $49 Windows</title>
+  <meta name="description" content="ShowBuilder Pro ($49 one-time, Windows 10/11): scan USB barcodes or import pallet CSVs to build Whatnot Seller Hub and eBay bulk CSVs.">
   <meta name="author" content="Apex Local Labs">
   <meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1">
   <meta name="theme-color" content="#080d17">
@@ -14,17 +14,72 @@
   <link rel="canonical" href="https://getapexlocal.com/showbuilder-pro">
   <link rel="alternate" type="application/rss+xml" title="Apex Local Labs RSS Feed" href="https://getapexlocal.com/rss.xml">
   <link rel="alternate" type="text/plain" href="/llms.txt" title="AI &amp; LLM Context">
-  <meta property="og:title" content="ShowBuilder Pro (v1.0) — $49 One-Time Windows License | Apex Local Labs">
-  <meta property="og:description" content="ShowBuilder Pro ($49 one-time for Windows 10/11). Scan physical item barcodes or import cleaned manifest CSVs to build properly formatted Whatnot Seller Hub and eBay bulk-upload CSV spreadsheets without manual row typing.">
+  <link rel="preload" as="image" href="/assets/media/showbuilder-hero-windows-v2.webp" type="image/webp" fetchpriority="high">
+  <meta property="og:title" content="ShowBuilder Pro: Whatnot &amp; eBay CSV Builder, $49 Windows">
+  <meta property="og:description" content="ShowBuilder Pro ($49 one-time, Windows 10/11): scan USB barcodes or import pallet CSVs to build Whatnot Seller Hub and eBay bulk CSVs.">
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://getapexlocal.com/showbuilder-pro">
-  <meta property="og:image" content="https://getapexlocal.com/og-banner.svg">
+  <meta property="og:image" content="https://getapexlocal.com/assets/media/showbuilder-hero-windows-v2.png">
+  <meta property="og:image:width" content="1536">
+  <meta property="og:image:height" content="960">
+  <meta property="og:image:alt" content="ShowBuilder Pro Windows app showing sample scanned liquidation items ready for Whatnot and eBay bulk CSV export.">
   <meta property="og:site_name" content="Apex Local Labs">
   <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:title" content="ShowBuilder Pro (v1.0) — $49 One-Time Windows License | Apex Local Labs">
-  <meta name="twitter:description" content="ShowBuilder Pro ($49 one-time for Windows 10/11). Scan physical item barcodes or import cleaned manifest CSVs to build properly formatted Whatnot Seller Hub and eBay bulk-upload CSV spreadsheets without manual row typing.">
-  <meta name="twitter:image" content="https://getapexlocal.com/og-banner.svg">
+  <meta name="twitter:title" content="ShowBuilder Pro: Whatnot &amp; eBay CSV Builder, $49 Windows">
+  <meta name="twitter:description" content="ShowBuilder Pro ($49 one-time, Windows 10/11): scan USB barcodes or import pallet CSVs to build Whatnot Seller Hub and eBay bulk CSVs.">
+  <meta name="twitter:image" content="https://getapexlocal.com/assets/media/showbuilder-hero-windows-v2.png">
+  <meta name="twitter:image:alt" content="ShowBuilder Pro Windows app showing sample scanned liquidation items ready for Whatnot and eBay bulk CSV export.">
   <link rel="stylesheet" href="/assets/unified.css">
+  <style>
+    .sb-compat{background:#1c1606;border-bottom:1px solid rgba(245,158,11,0.45);}
+    .sb-compat p{margin:0 auto;max-width:var(--max-width);padding:10px 20px;color:#fde68a;font-size:0.92rem;font-weight:600;line-height:1.45;}
+    .sb-hero{padding-top:28px;padding-bottom:44px;}
+    .sb-hero-grid{align-items:center;gap:32px;}
+    .sb-badges{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:12px;}
+    .sb-price{display:flex;flex-wrap:wrap;align-items:baseline;gap:6px 14px;margin:16px 0 12px;}
+    .sb-price-amount{font-size:1.6rem;font-weight:800;color:#ffffff;}
+    .sb-refund{font-size:0.88rem;color:var(--text-secondary);flex:1 1 220px;}
+    .sb-trust{margin:12px 0 14px;padding:10px 12px;border-left:3px solid var(--amber);background:rgba(245,158,11,0.08);border-radius:0 var(--radius-sm) var(--radius-sm) 0;font-size:0.87rem;color:var(--text-secondary);line-height:1.5;}
+    .sb-trust a{text-decoration:underline;}
+    .sb-hero-links{display:flex;flex-wrap:wrap;gap:10px 18px;align-items:center;margin-top:12px;font-size:0.9rem;}
+    .sb-hero-links a{font-weight:700;text-decoration:underline;}
+    .sb-micro{font-size:0.85rem;color:var(--text-muted);margin:10px 0 0;}
+    .sb-figure{margin:0;}
+    .sb-shot-frame{position:relative;display:block;border-radius:var(--radius);overflow:hidden;border:1px solid var(--border-strong);background:var(--bg-elevated);cursor:pointer;}
+    .sb-shot-frame img{display:block;width:100%;height:auto;}
+    .sb-shot-frame:hover{border-color:var(--accent);}
+    .sb-figure figcaption{margin-top:8px;font-size:0.84rem;color:var(--text-secondary);display:flex;justify-content:space-between;flex-wrap:wrap;gap:6px 12px;}
+    .sb-figure figcaption a{font-weight:600;text-decoration:underline;}
+    .sb-pipeline{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px;margin-bottom:24px;}
+    .sb-step{padding:16px;border:1px solid var(--border);border-radius:var(--radius);background:var(--bg-card);}
+    .sb-step-num{display:inline-block;font-family:var(--font-mono);font-size:0.78rem;font-weight:700;color:var(--amber);margin-bottom:6px;letter-spacing:0.04em;text-transform:uppercase;}
+    .sb-step h3{font-size:1.02rem;margin:0 0 6px;}
+    .sb-step p{font-size:0.88rem;margin:0;color:var(--text-secondary);}
+    .sb-example-card{border:1px solid var(--border-strong);border-radius:var(--radius-lg);background:var(--bg-card);padding:24px;}
+    .sb-example-steps{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin-top:16px;}
+    .sb-example-box{padding:14px;border:1px solid var(--border);border-radius:var(--radius-sm);background:var(--bg-elevated);}
+    .sb-example-box strong{display:block;color:#ffffff;font-size:0.9rem;margin-bottom:4px;}
+    .sb-example-box span{font-size:0.86rem;color:var(--text-secondary);}
+    .sb-pair-banner{margin-top:20px;padding:18px 20px;border:1px solid rgba(56,189,248,0.35);border-radius:var(--radius);background:rgba(56,189,248,0.06);display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:14px;}
+    .sb-pair-banner p{margin:0;font-size:0.93rem;max-width:700px;}
+    .sb-hash{display:block;margin-top:6px;padding:10px 12px;background:var(--bg-input);border:1px solid var(--border);border-radius:var(--radius-sm);font-size:0.8rem;word-break:break-all;}
+    .sb-page code{overflow-wrap:anywhere;word-break:break-word;}
+    .sb-page .u-table{min-width:0;width:100%;}
+    .sb-page .u-table th{white-space:normal;}
+    .sb-purchase-grid{display:grid;grid-template-columns:1.35fr 1fr;gap:20px;align-items:stretch;}
+    @media (max-width:960px){
+      .sb-pipeline{grid-template-columns:repeat(2,minmax(0,1fr));}
+      .sb-example-steps{grid-template-columns:1fr;}
+      .sb-purchase-grid{grid-template-columns:1fr;}
+    }
+    @media (max-width:600px){
+      .sb-pipeline{grid-template-columns:1fr;}
+      .sb-page .u-table th,.sb-page .u-table td{padding:10px;font-size:0.86rem;}
+      .sb-specs-table,.sb-specs-table tbody,.sb-specs-table tr,.sb-specs-table th,.sb-specs-table td{display:block;width:100%;}
+      .sb-specs-table th{border-bottom:none;padding-bottom:4px;width:auto !important;}
+      .sb-specs-table td{padding-top:2px;padding-bottom:12px;}
+    }
+  </style>
   <script defer src="/site-config.js"></script>
   <script type="application/ld+json">
 {
@@ -49,19 +104,24 @@
     },
     {
       "@type": "SoftwareApplication",
-      "name": "ShowBuilder Pro (v1.0)",
+      "name": "ShowBuilder Pro",
       "operatingSystem": "Windows 10, Windows 11 (64-bit)",
       "applicationCategory": "BusinessApplication",
-      "softwareVersion": "v1.0",
-      "description": "Scan physical item barcodes or import cleaned manifest CSVs to build properly formatted Whatnot Seller Hub and eBay bulk-upload CSV spreadsheets without manual row typing.",
-      "screenshot": "https://getapexlocal.com/assets/media/showbuilder-ui.webp",
+      "description": "Scan physical item barcodes or import cleaned manifest CSVs on Windows to build properly formatted Whatnot Seller Hub and eBay bulk-upload CSV spreadsheets plus printable host pull-number run-sheets.",
+      "screenshot": "https://getapexlocal.com/assets/media/showbuilder-hero-windows-v2.png",
       "url": "https://getapexlocal.com/showbuilder-pro",
+      "publisher": {
+        "@type": "Organization",
+        "@id": "https://getapexlocal.com/#organization",
+        "name": "Apex Local Labs",
+        "url": "https://getapexlocal.com"
+      },
       "featureList": [
-        "Captures rapid USB or Bluetooth HID barcode scans and builds structured item rows in real time.",
-        "Maintains local custom barcode memory so repeat SKUs auto-fill instantly on future shows.",
-        "Imports existing .csv manifests (such as scrubbed PalletProfit Pro exports) for fast editing.",
-        "Exports clean, formatted Whatnot Seller Hub bulk upload .csv files and eBay bulk upload .csv files.",
-        "Includes an optional 2-second public OpenFoodFacts barcode lookup for consumer packaged goods, falling back seamlessly offline when no match or internet is available."
+        "Captures rapid USB or Bluetooth HID barcode scans (UPC, EAN, ASIN, SKU) with repeat-scan quantity increments and inline editing for unrecognized items.",
+        "Uses a built-in local UPC/ASIN catalog and local Windows profile storage so active show lists, pricing rules, and JSON backups stay on your PC.",
+        "Imports existing .csv manifests (including scrubbed PalletProfit Pro exports) with automatic column mapping for UPC, title, condition, MSRP, weight, and bin.",
+        "Exports formatted Whatnot Bulk Live Show CSV, Whatnot Buy-It-Now (BIN) CSV, and eBay Bulk File Exchange CSV files with 80-character title trimming and Lot/Bin prefixes.",
+        "Generates a printable Host Run-Sheet HTML and Pull-Number Cheat Sheet CSV for fast bin pulling during live shows."
       ],
       "offers": {
         "@type": "Offer",
@@ -111,8 +171,8 @@
   ]
 }
 </script>
-  
-</head><body>
+</head>
+<body>
 <a class="skip-link" href="#main-content">Skip to main content</a>
 <header class="u-header">
   <div class="u-header-inner">
@@ -132,85 +192,179 @@
     </nav>
   </div>
 </header>
-<main id="main-content">
-  <section class="u-section" style="padding-top:36px;padding-bottom:44px;">
+
+<main id="main-content" class="sb-page">
+  <div class="sb-compat" role="note">
+    <p>System requirement: Windows 10 or 11, 64-bit. Mac and Linux are not supported.</p>
+  </div>
+
+  <!-- HERO -->
+  <section class="u-section sb-hero" aria-labelledby="sb-h1">
     <div class="u-container">
       <nav class="u-breadcrumb" aria-label="Breadcrumb">
         <a href="/">Home</a> <span aria-hidden="true">/</span>
         <a href="/#audience-reselling">Reselling &amp; Liquidation</a> <span aria-hidden="true">/</span>
         <span aria-current="page">ShowBuilder Pro</span>
       </nav>
-      <div class="u-grid-2" style="align-items:center;gap:32px;">
+      <div class="u-grid-2 sb-hero-grid">
         <div>
-          <div style="display:flex;gap:8px;flex-wrap:wrap;margin-bottom:12px;">
-            <span class="u-badge-subtle">Reselling &amp; Liquidation • v1.0</span>
-            <span class="u-badge-offline">Offline Core • Optional UPC Lookup</span>
+          <div class="sb-badges">
+            <span class="u-badge-subtle">Reselling &amp; Liquidation • Windows Desktop App</span>
+            <span class="u-badge-offline">Offline Core</span>
           </div>
-          <h1>ShowBuilder Pro</h1>
-          <p class="lead">USB barcode scanner to Whatnot and eBay bulk CSV inventory builder for Windows.</p>
-          <p>Scan physical item barcodes or import cleaned manifest CSVs to build properly formatted Whatnot Seller Hub and eBay bulk-upload CSV spreadsheets without manual row typing.</p>
-          <div class="u-btn-row" style="margin-top:20px;">
+          <h1 id="sb-h1">ShowBuilder Pro: Barcode &amp; Manifest CSV Builder for Whatnot &amp; eBay</h1>
+          <p class="lead">USB barcode scanner and liquidation manifest workstation for Windows.</p>
+          <p>Scan physical item barcodes or import cleaned manifest CSVs to build properly formatted Whatnot Seller Hub (Live Auction or Buy-It-Now) and eBay bulk-upload CSV spreadsheets, plus printable host pull-number sheets, without manual row typing.</p>
+          <div class="sb-price">
+            <span class="sb-price-amount">$49 one-time</span>
+            <span class="sb-refund">Instant Gumroad download • 30-Day Technical Compatibility Refund Policy</span>
+          </div>
+          <div style="margin-top:12px;">
             <a class="u-btn u-btn-primary" data-product="showbuilder" href="https://apexlocallabs.gumroad.com/l/showbuilder-pro?wanted=true" target="_blank" rel="noopener">Buy ShowBuilder Pro — $49 Once &rarr;</a>
-            <a class="u-btn u-btn-secondary" data-product="bundle" href="https://apexlocallabs.gumroad.com/l/apex-pro-bundle?wanted=true" target="_blank" rel="noopener">Or Get All 6 Tools ($179)</a>
           </div>
-          <p class="muted" style="font-size:0.85rem;margin-top:14px;margin-bottom:0;">
-            Windows 10/11 (64-bit) • Instant Gumroad delivery • 30-Day Technical Compatibility Refund Policy
+          <p class="sb-trust" id="smartscreen-notice">
+            Windows may show an &ldquo;Unknown Publisher&rdquo; SmartScreen prompt because these installers are unsigned. <a href="#verify-installer">Verify the SHA-256 hash below</a> before running the file.
+          </p>
+          <div class="u-btn-row" style="margin-top:12px;">
+            <a class="u-btn u-btn-secondary" data-product="bundle" href="https://apexlocallabs.gumroad.com/l/apex-pro-bundle?wanted=true" target="_blank" rel="noopener">Or Get All 6 Tools ($179)</a>
+            <a class="u-btn u-btn-ghost" href="/ebay-whatnot-fee-calculator">Free Whatnot Fee Calculator</a>
+          </div>
+          <div class="sb-hero-links">
+            <a href="/palletprofit-pro">Scrubbing manifests first? Pair with PalletProfit Pro ($39)</a>
+          </div>
+          <p class="sb-micro">
+            Windows 10/11 (64-bit) • No recurring subscriptions • No per-row credits
           </p>
         </div>
-        <div class="u-card" style="padding:14px;">
-          <div class="u-card-media" style="margin-bottom:10px;" role="button" tabindex="0"
-               onclick="openUiLightbox('/assets/media/showbuilder-ui.webp', 'ShowBuilder Pro', 'v1.0', 'USB barcode scanner to Whatnot and eBay bulk CSV inventory builder for Windows.', 'https://apexlocallabs.gumroad.com/l/showbuilder-pro?wanted=true', 'Buy ShowBuilder Pro ($49)')"
+
+        <figure class="sb-figure">
+          <div class="sb-shot-frame" role="button" tabindex="0"
+               aria-label="Inspect full ShowBuilder Pro Windows interface screenshot"
+               onclick="openUiLightbox('/assets/media/showbuilder-hero-windows-v2.png', 'ShowBuilder Pro', 'Windows Desktop Workstation', 'USB barcode scanner and manifest CSV builder for Whatnot and eBay bulk uploads.', 'https://apexlocallabs.gumroad.com/l/showbuilder-pro?wanted=true', 'Buy ShowBuilder Pro ($49)')"
                onkeydown="if(event.key==='Enter'||event.key===' '){event.preventDefault();this.click();}">
-            <img src="/assets/media/showbuilder-ui.webp" alt="ShowBuilder Pro Windows desktop interface converting USB barcode scans into Whatnot and eBay bulk upload CSVs" width="960" height="640" fetchpriority="high" decoding="async">
+            <picture>
+              <source srcset="/assets/media/showbuilder-hero-windows-v2.webp" type="image/webp">
+              <img src="/assets/media/showbuilder-hero-windows-v2.png" alt="ShowBuilder Pro Windows app showing sample scanned liquidation items ready for Whatnot and eBay bulk CSV export." width="1536" height="960" loading="eager" fetchpriority="high" decoding="sync">
+            </picture>
             <span class="u-zoom-hint">Click to inspect full UI</span>
           </div>
-          <p class="muted" style="font-size:0.83rem;margin:0;padding:0 4px;">Actual Windows desktop screenshot of ShowBuilder Pro v1.0.</p>
-        </div>
+          <figcaption>
+            <span>Native Windows capture of ShowBuilder Pro with 31 sample liquidation lots queued for Whatnot export.</span>
+            <a href="/assets/media/showbuilder-hero-windows-v2.png" target="_blank" rel="noopener">Inspect full UI (PNG)</a>
+          </figcaption>
+        </figure>
       </div>
     </div>
   </section>
 
-  <!-- WHO IT IS FOR + PROBLEM SOLVED -->
+  <!-- PROBLEM & WHO IT IS FOR -->
   <section class="u-section u-section-alt">
     <div class="u-container">
       <div class="u-grid-2">
         <div class="u-card">
           <h2>Who ShowBuilder Pro Is For</h2>
-          <ul class="u-list"><li>Whatnot live sellers preparing 50 to 500+ show items before a scheduled stream.</li><li>Liquidation resellers converting physical pallet stock into bulk Whatnot Seller Hub or eBay CSV listings.</li><li>Sellers using standard USB/Bluetooth HID barcode scanners who want fast local catalog intake.</li></ul>
+          <ul class="u-list">
+            <li>Whatnot live sellers preparing 50 to 500+ show items before a scheduled stream.</li>
+            <li>Liquidation resellers converting physical pallet stock into bulk Whatnot Seller Hub or eBay CSV listings.</li>
+            <li>Sellers using standard USB/Bluetooth HID barcode scanners who want fast local catalog intake.</li>
+          </ul>
         </div>
         <div class="u-card">
           <h2>The Problem It Solves</h2>
-          <p>Whatnot&#x27;s free native Seller Hub CSV uploader rejects entire batches when column headers or required values are mistyped, and typing hundreds of live-show lots one by one on mobile or in raw spreadsheets consumes hours before every stream.</p>
-          <h3 style="margin-top:18px;">Worked Example: Prepping a 120-Lot Whatnot Liquidation Stream</h3>
-          <p style="margin-bottom:0;font-size:0.93rem;">Import your scrubbed manifest CSV from PalletProfit Pro or scan 120 physical items at your prep table. Set starting bids using our Whatnot US tiered fee calculator (modeling your 4-week volume tier + 2.9% + $0.30 processing), export one clean Whatnot CSV, and upload it directly in Whatnot Seller Hub on desktop.</p>
+          <p style="margin-bottom:0;">Whatnot&#x27;s free native Seller Hub CSV uploader rejects entire batches when column headers or required values are mistyped, and typing hundreds of live-show lots one by one on mobile or in raw spreadsheets consumes hours before every stream. ShowBuilder Pro structures your intake, enforces 80-character listing titles with Lot/Bin pull tags, maps shipping weight profiles, and generates upload-ready CSV files on your Windows PC.</p>
         </div>
       </div>
     </div>
   </section>
 
-  <!-- WHAT IT ACTUALLY DOES + HOW IT WORKS -->
+  <!-- VERIFIED BARCODE-TO-INVENTORY-TO-CSV WORKFLOW -->
   <section class="u-section">
     <div class="u-container">
+      <div class="u-section-head">
+        <span class="u-eyebrow">Barcode-to-Inventory-to-CSV Workflow</span>
+        <h2>How It Works (Step-by-Step)</h2>
+        <p>Every stage runs locally inside the Windows desktop workstation—from hardware scan or manifest drop to formatted CSV and host run-sheet.</p>
+      </div>
+
+      <div class="sb-pipeline" aria-label="ShowBuilder Pro four-stage workflow">
+        <div class="sb-step">
+          <span class="sb-step-num">Step 01 • Intake</span>
+          <h3>Scan Barcodes or Drop CSV</h3>
+          <p>Scan UPC, EAN, or ASIN barcodes with any USB/Bluetooth HID scanner (repeat scans increment qty) or import a supplier / PalletProfit Pro <code>.csv</code> manifest.</p>
+        </div>
+        <div class="sb-step">
+          <span class="sb-step-num">Step 02 • Rules</span>
+          <h3>Set Bids, Weights &amp; Bins</h3>
+          <p>Choose Whatnot Live, Whatnot BIN, or eBay Bulk format. Configure starting bids (% of MSRP, $1 Sudden Death, or $5 flat), floor price, weight profiles, and Lot/Bin labels.</p>
+        </div>
+        <div class="sb-step">
+          <span class="sb-step-num">Step 03 • Verify</span>
+          <h3>Review &amp; Edit Lots Inline</h3>
+          <p>Inspect auto-trimmed 80-character titles (<code>[Lot #001 - Bin A]</code>), categories, conditions, quantities, and estimated net payout after platform fees directly in the live table.</p>
+        </div>
+        <div class="sb-step">
+          <span class="sb-step-num">Step 04 • Export</span>
+          <h3>Upload CSV &amp; Pull Sheet</h3>
+          <p>Export a formatted Whatnot Seller Hub or eBay Bulk File Exchange <code>.csv</code>, plus a printable Host Run-Sheet HTML and Pull-Number CSV for your prep table.</p>
+        </div>
+      </div>
+
       <div class="u-grid-2">
         <div class="u-card">
           <h2>What ShowBuilder Pro Actually Does</h2>
-          <ul class="u-list"><li>Captures rapid USB or Bluetooth HID barcode scans and builds structured item rows in real time.</li><li>Maintains local custom barcode memory so repeat SKUs auto-fill instantly on future shows.</li><li>Imports existing .csv manifests (such as scrubbed PalletProfit Pro exports) for fast editing.</li><li>Exports clean, formatted Whatnot Seller Hub bulk upload .csv files and eBay bulk upload .csv files.</li><li>Includes an optional 2-second public OpenFoodFacts barcode lookup for consumer packaged goods, falling back seamlessly offline when no match or internet is available.</li></ul>
+          <ul class="u-list" style="margin-bottom:0;">
+            <li>Captures rapid USB or Bluetooth HID barcode scans (UPC-A, EAN-13, ASIN, or SKU), auto-incrementing quantity on repeat scans and adding unrecognized codes as inline-editable lots.</li>
+            <li>Uses a built-in local UPC/ASIN catalog and local Windows profile storage so active show lists, custom edits, and pricing rules persist on your PC (with JSON backup export/import).</li>
+            <li>Imports existing <code>.csv</code> manifests (such as scrubbed <a href="/palletprofit-pro">PalletProfit Pro</a> exports) with automatic column mapping for UPC, title, brand, category, condition, MSRP, cost, weight, and bin.</li>
+            <li>Exports formatted Whatnot Bulk Live Show <code>.csv</code>, Whatnot Buy-It-Now (BIN) <code>.csv</code>, and eBay Bulk File Exchange <code>.csv</code> files with automatic 80-character title trimming and <code>[Lot # - Bin]</code> prefixes.</li>
+            <li>Generates a printable Host Run-Sheet (HTML) and Pull-Number Cheat Sheet (<code>.csv</code>) sorted by lot and bin so you can locate physical items quickly during live auctions.</li>
+          </ul>
         </div>
         <div class="u-card">
-          <h2>How It Works (Step-by-Step)</h2>
-          <ol style="padding-left:20px;margin:0;"><li style='margin-bottom:10px;color:var(--text-secondary);'>Plug in any standard USB/Bluetooth barcode scanner (works like a keyboard) or import a local CSV manifest.</li><li style='margin-bottom:10px;color:var(--text-secondary);'>Scan items, verify titles, quantities, categories, shipping profiles, and starting bids.</li><li style='margin-bottom:10px;color:var(--text-secondary);'>Click Export Whatnot CSV or Export eBay CSV.</li><li style='margin-bottom:10px;color:var(--text-secondary);'>Upload the generated .csv directly inside Whatnot Seller Hub (desktop web) or eBay Seller Hub.</li></ol>
+          <h3>Quick Prep Checklist</h3>
+          <ol style="padding-left:20px;margin:0;color:var(--text-secondary);">
+            <li style="margin-bottom:10px;">Plug in any standard USB/Bluetooth barcode scanner (works like a keyboard) or import a local CSV manifest.</li>
+            <li style="margin-bottom:10px;">Scan items, verify titles, quantities, categories, shipping weight profiles, bin tags, and starting bids inline.</li>
+            <li style="margin-bottom:10px;">Select your target export format (Whatnot Live Show CSV, Whatnot BIN CSV, or eBay Bulk File Exchange CSV) and click Export Ready-to-Upload CSV.</li>
+            <li style="margin-bottom:0;">Upload the generated <code>.csv</code> directly inside Whatnot Seller Hub (desktop web) or eBay Seller Hub, and print your Host Run-Sheet if needed.</li>
+          </ol>
         </div>
       </div>
     </div>
   </section>
 
-  <!-- REAL VIDEO DEMONSTRATION -->
-  <section id="demo" class="u-section u-section-alt">
+  <!-- WORKED EXAMPLE: 120-LOT WHATNOT STREAM -->
+  <section id="worked-example" class="u-section u-section-alt" aria-labelledby="sb-example-heading">
+    <div class="u-container">
+      <div class="sb-example-card">
+        <span class="u-eyebrow">Worked Workflow Example</span>
+        <h3 id="sb-example-heading" style="font-size:1.35rem;margin-bottom:10px;">Worked Example: Prepping a 120-Lot Whatnot Liquidation Stream</h3>
+        <p style="font-size:0.96rem;">Import your scrubbed manifest CSV from <a href="/palletprofit-pro">PalletProfit Pro</a> or scan 120 physical items at your prep table. Set starting bids using our <a href="/ebay-whatnot-fee-calculator">Whatnot US tiered fee calculator</a> (modeling your 4-week volume tier + 2.9% + $0.30 processing), export one clean Whatnot CSV, and upload it directly in Whatnot Seller Hub on desktop.</p>
+        <div class="sb-example-steps">
+          <div class="sb-example-box">
+            <strong>1. Scrub &amp; Bid (Optional Upstream Step)</strong>
+            <span>Audit the raw liquidation manifest in <a href="/palletprofit-pro">PalletProfit Pro ($39)</a> to zero out salvage lines and export a clean CSV before show prep.</span>
+          </div>
+          <div class="sb-example-box">
+            <strong>2. Scan, Tag Bins &amp; Set Floors</strong>
+            <span>Load the 120 lots into ShowBuilder Pro, auto-assign <code>Bin A</code> through <code>Bin L</code> (10 items/bin), enforce 80-character titles, and verify minimum start-bid floors against your <a href="/ebay-whatnot-fee-calculator">Whatnot fee tier</a>.</span>
+          </div>
+          <div class="sb-example-box">
+            <strong>3. Upload CSV &amp; Run the Stream</strong>
+            <span>Export <code>GetApexLocal_ShowBuilder_Whatnot_Live_*.csv</code> for Whatnot Seller Hub desktop upload and print the sorted Host Run-Sheet so every lot pulls cleanly on camera.</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- VIDEO WALKTHROUGH (EARLIER PROTOTYPE CAPTURE — PRESERVED HONESTLY PER AUDIT) -->
+  <section id="demo" class="u-section">
     <div class="u-container-narrow">
       <div class="u-section-head">
-        <span class="u-eyebrow">Software Walkthrough</span>
+        <span class="u-eyebrow">Workflow Walkthrough</span>
         <h2>ShowBuilder Pro Demonstration Video</h2>
-        <p>Short screen capture showing the real desktop interface and workflow on Windows.</p>
+        <p>Earlier workflow capture illustrating barcode intake and Whatnot/eBay CSV export concepts. See the native Windows screenshot in the hero section above for the current shipped desktop workstation interface.</p>
       </div>
       <div class="u-video-shell">
         <video controls preload="metadata" playsinline poster="/assets/media/showbuilder-ui.webp" data-product="showbuilder">
@@ -222,20 +376,20 @@
   </section>
 
   <!-- TECHNICAL SPECS, FORMATS, REQUIREMENTS & KNOWN LIMITATIONS -->
-  <section class="u-section">
+  <section class="u-section u-section-alt">
     <div class="u-container">
       <div class="u-section-head">
         <span class="u-eyebrow">Technical Specifications</span>
         <h2>Formats, System Requirements, Privacy &amp; Honest Limitations</h2>
       </div>
       <div class="u-table-wrap" style="margin-bottom:24px;">
-        <table class="u-table" aria-label="ShowBuilder Pro technical specifications">
+        <table class="u-table sb-specs-table" aria-label="ShowBuilder Pro technical specifications">
           <tbody>
-            <tr><th style="width:240px;">Supported Input Formats</th><td>USB/Bluetooth HID barcode scanner input, manual item entry, or existing .csv files.</td></tr>
-            <tr><th>Supported Output Formats</th><td>Formatted Whatnot Seller Hub bulk upload .csv and eBay bulk upload .csv files.</td></tr>
-            <tr><th>Hardware &amp; OS Requirements</th><td>Windows 10 or Windows 11 (64-bit), 4 GB+ RAM; USB/Bluetooth barcode scanner optional (keyboard entry supported).</td></tr>
-            <tr><th>Privacy &amp; Networking Behavior</th><td>Inventory building, local custom SKU memory, and CSV exports run offline on your PC. A lightweight HTTPS lookup to world.openfoodfacts.org runs only during optional barcode scanning (2-second timeout) and degrades cleanly offline.</td></tr>
-            <tr><th>Windows Installer &amp; SHA-256</th><td><code>ShowBuilder-Pro-Setup-1.0.0-x64.exe</code> (1.08 MB)<br><code style="font-size:0.78rem;word-break:break-all;">SHA-256: 810e9e63b5de18740989d4e37fac855ec2c211051953e22b10e8abbbb8db458c</code></td></tr>
+            <tr><th style="width:240px;">Supported Input Formats</th><td>USB/Bluetooth HID barcode scanner input (UPC-A, EAN-13, ASIN, SKU), manual inline item entry, existing <code>.csv</code> / <code>.txt</code> manifest files, and ShowBuilder Pro <code>.json</code> workspace backups.</td></tr>
+            <tr><th>Supported Output Formats</th><td>Formatted Whatnot Bulk Live Show <code>.csv</code>, Whatnot Buy-It-Now (BIN) <code>.csv</code>, eBay Bulk File Exchange <code>.csv</code>, Printable Host Run-Sheet <code>.html</code>, Pull-Number Cheat Sheet <code>.csv</code>, and <code>.json</code> data backup.</td></tr>
+            <tr><th>Hardware &amp; OS Requirements</th><td>Windows 10 or Windows 11 (64-bit), 4 GB+ RAM; USB/Bluetooth barcode scanner optional (keyboard and CSV import supported). Mac and Linux are not supported.</td></tr>
+            <tr><th>Privacy &amp; Networking Behavior</th><td>Manifest parsing, barcode scanning against the built-in local UPC/ASIN catalog, local Windows profile storage, and CSV/Run-Sheet exports run locally on your PC without uploading your inventory files. May fetch web fonts when online; works fully offline without them.</td></tr>
+            <tr><th>Windows Installer &amp; SHA-256</th><td><code>ShowBuilder-Pro-Setup-1.0.0-x64.exe</code> (1.08 MB)<code class="sb-hash">SHA-256: 810e9e63b5de18740989d4e37fac855ec2c211051953e22b10e8abbbb8db458c</code></td></tr>
             <tr><th>Commercial License Terms</th><td>Perpetual commercial license covering the individual purchaser or purchasing business across multiple 64-bit Windows 10 and Windows 11 PCs owned or controlled by that same licensee. License rights are non-transferable and do not permit redistribution, reselling, sublicensing, or sharing installers with unrelated individuals, businesses, or third parties. See full <a href="/terms">Terms &amp; License</a>.</td></tr>
             <tr><th>Update Policy</th><td>Includes free minor updates and bug fixes for your purchased major version via Gumroad download library. See <a href="/updates">Release Notes</a>.</td></tr>
             <tr><th>Price &amp; Bundle Option</th><td><strong>$49 one-time</strong> individually, or included in the <a href="/#toolkit">Complete 6-Product Toolkit ($179 — Save $105)</a>.</td></tr>
@@ -248,70 +402,94 @@
       <div class="u-grid-2">
         <div class="u-card" style="border-color:rgba(245,158,11,0.35);">
           <h3>Known Limitations (Read Before Buying)</h3>
-          <ul class="u-list u-list-warn" style="margin-bottom:0;"><li>Generates bulk-upload CSV files—it does not connect via private API to auto-publish live listings (Whatnot does not provide an open public listing API).</li><li>Does not host product photos; if you include image URLs in Whatnot CSVs, they must be publicly accessible https:// URLs.</li><li>Optional public barcode lookup queries OpenFoodFacts (consumer packaged goods); general electronics/apparel UPCs use your local custom memory or manifest import.</li><li>Always verify your Whatnot Seller Hub category and shipping profile names match Whatnot&#x27;s current template tab.</li></ul>
+          <ul class="u-list u-list-warn" style="margin-bottom:0;">
+            <li>Generates bulk-upload CSV files—it does not connect via private API to auto-publish live listings (Whatnot does not provide an open public listing API).</li>
+            <li>Does not host product photos; if you include image URLs in Whatnot CSVs, they must be publicly accessible <code>https://</code> URLs.</li>
+            <li>Barcode lookup checks your active show list and the built-in local UPC/ASIN catalog; unrecognized codes are added immediately as inline-editable rows stored in your local Windows profile rather than querying an external cloud database.</li>
+            <li>Always verify your Whatnot Seller Hub category and shipping profile names match Whatnot&#x27;s current template tab before importing.</li>
+          </ul>
         </div>
-        <div class="u-card">
+        <div class="u-card" id="verify-installer" style="scroll-margin-top:88px;">
           <h3>Installation &amp; Verification</h3>
           <ol style="padding-left:20px;margin:0 0 12px;color:var(--text-secondary);font-size:0.93rem;">
             <li style="margin-bottom:8px;">Complete your one-time checkout on Gumroad to receive an instant download link and email receipt.</li>
-            <li style="margin-bottom:8px;">Extract the downloaded ZIP package first if packaged inside a ZIP, open PowerShell in that folder, and verify the SHA-256 hash: <code>Get-FileHash -Path ".\ShowBuilder-Pro-Setup-1.0.0-x64.exe" -Algorithm SHA256</code>. Do not run the installer if the hash does not match.</li>
+            <li style="margin-bottom:8px;">Extract the downloaded ZIP package first if packaged inside a ZIP, open PowerShell in that folder, and verify the SHA-256 hash: <code>Get-FileHash -Path ".\ShowBuilder-Pro-Setup-1.0.0-x64.exe" -Algorithm SHA256</code>. Do not run the installer if the hash does not match <code>810e9e63b5de18740989d4e37fac855ec2c211051953e22b10e8abbbb8db458c</code>.</li>
             <li style="margin-bottom:8px;">Run <code>ShowBuilder-Pro-Setup-1.0.0-x64.exe</code> on 64-bit Windows 10 or Windows 11.</li>
             <li>Need help? Follow our step-by-step <a href="/support">Installation &amp; Troubleshooting Hub</a> or email <a data-contact-email href="mailto:support@getapexlocal.com">support@getapexlocal.com</a>.</li>
           </ol>
-          <p class="muted" style="font-size:0.83rem;margin:0;">Note: As an independent studio without an EV certificate, Windows SmartScreen may show an "Unknown Publisher" notice. Never disable Windows Defender or security software—verify the full SHA-256 checksum or scan the binary independently before proceeding.</p>
+          <p class="muted" style="font-size:0.83rem;margin:0;">Note: As an independent studio without an EV certificate, Windows SmartScreen may show an &ldquo;Unknown Publisher&rdquo; notice. Never disable Windows Defender or security software—verify the full SHA-256 checksum or scan the binary independently before proceeding.</p>
         </div>
       </div>
     </div>
   </section>
 
-  <!-- PURCHASE BOX -->
-  <section class="u-section u-section-alt">
-    <div class="u-container-narrow">
-      <div class="u-card" style="border-color:rgba(56,189,248,0.4);text-align:center;padding:32px;">
-        <span class="u-eyebrow">One-Time Commercial License</span>
-        <h2>Get ShowBuilder Pro for $49</h2>
-        <p style="max-width:620px;margin:0 auto 20px;">Pay once via Gumroad. Instant Windows download, zero recurring fees, and backed by our 30-Day Technical Compatibility Refund Policy.</p>
-        <div class="u-btn-row" style="justify-content:center;">
-          <a class="u-btn u-btn-primary" data-product="showbuilder" href="https://apexlocallabs.gumroad.com/l/showbuilder-pro?wanted=true" target="_blank" rel="noopener">Buy ShowBuilder Pro ($49) &rarr;</a>
-          <a class="u-btn u-btn-secondary" data-product="bundle" href="https://apexlocallabs.gumroad.com/l/apex-pro-bundle?wanted=true" target="_blank" rel="noopener">Get All 6 Tools ($179 — Save $105)</a>
+  <!-- PRICING & PURCHASE BOX -->
+  <section class="u-section">
+    <div class="u-container">
+      <div class="sb-purchase-grid">
+        <div class="u-card" style="border-color:rgba(56,189,248,0.45);padding:28px;">
+          <span class="u-eyebrow">One-Time Commercial License</span>
+          <h2>Get ShowBuilder Pro for $49</h2>
+          <p style="margin-bottom:18px;">Pay once via Gumroad. Instant Windows 10/11 (64-bit) download, zero recurring fees, multi-PC license for the purchaser or purchasing business, and backed by our 30-Day Technical Compatibility Refund Policy.</p>
+          <div class="u-btn-row">
+            <a class="u-btn u-btn-primary" data-product="showbuilder" href="https://apexlocallabs.gumroad.com/l/showbuilder-pro?wanted=true" target="_blank" rel="noopener">Buy ShowBuilder Pro ($49) &rarr;</a>
+            <a class="u-btn u-btn-secondary" data-product="bundle" href="https://apexlocallabs.gumroad.com/l/apex-pro-bundle?wanted=true" target="_blank" rel="noopener">Get All 6 Tools ($179 — Save $105)</a>
+          </div>
+          <p class="muted" style="font-size:0.83rem;margin:14px 0 0;">Installer is unsigned; <a href="#verify-installer">verify the SHA-256 checksum</a> in PowerShell before running.</p>
+        </div>
+        <div class="u-card" style="border-color:rgba(245,158,11,0.4);padding:28px;">
+          <span class="u-eyebrow">Reseller Workflow Pairing</span>
+          <h3 style="margin-bottom:8px;">Bid Smart, Then Build Your Show</h3>
+          <p style="font-size:0.93rem;">Use <a href="/palletprofit-pro">PalletProfit Pro ($39)</a> to scrub B-Stock, BULQ, and return manifests and calculate your maximum auction bid—then drop the cleaned CSV straight into ShowBuilder Pro ($49) to generate your Whatnot &amp; eBay bulk upload sheets.</p>
+          <p style="font-size:0.9rem;margin-bottom:16px;">Need video, data, and reseller tools together? The <a href="/#toolkit">Complete 6-Product Toolkit ($179)</a> includes both plus all four companion utilities (save $105 vs. $284 individually).</p>
+          <a href="/palletprofit-pro" style="font-weight:700;font-size:0.9rem;margin-top:auto;">Explore PalletProfit Pro ($39) &rarr;</a>
         </div>
       </div>
     </div>
   </section>
 
   <!-- FAQ -->
-  <section id="faq" class="u-section">
+  <section id="faq" class="u-section u-section-alt">
     <div class="u-container-narrow">
       <div class="u-section-head">
         <span class="u-eyebrow">Product FAQ</span>
         <h2>Frequently Asked Questions About ShowBuilder Pro</h2>
       </div>
-      <div class="u-faq-list"><details class="u-faq-item"><summary>Why use ShowBuilder Pro if Whatnot&#x27;s native CSV upload is free?</summary><div class="u-faq-body">Whatnot&#x27;s native Seller Hub CSV upload IS free—ShowBuilder Pro is the desktop intake station that builds those strict CSV files rapidly from a USB barcode scanner or pallet manifest so you don&#x27;t hand-edit spreadsheets before every show.</div></details><details class="u-faq-item"><summary>Does ShowBuilder Pro cross-list live to Poshmark/Mercari like Vendoo or List Perfectly?</summary><div class="u-faq-body">No. Vendoo and List Perfectly are monthly cloud cross-listing platforms with browser extensions for multiple marketplaces. ShowBuilder Pro ($49 one-time) is a focused local Windows barcode-to-CSV builder for Whatnot and eBay.</div></details><details class="u-faq-item"><summary>Do I need a special barcode scanner?</summary><div class="u-faq-body">No. Any standard USB or Bluetooth HID barcode scanner that types digits + Enter works out of the box, or you can type/import CSVs without a scanner.</div></details><details class="u-faq-item"><summary>What Whatnot fee rates should I use when setting starting bids?</summary><div class="u-faq-body">US sellers start at 8% commission on most categories (4% on Coins &amp; Money), scaling down by rolling 4-week sales volume, plus 2.9% + $0.30 payment processing on total buyer payment (item + shipping + tax). Use our free Whatnot Fee Calculator to check your exact tier.</div></details></div>
+      <div class="u-faq-list">
+        <details class="u-faq-item"><summary>Why use ShowBuilder Pro if Whatnot&#x27;s native CSV upload is free?</summary><div class="u-faq-body">Whatnot&#x27;s native Seller Hub CSV upload IS free—ShowBuilder Pro is the desktop intake station that builds those strict CSV files rapidly from a USB barcode scanner or pallet manifest so you don&#x27;t hand-edit spreadsheets before every show.</div></details>
+        <details class="u-faq-item"><summary>Does ShowBuilder Pro cross-list live to Poshmark/Mercari like Vendoo or List Perfectly?</summary><div class="u-faq-body">No. Vendoo and List Perfectly are monthly cloud cross-listing platforms with browser extensions for multiple marketplaces. ShowBuilder Pro ($49 one-time) is a focused local Windows barcode-to-CSV builder for Whatnot and eBay.</div></details>
+        <details class="u-faq-item"><summary>Do I need a special barcode scanner?</summary><div class="u-faq-body">No. Any standard USB or Bluetooth HID barcode scanner that types digits + Enter works out of the box, or you can type/import CSVs without a scanner.</div></details>
+        <details class="u-faq-item"><summary>What Whatnot fee rates should I use when setting starting bids?</summary><div class="u-faq-body">US sellers start at 8% commission on most categories (4% on Coins &amp; Money), scaling down by rolling 4-week sales volume, plus 2.9% + $0.30 payment processing on total buyer payment (item + shipping + tax). Use our free <a href="/ebay-whatnot-fee-calculator">Whatnot Fee Calculator</a> to check your exact tier.</div></details>
+      </div>
     </div>
   </section>
 
   <!-- COMPLEMENTARY TOOLS -->
-  <section class="u-section u-section-alt">
+  <section class="u-section">
     <div class="u-container">
       <div class="u-section-head">
         <h2>Pair ShowBuilder Pro With Other Apex Local Labs Utilities</h2>
       </div>
-      <div class="u-grid-3"><div class="u-card">
-  <span class="u-badge-offline" style="align-self:flex-start;margin-bottom:8px;">Offline Core • Optional Sheet URL</span>
-  <h3><a href="/palletprofit-pro" style="color:#fff;">PalletProfit Pro ($39)</a></h3>
-  <p style="font-size:0.9rem;">Liquidation manifest CSV cleaner and maximum safe bid analyzer for Windows resellers.</p>
-  <a href="/palletprofit-pro" style="font-weight:700;font-size:0.88rem;margin-top:auto;">View PalletProfit Pro &rarr;</a>
-</div><div class="u-card">
-  <span class="u-badge-offline" style="align-self:flex-start;margin-bottom:8px;">100% Offline</span>
-  <h3><a href="/cutflow-pro" style="color:#fff;">CutFlow Pro ($49)</a></h3>
-  <p style="font-size:0.9rem;">Automatic local silence removal and -14 LUFS broadcast audio leveling for Windows.</p>
-  <a href="/cutflow-pro" style="font-weight:700;font-size:0.88rem;margin-top:auto;">View CutFlow Pro &rarr;</a>
-</div><div class="u-card">
-  <span class="u-badge-offline" style="align-self:flex-start;margin-bottom:8px;">Offline Core • Optional BYO AI API</span>
-  <h3><a href="/clipbounty-studio" style="color:#fff;">ClipBounty Studio ($49)</a></h3>
-  <p style="font-size:0.9rem;">Local 9:16 vertical split-screen video stacker and short-form clip renderer for Windows.</p>
-  <a href="/clipbounty-studio" style="font-weight:700;font-size:0.88rem;margin-top:auto;">View ClipBounty Studio &rarr;</a>
-</div></div>
+      <div class="u-grid-3">
+        <div class="u-card">
+          <span class="u-badge-offline" style="align-self:flex-start;margin-bottom:8px;">Offline Core • Optional Sheet URL</span>
+          <h3><a href="/palletprofit-pro" style="color:#fff;">PalletProfit Pro ($39)</a></h3>
+          <p style="font-size:0.9rem;">Liquidation manifest CSV cleaner and maximum safe bid analyzer for Windows resellers.</p>
+          <a href="/palletprofit-pro" style="font-weight:700;font-size:0.88rem;margin-top:auto;">View PalletProfit Pro &rarr;</a>
+        </div>
+        <div class="u-card">
+          <span class="u-badge-offline" style="align-self:flex-start;margin-bottom:8px;">Local Offline Desktop</span>
+          <h3><a href="/cutflow-pro" style="color:#fff;">CutFlow Pro ($49)</a></h3>
+          <p style="font-size:0.9rem;">Automatic local silence removal and -14 LUFS broadcast audio leveling for Windows.</p>
+          <a href="/cutflow-pro" style="font-weight:700;font-size:0.88rem;margin-top:auto;">View CutFlow Pro &rarr;</a>
+        </div>
+        <div class="u-card">
+          <span class="u-badge-offline" style="align-self:flex-start;margin-bottom:8px;">Offline Core • Optional BYO AI API</span>
+          <h3><a href="/clipbounty-studio" style="color:#fff;">ClipBounty Studio ($49)</a></h3>
+          <p style="font-size:0.9rem;">Local 9:16 vertical split-screen video stacker and short-form clip renderer for Windows.</p>
+          <a href="/clipbounty-studio" style="font-weight:700;font-size:0.88rem;margin-top:auto;">View ClipBounty Studio &rarr;</a>
+        </div>
+      </div>
     </div>
   </section>
 </main>

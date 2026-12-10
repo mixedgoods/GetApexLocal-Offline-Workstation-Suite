@@ -799,7 +799,7 @@ document.getElementById('supportForm').addEventListener('submit', function(e) {{
           <li><strong>Direct Local Web Scanner:</strong> AgencyPixel Hunter Pro connects directly from your Windows PC to the public target websites you provide in your CSV/TXT list; your input lists and enriched exports stay solely on your local storage.</li>
         </ul>
         <h2>2. Browser Calculators</h2>
-        <p>All interactive calculators on GetApexLocal.com execute strictly client-side in your web browser. Numbers or text you enter are never sent to our servers.</p>
+        <p>All interactive calculators on GetApexLocal.com execute strictly client-side in your web browser. Numbers or text you enter are never sent to our servers. Our browser extensions (including Pallet Max-Bid Calculator by Apex Local Labs) request zero browser permissions, do not collect or transmit user data, and store calculator inputs locally in browser storage on your device.</p>
         <h2>3. Website Analytics &amp; Checkout</h2>
         <p>GetApexLocal.com uses Google Analytics 4 (with IP anonymization enabled) to measure page views, free-tool engagement, and outbound checkout button clicks. Payments, billing details, VAT/sales tax, and download delivery are processed exclusively by Gumroad under <a href="https://gumroad.com/privacy" target="_blank" rel="noopener">Gumroad's Privacy Policy</a>. We do not collect or store payment card numbers.</p>
         <h2>4. Email Communications &amp; Consent</h2>

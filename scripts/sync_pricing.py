@@ -19,6 +19,7 @@ ROOT = Path(__file__).resolve().parent
 REPO_ROOT = ROOT.parent
 PROTECTED_PAGES = [
     "docs/palletprofit-pro.html",
+    "docs/showbuilder-pro.html",
 ]
 
 
