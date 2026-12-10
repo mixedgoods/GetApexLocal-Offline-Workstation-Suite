@@ -176,7 +176,7 @@ function createSandbox(options) {
   };
 }
 
-console.log("=== Apex Local Labs First-Party GA4 Ecommerce Analytics Test Suite ===");
+console.log("=== GetApexLocal First-Party GA4 Ecommerce Analytics Test Suite ===");
 
 test("1. view_item fires on /cutflow-pro with exact GA4 ecommerce parameters", () => {
   const sb = createSandbox({ pathname: "/cutflow-pro" });

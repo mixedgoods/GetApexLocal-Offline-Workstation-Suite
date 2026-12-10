@@ -4,7 +4,7 @@
     <PAD_VERSION>4.0</PAD_VERSION>
   </MASTER_PAD_VERSION_INFO>
   <Company_Info>
-    <Company_Name>Apex Local Labs</Company_Name>
+    <Company_Name>GetApexLocal</Company_Name>
     <Company_WebSite_URL>https://getapexlocal.com</Company_WebSite_URL>
     <Support_Info>
       <Support_Email>support@getapexlocal.com</Support_Email>
@@ -37,7 +37,7 @@
       <Char_Desc_80>Local 9:16 vertical split-screen video stacker and short-form clip renderer for</Char_Desc_80>
       <Char_Desc_250>Stack primary video on top and gameplay/B-roll on bottom into 1080x1920 vertical Shorts with burned captions locally on Windows—no monthly cloud credit caps.</Char_Desc_250>
       <Char_Desc_450>Stack primary video on top and gameplay/B-roll on bottom into 1080x1920 vertical Shorts with burned captions locally on Windows—no monthly cloud credit caps. Network mode: Offline Core • Optional BYO AI API. Core video slicing, split-screen compositing, and FFmpeg rendering run 100% locally offline. Network connections occur ONLY if you explicitly use the optional URL downloader or enter your own OpenAI/Groq API key to generate a short hook text </Char_Desc_450>
-      <Char_Desc_2000>ClipBounty Studio (v1.0) by Apex Local Labs
+      <Char_Desc_2000>ClipBounty Studio (v1.0) by GetApexLocal
 
 Stack primary video on top and gameplay/B-roll on bottom into 1080x1920 vertical Shorts with burned captions locally on Windows—no monthly cloud credit caps.
 

@@ -4,7 +4,7 @@
     <PAD_VERSION>4.0</PAD_VERSION>
   </MASTER_PAD_VERSION_INFO>
   <Company_Info>
-    <Company_Name>Apex Local Labs</Company_Name>
+    <Company_Name>GetApexLocal</Company_Name>
     <Company_WebSite_URL>https://getapexlocal.com</Company_WebSite_URL>
     <Support_Info>
       <Support_Email>support@getapexlocal.com</Support_Email>
@@ -37,7 +37,7 @@
       <Char_Desc_80>USB barcode scanner to Whatnot and eBay bulk CSV inventory builder for Windows.</Char_Desc_80>
       <Char_Desc_250>Scan physical item barcodes or import cleaned manifest CSVs to build properly formatted Whatnot Seller Hub and eBay bulk-upload CSV spreadsheets without manual row typing.</Char_Desc_250>
       <Char_Desc_450>Scan physical item barcodes or import cleaned manifest CSVs to build properly formatted Whatnot Seller Hub and eBay bulk-upload CSV spreadsheets without manual row typing. Network mode: Offline Core • Local UPC/ASIN Catalog. Manifest parsing, barcode scanning against the built-in local UPC/ASIN catalog, local Windows profile storage, and CSV exports run locally on your PC without uploading your inventory files.</Char_Desc_450>
-      <Char_Desc_2000>ShowBuilder Pro (v1.0) by Apex Local Labs
+      <Char_Desc_2000>ShowBuilder Pro (v1.0) by GetApexLocal
 
 Scan physical item barcodes or import cleaned manifest CSVs to build properly formatted Whatnot Seller Hub and eBay bulk-upload CSV spreadsheets without manual row typing.
 

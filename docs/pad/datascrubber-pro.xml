@@ -4,7 +4,7 @@
     <PAD_VERSION>4.0</PAD_VERSION>
   </MASTER_PAD_VERSION_INFO>
   <Company_Info>
-    <Company_Name>Apex Local Labs</Company_Name>
+    <Company_Name>GetApexLocal</Company_Name>
     <Company_WebSite_URL>https://getapexlocal.com</Company_WebSite_URL>
     <Support_Info>
       <Support_Email>support@getapexlocal.com</Support_Email>
@@ -37,7 +37,7 @@
       <Char_Desc_80>100% offline Windows CSV &amp; TSV cleaner, deduplicator, and lead normalizer.</Char_Desc_80>
       <Char_Desc_250>Deduplicate 50,000+ CSV/TSV rows, strip invisible whitespace and broken encoding artifacts, normalize names/companies/phones, validate email syntax, and split clean vs. rejected audit CSVs locally.</Char_Desc_250>
       <Char_Desc_450>Deduplicate 50,000+ CSV/TSV rows, strip invisible whitespace and broken encoding artifacts, normalize names/companies/phones, validate email syntax, and split clean vs. rejected audit CSVs locally. Network mode: 100% Offline. 100% offline. Zero network imports, zero telemetry, zero cloud uploads. Your customer and prospect CSV files never leave your Windows computer.</Char_Desc_450>
-      <Char_Desc_2000>DataScrubber Pro (v1.0) by Apex Local Labs
+      <Char_Desc_2000>DataScrubber Pro (v1.0) by GetApexLocal
 
 Deduplicate 50,000+ CSV/TSV rows, strip invisible whitespace and broken encoding artifacts, normalize names/companies/phones, validate email syntax, and split clean vs. rejected audit CSVs locally.
 

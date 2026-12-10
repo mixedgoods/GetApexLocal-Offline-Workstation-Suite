@@ -4,7 +4,7 @@
     <PAD_VERSION>4.0</PAD_VERSION>
   </MASTER_PAD_VERSION_INFO>
   <Company_Info>
-    <Company_Name>Apex Local Labs</Company_Name>
+    <Company_Name>GetApexLocal</Company_Name>
     <Company_WebSite_URL>https://getapexlocal.com</Company_WebSite_URL>
     <Support_Info>
       <Support_Email>support@getapexlocal.com</Support_Email>
@@ -37,7 +37,7 @@
       <Char_Desc_80>Automatic local silence removal and -14 LUFS broadcast audio leveling for Window</Char_Desc_80>
       <Char_Desc_250>Remove silent pauses and normalize spoken audio locally on Windows using FFmpeg—no cloud uploads, per-minute credits, or recurring subscriptions.</Char_Desc_250>
       <Char_Desc_450>Remove silent pauses and normalize spoken audio locally on Windows using FFmpeg—no cloud uploads, per-minute credits, or recurring subscriptions. Network mode: 100% Offline. 100% offline during media processing. CutFlow Pro makes zero background network calls, collects no telemetry, and never uploads your videos or audio. External links in the help ribbon open your browser only if you explicitly click them.</Char_Desc_450>
-      <Char_Desc_2000>CutFlow Pro (v1.0) by Apex Local Labs
+      <Char_Desc_2000>CutFlow Pro (v1.0) by GetApexLocal
 
 Remove silent pauses and normalize spoken audio locally on Windows using FFmpeg—no cloud uploads, per-minute credits, or recurring subscriptions.
 

@@ -14,7 +14,7 @@
  * ============================================================================
  */
 window.GETAPEXLOCAL_CONFIG = {
-  brandName: "Apex Local Labs",
+  brandName: "GetApexLocal",
   domainName: "GetApexLocal.com",
   siteUrl: "https://getapexlocal.com",
   ownerContactEmail: "support@getapexlocal.com",
@@ -442,7 +442,7 @@ window.GETAPEXLOCAL_CONFIG = {
     }
     var img = document.getElementById("apex-lb-img");
     img.src = src;
-    img.alt = (title || "Apex Local Labs") + " desktop interface screenshot";
+    img.alt = (title || "GetApexLocal") + " desktop interface screenshot";
     document.getElementById("apex-lb-title").textContent = title || "Software Interface";
     document.getElementById("apex-lb-sub").textContent = subtitle || "";
     document.getElementById("apex-lb-cap").textContent = caption || "";

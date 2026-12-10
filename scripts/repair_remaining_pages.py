@@ -58,11 +58,11 @@ def clean_common_html(txt, canonical_url, prod=None):
     # 4. Ensure og:title, og:description, og:image, and twitter:image exist
     if 'property="og:title"' not in txt:
         tm = re.search(r"<title>(.*?)</title>", txt, re.S | re.I)
-        tval = tm.group(1).strip().replace('"', '&quot;') if tm else "Apex Local Labs"
+        tval = tm.group(1).strip().replace('"', '&quot;') if tm else "GetApexLocal"
         txt = txt.replace("</head>", f'  <meta property="og:title" content="{tval}">\n</head>', 1)
     if 'property="og:description"' not in txt:
         dm = re.search(r'<meta[^>]+name=["\']description["\'][^>]+content=["\']([^"\']+)["\']', txt, re.I)
-        dval = dm.group(1).strip() if dm else "Practical Windows desktop software and free browser calculators from Apex Local Labs."
+        dval = dm.group(1).strip() if dm else "Practical Windows desktop software and free browser calculators from GetApexLocal."
         txt = txt.replace("</head>", f'  <meta property="og:description" content="{dval}">\n</head>', 1)
     if 'property="og:image"' not in txt:
         txt = txt.replace("</head>", f'  <meta property="og:image" content="{SITE_URL}/og-banner.svg">\n</head>', 1)
@@ -744,7 +744,7 @@ def rebuild_sitemap_and_feeds():
     print(f"Rebuilt docs/sitemap.xml with {len(urls)} canonical, 200-OK, non-redirecting URLs")
 
     # Rebuild llms.txt and llms-full.txt with 100% factual product specs, pricing, benchmarks, and networking disclosures
-    llms_txt = f"""# Apex Local Labs (GetApexLocal.com)
+    llms_txt = f"""# GetApexLocal.com
 > Practical Windows 10 & 11 (64-bit) desktop utilities sold under perpetual multi-PC commercial licenses. No mandatory subscriptions.
 
 ## Pricing (Verified {LAST_UPDATED})

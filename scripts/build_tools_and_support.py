@@ -56,7 +56,7 @@ def build_free_tools_hub():
         },
         {
             "@type": "CollectionPage",
-            "name": "Free Browser Calculators & Utilities — Apex Local Labs",
+            "name": "Free Browser Calculators & Utilities — GetApexLocal",
             "url": f"{SITE_URL}/free",
             "description": "Free client-side browser calculators for liquidation pallet max-bid modeling, Whatnot US tiered seller fees, eBay fees, video silence estimation, and CSV text cleaning."
         }
@@ -371,7 +371,7 @@ document.addEventListener('DOMContentLoaded', function() {{
     # 4. embed/pallet-calc.html (embeddable widget using exact same ApexFinance engine!)
     emb_pal = render_head(
         title=f"Embeddable Pallet Max-Bid & ROI Calculator | {BRAND_NAME}",
-        description="Embeddable liquidation pallet max-bid and ROI calculator powered by Apex Local Labs unified US fee engine.",
+        description="Embeddable liquidation pallet max-bid and ROI calculator powered by GetApexLocal unified US fee engine.",
         canonical_path="/embed/pallet-calc",
         extra_head=CALC_HEAD
     ) + """
@@ -459,7 +459,7 @@ def build_retention_and_core_pages():
 
     support_html = render_head(
         title=f"Support, Installation & First-Use Onboarding Guide | {BRAND_NAME}",
-        description="Post-purchase onboarding, Windows 10/11 installation steps, PowerShell SHA-256 checksum verification, troubleshooting, update access, and bundle upgrade credit for Apex Local Labs utilities.",
+        description="Post-purchase onboarding, Windows 10/11 installation steps, PowerShell SHA-256 checksum verification, troubleshooting, update access, and bundle upgrade credit for GetApexLocal utilities.",
         canonical_path="/support"
     ) + render_header("support") + f"""
 <main id="main-content">
@@ -468,7 +468,7 @@ def build_retention_and_core_pages():
       <nav class="u-breadcrumb" aria-label="Breadcrumb"><a href="/">Home</a> <span>/</span> <span aria-current="page">Support &amp; Documentation</span></nav>
       <span class="u-eyebrow">Customer Onboarding &amp; Documentation</span>
       <h1>Support, Installation &amp; First-Use Guide</h1>
-      <p class="lead" style="max-width:760px;">Everything you need after purchasing an Apex Local Labs 64-bit Windows 10/11 utility—from verifying your installer's SHA-256 hash and running your first job to accessing updates or upgrading to the Complete 6-Product Toolkit.</p>
+      <p class="lead" style="max-width:760px;">Everything you need after purchasing an GetApexLocal 64-bit Windows 10/11 utility—from verifying your installer's SHA-256 hash and running your first job to accessing updates or upgrading to the Complete 6-Product Toolkit.</p>
     </div>
   </section>
 
@@ -499,7 +499,7 @@ def build_retention_and_core_pages():
       </div>
       <div class="u-card" style="margin-top:20px;border-color:rgba(56,189,248,0.35);">
         <h3>Honest Windows SmartScreen &amp; Publisher Signing Notice</h3>
-        <p style="font-size:0.92rem;margin:0;">Apex Local Labs is an independent studio whose Windows installers are not yet signed with an Extended Validation (EV) code-signing certificate. Because of this, Windows Defender SmartScreen may display an "Unknown Publisher" notice on first launch. We <strong>never</strong> instruct customers to disable Windows Defender, SmartScreen, or antivirus software—instead, verify the full SHA-256 hash against the official checksums below or upload the installer to VirusTotal for independent inspection before proceeding.</p>
+        <p style="font-size:0.92rem;margin:0;">GetApexLocal is an independent studio whose Windows installers are not yet signed with an Extended Validation (EV) code-signing certificate. Because of this, Windows Defender SmartScreen may display an "Unknown Publisher" notice on first launch. We <strong>never</strong> instruct customers to disable Windows Defender, SmartScreen, or antivirus software—instead, verify the full SHA-256 hash against the official checksums below or upload the installer to VirusTotal for independent inspection before proceeding.</p>
       </div>
     </div>
   </section>
@@ -569,7 +569,7 @@ def build_retention_and_core_pages():
     # 2. /updates (Public Release Notes & Changelog)
     updates_html = render_head(
         title=f"Release Notes & Software Changelog | {BRAND_NAME}",
-        description="Public version history, release notes, and calculator fee schedule updates for all six Apex Local Labs Windows desktop utilities and GetApexLocal.com free tools.",
+        description="Public version history, release notes, and calculator fee schedule updates for all six GetApexLocal Windows desktop utilities and GetApexLocal.com free tools.",
         canonical_path="/updates"
     ) + render_header("updates") + f"""
 <main id="main-content">
@@ -618,7 +618,7 @@ def build_retention_and_core_pages():
     # 3. /about
     about_html = render_head(
         title=f"About {BRAND_NAME} — Independent Windows Software Studio",
-        description="Learn about Apex Local Labs (GetApexLocal.com): why we build focused, one-time-priced Windows desktop utilities for video creators, resellers, and data/agency operators.",
+        description="Learn about GetApexLocal.com: why we build focused, one-time-priced Windows desktop utilities for video creators, resellers, and data/agency operators.",
         canonical_path="/about"
     ) + render_header("about") + f"""
 <main id="main-content">
@@ -626,8 +626,8 @@ def build_retention_and_core_pages():
     <div class="u-container-narrow">
       <nav class="u-breadcrumb" aria-label="Breadcrumb"><a href="/">Home</a> <span>/</span> <span aria-current="page">About</span></nav>
       <span class="u-eyebrow">Independent Windows Software Studio</span>
-      <h1>About Apex Local Labs</h1>
-      <p class="lead">Apex Local Labs builds focused Windows 10 and Windows 11 desktop utilities sold under straightforward one-time commercial licenses—no mandatory monthly subscriptions or artificial usage credits.</p>
+      <h1>About GetApexLocal</h1>
+      <p class="lead">GetApexLocal builds focused Windows 10 and Windows 11 desktop utilities sold under straightforward one-time commercial licenses—no mandatory monthly subscriptions or artificial usage credits.</p>
       <div class="u-card" style="margin-top:24px;">
         <h2>Our Engineering Principles</h2>
         <ul class="u-list">
@@ -651,7 +651,7 @@ def build_retention_and_core_pages():
     # 4. /contact (with working client-side validation & clean mailto fallback)
     contact_html = render_head(
         title=f"Contact Support & Licensing Inquiries | {BRAND_NAME}",
-        description="Contact Apex Local Labs for Windows software technical support, 30-day technical compatibility refund requests, bundle upgrade credits, or affiliate partner inquiries.",
+        description="Contact GetApexLocal for Windows software technical support, 30-day technical compatibility refund requests, bundle upgrade credits, or affiliate partner inquiries.",
         canonical_path="/contact"
     ) + render_header("contact") + f"""
 <main id="main-content">
@@ -659,7 +659,7 @@ def build_retention_and_core_pages():
     <div class="u-container-narrow">
       <nav class="u-breadcrumb" aria-label="Breadcrumb"><a href="/">Home</a> <span>/</span> <span aria-current="page">Contact</span></nav>
       <span class="u-eyebrow">Direct Support</span>
-      <h1>Contact Apex Local Labs</h1>
+      <h1>Contact GetApexLocal</h1>
       <p class="lead">Need help installing a utility, requesting a bundle upgrade credit, or submitting a 30-day technical compatibility refund request? Reach us directly by email.</p>
 
       <div class="u-grid-2" style="margin-top:24px;">
@@ -736,7 +736,7 @@ document.getElementById('supportForm').addEventListener('submit', function(e) {{
     # 5. /terms (Unified 30-Day Technical Compatibility Refund Policy)
     terms_html = render_head(
         title=f"Terms of Service, License & 30-Day Refund Policy | {BRAND_NAME}",
-        description="Commercial license terms, Windows 10/11 system requirements, lifetime minor update policy, and unified 30-day technical compatibility refund policy for Apex Local Labs.",
+        description="Commercial license terms, Windows 10/11 system requirements, lifetime minor update policy, and unified 30-day technical compatibility refund policy for GetApexLocal.",
         canonical_path="/terms"
     ) + render_header("terms") + f"""
 <main id="main-content">
@@ -745,10 +745,10 @@ document.getElementById('supportForm').addEventListener('submit', function(e) {{
       <nav class="u-breadcrumb" aria-label="Breadcrumb"><a href="/">Home</a> <span>/</span> <span aria-current="page">Terms &amp; Refund Policy</span></nav>
       <article class="u-card" style="padding:32px;">
         <h1>Terms of Service, Commercial License &amp; Refund Policy</h1>
-        <p class="muted" style="font-family:var(--font-mono);font-size:0.84rem;">Last Updated: {LAST_UPDATED} • Publisher: {BRAND_NAME} ({DOMAIN_NAME})</p>
+        <p class="muted" style="font-family:var(--font-mono);font-size:0.84rem;">Last Updated: {LAST_UPDATED} • Publisher: {DOMAIN_NAME}</p>
 
         <h2>1. Perpetual Multi-PC Commercial Software License</h2>
-        <p>Upon completing a one-time purchase of any Apex Local Labs Windows desktop utility (CutFlow Pro, ClipBounty Studio, PalletProfit Pro, ShowBuilder Pro, DataScrubber Pro, AgencyPixel Hunter Pro, or the Complete 6-Product Toolkit), you receive a perpetual, non-exclusive, royalty-free, non-transferable commercial license:</p>
+        <p>Upon completing a one-time purchase of any GetApexLocal Windows desktop utility (CutFlow Pro, ClipBounty Studio, PalletProfit Pro, ShowBuilder Pro, DataScrubber Pro, AgencyPixel Hunter Pro, or the Complete 6-Product Toolkit), you receive a perpetual, non-exclusive, royalty-free, non-transferable commercial license:</p>
         <ul class="u-list">
           <li><strong>Permitted Licensee &amp; Multi-PC Use:</strong> The purchased license covers the individual purchaser or purchasing business ("Licensee") to install and run the software across multiple 64-bit Windows 10 and Windows 11 PCs owned or controlled by that same Licensee for personal or commercial client work.</li>
           <li><strong>Explicit Restrictions (No Third-Party Sharing):</strong> Multi-PC coverage applies strictly to machines owned or controlled by the purchasing individual or business. You may not redistribute, resell, sublicense, publicly mirror, or share installers, downloads, or license access with unrelated individuals, unrelated businesses, or third parties.</li>
@@ -781,7 +781,7 @@ document.getElementById('supportForm').addEventListener('submit', function(e) {{
     # 6. /privacy-policy
     privacy_html = render_head(
         title=f"Privacy Policy | {BRAND_NAME}",
-        description="Privacy policy for GetApexLocal.com and Apex Local Labs Windows desktop utilities. Local file handling, Gumroad payment processing, and minimal GA4 analytics disclosures.",
+        description="Privacy policy for GetApexLocal.com Windows desktop utilities. Local file handling, Gumroad payment processing, and minimal GA4 analytics disclosures.",
         canonical_path="/privacy-policy"
     ) + render_header("privacy") + f"""
 <main id="main-content">
@@ -790,16 +790,16 @@ document.getElementById('supportForm').addEventListener('submit', function(e) {{
       <nav class="u-breadcrumb" aria-label="Breadcrumb"><a href="/">Home</a> <span>/</span> <span aria-current="page">Privacy Policy</span></nav>
       <article class="u-card" style="padding:32px;">
         <h1>Privacy Policy</h1>
-        <p class="muted" style="font-family:var(--font-mono);font-size:0.84rem;">Last Updated: 2026-12-10 • Publisher: {BRAND_NAME} ({DOMAIN_NAME})</p>
+        <p class="muted" style="font-family:var(--font-mono);font-size:0.84rem;">Last Updated: 2026-12-10 • Publisher: {DOMAIN_NAME}</p>
         <h2>1. Desktop Software Data Handling</h2>
-        <p>Apex Local Labs desktop utilities do not collect telemetry, do not require an account login, and do not upload your videos, liquidation manifests, or lead CSV files to Apex Local Labs servers. Specifically:</p>
+        <p>GetApexLocal desktop utilities do not collect telemetry, do not require an account login, and do not upload your videos, liquidation manifests, or lead CSV files to GetApexLocal servers. Specifically:</p>
         <ul class="u-list">
           <li><strong>100% Offline Apps:</strong> CutFlow Pro and DataScrubber Pro perform zero background network calls.</li>
           <li><strong>Offline Core with Optional User-Triggered Lookups:</strong> ClipBounty Studio (optional BYO OpenAI/Groq API key) and PalletProfit Pro (optional public Google Sheets URL fetch) only contact third-party services if you explicitly use those optional features; ShowBuilder Pro uses a built-in local UPC/ASIN catalog and local Windows profile storage rather than querying external cloud barcode databases.</li>
           <li><strong>Direct Local Web Scanner:</strong> AgencyPixel Hunter Pro connects directly from your Windows PC to the public target websites you provide in your CSV/TXT list; your input lists and enriched exports stay solely on your local storage.</li>
         </ul>
         <h2>2. Browser Calculators</h2>
-        <p>All interactive calculators on GetApexLocal.com execute strictly client-side in your web browser. Numbers or text you enter are never sent to our servers. Our browser extensions (including Pallet Max-Bid Calculator by Apex Local Labs) request zero browser permissions, do not collect or transmit user data, and store calculator inputs locally in browser storage on your device.</p>
+        <p>All interactive calculators on GetApexLocal.com execute strictly client-side in your web browser. Numbers or text you enter are never sent to our servers. Our browser extensions (including Pallet Max-Bid Calculator by GetApexLocal) request zero browser permissions, do not collect or transmit user data, and store calculator inputs locally in browser storage on your device.</p>
         <h2>3. Website Analytics &amp; Checkout</h2>
         <p>GetApexLocal.com uses Google Analytics 4 (with IP anonymization enabled) to measure page views, free-tool engagement, and outbound checkout button clicks. Payments, billing details, VAT/sales tax, and download delivery are processed exclusively by Gumroad under <a href="https://gumroad.com/privacy" target="_blank" rel="noopener">Gumroad's Privacy Policy</a>. We do not collect or store payment card numbers.</p>
         <h2>4. Email Communications &amp; Consent</h2>
@@ -820,7 +820,7 @@ document.getElementById('supportForm').addEventListener('submit', function(e) {{
     )
     partners_html = render_head(
         title=f"Affiliate Partner Program (50% Commission via Gumroad) | {BRAND_NAME}",
-        description="Earn 50% commission promoting practical one-time-priced Windows utilities from Apex Local Labs via Gumroad Affiliates. Transparent payouts and real UI media kit.",
+        description="Earn 50% commission promoting practical one-time-priced Windows utilities from GetApexLocal via Gumroad Affiliates. Transparent payouts and real UI media kit.",
         canonical_path="/partners"
     ) + render_header("partners") + f"""
 <main id="main-content">
@@ -828,7 +828,7 @@ document.getElementById('supportForm').addEventListener('submit', function(e) {{
     <div class="u-container">
       <nav class="u-breadcrumb" aria-label="Breadcrumb"><a href="/">Home</a> <span>/</span> <span aria-current="page">Affiliates</span></nav>
       <span class="u-eyebrow">Gumroad Affiliate Program • 50% Revenue Share</span>
-      <h1>Partner With Apex Local Labs (50% Commission)</h1>
+      <h1>Partner With GetApexLocal (50% Commission)</h1>
       <p class="lead" style="max-width:740px;">Recommend practical, one-time-priced Windows desktop utilities to video creators, liquidation resellers, and agency operators. Affiliates earn 50% per referred sale tracked and paid directly through Gumroad.</p>
       <div class="u-btn-row" style="margin-top:20px;">
         <a class="u-btn u-btn-primary" data-product="affiliate" href="{AFFILIATE_URL}" target="_blank" rel="noopener">Apply via Gumroad Affiliates &rarr;</a>
@@ -859,7 +859,7 @@ document.getElementById('supportForm').addEventListener('submit', function(e) {{
             <li>Describe each utility accurately using verified capabilities (e.g., note Windows 10/11 64-bit requirement and that AgencyPixel Hunter requires internet to scan websites).</li>
             <li>Do not promise guaranteed income, guaranteed viral reach, or guaranteed outreach reply rates.</li>
             <li>Disclose affiliate links clearly in accordance with FTC guidelines.</li>
-            <li>No self-referrals, cookie stuffing, or bidding on Apex Local Labs / GetApexLocal brand keywords.</li>
+            <li>No self-referrals, cookie stuffing, or bidding on GetApexLocal brand keywords.</li>
           </ul>
           <a class="u-btn u-btn-primary u-btn-block" data-product="affiliate" href="{AFFILIATE_URL}" target="_blank" rel="noopener">Join on Gumroad Affiliates &rarr;</a>
         </div>

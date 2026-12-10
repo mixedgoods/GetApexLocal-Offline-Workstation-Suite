@@ -1,6 +1,6 @@
 # -*- coding: utf-8 -*-
 """
-Single source of truth for GetApexLocal.com (Apex Local Labs) site build.
+Single source of truth for GetApexLocal.com site build.
 All product capabilities, formats, requirements, and SHA-256 checksums are
 verified directly from the desktop app source files and installers_meta.json.
 All prices match verified live Gumroad checkout pages (Nov 27, 2026).
@@ -9,7 +9,7 @@ import json
 from html import escape
 
 SITE_URL = "https://getapexlocal.com"
-BRAND_NAME = "Apex Local Labs"
+BRAND_NAME = "GetApexLocal"
 DOMAIN_NAME = "GetApexLocal.com"
 SUPPORT_EMAIL = "support@getapexlocal.com"
 GA4_ID = "G-WQDDD9FCFY"
@@ -394,7 +394,7 @@ PRODUCTS = [
             "Inspects public HTTP/HTTPS page source; sites protected by strict bot firewalls, heavy client-side JS-only tag loaders, or server-side-only Conversions API tracking may not expose pixels in static HTML.",
             "Does not guarantee outreach reply rates or client bookings; always follow applicable outreach laws (CAN-SPAM, GDPR, etc.)."
         ],
-        "privacy_network": "Requires internet connectivity to send direct HTTP/HTTPS GET requests from your Windows PC to the target websites in your CSV. Your input lists and enriched CSV exports stay strictly on your local disk—nothing is uploaded to Apex Local Labs servers.",
+        "privacy_network": "Requires internet connectivity to send direct HTTP/HTTPS GET requests from your Windows PC to the target websites in your CSV. Your input lists and enriched CSV exports stay strictly on your local disk—nothing is uploaded to GetApexLocal servers.",
         "faqs": [
             ("Is AgencyPixel Hunter Pro offline software?",
              "No—let's be completely transparent. It is a local Windows desktop application (no cloud account, no per-credit fees, and your CSV files stay on your PC), but it REQUIRES an active internet connection to fetch and scan live target websites."),
@@ -480,7 +480,7 @@ def render_header(active=""):
   <div class="u-header-inner">
     <a class="u-logo" href="/">
       <span class="u-logo-mark" aria-hidden="true">A</span>
-      <span>Apex Local Labs</span>
+      <span>GetApexLocal</span>
     </a>
     <button type="button" class="u-mobile-menu-btn" aria-expanded="false" aria-controls="primary-nav" onclick="toggleMobileNav(this)">Menu ☰</button>
     <nav id="primary-nav" class="u-nav-links" aria-label="Main Navigation">
@@ -502,7 +502,7 @@ def render_footer():
       <div>
         <a class="u-logo" href="/" style="margin-bottom:12px;">
           <span class="u-logo-mark" aria-hidden="true">A</span>
-          <span>Apex Local Labs</span>
+          <span>GetApexLocal</span>
         </a>
         <p style="font-size:0.88rem;color:var(--text-muted);margin-bottom:12px;">
           Practical Windows 10/11 desktop software for video creators, resellers, and data/agency operators. One-time commercial licenses. No mandatory subscriptions.
@@ -544,7 +544,7 @@ def render_footer():
         <ul>
           <li><a href="/support">Installation &amp; Onboarding</a></li>
           <li><a href="/updates">Release Notes &amp; Updates</a></li>
-          <li><a href="/about">About Apex Local Labs</a></li>
+          <li><a href="/about">About GetApexLocal</a></li>
           <li><a href="/partners">Affiliate Program (50%)</a></li>
           <li><a href="/contact">Contact Support</a></li>
           <li><a href="/terms">Terms &amp; 30-Day Refund Policy</a></li>
@@ -552,8 +552,14 @@ def render_footer():
         </ul>
       </div>
     </div>
+    <div class="u-footer-more-tools" style="display:flex;flex-wrap:wrap;align-items:center;gap:8px 16px;padding:12px 0;margin-top:20px;border-top:1px solid var(--border);font-size:0.84rem;color:var(--text-muted);">
+      <span style="font-weight:600;color:var(--text-secondary);">More Local Tools:</span>
+      <a href="https://kblimit.com" target="_blank" rel="noopener">KBLimit</a>
+      <span aria-hidden="true">&middot;</span>
+      <a href="https://prdproof.com" target="_blank" rel="noopener">PRDProof</a>
+    </div>
     <div class="u-footer-bottom">
-      <span>© 2026 {BRAND_NAME} ({DOMAIN_NAME}). All Rights Reserved.</span>
+      <span>© 2026 {DOMAIN_NAME}. All Rights Reserved.</span>
       <span>Windows 10/11 (64-bit) Desktop Utilities • Checkout &amp; delivery via Gumroad</span>
     </div>
   </div>

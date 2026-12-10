@@ -60,7 +60,7 @@ def build_homepage():
         },
         {
             "@type": "ItemList",
-            "name": "Apex Local Labs Windows Desktop Software Suite",
+            "name": "GetApexLocal Windows Desktop Software Suite",
             "numberOfItems": 7,
             "itemListElement": [
                 {
@@ -169,7 +169,7 @@ def build_homepage():
   <script defer src="/assets/js/pallet-ui.js"></script>"""
 
     html = render_head(
-        title="Practical Windows Desktop Software (One-Time Pricing) | Apex Local Labs",
+        title="Practical Windows Desktop Software (One-Time Pricing) | GetApexLocal",
         description="Six practical Windows 10/11 desktop utilities for video creators, resellers, and data/agency teams. One-time commercial licenses ($39-$59) or All-6 Toolkit ($179). No mandatory subscriptions.",
         canonical_path="/",
         extra_head=extra_head,
@@ -347,7 +347,7 @@ def build_homepage():
       <div class="u-grid-3" style="margin-bottom:24px;">
         <div class="u-card">
           <h3>Publisher Signing Status</h3>
-          <p style="font-size:0.92rem;margin:0;">Apex Local Labs is an independent software studio. Current Windows installers are <strong>not</strong> signed with an Extended Validation (EV) code-signing certificate, so Microsoft Defender SmartScreen may display an "Unknown Publisher" notice. We never ask you to disable Windows security protections—instead, verify the SHA-256 hash below or scan the installer with VirusTotal before installing.</p>
+          <p style="font-size:0.92rem;margin:0;">GetApexLocal is an independent software studio. Current Windows installers are <strong>not</strong> signed with an Extended Validation (EV) code-signing certificate, so Microsoft Defender SmartScreen may display an "Unknown Publisher" notice. We never ask you to disable Windows security protections—instead, verify the SHA-256 hash below or scan the installer with VirusTotal before installing.</p>
         </div>
         <div class="u-card">
           <h3>Honest Privacy &amp; Network Scope</h3>
@@ -709,7 +709,7 @@ def build_product_page(p):
   <section class="u-section u-section-alt">
     <div class="u-container">
       <div class="u-section-head">
-        <h2>Pair {escape(p['name'])} With Other Apex Local Labs Utilities</h2>
+        <h2>Pair {escape(p['name'])} With Other GetApexLocal Utilities</h2>
       </div>
       <div class="u-grid-3">{related_cards}</div>
     </div>

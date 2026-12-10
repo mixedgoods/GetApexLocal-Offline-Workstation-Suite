@@ -4,7 +4,7 @@
     <PAD_VERSION>4.0</PAD_VERSION>
   </MASTER_PAD_VERSION_INFO>
   <Company_Info>
-    <Company_Name>Apex Local Labs</Company_Name>
+    <Company_Name>GetApexLocal</Company_Name>
     <Company_WebSite_URL>https://getapexlocal.com</Company_WebSite_URL>
     <Support_Info>
       <Support_Email>support@getapexlocal.com</Support_Email>
@@ -37,7 +37,7 @@
       <Char_Desc_80>Liquidation manifest CSV cleaner and maximum safe bid analyzer for Windows resel</Char_Desc_80>
       <Char_Desc_250>Auto-detect columns, scrub broken rows, classify item conditions, and model net proceeds, freight, fees, and maximum bid on B-Stock, BULQ, and Amazon return manifests.</Char_Desc_250>
       <Char_Desc_450>Auto-detect columns, scrub broken rows, classify item conditions, and model net proceeds, freight, fees, and maximum bid on B-Stock, BULQ, and Amazon return manifests. Network mode: Offline Core • Optional Sheet URL. Local CSV manifest parsing and calculations run 100% offline with zero telemetry. Internet access is used ONLY if you explicitly paste a Google Sheets or Google Drive URL to download a manifest.</Char_Desc_450>
-      <Char_Desc_2000>PalletProfit Pro (v1.1.1) by Apex Local Labs
+      <Char_Desc_2000>PalletProfit Pro (v1.1.1) by GetApexLocal
 
 Auto-detect columns, scrub broken rows, classify item conditions, and model net proceeds, freight, fees, and maximum bid on B-Stock, BULQ, and Amazon return manifests.
 
