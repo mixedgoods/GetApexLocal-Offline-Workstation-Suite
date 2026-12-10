@@ -423,7 +423,7 @@ def build_retention_and_core_pages():
         "showbuilder": {
             "deps": "No special drivers required—works with any standard USB/Bluetooth HID barcode scanner or keyboard/CSV import.",
             "out_dir": "Formatted Whatnot Seller Hub and eBay bulk-upload .csv files saved to your chosen folder.",
-            "limitation": "Exports bulk-upload CSVs (does not auto-publish via private API); optional OpenFoodFacts lookup covers consumer packaged goods."
+            "limitation": "Exports bulk-upload CSVs (does not auto-publish via private API); barcode lookup checks your active show list and built-in local UPC/ASIN catalog (unrecognized codes are stored inline in your local Windows profile rather than querying an external cloud database)."
         },
         "datascrubber": {
             "deps": "Zero external dependencies; runs 100% offline locally on Windows 10/11 (64-bit).",
@@ -602,7 +602,7 @@ def build_retention_and_core_pages():
               <tr><td><a href="/cutflow-pro">CutFlow Pro</a></td><td>v1.0</td><td><code>CutFlow-Pro-Setup-1.0.0-x64.exe</code></td><td>Local FFmpeg silence detection (-35 dB default), 0.08s breath padding, -14 LUFS loudness normalization, pure-Python WAV fallback.</td></tr>
               <tr><td><a href="/clipbounty-studio">ClipBounty Studio</a></td><td>v1.0</td><td><code>ClipBounty-Pro-Setup-1.0.0-x64.exe</code></td><td>9:16 split-screen vertical stacking, burned caption styles, FFmpeg local rendering, optional BYO OpenAI/Groq API hooks.</td></tr>
               <tr><td><a href="/palletprofit-pro">PalletProfit Pro</a></td><td>v1.1.1</td><td><code>PalletProfit-Pro-Setup-1.1.1-x64.exe</code></td><td>Auto column detection for B-Stock/Amazon/BULQ CSVs, condition classification, optional public Google Sheets URL fetch, scrubbed CSV export.</td></tr>
-              <tr><td><a href="/showbuilder-pro">ShowBuilder Pro</a></td><td>v1.0</td><td><code>ShowBuilder-Pro-Setup-1.0.0-x64.exe</code></td><td>USB/Bluetooth HID barcode scanning, local custom SKU memory, Whatnot Seller Hub &amp; eBay bulk CSV export, optional OpenFoodFacts lookup.</td></tr>
+              <tr><td><a href="/showbuilder-pro">ShowBuilder Pro</a></td><td>v1.0</td><td><code>ShowBuilder-Pro-Setup-1.0.0-x64.exe</code></td><td>USB/Bluetooth HID barcode scanning, built-in local UPC/ASIN catalog &amp; profile storage, Whatnot Seller Hub &amp; eBay bulk CSV export.</td></tr>
               <tr><td><a href="/datascrubber-pro">DataScrubber Pro</a></td><td>v1.0</td><td><code>DataScrubber-Pro-Setup-1.0.0-x64.exe</code></td><td>100% offline CSV/TSV deduplication, email syntax filter, name/company/phone normalization, split CLEAN + REJECTED audit CSV exports.</td></tr>
               <tr><td><a href="/agencypixel-hunter">AgencyPixel Hunter Pro</a></td><td>v2.4.0</td><td><code>AgencyPixel-Hunter-Pro-Setup-2.4.0.exe</code></td><td>Multi-threaded local Windows HTTP/HTTPS scanner detecting Meta, TikTok, GA4, GTM, Shopify, WordPress, Wix, Squarespace, Webflow, HubSpot + public contacts.</td></tr>
             </tbody>
@@ -790,12 +790,12 @@ document.getElementById('supportForm').addEventListener('submit', function(e) {{
       <nav class="u-breadcrumb" aria-label="Breadcrumb"><a href="/">Home</a> <span>/</span> <span aria-current="page">Privacy Policy</span></nav>
       <article class="u-card" style="padding:32px;">
         <h1>Privacy Policy</h1>
-        <p class="muted" style="font-family:var(--font-mono);font-size:0.84rem;">Last Updated: {LAST_UPDATED} • Publisher: {BRAND_NAME} ({DOMAIN_NAME})</p>
+        <p class="muted" style="font-family:var(--font-mono);font-size:0.84rem;">Last Updated: 2026-12-10 • Publisher: {BRAND_NAME} ({DOMAIN_NAME})</p>
         <h2>1. Desktop Software Data Handling</h2>
         <p>Apex Local Labs desktop utilities do not collect telemetry, do not require an account login, and do not upload your videos, liquidation manifests, or lead CSV files to Apex Local Labs servers. Specifically:</p>
         <ul class="u-list">
           <li><strong>100% Offline Apps:</strong> CutFlow Pro and DataScrubber Pro perform zero background network calls.</li>
-          <li><strong>Offline Core with Optional User-Triggered Lookups:</strong> ClipBounty Studio (optional BYO OpenAI/Groq API key), PalletProfit Pro (optional public Google Sheets URL fetch), and ShowBuilder Pro (optional OpenFoodFacts barcode lookup) only contact third-party services if you explicitly use those optional features.</li>
+          <li><strong>Offline Core with Optional User-Triggered Lookups:</strong> ClipBounty Studio (optional BYO OpenAI/Groq API key) and PalletProfit Pro (optional public Google Sheets URL fetch) only contact third-party services if you explicitly use those optional features; ShowBuilder Pro uses a built-in local UPC/ASIN catalog and local Windows profile storage rather than querying external cloud barcode databases.</li>
           <li><strong>Direct Local Web Scanner:</strong> AgencyPixel Hunter Pro connects directly from your Windows PC to the public target websites you provide in your CSV/TXT list; your input lists and enriched exports stay solely on your local storage.</li>
         </ul>
         <h2>2. Browser Calculators</h2>

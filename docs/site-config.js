@@ -88,7 +88,7 @@ window.GETAPEXLOCAL_CONFIG = {
       gumroadUrl: "https://apexlocallabs.gumroad.com/l/showbuilder-pro?wanted=true",
       pageUrl: "/showbuilder-pro",
       audience: "reselling",
-      networkMode: "Offline Core (Optional UPC Lookup)"
+      networkMode: "Offline Core (Local UPC/ASIN Catalog)"
     },
     datascrubber: {
       id: "datascrubber",

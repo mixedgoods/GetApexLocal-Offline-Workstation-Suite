@@ -239,7 +239,7 @@ PRODUCTS = [
         "installer_file": "ShowBuilder-Pro-Setup-1.0.0-x64.exe",
         "installer_size": "1.08 MB",
         "installer_sha256": "810e9e63b5de18740989d4e37fac855ec2c211051953e22b10e8abbbb8db458c",
-        "network_badge": "Offline Core • Optional UPC Lookup",
+        "network_badge": "Offline Core • Local UPC/ASIN Catalog",
         "network_class": "u-badge-offline",
         "who_for": [
             "Whatnot live sellers preparing 50 to 500+ show items before a scheduled stream.",
@@ -252,7 +252,7 @@ PRODUCTS = [
             "Maintains local custom barcode memory so repeat SKUs auto-fill instantly on future shows.",
             "Imports existing .csv manifests (such as scrubbed PalletProfit Pro exports) for fast editing.",
             "Exports clean, formatted Whatnot Seller Hub bulk upload .csv files and eBay bulk upload .csv files.",
-            "Includes an optional 2-second public OpenFoodFacts barcode lookup for consumer packaged goods, falling back seamlessly offline when no match or internet is available."
+            "Uses a built-in local UPC/ASIN catalog and local Windows profile storage so active show lists, custom edits, and pricing rules persist on your PC (with JSON backup export/import)."
         ],
         "how_it_works": [
             "Plug in any standard USB/Bluetooth barcode scanner (works like a keyboard) or import a local CSV manifest.",
@@ -268,10 +268,10 @@ PRODUCTS = [
         "limitations": [
             "Generates bulk-upload CSV files—it does not connect via private API to auto-publish live listings (Whatnot does not provide an open public listing API).",
             "Does not host product photos; if you include image URLs in Whatnot CSVs, they must be publicly accessible https:// URLs.",
-            "Optional public barcode lookup queries OpenFoodFacts (consumer packaged goods); general electronics/apparel UPCs use your local custom memory or manifest import.",
+            "Barcode lookup checks your active show list and the built-in local UPC/ASIN catalog; unrecognized codes are added immediately as inline-editable rows stored in your local Windows profile rather than querying an external cloud database.",
             "Always verify your Whatnot Seller Hub category and shipping profile names match Whatnot's current template tab."
         ],
-        "privacy_network": "Inventory building, local custom SKU memory, and CSV exports run offline on your PC. A lightweight HTTPS lookup to world.openfoodfacts.org runs only during optional barcode scanning (2-second timeout) and degrades cleanly offline.",
+        "privacy_network": "Manifest parsing, barcode scanning against the built-in local UPC/ASIN catalog, local Windows profile storage, and CSV/Run-Sheet exports run locally on your PC without uploading your inventory files. May fetch web fonts when online; works fully offline without them.",
         "faqs": [
             ("Why use ShowBuilder Pro if Whatnot's native CSV upload is free?",
              "Whatnot's native Seller Hub CSV upload IS free—ShowBuilder Pro is the desktop intake station that builds those strict CSV files rapidly from a USB barcode scanner or pallet manifest so you don't hand-edit spreadsheets before every show."),
@@ -422,7 +422,7 @@ AUDIENCES = [
         "id": "reselling",
         "title": "Reselling & Liquidation",
         "subtitle": "Clean liquidation manifests, model accurate max bids before auction close, and prep Whatnot & eBay bulk CSVs from a barcode scanner.",
-        "group_badge": "Offline Core • Optional Sheet URL / UPC",
+        "group_badge": "Offline Core • Optional Sheet URL / Local UPC",
         "products": ["palletprofit", "showbuilder"]
     },
     {

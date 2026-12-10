@@ -36,7 +36,7 @@
       <Char_Desc_45>USB barcode scanner to Whatnot and eBay bulk</Char_Desc_45>
       <Char_Desc_80>USB barcode scanner to Whatnot and eBay bulk CSV inventory builder for Windows.</Char_Desc_80>
       <Char_Desc_250>Scan physical item barcodes or import cleaned manifest CSVs to build properly formatted Whatnot Seller Hub and eBay bulk-upload CSV spreadsheets without manual row typing.</Char_Desc_250>
-      <Char_Desc_450>Scan physical item barcodes or import cleaned manifest CSVs to build properly formatted Whatnot Seller Hub and eBay bulk-upload CSV spreadsheets without manual row typing. Network mode: Offline Core • Optional UPC Lookup. Inventory building, local custom SKU memory, and CSV exports run offline on your PC. A lightweight HTTPS lookup to world.openfoodfacts.org runs only during optional barcode scanning (2-second timeout) and degrades cleanly offlin</Char_Desc_450>
+      <Char_Desc_450>Scan physical item barcodes or import cleaned manifest CSVs to build properly formatted Whatnot Seller Hub and eBay bulk-upload CSV spreadsheets without manual row typing. Network mode: Offline Core • Local UPC/ASIN Catalog. Manifest parsing, barcode scanning against the built-in local UPC/ASIN catalog, local Windows profile storage, and CSV exports run locally on your PC without uploading your inventory files.</Char_Desc_450>
       <Char_Desc_2000>ShowBuilder Pro (v1.0) by Apex Local Labs
 
 Scan physical item barcodes or import cleaned manifest CSVs to build properly formatted Whatnot Seller Hub and eBay bulk-upload CSV spreadsheets without manual row typing.
@@ -46,9 +46,9 @@ Verified Capabilities:
 - Maintains local custom barcode memory so repeat SKUs auto-fill instantly on future shows.
 - Imports existing .csv manifests (such as scrubbed PalletProfit Pro exports) for fast editing.
 - Exports clean, formatted Whatnot Seller Hub bulk upload .csv files and eBay bulk upload .csv files.
-- Includes an optional 2-second public OpenFoodFacts barcode lookup for consumer packaged goods, falling back seamlessly offline when no match or internet is available.
+- Uses a built-in local UPC/ASIN catalog and local Windows profile storage so active show lists, custom edits, and pricing rules persist on your PC.
 
-Networking &amp;amp; Privacy: Inventory building, local custom SKU memory, and CSV exports run offline on your PC. A lightweight HTTPS lookup to world.openfoodfacts.org runs only during optional barcode scanning (2-second timeout) and degrades cleanly offline.
+Networking &amp;amp; Privacy: Manifest parsing, barcode scanning against the built-in local UPC/ASIN catalog, local Windows profile storage, and CSV/Run-Sheet exports run locally on your PC without uploading your inventory files.
 Known Limitations:
 - Generates bulk-upload CSV files—it does not connect via private API to auto-publish live listings (Whatnot does not provide an open public listing API).
 - Does not host product photos; if you include image URLs in Whatnot CSVs, they must be publicly accessible https:// URLs.
