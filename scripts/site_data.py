@@ -23,6 +23,21 @@ BUNDLE_SAVINGS = INDIVIDUAL_TOTAL - BUNDLE_PRICE  # $105
 BUNDLE_URL = "https://apexlocallabs.gumroad.com/l/apex-pro-bundle"
 AFFILIATE_URL = "https://apexlocallabs.gumroad.com/affiliates"
 
+CHROME_EXTENSION = {
+    "id": "pallet-max-bid",
+    "store_id": "cjcmaccbglfahanbilpjijinimemhcfb",
+    "name": "Pallet Max-Bid Calculator",
+    "store_title": "Pallet Max-Bid Calculator by Apex Local Labs",
+    "version": "1.0.0",
+    "updated": "December 11, 2026",
+    "cws_url": "https://chromewebstore.google.com/detail/pallet-max-bid-calculator/cjcmaccbglfahanbilpjijinimemhcfb",
+    "short_desc": "Free offline Manifest V3 Chrome extension for liquidation pallet max-bid, freight, buyer's premium, Whatnot/eBay US fee, and target ROI calculations.",
+    "screenshot_webp": "/assets/media/pallet-max-bid-extension.webp",
+    "screenshot_png": "/assets/media/pallet-max-bid-extension.png",
+    "breakdown_webp": "/assets/media/pallet-max-bid-extension-breakdown.webp",
+    "breakdown_png": "/assets/media/pallet-max-bid-extension-breakdown.png",
+}
+
 REFUND_POLICY_TITLE = "30-Day Technical Compatibility Refund Policy"
 REFUND_POLICY_SUMMARY = (
     "Every license is covered by our 30-day technical compatibility refund policy. "
@@ -495,6 +510,54 @@ def render_header(active=""):
   </div>
 </header>"""
 
+def render_chrome_extension_card(context="tools"):
+    secondary_btn = (
+        '<a class="u-btn u-btn-secondary u-btn-sm" href="/support#extension-support">Extension Support &amp; FAQ</a>'
+        if context == "calculator"
+        else '<a class="u-btn u-btn-secondary u-btn-sm" href="/tools/pallet-bid-calculator/">Open Web Calculator &rarr;</a>'
+    )
+    ext = CHROME_EXTENSION
+    lb_args = ", ".join(
+        escape(json.dumps(v))
+        for v in (
+            ext["screenshot_png"],
+            ext["name"],
+            f"Chrome Extension v{ext['version']} (Free)",
+            ext["short_desc"],
+            ext["cws_url"],
+            "Add to Chrome — Free",
+        )
+    )
+    return f"""<div class="u-card" style="border-color:rgba(16,185,129,0.38);">
+  <div class="u-grid-2" style="align-items:center;gap:24px;">
+    <div class="u-card-media" style="margin-bottom:0;" role="button" tabindex="0"
+         aria-label="Inspect full {escape(ext['name'])} Chrome extension screenshot"
+         onclick="openUiLightbox({lb_args})"
+         onkeydown="if(event.key==='Enter'||event.key===' '){{event.preventDefault();this.click();}}">
+      <img src="{ext['screenshot_webp']}" alt="{escape(ext['store_title'])} Chrome extension popup showing liquidation max-bid calculator and inputs" loading="lazy" decoding="async" width="1280" height="800">
+      <span class="u-zoom-hint">Inspect Extension UI</span>
+    </div>
+    <div>
+      <div style="display:flex;flex-wrap:wrap;gap:8px;margin-bottom:10px;">
+        <span class="u-badge-offline">Chrome Web Store • Free (v{escape(ext['version'])})</span>
+        <span class="u-badge-subtle">Zero Permissions • Offline MV3</span>
+      </div>
+      <h3 style="margin-bottom:8px;">{escape(ext['name'])} — Free Chrome Extension</h3>
+      <p style="font-size:0.93rem;">Run the exact same unified GetApexLocal US financial model directly from your Chrome toolbar before a liquidation auction timer runs out.</p>
+      <ul class="u-list" style="margin-bottom:14px;">
+        <li>100% offline Manifest V3 popup with zero permissions and zero network calls</li>
+        <li>Models eBay US, Whatnot US (6 categories &times; 7 rolling 4-week tiers), Poshmark, Mercari &amp; Custom fees</li>
+        <li>Computes Max Safe Bid, Net Proceeds, Profit, ROI, and line-item breakdown with local persistence</li>
+      </ul>
+      <div class="u-btn-row">
+        <a class="u-btn u-btn-primary u-btn-sm" data-extension="pallet-max-bid" href="{ext['cws_url']}" target="_blank" rel="noopener">Add to Chrome (Free) &rarr;</a>
+        {secondary_btn}
+      </div>
+    </div>
+  </div>
+</div>"""
+
+
 def render_footer():
     return f"""<footer class="u-footer">
   <div class="u-container">
@@ -534,6 +597,7 @@ def render_footer():
         <ul>
           <li><a href="/free">All Free Browser Tools</a></li>
           <li><a href="/tools/pallet-bid-calculator/">Pallet Max-Bid Calculator</a></li>
+          <li><a data-extension="pallet-max-bid" href="{CHROME_EXTENSION['cws_url']}" target="_blank" rel="noopener">Chrome Extension (Pallet Max-Bid)</a></li>
           <li><a href="/ebay-whatnot-fee-calculator">Whatnot &amp; eBay Fee Calculator</a></li>
           <li><a href="/b-stock-manifest-guide">B-Stock Manifest Guide</a></li>
           <li><a href="/clean-large-csv-guide">Large CSV Cleaning Guide</a></li>

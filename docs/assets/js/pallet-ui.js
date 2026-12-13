@@ -187,6 +187,9 @@
           '<code>Maximum Bid = (Net Proceeds / (1 + Target ROI) − Other Acquisition Costs) / (1 + Buyer\'s Premium)</code>. ' +
           'US fee assumptions verified ' + F.FEE_METADATA.lastVerified + '. Whatnot source: <a href="' + F.FEE_METADATA.whatnotSourceUrl + '" target="_blank" rel="noopener">Whatnot Seller Fees</a>.' +
         '</p>' +
+        '<p class="muted" style="margin-top:8px;margin-bottom:0;font-size:0.82rem;">' +
+          '<strong>Chrome Extension:</strong> Run this exact model offline from your browser toolbar — <a data-extension="pallet-max-bid" href="https://chromewebstore.google.com/detail/pallet-max-bid-calculator/cjcmaccbglfahanbilpjijinimemhcfb" target="_blank" rel="noopener">Install Pallet Max-Bid Calculator on Chrome Web Store (Free) &rarr;</a>' +
+        '</p>' +
       '</div>';
 
     var chSel = el(pfx + "channel");

@@ -8,7 +8,8 @@ from site_data import (
     SITE_URL, BRAND_NAME, DOMAIN_NAME, SUPPORT_EMAIL, BUNDLE_PRICE,
     INDIVIDUAL_TOTAL, BUNDLE_SAVINGS, BUNDLE_URL, AFFILIATE_URL,
     REFUND_POLICY_TITLE, REFUND_POLICY_SUMMARY, LICENSE_SUMMARY_SHORT,
-    PRODUCTS, PRODUCTS_BY_ID, LAST_UPDATED, render_head, render_header, render_footer
+    CHROME_EXTENSION, PRODUCTS, PRODUCTS_BY_ID, LAST_UPDATED,
+    render_head, render_header, render_footer, render_chrome_extension_card
 )
 
 DOCS = Path(__file__).resolve().parent.parent / "docs"
@@ -78,6 +79,7 @@ def build_free_tools_hub():
       <p class="lead" style="max-width:760px;">Every calculator below runs locally inside your browser—nothing you type is uploaded to our servers. All pallet and Whatnot calculators share one unified, verified US financial engine.</p>
       <div class="u-btn-row" style="margin-top:16px;">
         <a class="u-btn u-btn-primary u-btn-sm" href="#pallet-tool">Pallet Max-Bid Calculator</a>
+        <a class="u-btn u-btn-secondary u-btn-sm" data-extension="pallet-max-bid" href="{CHROME_EXTENSION['cws_url']}" target="_blank" rel="noopener">Chrome Extension (Free) &rarr;</a>
         <a class="u-btn u-btn-secondary u-btn-sm" href="#whatnot-tool">Whatnot US Tiered Fee Calculator</a>
         <a class="u-btn u-btn-secondary u-btn-sm" href="#csv-tool">Quick CSV &amp; Email Cleaner</a>
         <a class="u-btn u-btn-ghost u-btn-sm" href="/free-video-silence-estimator">Video Silence Estimator</a>
@@ -92,6 +94,9 @@ def build_free_tools_hub():
       <p class="muted" style="margin-top:14px;font-size:0.88rem;">
         Want to clean and value a full 1,000+ row B-Stock or Amazon return manifest CSV offline on Windows? See <a href="/palletprofit-pro">PalletProfit Pro ($39 one-time)</a>.
       </p>
+      <div style="margin-top:20px;">
+        {render_chrome_extension_card("free")}
+      </div>
     </div>
   </section>
 
@@ -330,7 +335,7 @@ document.addEventListener('DOMContentLoaded', function() {{
     # 3. tools/pallet-bid-calculator/index.html
     t_pal = render_head(
         title=f"Liquidation Pallet Max-Bid & Freight ROI Calculator (2026) | {BRAND_NAME}",
-        description="Calculate your estimated maximum safe auction bid on B-Stock, BULQ, and Amazon return pallets. Models MSRP recovery, damage/unsold loss, Whatnot/eBay fees, freight, buyer's premium, and target ROI.",
+        description="Calculate your estimated maximum safe auction bid on B-Stock, BULQ, and Amazon return pallets. Models MSRP recovery, damage/unsold loss, Whatnot/eBay fees, freight, buyer's premium, and target ROI—online or via our free offline Chrome extension.",
         canonical_path="/tools/pallet-bid-calculator/",
         extra_head=CALC_HEAD
     ) + render_header("free") + f"""
@@ -340,7 +345,14 @@ document.addEventListener('DOMContentLoaded', function() {{
       <nav class="u-breadcrumb" aria-label="Breadcrumb"><a href="/">Home</a> <span>/</span> <a href="/free">Free Tools</a> <span>/</span> <span aria-current="page">Pallet Max-Bid Calculator</span></nav>
       <h1>Liquidation Pallet Max-Bid &amp; Freight ROI Calculator</h1>
       <p class="lead">Calculate an estimated maximum purchase bid based on your resale recovery, damage/unsold allowances, US marketplace fees, buyer's premium, inbound freight, and target ROI.</p>
+      <div class="u-btn-row" style="margin-top:14px;">
+        <a class="u-btn u-btn-primary u-btn-sm" data-extension="pallet-max-bid" href="{CHROME_EXTENSION['cws_url']}" target="_blank" rel="noopener">Add Free Chrome Extension &rarr;</a>
+        <a class="u-btn u-btn-secondary u-btn-sm" href="/palletprofit-pro">Need Full CSV Scrubbing? PalletProfit Pro ($39)</a>
+      </div>
       <div id="tool-pallet-calc" style="margin-top:24px;"></div>
+      <div style="margin-top:28px;">
+        {render_chrome_extension_card("calculator")}
+      </div>
       <div class="u-card" style="margin-top:28px;">
         <h2>How the Maximum Bid Formula Works</h2>
         <p>Many rough reseller calculators overestimate safe bids by ignoring freight or buyer's premium in total invested capital. Our unified model avoids double counting and enforces:</p>
@@ -541,6 +553,19 @@ def build_retention_and_core_pages():
           <a class="u-btn u-btn-secondary u-btn-sm" href="/updates">View Public Release Notes &rarr;</a>
         </div>
       </div>
+      <div class="u-card" id="extension-support" style="margin-top:24px;border-color:rgba(16,185,129,0.35);scroll-margin-top:88px;">
+        <div style="display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap;margin-bottom:10px;">
+          <h3 style="margin:0;">Free Chrome Extension: {escape(CHROME_EXTENSION['name'])} (v{escape(CHROME_EXTENSION['version'])})</h3>
+          <span class="u-badge-offline">Zero Permissions • Runs Offline</span>
+        </div>
+        <p style="font-size:0.92rem;">Available on the <a data-extension="pallet-max-bid" href="{CHROME_EXTENSION['cws_url']}" target="_blank" rel="noopener">Chrome Web Store</a> ({escape(CHROME_EXTENSION['store_title'])}). Runs the unified GetApexLocal US financial engine directly from your browser toolbar with no account login and no external network requests.</p>
+        <ul class="u-list" style="margin-bottom:12px;">
+          <li><strong>Local Persistence &amp; Reset:</strong> Calculator assumptions are saved locally in browser storage on your device. Click <strong>Reset</strong> inside the extension header at any time to restore defaults.</li>
+          <li><strong>Supported Marketplaces:</strong> eBay US Standard, Whatnot US (6 commission categories across 7 rolling 4-week volume tiers + 2.9% + $0.30 processing), Poshmark US, Mercari US, and Custom rates.</li>
+          <li><strong>Web Equivalent:</strong> Prefer using it in a full browser tab on mobile or desktop? Open the <a href="/tools/pallet-bid-calculator/">web Pallet Max-Bid Calculator</a>.</li>
+        </ul>
+        <p class="muted" style="font-size:0.84rem;margin:0;">Extension questions or bug reports: email <a data-contact-email href="mailto:{SUPPORT_EMAIL}">{SUPPORT_EMAIL}</a>.</p>
+      </div>
     </div>
   </section>
 
@@ -580,7 +605,21 @@ def build_retention_and_core_pages():
       <h1>Release Notes &amp; Update Log</h1>
       <p class="lead">Every software update is uploaded to your Gumroad download library at no extra cost for your purchased major version. Check here to confirm you are running the latest build.</p>
 
-      <div class="u-card" style="margin-top:24px;">
+      <div class="u-card" style="margin-top:24px;border-color:rgba(16,185,129,0.38);">
+        <span class="u-badge-offline" style="align-self:flex-start;margin-bottom:10px;">{escape(CHROME_EXTENSION['updated'])} • Chrome Web Store Release</span>
+        <h2>{escape(CHROME_EXTENSION['name'])} v{escape(CHROME_EXTENSION['version'])} Live on Chrome Web Store</h2>
+        <ul class="u-list" style="margin-bottom:12px;">
+          <li>Published the free Manifest V3 Chrome extension (<a data-extension="pallet-max-bid" href="{CHROME_EXTENSION['cws_url']}" target="_blank" rel="noopener">{escape(CHROME_EXTENSION['store_title'])}</a>) using the unified GetApexLocal US financial model.</li>
+          <li>Requests zero browser permissions (<code>permissions: []</code>, <code>host_permissions: []</code>), makes zero external network requests, and persists calculator inputs locally on your device with a one-click Reset button.</li>
+          <li>Supports eBay US Standard, Whatnot US (all 6 categories &times; 7 rolling 4-week tiers + 2.9% + $0.30 processing), Poshmark US, Mercari US, and Custom fee schedules alongside a full Line-Item Breakdown tab.</li>
+        </ul>
+        <div class="u-btn-row">
+          <a class="u-btn u-btn-primary u-btn-sm" data-extension="pallet-max-bid" href="{CHROME_EXTENSION['cws_url']}" target="_blank" rel="noopener">View on Chrome Web Store &rarr;</a>
+          <a class="u-btn u-btn-secondary u-btn-sm" href="/tools/pallet-bid-calculator/">Open Web Calculator</a>
+        </div>
+      </div>
+
+      <div class="u-card" style="margin-top:20px;">
         <span class="u-badge-offline" style="align-self:flex-start;margin-bottom:10px;">November 27, 2026 • Website &amp; Free Calculators</span>
         <h2>Unified US Financial Engine &amp; Official Whatnot Rolling 4-Week Tiers</h2>
         <ul class="u-list" style="margin-bottom:0;">
@@ -628,7 +667,21 @@ def build_retention_and_core_pages():
       <span class="u-eyebrow">Independent Windows Software Studio</span>
       <h1>About GetApexLocal</h1>
       <p class="lead">GetApexLocal builds focused Windows 10 and Windows 11 desktop utilities sold under straightforward one-time commercial licenses—no mandatory monthly subscriptions or artificial usage credits.</p>
-      <div class="u-card" style="margin-top:24px;">
+      <div class="u-card" style="margin-top:24px;border-color:rgba(16,185,129,0.38);">
+        <span class="u-badge-offline" style="align-self:flex-start;margin-bottom:10px;">{escape(CHROME_EXTENSION['updated'])} • Chrome Web Store Release</span>
+        <h2>{escape(CHROME_EXTENSION['name'])} v{escape(CHROME_EXTENSION['version'])} Live on Chrome Web Store</h2>
+        <ul class="u-list" style="margin-bottom:12px;">
+          <li>Published the free Manifest V3 Chrome extension (<a data-extension="pallet-max-bid" href="{CHROME_EXTENSION['cws_url']}" target="_blank" rel="noopener">{escape(CHROME_EXTENSION['store_title'])}</a>) using the unified GetApexLocal US financial model.</li>
+          <li>Requests zero browser permissions (<code>permissions: []</code>, <code>host_permissions: []</code>), makes zero external network requests, and persists calculator inputs locally on your device with a one-click Reset button.</li>
+          <li>Supports eBay US Standard, Whatnot US (all 6 categories &times; 7 rolling 4-week tiers + 2.9% + $0.30 processing), Poshmark US, Mercari US, and Custom fee schedules alongside a full Line-Item Breakdown tab.</li>
+        </ul>
+        <div class="u-btn-row">
+          <a class="u-btn u-btn-primary u-btn-sm" data-extension="pallet-max-bid" href="{CHROME_EXTENSION['cws_url']}" target="_blank" rel="noopener">View on Chrome Web Store &rarr;</a>
+          <a class="u-btn u-btn-secondary u-btn-sm" href="/tools/pallet-bid-calculator/">Open Web Calculator</a>
+        </div>
+      </div>
+
+      <div class="u-card" style="margin-top:20px;">
         <h2>Our Engineering Principles</h2>
         <ul class="u-list">
           <li><strong>Solve one workflow cleanly:</strong> Each utility targets a repetitive bottleneck—silence removal, 9:16 split-screen rendering, liquidation manifest cleaning, Whatnot/eBay CSV prep, CSV deduplication, or prospect pixel scanning—without bloated enterprise overhead.</li>
@@ -798,8 +851,8 @@ document.getElementById('supportForm').addEventListener('submit', function(e) {{
           <li><strong>Offline Core with Optional User-Triggered Lookups:</strong> ClipBounty Studio (optional BYO OpenAI/Groq API key) and PalletProfit Pro (optional public Google Sheets URL fetch) only contact third-party services if you explicitly use those optional features; ShowBuilder Pro uses a built-in local UPC/ASIN catalog and local Windows profile storage rather than querying external cloud barcode databases.</li>
           <li><strong>Direct Local Web Scanner:</strong> AgencyPixel Hunter Pro connects directly from your Windows PC to the public target websites you provide in your CSV/TXT list; your input lists and enriched exports stay solely on your local storage.</li>
         </ul>
-        <h2>2. Browser Calculators</h2>
-        <p>All interactive calculators on GetApexLocal.com execute strictly client-side in your web browser. Numbers or text you enter are never sent to our servers. Our browser extensions (including Pallet Max-Bid Calculator by GetApexLocal) request zero browser permissions, do not collect or transmit user data, and store calculator inputs locally in browser storage on your device.</p>
+        <h2>2. Browser Calculators &amp; Chrome Extension</h2>
+        <p>All interactive calculators on GetApexLocal.com execute strictly client-side in your web browser. Numbers or text you enter are never sent to our servers. Our free Chrome Web Store extension (<a data-extension="pallet-max-bid" href="{CHROME_EXTENSION['cws_url']}" target="_blank" rel="noopener">{escape(CHROME_EXTENSION['store_title'])}</a>) requests zero browser permissions, does not collect or transmit user data, and stores calculator inputs locally in browser storage on your device.</p>
         <h2>3. Website Analytics &amp; Checkout</h2>
         <p>GetApexLocal.com uses Google Analytics 4 (with IP anonymization enabled) to measure page views, free-tool engagement, and outbound checkout button clicks. Payments, billing details, VAT/sales tax, and download delivery are processed exclusively by Gumroad under <a href="https://gumroad.com/privacy" target="_blank" rel="noopener">Gumroad's Privacy Policy</a>. We do not collect or store payment card numbers.</p>
         <h2>4. Email Communications &amp; Consent</h2>
@@ -820,7 +873,7 @@ document.getElementById('supportForm').addEventListener('submit', function(e) {{
     )
     partners_html = render_head(
         title=f"Affiliate Partner Program (50% Commission via Gumroad) | {BRAND_NAME}",
-        description="Earn 50% commission promoting practical one-time-priced Windows utilities from GetApexLocal via Gumroad Affiliates. Transparent payouts and real UI media kit.",
+        description="Earn 50% commission promoting practical one-time-priced Windows utilities from GetApexLocal via Gumroad Affiliates. Transparent payouts and real UI product demos.",
         canonical_path="/partners"
     ) + render_header("partners") + f"""
 <main id="main-content">
@@ -832,7 +885,7 @@ document.getElementById('supportForm').addEventListener('submit', function(e) {{
       <p class="lead" style="max-width:740px;">Recommend practical, one-time-priced Windows desktop utilities to video creators, liquidation resellers, and agency operators. Affiliates earn 50% per referred sale tracked and paid directly through Gumroad.</p>
       <div class="u-btn-row" style="margin-top:20px;">
         <a class="u-btn u-btn-primary" data-product="affiliate" href="{AFFILIATE_URL}" target="_blank" rel="noopener">Apply via Gumroad Affiliates &rarr;</a>
-        <a class="u-btn u-btn-secondary" href="/assets/media/Apex_Local_Labs_Affiliate_Media_Kit.zip">Download Real UI Media Kit (.zip)</a>
+        <a class="u-btn u-btn-secondary" href="/#demos">Inspect Real Product Demos &amp; UI &rarr;</a>
       </div>
 
       <div class="u-grid-2" style="margin-top:36px;align-items:start;">

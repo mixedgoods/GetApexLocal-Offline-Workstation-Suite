@@ -12,7 +12,7 @@ sys.path.insert(0, str(Path(__file__).parent))
 from site_data import (
     SITE_URL, BRAND_NAME, SUPPORT_EMAIL, BUNDLE_PRICE, INDIVIDUAL_TOTAL,
     BUNDLE_SAVINGS, BUNDLE_URL, LICENSE_SUMMARY_SHORT, REFUND_POLICY_SUMMARY,
-    PRODUCTS, PRODUCTS_BY_ID, LAST_UPDATED
+    CHROME_EXTENSION, PRODUCTS, PRODUCTS_BY_ID, LAST_UPDATED
 )
 
 REPO = Path(__file__).resolve().parent.parent
@@ -777,6 +777,10 @@ def rebuild_sitemap_and_feeds():
 - Support & Onboarding (Verified SHA-256 Checksums): {SITE_URL}/support | {SUPPORT_EMAIL}
 - Release Notes: {SITE_URL}/updates
 - Free Browser Tools (Unified US Pallet & Whatnot Tiered Fee Calculators): {SITE_URL}/free
+
+## Free Chrome Extension (Live on Chrome Web Store)
+- {CHROME_EXTENSION['store_title']} (v{CHROME_EXTENSION['version']}, Free, Updated {CHROME_EXTENSION['updated']}): {CHROME_EXTENSION['cws_url']}
+- Scope & Privacy: Offline Manifest V3 Chrome extension requesting zero permissions and zero host permissions; calculates liquidation pallet max bids, net proceeds, Whatnot/eBay/Poshmark/Mercari US fees, profit, ROI, and line-item breakdowns locally in the popup with local device persistence.
 """
     (DOCS / "llms.txt").write_text(llms_txt, encoding="utf-8")
     (DOCS / "llms-full.txt").write_text(llms_txt, encoding="utf-8")

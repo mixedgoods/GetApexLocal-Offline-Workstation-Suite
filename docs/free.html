@@ -74,7 +74,7 @@
       <a href="/support">Support &amp; Docs</a>
       <a href="/updates">Updates</a>
       <a href="/partners">Affiliates</a>
-      <a class="u-nav-cta" data-product="bundle" href="https://apexlocallabs.gumroad.com/l/apex-pro-bundle?wanted=true" target="_blank" rel="noopener">All-6 Toolkit ($179)</a>
+      <a class="u-nav-cta" data-product="bundle" href="https://apexlocallabs.gumroad.com/l/apex-pro-bundle" target="_blank" rel="noopener">All-6 Toolkit ($179)</a>
     </nav>
   </div>
 </header>
@@ -87,6 +87,7 @@
       <p class="lead" style="max-width:760px;">Every calculator below runs locally inside your browser—nothing you type is uploaded to our servers. All pallet and Whatnot calculators share one unified, verified US financial engine.</p>
       <div class="u-btn-row" style="margin-top:16px;">
         <a class="u-btn u-btn-primary u-btn-sm" href="#pallet-tool">Pallet Max-Bid Calculator</a>
+        <a class="u-btn u-btn-secondary u-btn-sm" data-extension="pallet-max-bid" href="https://chromewebstore.google.com/detail/pallet-max-bid-calculator/cjcmaccbglfahanbilpjijinimemhcfb" target="_blank" rel="noopener">Chrome Extension (Free) &rarr;</a>
         <a class="u-btn u-btn-secondary u-btn-sm" href="#whatnot-tool">Whatnot US Tiered Fee Calculator</a>
         <a class="u-btn u-btn-secondary u-btn-sm" href="#csv-tool">Quick CSV &amp; Email Cleaner</a>
         <a class="u-btn u-btn-ghost u-btn-sm" href="/free-video-silence-estimator">Video Silence Estimator</a>
@@ -101,6 +102,36 @@
       <p class="muted" style="margin-top:14px;font-size:0.88rem;">
         Want to clean and value a full 1,000+ row B-Stock or Amazon return manifest CSV offline on Windows? See <a href="/palletprofit-pro">PalletProfit Pro ($39 one-time)</a>.
       </p>
+      <div style="margin-top:20px;">
+        <div class="u-card" style="border-color:rgba(16,185,129,0.38);">
+  <div class="u-grid-2" style="align-items:center;gap:24px;">
+    <div class="u-card-media" style="margin-bottom:0;" role="button" tabindex="0"
+         aria-label="Inspect full Pallet Max-Bid Calculator Chrome extension screenshot"
+         onclick="openUiLightbox(&quot;/assets/media/pallet-max-bid-extension.png&quot;, &quot;Pallet Max-Bid Calculator&quot;, &quot;Chrome Extension v1.0.0 (Free)&quot;, &quot;Free offline Manifest V3 Chrome extension for liquidation pallet max-bid, freight, buyer&#x27;s premium, Whatnot/eBay US fee, and target ROI calculations.&quot;, &quot;https://chromewebstore.google.com/detail/pallet-max-bid-calculator/cjcmaccbglfahanbilpjijinimemhcfb&quot;, &quot;Add to Chrome \u2014 Free&quot;)"
+         onkeydown="if(event.key==='Enter'||event.key===' '){event.preventDefault();this.click();}">
+      <img src="/assets/media/pallet-max-bid-extension.webp" alt="Pallet Max-Bid Calculator by Apex Local Labs Chrome extension popup showing liquidation max-bid calculator and inputs" loading="lazy" decoding="async" width="1280" height="800">
+      <span class="u-zoom-hint">Inspect Extension UI</span>
+    </div>
+    <div>
+      <div style="display:flex;flex-wrap:wrap;gap:8px;margin-bottom:10px;">
+        <span class="u-badge-offline">Chrome Web Store • Free (v1.0.0)</span>
+        <span class="u-badge-subtle">Zero Permissions • Offline MV3</span>
+      </div>
+      <h3 style="margin-bottom:8px;">Pallet Max-Bid Calculator — Free Chrome Extension</h3>
+      <p style="font-size:0.93rem;">Run the exact same unified GetApexLocal US financial model directly from your Chrome toolbar before a liquidation auction timer runs out.</p>
+      <ul class="u-list" style="margin-bottom:14px;">
+        <li>100% offline Manifest V3 popup with zero permissions and zero network calls</li>
+        <li>Models eBay US, Whatnot US (6 categories &times; 7 rolling 4-week tiers), Poshmark, Mercari &amp; Custom fees</li>
+        <li>Computes Max Safe Bid, Net Proceeds, Profit, ROI, and line-item breakdown with local persistence</li>
+      </ul>
+      <div class="u-btn-row">
+        <a class="u-btn u-btn-primary u-btn-sm" data-extension="pallet-max-bid" href="https://chromewebstore.google.com/detail/pallet-max-bid-calculator/cjcmaccbglfahanbilpjijinimemhcfb" target="_blank" rel="noopener">Add to Chrome (Free) &rarr;</a>
+        <a class="u-btn u-btn-secondary u-btn-sm" href="/tools/pallet-bid-calculator/">Open Web Calculator &rarr;</a>
+      </div>
+    </div>
+  </div>
+</div>
+      </div>
     </div>
   </section>
 
@@ -150,23 +181,17 @@
     <div class="u-container">
       <div class="u-calc-shell">
         <span class="u-eyebrow" style="margin-bottom:8px;">Client-Side Preview • Up to 1,000 Rows in Browser</span>
-        <h3>Quick Browser Lead List Deduplicator, CSV &amp; Phone Cleaner</h3>
-        <p class="muted" style="font-size:0.9rem;">Paste single emails or multi-column CSV/TSV rows below to deduplicate case-insensitively, normalize US 10-digit phone numbers to <code>(XXX) XXX-XXXX</code>, strip broken symbols, and skip malformed emails directly in your browser. For 50,000+ row files, see <a href="/datascrubber-pro">DataScrubber Pro ($39)</a> or the standalone <a href="/free-phone-email-formatter">Phone &amp; Email Formatter</a>.</p>
-        <div class="u-btn-row" style="margin-top:12px;">
-          <button type="button" class="u-btn u-btn-ghost u-btn-sm" onclick="loadCsvPreset('csv')">Preset: Multi-Column Lead CSV</button>
-          <button type="button" class="u-btn u-btn-ghost u-btn-sm" onclick="loadCsvPreset('emails')">Preset: Email List</button>
-          <button type="button" class="u-btn u-btn-ghost u-btn-sm" onclick="clearCsvInput()">Clear</button>
-        </div>
+        <h3>Quick Browser Lead List Deduplicator &amp; Syntax Checker</h3>
+        <p class="muted" style="font-size:0.9rem;">Paste raw emails or CSV lines below to deduplicate case-insensitively, strip whitespace, and flag malformed syntax directly in your browser. For 50,000+ row files with name/company/phone normalization, see <a href="/datascrubber-pro">DataScrubber Pro ($39)</a>.</p>
         <div class="u-grid-2" style="margin-top:16px;">
           <div class="u-field">
-            <label for="rawCsvInput">Raw Emails, Phones, or Multi-Column CSV/TSV (Up to 1,000 rows)</label>
-            <textarea id="rawCsvInput" rows="7" placeholder="Paste email list or CSV rows here...">name,email,phone,company
-John Doe,JOHN@ACME.COM,+1-555.234.5678,"Acme, Inc."
-John Doe,john@acme.com,(555) 234-5678,"Acme, Inc."
-Sarah Lee,  sarah@growth.io  ,8005550199,Growth LLC™
-Bad Row,not-an-email@@bad,555-000-1111,Bad Co
-Ops Team,ops@example.org,1 (888) 444-9876,Example—Org
-Ops Dup,OPS@EXAMPLE.ORG,888.444.9876,Example Org</textarea>
+            <label for="rawCsvInput">Raw Emails or Lines (One per line)</label>
+            <textarea id="rawCsvInput" rows="7" placeholder="Paste email list here...">JOHN@ACME.COM
+john@acme.com
+  sarah@growth.io  
+not-an-email@@bad
+ops@example.org
+ops@example.org</textarea>
           </div>
           <div class="u-field">
             <label for="cleanCsvOutput">Cleaned Unique Output</label>
@@ -176,12 +201,8 @@ Ops Dup,OPS@EXAMPLE.ORG,888.444.9876,Example Org</textarea>
         <div class="u-btn-row" style="margin-top:14px;">
           <button type="button" class="u-btn u-btn-primary u-btn-sm" onclick="runQuickScrub()">Clean &amp; Deduplicate</button>
           <button type="button" class="u-btn u-btn-secondary u-btn-sm" onclick="copyCleanOutput()">Copy Clean Output</button>
-          <button type="button" class="u-btn u-btn-secondary u-btn-sm" onclick="downloadCleanCsv()">Download Clean CSV</button>
           <span id="scrubStats" class="muted" style="font-size:0.88rem;"></span>
         </div>
-        <p class="muted" style="margin-top:12px;margin-bottom:0;font-size:0.86rem;">
-          Related tools: <a href="/free-phone-email-formatter">Dedicated US Phone &amp; Email Formatter</a> • <a href="/tools/csv-bounce-estimator/">CSV Bounce Savings Estimator</a> • <a href="/clean-large-csv-guide">50k+ CSV Cleaning Guide</a> • <a href="/datascrubber-pro">DataScrubber Pro ($39)</a>
-        </p>
       </div>
     </div>
   </section>
@@ -228,172 +249,31 @@ Ops Dup,OPS@EXAMPLE.ORG,888.444.9876,Example Org</textarea>
   </section>
 </main>
 <script>
-function parseDelimitedRow(line, delim) {
-  if (delim === '\t') {
-    return line.split('\t').map(function(c) { return c.trim(); });
-  }
-  var cells = [];
-  var cur = '';
-  var inQuotes = false;
-  for (var i = 0; i < line.length; i++) {
-    var ch = line[i];
-    if (ch === '"') {
-      if (inQuotes && line[i + 1] === '"') { cur += '"'; i++; }
-      else { inQuotes = !inQuotes; }
-    } else if (ch === delim && !inQuotes) {
-      cells.push(cur.trim());
-      cur = '';
-    } else {
-      cur += ch;
-    }
-  }
-  cells.push(cur.trim());
-  return cells;
-}
-
-function serializeCsvRow(cells) {
-  return cells.map(function(c) {
-    var s = String(c);
-    if (s.indexOf(',') !== -1 || s.indexOf('"') !== -1) {
-      return '"' + s.replace(/"/g, '""') + '"';
-    }
-    return s;
-  }).join(', ');
-}
-
-function normalizeCellText(val) {
-  return String(val || '')
-    .replace(/[\u200B-\u200D\uFEFF]/g, '')
-    .replace(/—/g, '-')
-    .replace(/[™©®Ã]/g, '')
-    .replace(/\s+/g, ' ')
-    .trim();
-}
-
-function formatUsPhoneInCell(val) {
-  var digits = val.replace(/\D/g, '');
-  if (digits.length === 11 && digits.charAt(0) === '1') digits = digits.slice(1);
-  if (digits.length === 10 && /^[\d\s().+-]+$/.test(val)) {
-    return '(' + digits.slice(0, 3) + ') ' + digits.slice(3, 6) + '-' + digits.slice(6);
-  }
-  return val.replace(/(?:\+?1[-.\s]?)?\(?(\d{3})\)?[-.\s]?(\d{3})[-.\s]?(\d{4})/g, '($1) $2-$3');
-}
-
 function runQuickScrub() {
-  var rawText = document.getElementById('rawCsvInput').value || '';
-  var raw = rawText.split(/\r?\n/).filter(function(l) { return l.trim().length > 0; }).slice(0, 1000);
+  var raw = (document.getElementById('rawCsvInput').value || '').split(/\r?\n/);
   var seen = Object.create(null);
   var clean = [];
   var dupes = 0, invalid = 0;
-  var emailRe = /^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/;
-  var hasTab = raw.some(function(l) { return l.indexOf('\t') !== -1; });
-  var hasComma = raw.some(function(l) { return l.indexOf(',') !== -1; });
-  var delim = hasTab ? '\t' : (hasComma ? ',' : null);
-
+  var emailRe = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
   for (var i = 0; i < raw.length; i++) {
-    var rawLine = raw[i];
-    if (!delim) {
-      var cell = normalizeCellText(rawLine);
-      if (!cell) continue;
-      if (cell.indexOf('@') !== -1) {
-        var lowerEmail = cell.toLowerCase();
-        if (!emailRe.test(lowerEmail)) { invalid++; continue; }
-        if (seen[lowerEmail]) { dupes++; continue; }
-        seen[lowerEmail] = true;
-        clean.push(lowerEmail);
-      } else {
-        var formatted = formatUsPhoneInCell(cell);
-        var key = formatted.toLowerCase();
-        if (seen[key]) { dupes++; continue; }
-        seen[key] = true;
-        clean.push(formatted);
-      }
-      continue;
-    }
-
-    var cells = parseDelimitedRow(rawLine, delim).map(normalizeCellText);
-    if (i === 0 && cells.length > 1) {
-      var looksLikeHeader = cells.every(function(c) {
-        var d = c.replace(/\D/g, '');
-        return c.indexOf('@') === -1 && d.length < 7;
-      });
-      if (looksLikeHeader) {
-        clean.push(serializeCsvRow(cells));
-        continue;
-      }
-    }
-
-    var rowInvalid = false;
-    var rowEmailKey = null;
-    for (var c = 0; c < cells.length; c++) {
-      var val = cells[c];
-      if (!val) continue;
-      if (val.indexOf('@') !== -1) {
-        var em = val.toLowerCase();
-        if (!emailRe.test(em)) {
-          rowInvalid = true;
-          break;
-        }
-        cells[c] = em;
-        if (!rowEmailKey) rowEmailKey = em;
-      } else {
-        cells[c] = formatUsPhoneInCell(val);
-      }
-    }
-    if (rowInvalid) { invalid++; continue; }
-
-    var dedupeKey = rowEmailKey || cells.join('|').toLowerCase();
-    if (seen[dedupeKey]) { dupes++; continue; }
-    seen[dedupeKey] = true;
-    clean.push(serializeCsvRow(cells));
+    var line = raw[i].trim().toLowerCase();
+    if (!line) continue;
+    if (!emailRe.test(line)) { invalid++; continue; }
+    if (seen[line]) { dupes++; continue; }
+    seen[line] = true;
+    clean.push(line);
   }
-
   document.getElementById('cleanCsvOutput').value = clean.join('\n');
-  var dataCount = clean.length;
   document.getElementById('scrubStats').textContent =
-    dataCount + ' clean line(s) • ' + dupes + ' duplicates removed • ' + invalid + ' invalid skipped';
+    clean.length + ' clean unique • ' + dupes + ' duplicates removed • ' + invalid + ' invalid syntax skipped';
   if (window.ApexAnalytics) window.ApexAnalytics.trackToolUse('browser_csv_scrubber');
 }
-
-function loadCsvPreset(kind) {
-  var box = document.getElementById('rawCsvInput');
-  if (!box) return;
-  if (kind === 'emails') {
-    box.value = 'JOHN@ACME.COM\njohn@acme.com\n  sarah@growth.io  \nnot-an-email@@bad\nops@example.org\nOPS@EXAMPLE.ORG';
-  } else {
-    box.value = 'name,email,phone,company\nJohn Doe,JOHN@ACME.COM,+1-555.234.5678,"Acme, Inc."\nJohn Doe,john@acme.com,(555) 234-5678,"Acme, Inc."\nSarah Lee,  sarah@growth.io  ,8005550199,Growth LLC™\nBad Row,not-an-email@@bad,555-000-1111,Bad Co\nOps Team,ops@example.org,1 (888) 444-9876,Example—Org\nOps Dup,OPS@EXAMPLE.ORG,888.444.9876,Example Org';
-  }
-  runQuickScrub();
-}
-
-function clearCsvInput() {
-  var box = document.getElementById('rawCsvInput');
-  var out = document.getElementById('cleanCsvOutput');
-  if (box) box.value = '';
-  if (out) out.value = '';
-  document.getElementById('scrubStats').textContent = 'Cleared';
-}
-
 function copyCleanOutput() {
   var out = document.getElementById('cleanCsvOutput');
   if (out && out.value && navigator.clipboard) {
     navigator.clipboard.writeText(out.value);
     document.getElementById('scrubStats').textContent += ' (Copied!)';
   }
-}
-
-function downloadCleanCsv() {
-  var out = document.getElementById('cleanCsvOutput');
-  if (!out || !out.value) return;
-  var blob = new Blob([out.value + '\n'], { type: 'text/csv;charset=utf-8;' });
-  var url = URL.createObjectURL(blob);
-  var a = document.createElement('a');
-  a.href = url;
-  a.download = 'cleaned-leads-preview.csv';
-  document.body.appendChild(a);
-  a.click();
-  document.body.removeChild(a);
-  URL.revokeObjectURL(url);
 }
 document.addEventListener('DOMContentLoaded', function() {
   if (window.ApexCalcUI) {
@@ -450,6 +330,7 @@ document.addEventListener('DOMContentLoaded', function() {
         <ul>
           <li><a href="/free">All Free Browser Tools</a></li>
           <li><a href="/tools/pallet-bid-calculator/">Pallet Max-Bid Calculator</a></li>
+          <li><a data-extension="pallet-max-bid" href="https://chromewebstore.google.com/detail/pallet-max-bid-calculator/cjcmaccbglfahanbilpjijinimemhcfb" target="_blank" rel="noopener">Chrome Extension (Pallet Max-Bid)</a></li>
           <li><a href="/ebay-whatnot-fee-calculator">Whatnot &amp; eBay Fee Calculator</a></li>
           <li><a href="/b-stock-manifest-guide">B-Stock Manifest Guide</a></li>
           <li><a href="/clean-large-csv-guide">Large CSV Cleaning Guide</a></li>

@@ -2,14 +2,14 @@
 > Practical Windows 10 & 11 (64-bit) desktop utilities sold under perpetual multi-PC commercial licenses. No mandatory subscriptions.
 
 ## Pricing (Verified 2026-11-27)
-- CutFlow Pro (v1.0): $49 one-time — https://apexlocallabs.gumroad.com/l/cutflow-pro?wanted=true
-- ClipBounty Studio (v1.0): $49 one-time — https://apexlocallabs.gumroad.com/l/clipbounty-studio?wanted=true
-- PalletProfit Pro (v1.1.1): $39 one-time — https://apexlocallabs.gumroad.com/l/palletprofit-pro?wanted=true
-- ShowBuilder Pro (v1.0): $49 one-time — https://apexlocallabs.gumroad.com/l/showbuilder-pro?wanted=true
-- DataScrubber Pro (v1.0): $39 one-time — https://apexlocallabs.gumroad.com/l/datascrubber-pro?wanted=true
-- AgencyPixel Hunter Pro (v2.4.0): $59 one-time — https://apexlocallabs.gumroad.com/l/agencypixel-hunter-pro?wanted=true
+- CutFlow Pro (v1.0): $49 one-time — https://apexlocallabs.gumroad.com/l/cutflow-pro
+- ClipBounty Studio (v1.0): $49 one-time — https://apexlocallabs.gumroad.com/l/clipbounty-studio
+- PalletProfit Pro (v1.1.1): $39 one-time — https://apexlocallabs.gumroad.com/l/palletprofit-pro
+- ShowBuilder Pro (v1.0): $49 one-time — https://apexlocallabs.gumroad.com/l/showbuilder-pro
+- DataScrubber Pro (v1.0): $39 one-time — https://apexlocallabs.gumroad.com/l/datascrubber-pro
+- AgencyPixel Hunter Pro (v2.4.0): $59 one-time — https://apexlocallabs.gumroad.com/l/agencypixel-hunter-pro
 - Individual Total: $284
-- Complete 6-Product Windows Toolkit: $179 one-time (Save $105) — https://apexlocallabs.gumroad.com/l/apex-pro-bundle?wanted=true
+- Complete 6-Product Windows Toolkit: $179 one-time (Save $105) — https://apexlocallabs.gumroad.com/l/apex-pro-bundle
 
 ## Networking & Privacy Scope (Accurate per App)
 - 100% Offline: CutFlow Pro, DataScrubber Pro (zero network calls during file processing).
@@ -31,3 +31,7 @@
 - Support & Onboarding (Verified SHA-256 Checksums): https://getapexlocal.com/support | support@getapexlocal.com
 - Release Notes: https://getapexlocal.com/updates
 - Free Browser Tools (Unified US Pallet & Whatnot Tiered Fee Calculators): https://getapexlocal.com/free
+
+## Free Chrome Extension (Live on Chrome Web Store)
+- Pallet Max-Bid Calculator by Apex Local Labs (v1.0.0, Free, Updated December 11, 2026): https://chromewebstore.google.com/detail/pallet-max-bid-calculator/cjcmaccbglfahanbilpjijinimemhcfb
+- Scope & Privacy: Offline Manifest V3 Chrome extension requesting zero permissions and zero host permissions; calculates liquidation pallet max bids, net proceeds, Whatnot/eBay/Poshmark/Mercari US fees, profit, ROI, and line-item breakdowns locally in the popup with local device persistence.

@@ -98,6 +98,9 @@ function createSandbox(options) {
       if (sel === "a[data-product]") {
         return normalizedAnchors.filter((a) => a.getAttribute("data-product") !== null);
       }
+      if (sel === "a[data-extension]") {
+        return normalizedAnchors.filter((a) => a.getAttribute("data-extension") !== null);
+      }
       return [];
     },
     getElementById() {
@@ -450,6 +453,29 @@ test("17. buildEcommercePayload safely returns null for unknown or incomplete pr
   assert.strictEqual(sb.window.ApexAnalytics.buildEcommercePayload("nonexistent"), null);
   assert.strictEqual(sb.window.ApexAnalytics.buildEcommercePayload(""), null);
   assert.strictEqual(sb.window.ApexAnalytics.buildEcommercePayload(null), null);
+});
+
+test("18. Chrome Web Store extension links sync href and emit chrome_extension_click without begin_checkout or purchase", () => {
+  const expectedUrl = "https://chromewebstore.google.com/detail/pallet-max-bid-calculator/cjcmaccbglfahanbilpjijinimemhcfb";
+  const sb = createSandbox({
+    pathname: "/tools/pallet-bid-calculator/",
+    anchors: [
+      {
+        attrs: { "data-extension": "pallet-max-bid", href: "https://chromewebstore.google.com/" },
+        textContent: "Add to Chrome — Free →"
+      }
+    ]
+  });
+  assert.strictEqual(sb.anchors[0].getAttribute("href"), expectedUrl);
+  const res = sb.clickAnchor(0);
+  assert.strictEqual(res.defaultPrevented, false);
+  const events = sb.getEvents();
+  const extClicks = events.filter((e) => e.name === "chrome_extension_click");
+  assert.strictEqual(extClicks.length, 1);
+  assert.strictEqual(extClicks[0].params.extension_id, "cjcmaccbglfahanbilpjijinimemhcfb");
+  assert.strictEqual(extClicks[0].params.destination_url, expectedUrl);
+  assert.strictEqual(events.filter((e) => e.name === "begin_checkout").length, 0);
+  assert.strictEqual(events.filter((e) => e.name === "purchase").length, 0);
 });
 
 console.log(`\nALL ${passed} ANALYTICS REGRESSION TESTS PASSED.`);

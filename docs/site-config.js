@@ -33,6 +33,16 @@ window.GETAPEXLOCAL_CONFIG = {
   // Pricing totals (single source of truth)
   individualTotal: 284,
 
+  extensions: {
+    "pallet-max-bid": {
+      id: "cjcmaccbglfahanbilpjijinimemhcfb",
+      name: "Pallet Max-Bid Calculator",
+      storeTitle: "Pallet Max-Bid Calculator by Apex Local Labs",
+      version: "1.0.0",
+      chromeWebStoreUrl: "https://chromewebstore.google.com/detail/pallet-max-bid-calculator/cjcmaccbglfahanbilpjijinimemhcfb"
+    }
+  },
+
   products: {
     bundle: {
       id: "bundle",
@@ -278,6 +288,16 @@ window.GETAPEXLOCAL_CONFIG = {
       }
     }
 
+    // Sync Chrome Web Store extension links from single source of truth
+    var extLinks = document.querySelectorAll("a[data-extension]");
+    for (var eIdx = 0; eIdx < extLinks.length; eIdx++) {
+      var extEl = extLinks[eIdx];
+      var extKey = extEl.getAttribute("data-extension");
+      if (cfg.extensions && cfg.extensions[extKey] && cfg.extensions[extKey].chromeWebStoreUrl) {
+        extEl.setAttribute("href", cfg.extensions[extKey].chromeWebStoreUrl);
+      }
+    }
+
     // Sync contact email nodes
     var email = cfg.ownerContactEmail || "support@getapexlocal.com";
     var emailNodes = document.querySelectorAll("[data-contact-email]");
@@ -338,6 +358,20 @@ window.GETAPEXLOCAL_CONFIG = {
       var href = a.getAttribute("href") || "";
       if (href.indexOf("mailto:") === 0) {
         trackSupportRequest("mailto", a.getAttribute("data-support-topic") || "direct_email");
+        return;
+      }
+      var extAttr = a.getAttribute("data-extension");
+      if (extAttr || href.indexOf("chromewebstore.google.com") !== -1) {
+        var extMeta = cfg.extensions && extAttr ? cfg.extensions[extAttr] : null;
+        sendEvent("chrome_extension_click", {
+          event_category: "engagement",
+          extension_key: extAttr || "pallet-max-bid",
+          extension_id: extMeta ? extMeta.id : "cjcmaccbglfahanbilpjijinimemhcfb",
+          extension_name: extMeta ? extMeta.name : "Pallet Max-Bid Calculator",
+          link_label: (a.textContent || "").trim().replace(/\s+/g, " ").slice(0, 90),
+          destination_url: a.href || href,
+          source_page: window.location.pathname
+        });
         return;
       }
       if (href.indexOf("gumroad.com") === -1) return;

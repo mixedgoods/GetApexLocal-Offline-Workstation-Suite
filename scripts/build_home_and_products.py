@@ -7,8 +7,9 @@ sys.path.insert(0, str(Path(__file__).parent))
 from site_data import (
     SITE_URL, BRAND_NAME, SUPPORT_EMAIL, BUNDLE_PRICE, INDIVIDUAL_TOTAL,
     BUNDLE_SAVINGS, BUNDLE_URL, REFUND_POLICY_TITLE, REFUND_POLICY_SUMMARY,
-    LICENSE_SUMMARY_SHORT, PRODUCTS, PRODUCTS_BY_ID, AUDIENCES, LAST_UPDATED,
-    render_head, render_header, render_footer
+    LICENSE_SUMMARY_SHORT, CHROME_EXTENSION, PRODUCTS, PRODUCTS_BY_ID,
+    AUDIENCES, LAST_UPDATED, render_head, render_header, render_footer,
+    render_chrome_extension_card
 )
 
 DOCS = Path(__file__).resolve().parent.parent / "docs"
@@ -281,8 +282,12 @@ def build_homepage():
       </div>
       <div id="home-pallet-calc"></div>
       <div class="u-btn-row" style="margin-top:18px;">
+        <a class="u-btn u-btn-primary u-btn-sm" data-extension="pallet-max-bid" href="{CHROME_EXTENSION['cws_url']}" target="_blank" rel="noopener">Install Free Chrome Extension &rarr;</a>
         <a class="u-btn u-btn-secondary u-btn-sm" href="/free">Open All Free Browser Tools &rarr;</a>
         <a class="u-btn u-btn-ghost u-btn-sm" href="/ebay-whatnot-fee-calculator">Open Whatnot US Tiered Fee Calculator &rarr;</a>
+      </div>
+      <div style="margin-top:22px;">
+        {render_chrome_extension_card("home")}
       </div>
     </div>
   </section>
@@ -387,7 +392,7 @@ def build_homepage():
       <div class="u-grid-3">
         <div class="u-card">
           <h3>Test the Exact Math Free</h3>
-          <p style="font-size:0.92rem;">Use our free browser pallet max-bid calculator, Whatnot US tiered fee calculator, silence estimator, and CSV formatter with zero signup required.</p>
+          <p style="font-size:0.92rem;">Use our free browser pallet max-bid calculator, Chrome Web Store extension, Whatnot US tiered fee calculator, silence estimator, and CSV formatter with zero signup required.</p>
           <a href="/free" style="font-weight:700;margin-top:auto;">Open Free Browser Tools &rarr;</a>
         </div>
         <div class="u-card">
