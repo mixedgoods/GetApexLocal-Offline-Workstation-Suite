@@ -26,7 +26,7 @@ def render_product_card(p):
        aria-label="Inspect full {escape(p['name'])} interface screenshot"
        onclick="openUiLightbox('{p['screenshot']}', '{escape(p['name'])}', '{escape(p['version'])}', '{escape(p['tagline'])}', '{p['gumroad_url']}', 'Buy {escape(p['name'])} (${p['price']})')"
        onkeydown="if(event.key==='Enter'||event.key===' '){{event.preventDefault();this.click();}}">
-    <img src="{p['screenshot']}" alt="{escape(p['screenshot_alt'])}" loading="lazy" decoding="async" width="960" height="600">
+    <img src="{p['screenshot']}" alt="{escape(p['screenshot_alt'])}" loading="lazy" decoding="async" width="1536" height="960">
     <span class="u-zoom-hint">Inspect UI</span>
   </div>
   <h3><a href="/{p['slug']}" style="color:#fff;">{escape(p['name'])} <span class="muted" style="font-size:0.82rem;font-weight:600;">{escape(p['version'])}</span></a></h3>
@@ -202,9 +202,9 @@ def build_homepage():
               <span class="u-badge-offline">100% Offline</span>
             </div>
             <div class="u-card-media" style="margin-bottom:12px;" role="button" tabindex="0"
-                 onclick="openUiLightbox('/assets/media/cutflow-ui.webp', 'CutFlow Pro', 'v1.0', 'Local silence removal and -14 LUFS audio leveling on Windows.', 'https://apexlocallabs.gumroad.com/l/cutflow-pro', 'Buy CutFlow Pro ($49)')"
+                 onclick="openUiLightbox('/assets/media/cutflow-hero-windows-v2.webp', 'CutFlow Pro', 'v1.0', 'Local silence removal and -14 LUFS audio leveling on Windows.', 'https://apexlocallabs.gumroad.com/l/cutflow-pro', 'Buy CutFlow Pro ($49)')"
                  onkeydown="if(event.key==='Enter'||event.key===' '){{event.preventDefault();this.click();}}">
-              <img src="/assets/media/cutflow-ui.webp" alt="CutFlow Pro Windows desktop software interface" width="948" height="796" fetchpriority="high" decoding="async">
+              <img src="/assets/media/cutflow-hero-windows-v2.webp" alt="CutFlow Pro Windows desktop software interface" width="1536" height="960" fetchpriority="high" decoding="async">
               <span class="u-zoom-hint">Click to inspect UI</span>
             </div>
             <div style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:8px;padding:0 4px;">
@@ -581,7 +581,7 @@ def build_product_page(p):
           <div class="u-card-media" style="margin-bottom:10px;" role="button" tabindex="0"
                onclick="openUiLightbox('{p['screenshot']}', '{escape(p['name'])}', '{escape(p['version'])}', '{escape(p['tagline'])}', '{p['gumroad_url']}', 'Buy {escape(p['name'])} (${p['price']})')"
                onkeydown="if(event.key==='Enter'||event.key===' '){{event.preventDefault();this.click();}}">
-            <img src="{p['screenshot']}" alt="{escape(p['screenshot_alt'])}" width="960" height="640" fetchpriority="high" decoding="async">
+            <img src="{p['screenshot']}" alt="{escape(p['screenshot_alt'])}" width="1536" height="960" fetchpriority="high" decoding="async">
             <span class="u-zoom-hint">Click to inspect full UI</span>
           </div>
           <p class="muted" style="font-size:0.83rem;margin:0;padding:0 4px;">Actual Windows desktop screenshot of {escape(p['name'])} {escape(p['version'])}.</p>
