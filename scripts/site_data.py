@@ -481,7 +481,7 @@ def render_head(title, description, canonical_path, extra_head="", jsonld_graph=
   <meta name="twitter:title" content="{escape(title)}">
   <meta name="twitter:description" content="{escape(description)}">
   <meta name="twitter:image" content="{OG_IMAGE}">
-  <link rel="stylesheet" href="/assets/unified.css">
+  <link rel="stylesheet" href="/assets/unified.css?v=20261212">
   <script defer src="/site-config.js"></script>
   {ld_html}
   {extra_head}
