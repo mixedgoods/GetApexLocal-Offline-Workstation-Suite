@@ -487,6 +487,21 @@ def render_head(title, description, canonical_path, extra_head="", jsonld_graph=
   {extra_head}
 </head>"""
 
+def render_header_ext_cta():
+    return f"""<a class="u-header-ext-cta" data-extension="pallet-max-bid" href="{CHROME_EXTENSION['cws_url']}" target="_blank" rel="noopener" aria-label="Get Chrome Extension · Free">
+      <svg class="u-header-ext-icon" viewBox="0 0 24 24" width="17" height="17" fill="none" aria-hidden="true">
+        <circle cx="12" cy="12" r="11" fill="#ffffff"></circle>
+        <path d="M2.77 6.01A11 11 0 0 1 21.80 7.00H12.00A5 5 0 0 0 7.67 14.50Z" fill="#EA4335"></path>
+        <path d="M21.80 7.00A11 11 0 0 1 11.43 22.99L16.33 14.50A5 5 0 0 0 12.00 7.00Z" fill="#FBBC05"></path>
+        <path d="M11.43 22.99A11 11 0 0 1 2.77 6.01L7.67 14.50A5 5 0 0 0 16.33 14.50Z" fill="#34A853"></path>
+        <circle cx="12" cy="12" r="5" fill="#ffffff"></circle>
+        <circle cx="12" cy="12" r="3.9" fill="#1A73E8"></circle>
+      </svg>
+      <span class="u-header-ext-full">Get Chrome Extension &middot; Free</span>
+      <span class="u-header-ext-compact" aria-hidden="true">Extension &middot; Free</span>
+    </a>"""
+
+
 def render_header(active=""):
     def aria(k): return ' aria-current="page"' if active == k else ''
     return f"""<body>
@@ -497,7 +512,6 @@ def render_header(active=""):
       <span class="u-logo-mark" aria-hidden="true">A</span>
       <span>GetApexLocal</span>
     </a>
-    <button type="button" class="u-mobile-menu-btn" aria-expanded="false" aria-controls="primary-nav" onclick="toggleMobileNav(this)">Menu ☰</button>
     <nav id="primary-nav" class="u-nav-links" aria-label="Main Navigation">
       <a href="/#products"{aria('products')}>Products</a>
       <a href="/free"{aria('free')}>Free Tools</a>
@@ -507,6 +521,10 @@ def render_header(active=""):
       <a href="/partners"{aria('partners')}>Affiliates</a>
       <a class="u-nav-cta" data-product="bundle" href="{BUNDLE_URL}" target="_blank" rel="noopener">All-6 Toolkit (${BUNDLE_PRICE})</a>
     </nav>
+    <div class="u-header-actions">
+      {render_header_ext_cta()}
+      <button type="button" class="u-mobile-menu-btn" aria-expanded="false" aria-controls="primary-nav" onclick="toggleMobileNav(this)">Menu ☰</button>
+    </div>
   </div>
 </header>"""
 

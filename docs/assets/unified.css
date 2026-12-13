@@ -195,7 +195,7 @@ p { color: var(--text-secondary); margin-top: 0; margin-bottom: 14px; }
   display: flex;
   align-items: center;
   justify-content: space-between;
-  gap: 16px;
+  gap: 12px;
   flex-wrap: wrap;
 }
 .u-logo {
@@ -225,16 +225,17 @@ p { color: var(--text-secondary); margin-top: 0; margin-bottom: 14px; }
 .u-nav-links {
   display: flex;
   align-items: center;
-  gap: 6px;
+  gap: 4px;
   flex-wrap: wrap;
 }
 .u-nav-links a {
   color: var(--text-secondary);
-  padding: 7px 12px;
+  padding: 7px 9px;
   border-radius: var(--radius-sm);
-  font-size: 0.9rem;
+  font-size: 0.875rem;
   font-weight: 600;
   text-decoration: none;
+  white-space: nowrap;
   transition: background-color 0.15s ease, color 0.15s ease;
 }
 .u-nav-links a:hover,
@@ -247,13 +248,49 @@ p { color: var(--text-secondary); margin-top: 0; margin-bottom: 14px; }
   background: var(--amber);
   color: #09111e;
   font-weight: 800;
-  padding: 8px 15px;
-  margin-left: 6px;
+  padding: 7px 13px;
+  margin-left: 4px;
 }
 .u-nav-links a.u-nav-cta:hover {
   background: var(--amber-hover);
   color: #09111e;
 }
+.u-header-actions {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  flex-shrink: 0;
+}
+.u-header-ext-cta {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  padding: 7px 13px;
+  border-radius: 999px;
+  background: #0f172a;
+  color: #ffffff;
+  border: 1px solid rgba(56, 189, 248, 0.42);
+  font-size: 0.78rem;
+  font-weight: 700;
+  line-height: 1.2;
+  letter-spacing: -0.01em;
+  text-decoration: none;
+  white-space: nowrap;
+  flex-shrink: 0;
+  box-shadow: 0 1px 2px rgba(0, 0, 0, 0.35), inset 0 1px rgba(255, 255, 255, 0.08);
+  transition: transform 0.14s ease, background-color 0.14s ease, border-color 0.14s ease, box-shadow 0.14s ease;
+}
+.u-header-ext-cta:hover {
+  background: #16243d;
+  border-color: var(--accent);
+  color: #ffffff;
+  text-decoration: none;
+  transform: translateY(-1px);
+  box-shadow: 0 4px 12px rgba(56, 189, 248, 0.24);
+}
+.u-header-ext-cta:active { transform: translateY(0); }
+.u-header-ext-icon { display: block; flex-shrink: 0; }
+.u-header-ext-compact { display: none; }
 .u-mobile-menu-btn {
   display: none;
   background: var(--bg-card);
@@ -265,9 +302,11 @@ p { color: var(--text-secondary); margin-top: 0; margin-bottom: 14px; }
   font-weight: 700;
   cursor: pointer;
 }
-@media (max-width: 920px) {
-  .u-mobile-menu-btn { display: inline-flex; align-items: center; gap: 6px; margin-left: auto; }
+@media (max-width: 1120px) {
+  .u-header-actions { margin-left: auto; }
+  .u-mobile-menu-btn { display: inline-flex; align-items: center; gap: 6px; }
   .u-nav-links {
+    order: 3;
     display: none;
     width: 100%;
     flex-direction: column;
@@ -279,6 +318,15 @@ p { color: var(--text-secondary); margin-top: 0; margin-bottom: 14px; }
   .u-nav-links.open { display: flex; }
   .u-nav-links a { text-align: left; padding: 10px 12px; }
   .u-nav-links a.u-nav-cta { margin-left: 0; text-align: center; }
+}
+@media (max-width: 520px) {
+  .u-header-inner { padding: 0 14px; gap: 8px; }
+  .u-logo { font-size: 1rem; gap: 8px; }
+  .u-header-ext-cta { padding: 6px 10px; gap: 5px; font-size: 0.74rem; }
+  .u-header-ext-full { display: none; }
+  .u-header-ext-compact { display: inline; }
+  .u-header-ext-icon { width: 15px; height: 15px; }
+  .u-mobile-menu-btn { padding: 7px 11px; font-size: 0.84rem; }
 }
 
 /* --- Badges & Eyebrows --- */
