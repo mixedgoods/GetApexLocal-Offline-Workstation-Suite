@@ -24,11 +24,87 @@
   <meta name="twitter:title" content="Liquidation Pallet Max-Bid &amp; Freight ROI Calculator (2026) | GetApexLocal">
   <meta name="twitter:description" content="Calculate your estimated maximum safe auction bid on B-Stock, BULQ, and Amazon return pallets. Models MSRP recovery, damage/unsold loss, Whatnot/eBay fees, freight, buyer&#x27;s premium, and target ROI—online or via our free offline Chrome extension.">
   <meta name="twitter:image" content="https://getapexlocal.com/og-banner.svg">
-  <link rel="stylesheet" href="/assets/unified.css?v=20261212">
+  <link rel="stylesheet" href="/assets/unified.css?v=20261214a">
   <script defer src="/site-config.js"></script>
   
   <script defer src="/assets/js/marketplace-fees.js"></script>
   <script defer src="/assets/js/pallet-ui.js"></script>
+  <link rel="alternate" type="application/rss+xml" title="GetApexLocal Feed" href="https://getapexlocal.com/feed.xml">
+  <link rel="alternate" type="text/plain" href="/llms-full.txt" title="Complete AI &amp; LLM Reference">
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://getapexlocal.com/#organization",
+      "name": "GetApexLocal",
+      "url": "https://getapexlocal.com/"
+    },
+    {
+      "@type": "WebApplication",
+      "name": "Liquidation Pallet Max-Bid & Freight ROI Calculator",
+      "url": "https://getapexlocal.com/tools/pallet-bid-calculator/",
+      "description": "Calculate your estimated maximum safe auction bid on B-Stock, BULQ, and Amazon return pallets. Models MSRP recovery, damage/unsold loss, Whatnot/eBay fees, freight, buyer&#x27;s premium, and target ROI—online or via our free offline Chrome extension.",
+      "applicationCategory": "BusinessApplication",
+      "operatingSystem": "Any",
+      "browserRequirements": "Requires JavaScript",
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "USD"
+      },
+      "publisher": {
+        "@id": "https://getapexlocal.com/#organization"
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://getapexlocal.com/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Free Tools",
+          "item": "https://getapexlocal.com/free"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Pallet Max-Bid Calculator",
+          "item": "https://getapexlocal.com/tools/pallet-bid-calculator/"
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "How is Maximum Safe Pallet Bid calculated for a target ROI?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Maximum Bid equals (Net Proceeds divided by (1 + Target ROI) minus Inbound Freight and Other Acquisition Costs), divided by (1 + Buyer's Premium %). Net Proceeds subtracts marketplace commission, payment processing, and seller shipping from realized resale revenue."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Does the Pallet Max-Bid Calculator match the free Chrome extension?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. Both this browser calculator and the offline Manifest V3 Pallet Max-Bid Calculator Chrome extension use the exact same unified GetApexLocal US financial model."
+          }
+        }
+      ]
+    }
+  ]
+}
+</script>
 </head><body>
 <a class="skip-link" href="#main-content">Skip to main content</a>
 <header class="u-header">
@@ -63,7 +139,7 @@
     </div>
   </div>
 </header>
-<main id="main-content">
+<main id="main-content" tabindex="-1">
   <section class="u-section" style="padding-top:36px;">
     <div class="u-container">
       <nav class="u-breadcrumb" aria-label="Breadcrumb"><a href="/">Home</a> <span>/</span> <a href="/free">Free Tools</a> <span>/</span> <span aria-current="page">Pallet Max-Bid Calculator</span></nav>

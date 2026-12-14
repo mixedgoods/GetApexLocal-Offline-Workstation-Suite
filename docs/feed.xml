@@ -1,0 +1,77 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+<channel>
+  <title>GetApexLocal.com — Practical Windows Desktop Utilities &amp; Free Seller Calculators</title>
+  <link>https://getapexlocal.com/</link>
+  <description>Pay-once Windows 10 and 11 desktop utilities (five offline-core utilities plus local web scanner AgencyPixel Hunter Pro) and free US liquidation pallet &amp; Whatnot fee calculators.</description>
+  <language>en-us</language>
+  <lastBuildDate>Sun, 13 Dec 2026 17:00:00 GMT</lastBuildDate>
+  <atom:link href="https://getapexlocal.com/feed.xml" rel="self" type="application/rss+xml"/>
+  <item>
+    <title>GetApexLocal.com — Complete 6-Tool Windows Desktop Suite ($179 One-Time)</title>
+    <link>https://getapexlocal.com/</link>
+    <guid>https://getapexlocal.com/</guid>
+    <description>Perpetual multi-PC commercial license for CutFlow Pro, ClipBounty Studio, PalletProfit Pro, ShowBuilder Pro, DataScrubber Pro, and AgencyPixel Hunter Pro.</description>
+  </item>
+  <item>
+    <title>Liquidation Pallet Max-Bid &amp; Freight ROI Calculator (2026)</title>
+    <link>https://getapexlocal.com/tools/pallet-bid-calculator/</link>
+    <guid>https://getapexlocal.com/tools/pallet-bid-calculator/</guid>
+    <description>Model MSRP recovery, damage/unsold allowance, eBay/Whatnot US fees, freight, buyer's premium, and target ROI to calculate your maximum safe pallet auction bid.</description>
+  </item>
+  <item>
+    <title>Whatnot US Rolling 4-Week Tiered Fee &amp; Profit Calculator</title>
+    <link>https://getapexlocal.com/tools/whatnot-fee-calculator/</link>
+    <guid>https://getapexlocal.com/tools/whatnot-fee-calculator/</guid>
+    <description>Calculate exact Whatnot US category commissions (6 categories x 7 tiers + $1,500 high-value promo cap) plus 2.9% + $0.30 processing on item price, shipping, and tax.</description>
+  </item>
+  <item>
+    <title>Pallet Max-Bid Calculator — Free Manifest V3 Chrome Extension (v1.0.0)</title>
+    <link>https://chromewebstore.google.com/detail/pallet-max-bid-calculator/cjcmaccbglfahanbilpjijinimemhcfb</link>
+    <guid>https://chromewebstore.google.com/detail/pallet-max-bid-calculator/cjcmaccbglfahanbilpjijinimemhcfb</guid>
+    <description>Zero-permission offline Chrome extension using the unified GetApexLocal US liquidation financial model.</description>
+  </item>
+  <item>
+    <title>CutFlow Pro v1.0 — Offline Auto-Silence Video Chopper ($49)</title>
+    <link>https://getapexlocal.com/cutflow-pro</link>
+    <guid>https://getapexlocal.com/cutflow-pro</guid>
+    <description>Local FFmpeg silence removal (-35 dB customizable) with 0.08s breath padding and -14 LUFS loudness normalization on Windows 10 and 11.</description>
+  </item>
+  <item>
+    <title>ClipBounty Studio v1.0 — Offline 9:16 Split-Screen Clipper ($49)</title>
+    <link>https://getapexlocal.com/clipbounty-studio</link>
+    <guid>https://getapexlocal.com/clipbounty-studio</guid>
+    <description>Render 9:16 vertical split-screen short-form clips with burned captions locally on Windows.</description>
+  </item>
+  <item>
+    <title>PalletProfit Pro v1.1.1 — Wholesale Liquidation Manifest Scrubber ($39)</title>
+    <link>https://getapexlocal.com/palletprofit-pro</link>
+    <guid>https://getapexlocal.com/palletprofit-pro</guid>
+    <description>Scrub 10,000-row B-Stock, BULQ, and Amazon return CSV manifests offline on Windows to calculate safe maximum auction bids.</description>
+  </item>
+  <item>
+    <title>ShowBuilder Pro v1.0 — Barcode to Whatnot &amp; eBay Bulk CSV Builder ($49)</title>
+    <link>https://getapexlocal.com/showbuilder-pro</link>
+    <guid>https://getapexlocal.com/showbuilder-pro</guid>
+    <description>Turn USB barcode scans into upload-ready Whatnot Live Show and eBay Seller Hub bulk listing CSV spreadsheets.</description>
+  </item>
+  <item>
+    <title>DataScrubber Pro v1.0 — Offline 50,000+ Row CSV Cleaner ($39)</title>
+    <link>https://getapexlocal.com/datascrubber-pro</link>
+    <guid>https://getapexlocal.com/datascrubber-pro</guid>
+    <description>Deduplicate CSV/TSV files, repair email domain typos, and normalize US phone numbers (10k rows ~0.68s, 50k rows ~2.80s offline).</description>
+  </item>
+  <item>
+    <title>AgencyPixel Hunter Pro v2.4.0 — Local Website Pixel &amp; Stack Scanner ($59)</title>
+    <link>https://getapexlocal.com/agencypixel-hunter</link>
+    <guid>https://getapexlocal.com/agencypixel-hunter</guid>
+    <description>Scan user-supplied domain lists locally on Windows for Meta, TikTok, GA4/GTM pixels, CMS stacks, and public contacts.</description>
+  </item>
+  <item>
+    <title>Software Comparisons &amp; Cloud SaaS Alternatives Hub (60 Guides)</title>
+    <link>https://getapexlocal.com/compare/</link>
+    <guid>https://getapexlocal.com/compare/</guid>
+    <description>60 head-to-head comparisons covering TimeBolt, Opus Clip, BuiltWith, Wappalyzer, Clay, and liquidation manifest workflows.</description>
+  </item>
+</channel>
+</rss>

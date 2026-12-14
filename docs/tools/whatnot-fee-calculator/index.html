@@ -24,11 +24,87 @@
   <meta name="twitter:title" content="Free Whatnot US Fee Calculator (2026 Rolling 4-Week Tiers) | GetApexLocal">
   <meta name="twitter:description" content="Free Whatnot US seller fee calculator with rolling 4-week volume tiers, Coins 4% rate, exact limited-time $1,500 high-value order eligibility rules, and 2.9% + $0.30 payment processing on total buyer payment.">
   <meta name="twitter:image" content="https://getapexlocal.com/og-banner.svg">
-  <link rel="stylesheet" href="/assets/unified.css?v=20261212">
+  <link rel="stylesheet" href="/assets/unified.css?v=20261214a">
   <script defer src="/site-config.js"></script>
   
   <script defer src="/assets/js/marketplace-fees.js"></script>
   <script defer src="/assets/js/pallet-ui.js"></script>
+  <link rel="alternate" type="application/rss+xml" title="GetApexLocal Feed" href="https://getapexlocal.com/feed.xml">
+  <link rel="alternate" type="text/plain" href="/llms-full.txt" title="Complete AI &amp; LLM Reference">
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://getapexlocal.com/#organization",
+      "name": "GetApexLocal",
+      "url": "https://getapexlocal.com/"
+    },
+    {
+      "@type": "WebApplication",
+      "name": "Whatnot US Rolling 4-Week Tiered Seller Fee & Profit Calculator",
+      "url": "https://getapexlocal.com/tools/whatnot-fee-calculator/",
+      "description": "Free Whatnot US seller fee calculator with rolling 4-week volume tiers, Coins 4% rate, exact limited-time $1,500 high-value order eligibility rules, and 2.9% + $0.30 payment processing on total buyer payment.",
+      "applicationCategory": "FinanceApplication",
+      "operatingSystem": "Any",
+      "browserRequirements": "Requires JavaScript",
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "USD"
+      },
+      "publisher": {
+        "@id": "https://getapexlocal.com/#organization"
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://getapexlocal.com/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Free Tools",
+          "item": "https://getapexlocal.com/free"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Whatnot US Fee Calculator",
+          "item": "https://getapexlocal.com/tools/whatnot-fee-calculator/"
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "How much does Whatnot charge on a $100 sale in the US?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "On the Standard US tier (8.00% commission on the $100 item price = $8.00) plus 2.9% + $0.30 payment processing on the total buyer payment, total fees are $11.20 if shipping/tax are $0, or $11.75 when the buyer also pays $10 shipping and $8.80 sales tax."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Does Whatnot apply its 2.9% + $0.30 processing fee to buyer shipping and tax?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. Whatnot commission applies only to the item sale price, while 2.9% + $0.30 payment processing applies separately to the full buyer payment including item price, buyer-paid shipping, and sales tax."
+          }
+        }
+      ]
+    }
+  ]
+}
+</script>
 </head><body>
 <a class="skip-link" href="#main-content">Skip to main content</a>
 <header class="u-header">
@@ -63,13 +139,58 @@
     </div>
   </div>
 </header>
-<main id="main-content">
+<main id="main-content" tabindex="-1">
   <section class="u-section" style="padding-top:36px;">
     <div class="u-container">
       <nav class="u-breadcrumb" aria-label="Breadcrumb"><a href="/">Home</a> <span>/</span> <a href="/free">Free Tools</a> <span>/</span> <span aria-current="page">Whatnot Fee Calculator</span></nav>
       <h1>Whatnot US Seller Fee &amp; Net Payout Calculator</h1>
       <p class="lead">Updated for Whatnot's US rolling 4-week commission tiers and separate 2.9% + $0.30 payment processing on item price, buyer-paid shipping, and sales tax.</p>
       <div id="tool-whatnot-calc" style="margin-top:24px;"></div>
+      <div class="u-card" style="margin-top:28px;">
+        <h2>Worked $100 Whatnot US Fee Example (Standard Tier)</h2>
+        <p style="font-size:0.93rem;">How the separate commission base vs. payment processing base works on a <strong>$100.00</strong> Sports, TCG, Fashion, or General item sold on Standard tier (8.00%):</p>
+        <div class="u-table-wrap">
+          <table class="u-table" aria-label="Worked $100 Whatnot US Seller Fee Breakdown">
+            <thead>
+              <tr>
+                <th>Scenario</th>
+                <th class="num">Buyer Shipping + Tax</th>
+                <th class="num">8% Commission (Item Only)</th>
+                <th class="num">2.9% + $0.30 (Total Paid)</th>
+                <th class="num">Total Whatnot Fees</th>
+                <th class="num">Net Before COGS</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td><strong>$100 Item (Tax/Ship Exempt)</strong></td>
+                <td class="num">$0.00</td>
+                <td class="num">$8.00</td>
+                <td class="num">$3.20</td>
+                <td class="num">$11.20</td>
+                <td class="num">$88.80</td>
+              </tr>
+              <tr>
+                <td><strong>$100 Item + $10 Ship + 8% Tax ($8.80)</strong></td>
+                <td class="num">$18.80</td>
+                <td class="num">$8.00</td>
+                <td class="num">$3.75</td>
+                <td class="num">$11.75</td>
+                <td class="num">$88.25</td>
+              </tr>
+              <tr>
+                <td><strong>Coins Standard (4.00%) + $10 Ship + 8% Tax</strong></td>
+                <td class="num">$18.80</td>
+                <td class="num">$4.00</td>
+                <td class="num">$3.75</td>
+                <td class="num">$7.75</td>
+                <td class="num">$92.25</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+        <p class="muted" style="font-size:0.84rem;margin-bottom:0;">Notice why buyer shipping and sales tax raise processing fees even though commission is charged solely on the $100 item sale price.</p>
+      </div>
       <div style="margin-top:32px;">
         <h2>US Commission Tier Schedule</h2>
         <div class="u-table-wrap">

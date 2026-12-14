@@ -466,7 +466,7 @@ window.GETAPEXLOCAL_CONFIG = {
           '<div class="u-lightbox-body"><img id="apex-lb-img" src="" alt=""></div>' +
           '<div class="u-lightbox-foot">' +
             '<p id="apex-lb-cap"></p>' +
-            '<a id="apex-lb-buy" class="u-btn u-btn-primary u-btn-sm" target="_blank" rel="noopener"></a>' +
+            '<a id="apex-lb-buy" class="u-btn u-btn-primary u-btn-sm" href="#toolkit" target="_blank" rel="noopener">View on Gumroad</a>' +
           '</div>' +
         '</div>';
       modal.addEventListener("click", function (e) {
@@ -562,5 +562,10 @@ window.GETAPEXLOCAL_CONFIG = {
     document.addEventListener("DOMContentLoaded", bindConfigAndTracking);
   } else {
     bindConfigAndTracking();
+  }
+  if ("serviceWorker" in navigator && (location.protocol === "https:" || location.hostname === "localhost" || location.hostname === "127.0.0.1")) {
+    window.addEventListener("load", function () {
+      navigator.serviceWorker.register("/sw.js").catch(function () {});
+    });
   }
 })();

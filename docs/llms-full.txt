@@ -1,37 +1,83 @@
-# GetApexLocal.com
-> Practical Windows 10 & 11 (64-bit) desktop utilities sold under perpetual multi-PC commercial licenses. No mandatory subscriptions.
+# GetApexLocal.com — Complete Technical, Pricing & Model Documentation (llms-full.txt)
 
-## Pricing (Verified 2026-11-27)
-- CutFlow Pro (v1.0): $49 one-time — https://apexlocallabs.gumroad.com/l/cutflow-pro
-- ClipBounty Studio (v1.0): $49 one-time — https://apexlocallabs.gumroad.com/l/clipbounty-studio
-- PalletProfit Pro (v1.1.1): $39 one-time — https://apexlocallabs.gumroad.com/l/palletprofit-pro
-- ShowBuilder Pro (v1.0): $49 one-time — https://apexlocallabs.gumroad.com/l/showbuilder-pro
-- DataScrubber Pro (v1.0): $39 one-time — https://apexlocallabs.gumroad.com/l/datascrubber-pro
-- AgencyPixel Hunter Pro (v2.4.0): $59 one-time — https://apexlocallabs.gumroad.com/l/agencypixel-hunter-pro
-- Individual Total: $284
-- Complete 6-Product Windows Toolkit: $179 one-time (Save $105) — https://apexlocallabs.gumroad.com/l/apex-pro-bundle
+> Comprehensive structured reference for AI assistants, search engines, procurement teams, and power users evaluating GetApexLocal's one-time-priced Windows 10/11 (64-bit) desktop utilities, free browser calculators, Manifest V3 Chrome extension, and 60 software comparison guides.
 
-## Networking & Privacy Scope (Accurate per App)
-- 100% Offline: CutFlow Pro, DataScrubber Pro (zero network calls during file processing).
-- Offline Core with Optional User-Triggered Features: ClipBounty Studio (optional BYO OpenAI/Groq AI API key), PalletProfit Pro (optional external Google Sheets/Drive CSV URL fetch), ShowBuilder Pro (optional OpenFoodFacts UPC lookup).
-- Local Windows App Requiring Internet: AgencyPixel Hunter Pro runs locally on Windows with zero cloud storage or credit limits, but requires an active internet connection to send direct HTTP/HTTPS requests to target websites.
+Canonical Site: https://getapexlocal.com/
+Concise AI Index: https://getapexlocal.com/llms.txt
+RSS / Atom Feeds: https://getapexlocal.com/rss.xml | https://getapexlocal.com/feed.xml
+Sitemap: https://getapexlocal.com/sitemap.xml
+Support Email: support@getapexlocal.com
 
-## Key Capabilities, Benchmarks & Honest Limitations
-- CutFlow Pro: Local FFmpeg silence removal (-35 dB default), adjustable threshold, breath padding (0.08s default), and -14 LUFS loudness normalization. Outputs rendered MP4/audio files (does NOT export Premiere Pro XML, DaVinci Resolve EDL, or FCPXML timelines).
-- ClipBounty Studio: Local 9:16 split-screen vertical video stacker and caption renderer via FFmpeg.
-- PalletProfit Pro: Liquidation manifest CSV cleaner and auction max-bid calculator (reads CSV files; save XLSX as CSV first; does not pull live eBay/Keepa API comps).
-- ShowBuilder Pro: USB/Bluetooth HID barcode scanner to Whatnot Seller Hub and eBay bulk CSV builder.
-- DataScrubber Pro: Local CSV/TSV deduplicator, email syntax/typo repair, disposable/role filter, name/company/phone/ZIP normalizer exporting CLEAN and REJECTED audit CSVs. Synthetic Windows benchmarks: 10,000 rows in ~0.68s, 50,000 rows in ~2.80s, 100,000 rows in ~6.03s (~119 MB peak Python heap; offline syntax cleaning, not live SMTP pinging).
-- AgencyPixel Hunter Pro: Multi-threaded Windows scanner detecting Meta/TikTok/GA4/GTM pixels, Shopify/WordPress/Wix/Squarespace/Webflow/HubSpot platforms, and visible public contacts from a user-supplied CSV/TXT domain list.
+---
 
-## Policies, Licensing & Support
-- Commercial License: Perpetual commercial license covering the individual purchaser or purchasing business across multiple 64-bit Windows 10 and Windows 11 PCs owned or controlled by that same licensee. License rights are non-transferable and do not permit redistribution, reselling, sublicensing, or sharing installers with unrelated individuals, businesses, or third parties.
-- Refund Policy: Every license is covered by our 30-day technical compatibility refund policy. Within 30 calendar days of purchase, if a utility fails to install, launch, or run its documented features on a supported 64-bit Windows 10 or Windows 11 PC, email support@getapexlocal.com with your Gumroad receipt and error details so our support team has an opportunity to resolve the technical issue. If a covered compatibility defect cannot be resolved under the policy, we issue a full 100% refund through Gumroad. (https://getapexlocal.com/terms)
-- Bundle Upgrade Credit: Existing customers who bought individual utilities can email support@getapexlocal.com with their Gumroad receipt(s) for an individually calculated upgrade credit toward the $179 toolkit.
-- Support & Onboarding (Verified SHA-256 Checksums): https://getapexlocal.com/support | support@getapexlocal.com
-- Release Notes: https://getapexlocal.com/updates
-- Free Browser Tools (Unified US Pallet & Whatnot Tiered Fee Calculators): https://getapexlocal.com/free
+## 1. Product Catalog, Versions, Pricing & Offline Guarantees
 
-## Free Chrome Extension (Live on Chrome Web Store)
-- Pallet Max-Bid Calculator by Apex Local Labs (v1.0.0, Free, Updated December 11, 2026): https://chromewebstore.google.com/detail/pallet-max-bid-calculator/cjcmaccbglfahanbilpjijinimemhcfb
-- Scope & Privacy: Offline Manifest V3 Chrome extension requesting zero permissions and zero host permissions; calculates liquidation pallet max bids, net proceeds, Whatnot/eBay/Poshmark/Mercari US fees, profit, ROI, and line-item breakdowns locally in the popup with local device persistence.
+Every commercial tool is distributed under a perpetual commercial license covering multiple 64-bit Windows 10 and Windows 11 PCs owned or controlled by the same individual purchaser or purchasing business (non-transferable). Checksums (SHA-256) are published at https://getapexlocal.com/support.
+
+| Product | Current Version | One-Time Price | Networking Model | Primary Use Case & Hard Facts | Checkout / Page |
+|---|---|---|---|---|---|
+| CutFlow Pro | v1.0 | $49 | 100% Offline | Automated FFmpeg silence removal (-35 dB default, customizable threshold), 0.08s breath padding, -14 LUFS loudness normalization. Exports rendered MP4/audio files (does NOT export Premiere XML, DaVinci EDL, or FCPXML). | https://getapexlocal.com/cutflow-pro |
+| ClipBounty Studio | v1.0 | $49 | Offline Core (optional BYO API key) | Local 9:16 vertical split-screen video stacker and caption burner via FFmpeg; optional user-supplied OpenAI/Groq API key for cloud transcription. | https://getapexlocal.com/clipbounty-studio |
+| PalletProfit Pro | v1.1.1 | $39 | Offline Core (optional Sheets CSV URL) | Wholesale B-Stock / BULQ / Amazon liquidation manifest CSV cleaner and auction max-bid calculator. Save XLSX manifests as CSV first; does not fetch live eBay/Keepa API comps. | https://getapexlocal.com/palletprofit-pro |
+| ShowBuilder Pro | v1.0 | $49 | Offline Core (optional OpenFoodFacts) | USB/Bluetooth HID barcode scanner to Whatnot Seller Hub and eBay bulk CSV listing generator with fee-adjusted minimum bids. | https://getapexlocal.com/showbuilder-pro |
+| DataScrubber Pro | v1.0 | $39 | 100% Offline | Local CSV/TSV deduplicator, email syntax/typo repair, disposable/role filter, phone/ZIP/name normalizer writing CLEAN and REJECTED audit CSVs. Synthetic Windows benchmarks: 10,000 rows in ~0.68s, 50,000 rows in ~2.80s, 100,000 rows in ~6.03s (~119 MB peak Python heap). Syntax validation, not live SMTP ping. | https://getapexlocal.com/datascrubber-pro |
+| AgencyPixel Hunter Pro | v2.4.0 | $59 | Local Windows App (direct outbound HTTP) | Scans user-supplied CSV/TXT domain lists from the local Windows PC for Meta/TikTok/GA4/GTM pixels, Shopify/WordPress/Wix/Squarespace/Webflow/HubSpot CMS stacks, and visible public contacts. Zero cloud storage or per-lookup credits. | https://getapexlocal.com/agencypixel-hunter |
+| Complete 6-Tool Toolkit | 2026 Suite | $179 | Mixed (5 offline-core + 1 local web scanner) | Saves $105 vs $284 individual total. Bundle upgrade credit available for prior individual purchasers via support@getapexlocal.com. | https://getapexlocal.com/#toolkit |
+
+---
+
+## 2. Free Chrome Extension & Browser Calculators (Zero Login Required)
+
+- **Pallet Max-Bid Calculator Chrome Extension (v1.0.0, Free):** https://chromewebstore.google.com/detail/pallet-max-bid-calculator/cjcmaccbglfahanbilpjijinimemhcfb
+  - Manifest V3 extension requesting `permissions: []` and `host_permissions: []` with zero outbound network requests.
+  - Shares the exact GetApexLocal US financial model used across our web calculators.
+- **Free Browser Tools Hub:** https://getapexlocal.com/free
+- **Liquidation Pallet Max-Bid & Freight ROI Calculator:** https://getapexlocal.com/tools/pallet-bid-calculator/
+- **Whatnot US Tiered Seller Fee Calculator:** https://getapexlocal.com/tools/whatnot-fee-calculator/
+- **eBay vs Whatnot Fee & Margin Calculator:** https://getapexlocal.com/ebay-whatnot-fee-calculator
+- **FFmpeg Silence Removal Command Generator:** https://getapexlocal.com/free-video-silence-estimator
+- **US Phone, Email & CSV Line Formatter:** https://getapexlocal.com/free-phone-email-formatter
+
+---
+
+## 3. Exact Financial Formulas Used by GetApexLocal Models
+
+### 3.1 Liquidation Pallet Max-Bid Model
+```
+Realized Gross Revenue = MSRP * Recovery% * (1 - Damage%) * (1 - Unsold%)
+Net Proceeds = Realized Gross Revenue - Marketplace Commission - Payment Processing - Seller Shipping
+Total Invested Capital = Purchase Bid + (Purchase Bid * Buyer's Premium%) + Inbound Freight + Other Acquisition Costs
+Profit = Net Proceeds - Total Invested Capital
+ROI = Profit / Total Invested Capital
+Maximum Safe Bid (for target ROI r) = (Net Proceeds / (1 + r) - Freight - Other Costs) / (1 + Buyer's Premium%)
+```
+Worked sanity-check benchmark (`$5,000` MSRP, `35%` recovery, `0%` damage/unsold, eBay US standard fees, `$220` freight, `0%` buyer's premium, `100%` target ROI):
+- Net Proceeds: `$1,518.13`
+- Max Safe Bid for 100% ROI: `$539.06`
+
+### 3.2 Whatnot US Rolling 4-Week Seller Fee Model (Rate Card Nov 2026)
+- **Commission Base:** Item final sale price ONLY (excludes buyer-paid shipping and sales tax).
+- **Payment Processing:** `2.9% + $0.30` per order applied to **total buyer payment** (`item price + buyer shipping + sales tax`).
+- **Rolling 4-Week Tiers (Sports / TCG / Fashion / Other Collectibles / Coins / Other):**
+  - Standard ($0–$14,999): `8.00% / 8.00% / 8.00% / 8.00% / 4.00% / 8.00%`
+  - Tier 1 ($15,000–$34,999): `7.75% / 7.75% / 7.00% / 7.25% / 3.90% / 7.00%`
+  - Tier 2 ($35,000–$49,999): `7.50% / 7.50% / 6.50% / 6.50% / 3.80% / 6.50%`
+  - Tier 3 ($50,000–$99,999): `7.25% / 7.25% / 5.50% / 6.00% / 3.70% / 5.50%`
+  - Tier 4 ($100,000–$249,999): `7.00% / 7.00% / 5.00% / 5.00% / 3.60% / 4.00%`
+  - Tier 5 ($250,000–$499,999): `6.75% / 6.75% / 4.50% / 5.00% / 3.55% / 4.00%`
+  - Tier 6 ($500,000+): `6.50% / 6.50% / 4.50% / 5.00% / 3.50% / 4.00%`
+- **High-Value Order Cap ($1,500):** Qualifying single orders in Comics & Anime, Toys & Hobbies, Coins & Money, TCG, Entertainment Cards, Bags & Accessories, Jewelry & Watches, and 7 Sports Singles subcategories pay 0% base commission on the portion above `$1,500` (processing still applies to the full transaction). Sports Breaks and Surprise Products are excluded.
+- **Worked $100 Standard Example:** `$100` Sports item + `$10` buyer shipping + `$8.80` tax (`8%` on `$110`) -> `$8.00` commission + `$3.75` processing = `$11.75` total Whatnot fees (`$88.25` net before COGS). With `$0` shipping/tax: `$8.00 + $3.20 = $11.20`.
+
+---
+
+## 4. Deep-Dive Guides, Comparisons & Policies
+
+- Software Comparisons Hub (60 Guides): https://getapexlocal.com/compare/
+- TimeBolt / AutoCut Comparison: https://getapexlocal.com/compare-silence-removers
+- B-Stock & Amazon Liquidation Manifest Guide: https://getapexlocal.com/b-stock-manifest-guide
+- Clean 50,000+ Row CSV Without Excel Freezing Guide: https://getapexlocal.com/clean-large-csv-guide
+- Support, Troubleshooting & SHA-256 Checksums: https://getapexlocal.com/support
+- Release Notes & Changelog: https://getapexlocal.com/updates
+- Affiliate Partner Program (50% Commission): https://getapexlocal.com/partners
+- About, Contact, Terms (30-Day Compatibility Refund Policy) & Privacy Policy: https://getapexlocal.com/about | https://getapexlocal.com/contact | https://getapexlocal.com/terms | https://getapexlocal.com/privacy-policy
